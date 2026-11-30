@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Śrī Vaikuṇṭha Gadya — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="index.html">Śrī Vaikuṇṭha Gadya</a><span>&rsaquo;</span><span class="here">Śrī Vaikuṇṭha Gadya</span>
+</div>
+<h1>Śrī Vaikuṇṭha Gadya</h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">श्रीवैकुण्ठगद्यम्</div>
+<p class="meta">The vision of the eternal realm — meditation on Paramapada &middot; 17 sections</p>
+<p>The Vaikuṇṭha Gadya is a guided meditation: resolving to take Nārāyaṇa as all in all, the seeker contemplates Paramapada day after day — its divine realm and gardens, the Lord enthroned with Śrī, His form from crown to feet, His ornaments, weapons and eternal attendants — until the vision culminates in the soul&#x27;s &#x27;kadāham&#x27; longings, approach, prostration, and surrender with the mūlamantra, answered by the Lord&#x27;s own gracious glance.</p>
+<div class="recnote"><b>Textual note.</b> Source: prapatti.com transliteration, converted to Devanagari by script and cross-checked against the IAST text at srivaishnavism.redzambala.com.</div>
+<ul class="themes"><li>Vaikuṇṭha as aprākṛta — beyond the fourteen worlds</li><li>Dhyāna as upāsana — meditation as the path</li><li>Kadāham — the ninefold longing for service</li><li>Siddhopāya — surrender completed by the Lord&#x27;s glance</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="17"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="17" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2 ><span class="lang-en">Sections</span><span class="lang-mr"><br>विभाग</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">Section 1</span>
+  <span><span class="deva verse-first">श्रीः श्रीमते रामानुजाय नमः श्रीमते निगमान्तमहादेशिकाय नमः श्रीभगवद्रामानुजमुनिभिः अनुगृहीतं</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">Section 2</span>
+  <span><span class="deva verse-first">श्रीमान् वेङ्कटनाथार्यः कवितार्किककेसरी Á वेदान्ताचार्यवर्यो मे सन्निधत्तां सदा हृदि ॥ यामुनार्यसुधाम्भोधिं अवगाह्य यथामति Á आदाय भक्तियोगाख्यं रत्नं सन्दर्शयाम्यहम्</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">Section 3</span>
+  <span><span class="deva verse-first">स्वाधीन त्रिविध चेतनाचेतन स्वरूपस्थितिप्रवृत्तिभेदं ⋆ क्लेशकर्माद्यशेषदोषासंस्पृष्टं ⋆ स्वाभाविकानवधिकातिशय ज्ञान बलैश्वर्य वीर्यशक्तितेजः प्रभृत्यसङ्ख्येय कल्याणगुणगणौघमहार्णवं ⋆ परमपुरुषं ⋆ भगवन्तं ⋆ नारायणं ⋆ स्वामित्वेन सुहृत्त्वेन गुरुत्वेन च परिगृह्य ⋆ ऐकान्तिकात्यन्तिक तत्पादाम्बुजद्वय परिचर्यैकमनोरथः ⋆ तत्प्राप्तये च तत्पादाम्बुजद्वय प्रपत्तेरन्यन्न मे कल्पकोटि सहस्रेणापि साधनमस्तीति मन्वानः ⋆ तस्यैव भगवतो नारायणस्य ⋆ अखिलसत्त्व दयैकसागरस्य ⋆ अनालोचित गुणगणाखण्डजनानुकूलामर्याद शीलवतः ⋆ स्वाभाविकानवधिकातिशय गुणवत्तया ⋆ देवतिर्यङ्मनुष्याद्यखिलजन हृदयानन्दनस्य ⋆ आश्रितवात्सल्यैकजलधेः ⋆ भक्तजनसंश्लेषैकभोगस्य ⋆ नित्यज्ञानक्रियैश्वर्यादि भोगसामग्रीसमृद्धस्य ⋆ महाविभूतेः ⋆ श्रीमच्चरणारविन्दयुगलं ⋆ अनन्यात्म सञ्जीवनेन ⋆ तद्गतसर्वभावेन ⋆ शरणमनुव्रजेत्</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">Section 4</span>
+  <span><span class="deva verse-first">ततश्च प्रत्यहमात्मोज्जीवनाय एवमनुस्मरेत् चतुर्दशभुवनात्मकमण्डं दशगुणितोत्तरं च आवरणसप्तकं समस्तं कार्य कारणजातमतीत्य वर्तमाने परमव्योमशब्दाभिधेये ब्रह्मादीनां वाङ्मनसाऽगोचरे श्रीमति वैकुण्ठे दिव्यलोके</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">Section 5</span>
+  <span><span class="deva verse-first">सनकविधिशिवादिभिरपि अचिन्त्यस्वभावैश्वर्यैः नित्यसिद्धैः अनन्तैः भगवदानुकूल्यैकभोगैः दिव्यपुरुषैः महात्मभिरापूरिते तेषामपि इयत्परिमाणं इयदैश्वर्यं ईदृशस्वभावं इति परिच्छेत्तुमयोग्ये दिव्यावरणशतसहस्रावृते दिव्यकल्पतरूपशोभिते दिव्योद्यानशतसहस्रकोटिभिरावृते</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">Section 6</span>
+  <span><span class="deva verse-first">2 अतिप्रमाणे दिव्यायतने कस्मिंश्चित् विचित्र दिव्यरत्नमये दिव्यास्थानमण्डपे दिव्यरत्नस्तम्भ शतसहस्रकोटिभिरुपशोभिते दिव्यनानारत्नकृतस्थलविचित्रिते दिव्यालङ्कारालङ्कृते परितः पतितैः पतमानैः पादपस्थैश्च नानागन्धवर्णैर्दिव्यपुष्पैः शोभमानैः दिव्यपुष्पोपवनैरुपशोभिते सङ्कीर्णपारिजातादिकल्पद्रुमोपशोभितैः असङ्कीर्णैश्च कैश्चिदन्तस्स्थ पुष्परत्नादि निर्मित दिव्यलीलामण्डप शतसहस्रोपशोभितैः सर्वदाऽनुभूयमानैरपि अपूर्ववदाश्चर्यमावहद्भिः क्रीडाशैलशतसहस्रैरलङ्कृतैः कैश्चित् नारायणदिव्यलीलाऽसाधारणैः कैश्चित् पद्मवनालयादिव्यलीलाऽसाधारणैः साधारणैश्च कैश्चित् शुकशारिकामयूरकोकिलादिभिः कोमलकूजितैराकुलैः दिव्योद्यानशतसहस्रकोटिभिरावृते</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">Section 7</span>
+  <span><span class="deva verse-first">मणिमुक्ताप्रवालकृतसोपानैः दिव्यामलामृतरसोदकैः दिव्याण्डजवरैः अतिरमणीयदर्शनैः अतिमनोहरमधुरस्वरैः आकुलैः अन्तस्थ मुक्तामय दिव्यक्रीडास्थानोपशोभितैः दिव्य सौगन्धिकवापीशतसहस्रैः 3 दिव्यराजहंसावलीविराजितैरावृते निरस्तातिशयानन्दैकरसतया च आनन्त्याच्च प्रविष्टान् उन्मादयद्भिः क्रीडोद्देशैर्विराजिते तत्र तत्र कृत दिव्यपुष्पपर्यङ्कोपशोभिते नानापुष्पासवास्वाद मत्तभृङ्गावलीभिरुद्गीयमान दिव्यगान्धर्वेणापूरिते चन्दनागरुकर्पूर दिव्यपुष्पावगाहि मन्दानिलासेव्यमाने मध्ये दिव्यपुष्पसञ्चयविचित्रिते महति दिव्ययोगपर्यङ्के अनन्तभोगिनि</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">Section 8</span>
+  <span><span class="deva verse-first">श्रीमद्वैकुण्ठैश्वर्यादि दिव्यलोकं आत्मकान्त्या विश्वमाप्याययन्त्या शेषशेषाशनादिकं सर्वं परिजनं भगवतस्तत्तदवस्थोचित परिचर्यायां आज्ञापयन्त्या शीलरूपगुणविलासादिभिः आत्मानुरूपया श्रिया सहासीनम् प्रत्यग्रोन्मीलित सरसिजसदृश नयनयुगलम् स्वच्छनीलजीमूतसङ्काशम् अत्युज्ज्वलपीतवाससम् स्वया प्रभया अतिनिर्मलया अतिशीतलया अतिकोमलया स्वच्छ माणिक्याभया कृत्स्नं जगदुद्भासयन्तम् अचिन्त्य दिव्याद्भुत नित्ययौवन स्वभावलावण्यमयामृतसागरम् अतिसौकुमार्यात् ईषत् प्रस्विन्नवदालक्ष्यमाण ललाटफलक दिव्यालकावलीविराजितम् प्रबुद्धमुग्धाम्बुजचारुलोचनं 4 सविभ्रमभ्रूलतम् उज्ज्वलाधरं शुचिस्मितं कोमलगण्डम् उन्नसम्</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">Section 9</span>
+  <span><span class="deva verse-first">उदग्रपीनांस विलम्बिकुण्डलालकावलीबन्धुरकम्बुकन्धरं प्रियावतंसोत्पल कर्णभूषणश्लथालकाबन्ध विमर्दशंसिभिः चतुर्भिराजानुविलम्बिभिर्भुजैर्विराजितम् अतिकोमल दिव्यरेखालङ्कृत आताम्रकरतलं दिव्याङ्गुलीयकविराजितम् अतिकोमल दिव्य नखावली विराजितम् अतिरक्ताङ्गुलीभिरलङ्कृतम् तत्क्षणोन्मीलित पुण्डरीक सदृश चरणयुगलम् अतिमनोहर किरीट मकुट चूडावतंस मकरकुण्डल ग्रैवेयक हार केयूर कटक श्रीवत्स कौस्तुभ मुक्तादामोदरबन्धन पीताम्बर काञ्चीगुण नूपुरादिभिः अत्यन्तसुखस्पर्शैर्दिव्यगन्धैर्भूषणैर्भूषितं श्रीमत्या वैजयन्त्या वनमालया विराजितं शङ्खचक्र गदासि शार्ङ्गादि दिव्यायुधैः सेव्यमानं स्वसङ्कल्पमात्रावकॢप्त जगज्जन्मस्थितिध्वंसादिके श्रीमति विष्वक्सेने न्यस्तसमस्तात्मैश्वर्यम् वैनतेयादिभिः स्वभावतो निरस्त समस्त सांसारिकस्वभावैः भगवत्परिचर्याकरणयोग्यैः भगवत्परिचर्यैकभोगैः 5 नित्यसिद्धैः अनन्तैः यथायोगं सेव्यमानं</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">Section 10</span>
+  <span><span class="deva verse-first">आत्मभोगेनाननुसंहित परादिकालम् दिव्यामल कोमलावलोकनेन विश्वमाह्लादयन्तम् ईषदुन्मीलित मुखाम्बुजोदरविनिर्गतेन दिव्याननारविन्द शोभाजनकेन दिव्यगाम्भीर्यौदार्य सौन्दर्य माधुर्याद्यनवधिक गुणगणविभूषितेन अतिमनोहरदिव्यभावगर्भेण दिव्यलीलालापामृतेन अखिलजनहृदयान्तराण्यापूरयन्तं भगवन्तं नारायणं ध्यानयोगेन दृष्ट्वा ततो भगवतो नित्यस्वाम्यम् आत्मनो नित्यदास्यं च यथावस्थितमनुसन्धाय</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">Section 11</span>
+  <span><span class="deva verse-first">कदाऽहं भगवन्तं नारायणं मम कुलनाथं मम कुलदैवतं मम कुलधनं मम भोग्यं मम मातरं मम पितरं मम सर्वं साक्षात्करवाणि चक्षुषा कदाऽहं भगवत्पादाम्बुजद्वयं शिरसा धारयिष्यामि कदाऽहं भगवत्पादाम्बुजद्वय परिचर्याशया निरस्तसमस्तेतर भोगाशः अपगत समस्त सांसारिकस्वभावः तत्पादाम्बुजद्वयं प्रवेक्ष्यामि कदाऽहं भगवत्पदाम्बुजद्वय परिचर्याकरणयोग्यः तदेकभोगः तत्पादौ परिचरिष्यामि 6 कदा मां भगवान् स्वकीयया अतिशीतलया दृशा अवलोक्य स्निग्धगम्भीर मधुरया गिरा परिचर्यायां आज्ञापयिष्यति</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">Section 12</span>
+  <span><span class="deva verse-first">इति भगवत्परिचर्यायां आशां वर्धयित्वा तयैवाशया तत्प्रसादोपबृंहितया भगवन्तं उपेत्य दूरादेव भगवन्तं शेषभोगे श्रिया सहासीनम् वैनतेयादिभिः सेव्यमानम् समस्तपरिवाराय श्रीमते नारायणाय नमः इति प्रणम्य उत्थायोत्थाय पुनः पुनः प्रणम्य अत्यन्त साध्वसविनयावनतो भूत्वा भगवत्पारिषद गणनायकैः द्वारपालैः कृपया स्नेहगर्भया दृशाऽवलोकितः सम्यगभिवन्दितैः तैस्तैरेवानुमतो भगवन्तमुपेत्य श्रीमता मूलमन्त्रेण मां ऐकान्तिकात्यन्तिक परिचर्याकरणाय परिगृह्णीष्व इति याचमानः प्रणम्य आत्मानं भगवते निवेदयेत्</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">Section 13</span>
+  <span><span class="deva verse-first">tatō bhagavatā svayamēvātmasañjīvanēna amaryādaśīlavatā atiprēmānvitēnāvalōkanēnāvalōkya sarvadēśasarvakālasarvāvasthōcita atyantaśēṣabhāvāya svīkṛtaḥ anujñātaśca atyantasādhvasavinayāvanataḥ kiṅkurvāṇaḥ 7 kṛtāñjalipuṭaḥ bhagavantamupāsīta</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">Section 14</span>
+  <span><span class="deva verse-first">tataścānubhūyamāna bhāvaviśēṣaḥ niratiśayaprītyā anyat kiñcit kartuṃ draṣṭuṃ smartumaśaktaḥ punarapi śēṣabhāvamēva yācamānaḥ bhagavantamēvāvicchinna srōtōrūpēṇa avalōkanēnāvalōkayan āsīta</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">Section 15</span>
+  <span><span class="deva verse-first">tatō bhagavatā svayamēvātmasañjīvanēna avalōkanēnāvalōkya sasmitamāhūya samastaklēśāpahaṃ niratiśayasukhāvaham ātmīyaṃ śrīmatpādāravindayugaḻaṃ śirasi kṛtaṃ dhyātvā amṛtasāgarāntarnimagnasarvāvayavaḥ sukhamāsīta</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">Section 16</span>
+  <span><span class="deva verse-first">lakṣmīpatēryatipatēśca dayaikadhāmnōḥ yō’sau purā samajaniṣṭa jagaddhitārtham ॥ prācyaṃ prakāśayatu naḥ paramaṃ rahasyaṃ saṃvāda ēṣa śaraṇāgatimantrasāraḥ</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">Section 17</span>
+  <span><span class="deva verse-first">इति श्रीवैकुण्ठगद्यं समाप्तम्</span></span>
+</a>
+<div class="pagenav"><a href="../../gadya/sriranga-gadyam/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous work</span><span class="bl-mr lang-mr">← मागील ग्रंथ</span></div><div>Śrīraṅga Gadya</div></a><a class="next" href="../../index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Library</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

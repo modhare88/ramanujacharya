@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 9 — Rāmānujācārya: “एवमुक्त्वा हृषीकेशं गुडाकेशः परंतप।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 9 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 9</span>
+</div>
+<h1>Verse 9</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">सञ्जयः</span> &middot; Sañjaya</div>
+<div class="verse-block">
+  <div class="deva verse-deva">एवमुक्त्वा हृषीकेशं गुडाकेशः परंतप।<br>न योत्स्य इति गोविन्दमुक्त्वा तूष्णीं बभूव ह॥९॥</div>
+  <div class="verse-iast">evamuktvā hṛṣīkeśaṁ guḍākeśaḥ parantapa.<br>na yotsya iti govindamuktvā tūṣṇīṁ babhūva ha..9..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">एवम् उक्त्वा हृषीकेशम् गुडाकेशः परंतप।<br>न योत्स्ये इति गोविन्दम् उक्त्वा तूष्णीम् बभूव ह॥</div><div class="vig-iast">evam uktvā hṛṣīkeśam guḍākeśaḥ parantapa.<br>na yotsye iti govindam uktvā tūṣṇīm babhūva ha..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Having thus addressed Hṛṣīkeśa, Guḍākeśa, the scorcher of foes, said to Govinda, &#x27;I shall not fight&#x27; — and became silent.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>असे हृषीकेशाला सांगून गुडाकेश परंतप गोविंदाला म्हणाला, &#x27;मी लढणार नाही&#x27; — आणि शांत झाला.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-9.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">संजय उवाच एवं अस्थाने समुपस्थितस्नेहकारुण्याभ्याम् अप्रकृतिं गतं क्षत्रियाणां युद्धं परमं धर्मम् अपि अधर्मं मन्वानं धर्मबुभुत्सया च शरणागतं पार्थम् उद्दिश्य आत्मयाथात्म्यज्ञानेन युद्धस्य फलाभिसन्धिरहितस्य स्वधर्मस्य आत्मयाथार्थ्यप्राप्त्युपायताज्ञानेन च विना अस्य मोहो न शाम्यति इति मत्वा भगवता परमपुरुषेण अध्यात्मशास्त्रावतरणं कृतम्। तदुक्तम्अस्थाने स्नेहकारुण्यधर्माधर्मधियाकुलम्। पार्थं प्रपन्नमुद्दिश्य शास्त्रावतरणं कृतम्।। (गीतार्थसंग्रह 5) इति।।<br>तम् एवं देहात्मनोः याथात्म्यज्ञाननिमित्तशोकाविष्टं देहातिरिक्तात्मज्ञाननिमित्तिं च धर्मं भाषमाणं परस्परं विरुद्धगुणान्वितम् उभयोः सेनयोः युद्धाय उद्युक्तयोः मध्ये अकस्मात् निरुद्योगं पार्थम् आलोक्य परमपुरुषः प्रहसन् इव इदम् उवाच। परिहासवाक्यं वदन् इव आत्मपरमात्मयाथात्म्यतत्प्राप्त्युपायभूतकर्मयोगज्ञानयोगभक्तियोगगोचरम्न त्वेवाहं जातु नासम् (गीता 2।12) इत्यारभ्यअहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः। (गीता 18।66) इत्येतदन्तम् उवाच इत्यर्थः।</div>
+  <div class="bhashya-iast">saṃjaya uvāca evaṃ asthāne samupasthitasnehakāruṇyābhyām aprakṛtiṃ gataṃ kṣatriyāṇāṃ yuddhaṃ paramaṃ dharmam api adharmaṃ manvānaṃ dharmabubhutsayā ca śaraṇāgataṃ pārtham uddiśya ātmayāthātmyajñānena yuddhasya phalābhisandhirahitasya svadharmasya ātmayāthārthyaprāptyupāyatājñānena ca vinā asya moho na śāmyati iti matvā bhagavatā paramapuruṣeṇa adhyātmaśāstrāvataraṇaṃ kṛtam । taduktamasthāne snehakāruṇyadharmādharmadhiyākulam । pārthaṃ prapannamuddiśya śāstrāvataraṇaṃ kṛtam । । (gītārthasaṃgraha 5) iti । । tam evaṃ dehātmanoḥ yāthātmyajñānanimittaśokāviṣṭaṃ dehātiriktātmajñānanimittiṃ ca dharmaṃ bhāṣamāṇaṃ parasparaṃ viruddhaguṇānvitam ubhayoḥ senayoḥ yuddhāya udyuktayoḥ madhye akasmāt nirudyogaṃ pārtham ālokya paramapuruṣaḥ prahasan iva idam uvāca । parihāsavākyaṃ vadan iva ātmaparamātmayāthātmyatatprāptyupāyabhūtakarmayogajñānayogabhaktiyogagocaramna tvevāhaṃ jātu nāsam (gītā 2 । 12) ityārabhyaahaṃ tvā sarvapāpebhyo mokṣayiṣyāmi mā śucaḥ । (gītā 18 । 66) ityetadantam uvāca ityarthaḥ ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Sañjaya said: Pārtha had, quite out of place, become unnatural through affection and compassion that arose inopportunely; he regarded even battle — the highest dharma of kṣatriyas — as adharma, and he had taken refuge (in the Lord) out of a desire to know dharma. Reflecting that his delusion cannot be dispelled except through knowledge of the true nature of the self, and except through understanding that his own dharma — battle free from desire for its fruit — is the means to attaining the true nature of the self, the Lord, the Supreme Person, caused the spiritual teaching to descend. As has been said (Gītārthasaṅgraha 5): &#x27;Bewildered by notions of dharma and adharma born of misplaced affection and compassion, addressing the surrendered Pārtha, He brought the teaching down.&#x27; Beholding Pārtha — seized by grief rooted in ignorance of the true nature of body and self, speaking of dharma on the basis of knowing the self as distinct from the body, yet endowed with mutually contradictory qualities, suddenly inactive in the midst of the two armies arrayed for battle — the Supreme Person, as if smiling, spoke these words. Speaking as though in gentle jest, He uttered the whole teaching concerning the true nature of the self and the Supreme Self, and concerning karma-yoga, jñāna-yoga and bhakti-yoga as the means to attain them — beginning with &#x27;Never was there a time when I did not exist&#x27; (2.12) and ending with &#x27;I shall liberate you from all sins; do not grieve&#x27; (18.66). This is the meaning.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>संजय म्हणाला: पार्थ अगदी अस्थानी (अयोग्य प्रसंगी) उत्पन्न झालेल्या स्नेह आणि कारुण्यामुळे आपल्या प्रकृतीपासून ढळला होता; क्षत्रियांचा परमधर्म असलेले युद्धसुद्धा तो अधर्म मानत होता, आणि धर्म जाणण्याच्या इच्छेने तो (भगवंताला) शरण आला होता. आत्म्याच्या यथार्थ स्वरूपाच्या ज्ञानावाचून, आणि फळाच्या अभिसंधीने रहित असलेले युद्ध हाच आपला स्वधर्म आत्म्याच्या यथार्थ स्वरूपाच्या प्राप्तीचा उपाय आहे या ज्ञानावाचून त्याचा मोह शमणार नाही, असे जाणून भगवान परमपुरुषाने अध्यात्मशास्त्राचे अवतरण केले. जसे म्हटले आहे (गीतार्थसंग्रह 5): &#x27;अस्थानी उत्पन्न स्नेह-कारुण्यामुळे धर्माधर्मबुद्धीने व्याकूळ झालेल्या, शरण आलेल्या पार्थाला उद्देशून शास्त्राचे अवतरण केले.&#x27; देह आणि आत्मा यांच्या यथार्थ ज्ञानाच्या अभावामुळे उत्पन्न शोकाने ग्रासलेल्या, देहाहून भिन्न आत्म्याच्या ज्ञानावर आधारित धर्म बोलणाऱ्या, तरी परस्परविरुद्ध गुणांनी युक्त असलेल्या, युद्धासाठी सज्ज झालेल्या दोन्ही सेनांच्या मध्ये अकस्मात निष्क्रिय झालेल्या पार्थाला पाहून परमपुरुषाने जणू हसत हसत हे वचन उच्चारले. जणू परिहासाचे वाक्य बोलत असावा अशा रीतीने त्याने आत्मा आणि परमात्मा यांच्या यथार्थ स्वरूपाविषयीचे आणि त्यांच्या प्राप्तीचे उपाय असलेल्या कर्मयोग, ज्ञानयोग व भक्तियोग यांविषयीचे संपूर्ण शास्त्र सांगितले — &#x27;मी कधीही नव्हतो असे कधीच झाले नाही&#x27; (2.12) येथून आरंभ करून &#x27;मी तुला सर्व पापांपासून मुक्त करीन; शोक करू नकोस&#x27; (18.66) येथे समाप्त होणारे. हा अर्थ आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शरणागत</span>
+    <span class="word-iast">śaraṇāgatam</span>
+  </div>
+  <div><span class="word-grammar">past participle (√gam with śaraṇa), masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: शरणागतं</div>
+  <p class="word-meaning lang-en">one who has taken refuge, surrendered</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरण आलेला, शरणागत</p>
+  <div class="word-usage">
+    <div class="deva">धर्मबुभुत्सया च शरणागतं पार्थम् उद्दिश्य</div>
+    <div class="usage-iast">dharmabubhutsayā ca śaraṇāgataṃ pārtham uddiśya</div>
+    <div class="usage-meaning lang-en">and addressing Pārtha, who had taken refuge out of a desire to know dharma</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि धर्म जाणण्याच्या इच्छेने शरण आलेल्या पार्थाला उद्देशून</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमपुरुष</span>
+    <span class="word-iast">paramapuruṣeṇa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental singular</span></div>
+  <div class="word-form">In this verse: परमपुरुषेण</div>
+  <p class="word-meaning lang-en">the Supreme Person (the Lord)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमपुरुष (भगवान)</p>
+  <div class="word-usage">
+    <div class="deva">भगवता परमपुरुषेण अध्यात्मशास्त्रावतरणं कृतम्</div>
+    <div class="usage-iast">bhagavatā paramapuruṣeṇa adhyātmaśāstrāvataraṇaṃ kṛtam</div>
+    <div class="usage-meaning lang-en">the Lord, the Supreme Person, caused the spiritual teaching to descend</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भगवान परमपुरुषाने अध्यात्मशास्त्राचे अवतरण केले</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रपन्न</span>
+    <span class="word-iast">prapannam</span>
+  </div>
+  <div><span class="word-grammar">past participle (√pad with pra), masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: प्रपन्नम्</div>
+  <p class="word-meaning lang-en">surrendered, one who has taken refuge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरण आलेला, प्रपन्न</p>
+  <div class="word-usage">
+    <div class="deva">पार्थं प्रपन्नमुद्दिश्य शास्त्रावतरणं कृतम्</div>
+    <div class="usage-iast">pārthaṃ prapannamuddiśya śāstrāvataraṇaṃ kṛtam</div>
+    <div class="usage-meaning lang-en">addressing the surrendered Pārtha, the teaching was brought down</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरण आलेल्या पार्थाला उद्देशून शास्त्राचे अवतरण केले</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मोह</span>
+    <span class="word-iast">moho</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: मोहो</div>
+  <p class="word-meaning lang-en">delusion, confusion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोह, भ्रम</p>
+  <div class="word-usage">
+    <div class="deva">अस्य मोहो न शाम्यति इति मत्वा</div>
+    <div class="usage-iast">asya moho na śāmyati iti matvā</div>
+    <div class="usage-meaning lang-en">reflecting that his delusion will not be dispelled</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचा मोह शमणार नाही असे जाणून</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja frames the entire Gītā as the Supreme Person&#x27;s compassionate response to a devotee who has taken refuge (śaraṇāgata/prapanna): the teaching descends because Pārtha surrendered. Citing the Gītārthasaṅgraha, he defines the Gītā&#x27;s whole scope — from 2.12 to 18.66 — as the true nature of the self and the Supreme Self, with karma-yoga, jñāna-yoga and bhakti-yoga as the means, culminating in the surrender verse 18.66. The occasion of the Gītā is thus prapatti itself, and its teacher the personal Lord — a framing that sets his reading apart from one centered on impersonal Brahman-knowledge alone.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज संपूर्ण गीतेचे चित्रण परमपुरुषाच्या करुणामय प्रतिसादाच्या रूपात करतात — शरण आलेल्या (शरणागत/प्रपन्न) भक्तासाठी शास्त्र अवतरते, कारण पार्थ शरण आला. गीतार्थसंग्रहाचा हवाला देऊन ते गीतेची संपूर्ण व्याप्ती — 2.12 पासून 18.66 पर्यंत — आत्मा व परमात्मा यांच्या यथार्थ स्वरूपाची आणि त्यांच्या प्राप्तीचे उपाय असलेल्या कर्मयोग, ज्ञानयोग व भक्तियोग यांची अशी ठरवतात, जिची परिणती शरणागतीच्या 18.66 श्लोकात होते. अशा प्रकारे गीतेचे निमित्त स्वतः प्रपत्तीच आहे आणि तिचा उपदेष्टा साकार परमपुरुष आहे — ही मांडणी केवळ निर्गुण ब्रह्मज्ञानावर केंद्रित वाचनापेक्षा त्यांचे वाचन वेगळे ठरवते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एवम्</span>
+    <span class="word-iast">evam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  
+  <p class="word-meaning lang-en">thus, in this way</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे</p>
+  <div class="word-usage">
+    <div class="deva">एवं वदति सज्जनः।</div>
+    <div class="usage-iast">evaṁ vadati sajjanaḥ.</div>
+    <div class="usage-meaning lang-en">Thus speaks a good man.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे सज्जन बोलतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उक्त्वा</span>
+    <span class="word-iast">uktvā</span>
+  </div>
+  <div><span class="word-grammar">gerund, √वच्</span></div>
+  
+  <p class="word-meaning lang-en">having spoken, having said</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बोलून</p>
+  <div class="word-usage">
+    <div class="deva">एवमुक्त्वा स तूष्णीं बभूव।</div>
+    <div class="usage-iast">evamuktvā sa tūṣṇīṁ babhūva.</div>
+    <div class="usage-meaning lang-en">Having said thus, he became silent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे बोलून तो शांत झाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हृषीकेशम्</span>
+    <span class="word-iast">hṛṣīkeśam</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">lord of the senses; Kṛṣṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियांचे स्वामी; कृष्ण</p>
+  <div class="word-usage">
+    <div class="deva">हृषीकेशं प्रणमामि।</div>
+    <div class="usage-iast">hṛṣīkeśaṁ praṇamāmi.</div>
+    <div class="usage-meaning lang-en">I salute Hṛṣīkeśa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी हृषीकेशाला प्रणाम करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुडाकेशः</span>
+    <span class="word-iast">guḍākeśaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">conqueror of sleep (गुडाका = sleep); Arjuna</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निद्रेचा जेता; अर्जुन</p>
+  <div class="word-usage">
+    <div class="deva">गुडाकेशः धनुर्धरः।</div>
+    <div class="usage-iast">guḍākeśaḥ dhanurdharaḥ.</div>
+    <div class="usage-meaning lang-en">Guḍākeśa is the archer.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुडाकेश धनुर्धर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परंतप</span>
+    <span class="word-iast">parantapa</span>
+  </div>
+  <div><span class="word-grammar">compound epithet, masculine, vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O scorcher of foes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे शत्रूंना तापवणाऱ्या</p>
+  <div class="word-usage">
+    <div class="deva">परंतप, शत्रून् जय।</div>
+    <div class="usage-iast">parantapa, śatrūn jaya.</div>
+    <div class="usage-meaning lang-en">O scorcher of foes, conquer the enemies.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे शत्रुतापना, शत्रूंना जिंक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">negative particle</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">न वद मिथ्या।</div>
+    <div class="usage-iast">na vada mithyā.</div>
+    <div class="usage-meaning lang-en">Do not speak falsely.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खोटे बोलू नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">योत्स्ये</span>
+    <span class="word-iast">yotsye</span>
+  </div>
+  <div><span class="word-grammar">verb, √युध्, future 1st person singular (with न)</span></div>
+  
+  <p class="word-meaning lang-en">I shall fight (&#x27;I shall not fight&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी लढेन (मी लढणार नाही)</p>
+  <div class="word-usage">
+    <div class="deva">अहं धर्माय योत्स्ये।</div>
+    <div class="usage-iast">ahaṁ dharmāya yotsye.</div>
+    <div class="usage-meaning lang-en">I shall fight for righteousness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी धर्मासाठी लढेन.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (marks quotation)</span></div>
+  
+  <p class="word-meaning lang-en">thus (end of quote)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे (उद्धरण समाप्ती)</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं वद इति पिता अवदत्।</div>
+    <div class="usage-iast">satyaṁ vada iti pitā avadat.</div>
+    <div class="usage-meaning lang-en">The father said: &#x27;speak the truth.&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वडील म्हणाले: &#x27;सत्य बोल.&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गोविन्दम्</span>
+    <span class="word-iast">govindam</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">finder of cows / the cowherd; Kṛṣṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गायींचा रक्षक; कृष्ण</p>
+  <div class="word-usage">
+    <div class="deva">गोविन्दं भज।</div>
+    <div class="usage-iast">govindaṁ bhaja.</div>
+    <div class="usage-meaning lang-en">Worship Govinda.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोविंदाचे भजन कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तूष्णीम्</span>
+    <span class="word-iast">tūṣṇīm</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">silently, in silence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांतपणे, मौनाने</p>
+  <div class="word-usage">
+    <div class="deva">स तूष्णीं स्थितः।</div>
+    <div class="usage-iast">sa tūṣṇīṁ sthitaḥ.</div>
+    <div class="usage-meaning lang-en">He remained silent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो शांत राहिला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भू</span>
+    <span class="word-iast">bhū</span>
+  </div>
+  <div><span class="word-grammar">verb, root √भू (to be, become), perfect 3rd person singular</span></div>
+  <div class="word-form">In this verse: बभूव</div>
+  <p class="word-meaning lang-en">became</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाला</p>
+  <div class="word-usage">
+    <div class="deva">स विद्वान् बभूव।</div>
+    <div class="usage-iast">sa vidvān babhūva.</div>
+    <div class="usage-meaning lang-en">He became learned.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो विद्वान झाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ह</span>
+    <span class="word-iast">ha</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (emphatic)</span></div>
+  
+  <p class="word-meaning lang-en">indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खचित</p>
+  <div class="word-usage">
+    <div class="deva">स हागतवान्।</div>
+    <div class="usage-iast">sa hāgatavān.</div>
+    <div class="usage-meaning lang-en">He indeed came.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो खचित आला.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>न योत्स्ये — &#x27;I shall not fight&#x27; — is the ego&#x27;s final declaration before it falls silent and listens. Note the paradox: Arjuna announces his refusal to the Lord of the senses, whose will moves all action. Every spiritual journey passes through this &#x27;I will not&#x27; — the last assertion of the separate will — before the silence in which teaching can begin.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>न योत्स्ये — &#x27;मी लढणार नाही&#x27; — ही अहंकाराची शेवटची घोषणा आहे, त्यानंतर तो शांत होतो आणि ऐकतो. विरोधाभास लक्षात घ्या: अर्जुन आपला नकार इंद्रियांच्या स्वामीला सांगतो, ज्यांच्या इच्छेने सर्व कर्म चालते. प्रत्येक आध्यात्मिक प्रवास या &#x27;मी करणार नाही&#x27; मधून जातो — वेगळ्या इच्छेचा शेवटचा दावा — त्यानंतर येणाऱ्या शांततेत शिकवण सुरू होऊ शकते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja notes the poignancy: Arjuna declares his resolve to the very Lord whose will he cannot finally resist — &#x27;I shall not fight&#x27; spoken to Hṛṣīkeśa already contains its own refutation. The devotee&#x27;s surrender in verse 7 will soon complete what his defiance begins.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज मार्मिकता नोंदवतात: अर्जुन आपला निश्चय त्याच भगवंताला सांगतो ज्यांच्या इच्छेचा तो शेवटी प्रतिकार करू शकणार नाही — हृषीकेशाला सांगितलेले &#x27;मी लढणार नाही&#x27; यातच त्याचे खंडन दडले आहे. 7 व्या श्लोकातील भक्ताची शरणागती लवकरच त्याच्या अवज्ञेने सुरू केलेले पूर्ण करेल.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar lingers on तूष्णीं बभूव — &#x27;he became silent.&#x27; The silence of the defeated mind before the Guru speaks: argument exhausted, Arjuna&#x27;s stillness is itself a prayer, the empty cup waiting to be filled with wisdom.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर तूष्णीं बभूव वर थांबतात — &#x27;तो शांत झाला.&#x27; गुरूसमोर पराभूत मनाची शांतता बोलते: युक्तिवाद संपला, अर्जुनाची निस्तब्धता हीच प्रार्थना आहे, ज्ञानाने भरण्याची वाट पाहणारा रिकामा प्याला.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda loved the names in this verse: Guḍākeśa, conqueror of sleep — even he who has mastered his senses can be paralyzed by delusion, which shows that willpower alone is not liberation. &#x27;I shall not fight&#x27; is the ego&#x27;s last stand before it surrenders to be taught.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांना या श्लोकातील नावे प्रिय होती: गुडाकेश, निद्रेचा जेता — इंद्रिये जिंकलेलाही मोहाने पंगू होऊ शकतो, यावरून दिसते की केवळ इच्छाशक्ती ही मुक्ती नव्हे. &#x27;मी लढणार नाही&#x27; हा शिकवले जाण्यासाठी शरण येण्यापूर्वीचा अहंकाराचा शेवटचा प्रतिकार आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-8.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 8</div></a><a class="next" href="verse-10.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 10</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

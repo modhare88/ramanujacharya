@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 18 — Rāmānujācārya: “अन्तवन्त इमे देहा नित्यस्योक्ताः शरीरिणः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 18 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 18</span>
+</div>
+<h1>Verse 18</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">अन्तवन्त इमे देहा नित्यस्योक्ताः शरीरिणः।<br>अनाशिनोऽप्रमेयस्य तस्माद्युध्यस्व भारत॥१८॥</div>
+  <div class="verse-iast">antavanta ime dehā nityasyoktāḥ śarīriṇaḥ.<br>anāśino&#x27;prameyasya tasmādyudhyasva bhārata..18..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अन्तवन्तः इमे देहाः नित्यस्य उक्ताः शरीरिणः।<br>अनाशिनः अप्रमेयस्य तस्मात् युध्यस्व भारत॥</div><div class="vig-iast">antavantaḥ ime dehāḥ nityasya uktāḥ śarīriṇaḥ.<br>anāśinaḥ aprameyasya tasmāt yudhyasva bhārata..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>These bodies are said to have an end; the embodied Self is eternal, indestructible, immeasurable. Therefore fight, O Bhārata.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे देह अंतवान् (अंत होणारे) आहेत असे सांगितले आहे; देही (आत्मा) नित्य, अविनाशी, अप्रमेय आहे. म्हणून लढ, हे भारता.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-18.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">दिह उपचये इति उपचयरूपा इमे देहा अन्तवन्तः विनाशस्वभावाः उपचयात्माका हि घटादयः अन्वन्तो दृष्टाः। नित्यस्य शरीरिणः कर्मफलभोगार्थतया भूतसंघातरूपा देहाःपुण्यः पुण्येन (बृ0 उ0 4।4।5) इत्यादिशास्त्रैः उक्ताः कर्मावसानविनाशिनः। आत्मा तु अविनाशी कुतः अप्रमेयत्वात्। न हि आत्मा प्रमेयतया उपलभ्यते अपि तु प्रमातृतया। तथा च वक्ष्यते एतद्यो वेत्ति तं प्राहुः क्षेत्रज्ञ इति तद्विदः।। (गीता 13।1) इति।<br>न च अनेकोपचयात्मक आत्मा उपलभ्यते। सर्वत्र देहेअहम् इदं जानामि इति देहाद् अन्यस्य प्रमातृतया एकरूपेण उपलब्धेः। न च देहादेः इव प्रदेशभेदे प्रमातुः आकारभेद उपलभ्यते अत एकरूपत्वेन अनुपचयात्मकत्वात् प्रमातृत्वाद् व्यापकत्वात् च आत्मा नित्यः। देहः तु उपचयात्मकत्वात् शरीरिणः कर्मफलभोगार्थत्वाद् अनेकरूपत्वाद् व्याप्यत्वात् च विनाशी। तस्माद् देहस्य विनाशस्वभावत्वाद् आत्मनो नित्यस्वभावत्वात् च उभौ अपि न शोकस्थानम् इति शस्त्रपातादिपरुषस्पर्शान् अवर्जनीयान् स्वगतान् अन्यगतांश्च धैर्येण सोढ्वा अमृतत्वप्राप्तये अनभिसंहितफलं युद्धाख्यं कर्म आरभस्व।</div>
+  <div class="bhashya-iast">diha upacaye iti upacayarūpā ime dehā antavantaḥ vināśasvabhāvāḥ upacayātmākā hi ghaṭādayaḥ anvanto dṛṣṭāḥ । nityasya śarīriṇaḥ karmaphalabhogārthatayā bhūtasaṃghātarūpā dehāḥpuṇyaḥ puṇyena (bṛ0 u0 4 । 4 । 5) ityādiśāstraiḥ uktāḥ karmāvasānavināśinaḥ । ātmā tu avināśī kutaḥ aprameyatvāt । na hi ātmā prameyatayā upalabhyate api tu pramātṛtayā । tathā ca vakṣyate etadyo vetti taṃ prāhuḥ kṣetrajña iti tadvidaḥ । । (gītā 13 । 1) iti । na ca anekopacayātmaka ātmā upalabhyate । sarvatra deheaham idaṃ jānāmi iti dehād anyasya pramātṛtayā ekarūpeṇa upalabdheḥ । na ca dehādeḥ iva pradeśabhede pramātuḥ ākārabheda upalabhyate ata ekarūpatvena anupacayātmakatvāt pramātṛtvād vyāpakatvāt ca ātmā nityaḥ । dehaḥ tu upacayātmakatvāt śarīriṇaḥ karmaphalabhogārthatvād anekarūpatvād vyāpyatvāt ca vināśī । tasmād dehasya vināśasvabhāvatvād ātmano nityasvabhāvatvāt ca ubhau api na śokasthānam iti śastrapātādiparuṣasparśān avarjanīyān svagatān anyagatāṃśca dhairyeṇa soḍhvā amṛtatvaprāptaye anabhisaṃhitaphalaṃ yuddhākhyaṃ karma ārabhasva ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>‘Dih’ is used in the sense of growth; hence these bodies, whose nature is growth, have an end — their nature is to perish, for things like pots, whose nature is growth (composition), are seen to come to an end. Bodies, which are aggregates of elements, are declared by scriptures such as ‘puṇyaḥ puṇyena (karmaṇā bhavati)’ (Bṛhadāraṇyaka Upaniṣad 4.4.5) to belong to the eternal embodied self for experiencing the fruits of karma, and they perish when the karma ends. The self, however, is indestructible — why? Because it cannot be made an object (of knowledge). For the self is not apprehended as an object of knowledge, but as the knower; and so it will be said, ‘He who knows this — him the knowers of it call the knower of the field’ (Gītā 13.1). Nor is the self apprehended as having the nature of manifold growth: everywhere, in the form ‘I know this in the body,’ what is apprehended as the knower, distinct from the body, is of one uniform nature. And just as with the body, no difference of form in the knower is apprehended when there is difference of place; therefore, because of its uniform nature, its not being of the nature of growth, its being the knower, and its pervasiveness, the self is eternal. The body, on the other hand, is perishable — because it is of the nature of growth, because it exists for the embodied self’s experience of the fruits of karma, because it is of manifold form, and because it is limited. Therefore, since the body is by nature perishable and the self by nature eternal, neither is a proper object of grief. So, enduring with fortitude the unavoidable harsh contacts such as the fall of weapons, whether affecting yourself or others, undertake — for the attainment of immortality — the act called battle, without aiming at its fruit.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>‘दिह्’ धातू उपचय (वाढ) या अर्थी वापरला जातो; म्हणून उपचयरूप हे देह अंतवान् आहेत — त्यांचा स्वभाव विनाशी आहे, कारण घटादी उपचयात्मक वस्तूंचा अंत होताना दिसतो. भूतसंघातरूप देह ‘पुण्यः पुण्येन (कर्मणा भवति)’ (बृहदारण्यक उपनिषद् 4.4.5) इत्यादी शास्त्रांनी नित्य देहीच्या कर्मफलभोगासाठी सांगितले आहेत, आणि कर्म संपताच ते नष्ट होतात. आत्मा मात्र अविनाशी आहे — का? कारण तो प्रमेय (ज्ञानाचा विषय) होऊ शकत नाही. आत्मा ज्ञानाचा विषय म्हणून नव्हे, तर ज्ञाता म्हणून उपलब्ध होतो; आणि तसेच पुढे सांगितले जाईल, ‘हे जो जाणतो त्याला तज्ज्ञ क्षेत्रज्ञ म्हणतात’ (गीता 13.1). आत्मा अनेकविध उपचयात्मक स्वरूपाचा आहे असेही उपलब्ध होत नाही: सर्वत्र ‘देहात मी हे जाणतो’ या रूपात देहाहून भिन्न असलेला ज्ञाता एकरूपानेच उपलब्ध होतो. आणि देहादींप्रमाणे प्रदेशभेद असताना ज्ञात्याच्या आकारात भेद उपलब्ध होत नाही; म्हणून एकरूपत्वामुळे, उपचयात्मक नसल्यामुळे, ज्ञाता असल्यामुळे आणि व्यापक असल्यामुळे आत्मा नित्य आहे. देह मात्र विनाशी आहे — कारण तो उपचयात्मक आहे, देहीच्या कर्मफलभोगासाठी आहे, अनेकरूप आहे आणि व्याप्य (मर्यादित) आहे. म्हणून देह विनाशस्वभावी आणि आत्मा नित्यस्वभावी असल्यामुळे दोघेही शोकाचे योग्य विषय नाहीत. तर शस्त्रपातादी अपरिहार्य परुष स्पर्श — स्वतःवरचे असोत वा इतरांवरचे — धैर्याने सहन करून अमृतत्वप्राप्तीसाठी फळाची अपेक्षा न ठेवता युद्ध नावाचे कर्म आरंभ कर.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपचय</span>
+    <span class="word-iast">upacaya</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine (upa + √ci), in compound</span></div>
+  <div class="word-form">In this verse: उपचयरूपाः</div>
+  <p class="word-meaning lang-en">growth, accumulation, composition</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाढ, उपचय, रचना</p>
+  <div class="word-usage">
+    <div class="deva">उपचयरूपा इमे देहा अन्तवन्तः।</div>
+    <div class="usage-iast">upacayarūpā ime dehā antavantaḥ.</div>
+    <div class="usage-meaning lang-en">These bodies, whose nature is growth, have an end.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपचयरूप हे देह अंतवान् आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अप्रमेय</span>
+    <span class="word-iast">aprameya</span>
+  </div>
+  <div><span class="word-grammar">adjective (na + prameya), ablative singular of abstract noun aprameyatva</span></div>
+  <div class="word-form">In this verse: अप्रमेयत्वात्</div>
+  <p class="word-meaning lang-en">not capable of being objectified or measured as an object of knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमेय न होणारा, ज्ञानाचा विषय न होणारा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा अविनाशी कुतः अप्रमेयत्वात्।</div>
+    <div class="usage-iast">ātmā avināśī kutaḥ aprameyatvāt.</div>
+    <div class="usage-meaning lang-en">The self is indestructible — why? Because it cannot be objectified.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा अविनाशी आहे — का? कारण तो प्रमेय होऊ शकत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रमातृ</span>
+    <span class="word-iast">pramātṛ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine (tṛ-stem), instrumental singular</span></div>
+  <div class="word-form">In this verse: प्रमातृतया</div>
+  <p class="word-meaning lang-en">the knower, the cognizing subject</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञाता, प्रमाता</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा प्रमेयतया न उपलभ्यते अपि तु प्रमातृतया।</div>
+    <div class="usage-iast">ātmā prameyatayā na upalabhyate api tu pramātṛtayā.</div>
+    <div class="usage-meaning lang-en">The self is apprehended not as an object of knowledge but as the knower.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा प्रमेय म्हणून नव्हे, तर प्रमाता म्हणून उपलब्ध होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यापक</span>
+    <span class="word-iast">vyāpaka</span>
+  </div>
+  <div><span class="word-grammar">adjective, ablative singular of abstract noun vyāpakatva</span></div>
+  <div class="word-form">In this verse: व्यापकत्वात्</div>
+  <p class="word-meaning lang-en">pervasive, all-pervading</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापक, सर्वव्यापी</p>
+  <div class="word-usage">
+    <div class="deva">प्रमातृत्वाद् व्यापकत्वात् च आत्मा नित्यः।</div>
+    <div class="usage-iast">pramātṛtvād vyāpakatvāt ca ātmā nityaḥ.</div>
+    <div class="usage-meaning lang-en">Because it is the knower and because it is pervasive, the self is eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञाता असल्यामुळे आणि व्यापक असल्यामुळे आत्मा नित्य आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja argues for the self’s eternity in a distinctly Nyāya-like epistemological register: the self can never be a prameya (object), only the pramātṛ (knower), and the ‘I’ is apprehended as uniform across all bodily change — an argument from the phenomenology of self-awareness rather than from śruti alone. He also derives ‘deha’ from the root ‘dih’ (to grow), making perishability follow from the very etymology of ‘body.’ The verse’s conclusion is characteristically activist: not renunciation but disinterested battle ‘for the attainment of immortality’ (amṛtatvaprāptaye).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज आत्म्याच्या नित्यत्वाचा युक्तिवाद वैशिष्ट्यपूर्ण न्यायशैलीतील ज्ञानमीमांसात्मक पद्धतीने करतात: आत्मा कधीही प्रमेय (विषय) होऊ शकत नाही, केवळ प्रमाता (ज्ञाता) असतो, आणि ‘मी’ हा सर्व दैहिक बदलांत एकरूपानेच उपलब्ध होतो — हा आत्मजाणिवेच्या अनुभवावर आधारित युक्तिवाद आहे, केवळ श्रुतीवर आधारित नव्हे. ‘दिह्’ (वाढणे) धातूपासून ‘देह’ शब्दाची व्युत्पत्ती करून ते देहाच्या नावातच त्याची विनाशिता दाखवतात. श्लोकाचा निष्कर्ष वैशिष्ट्यपूर्ण कृतीपर आहे: संन्यास नव्हे, तर ‘अमृतत्वप्राप्तीसाठी’ निष्काम युद्ध.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तवन्तः</span>
+    <span class="word-iast">antavantaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">having an end, perishable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंतवान्, नश्वर</p>
+  <div class="word-usage">
+    <div class="deva">सर्वे देहा अन्तवन्तः।</div>
+    <div class="usage-iast">sarve dehā antavantaḥ.</div>
+    <div class="usage-meaning lang-en">All bodies are perishable.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व देह नश्वर आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine nominative plural</span></div>
+  <div class="word-form">In this verse: इमे</div>
+  <p class="word-meaning lang-en">these</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">इमे फलानि मधुराणि।</div>
+    <div class="usage-iast">ime phalāni madhurāṇi.</div>
+    <div class="usage-meaning lang-en">These fruits are sweet.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही फळे गोड आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देहाः</span>
+    <span class="word-iast">dehāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">bodies</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देह</p>
+  <div class="word-usage">
+    <div class="deva">देहाः पञ्चभूतात्मकाः।</div>
+    <div class="usage-iast">dehāḥ pañcabhūtātmakāḥ.</div>
+    <div class="usage-meaning lang-en">Bodies are made of the five elements.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देह पंचभूतात्मक आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नित्य</span>
+    <span class="word-iast">nitya</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine genitive singular</span></div>
+  <div class="word-form">In this verse: नित्यस्य</div>
+  <p class="word-meaning lang-en">of the eternal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्याचे</p>
+  <div class="word-usage">
+    <div class="deva">नित्यस्यात्मनो नाशो नास्ति।</div>
+    <div class="usage-iast">nityasyātmanaḥ nāśo nāsti.</div>
+    <div class="usage-meaning lang-en">There is no destruction of the eternal Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य आत्म्याचा नाश नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वच्</span>
+    <span class="word-iast">vac</span>
+  </div>
+  <div><span class="word-grammar">past participle of √वच् (to speak), masculine nominative plural</span></div>
+  <div class="word-form">In this verse: उक्ताः</div>
+  <p class="word-meaning lang-en">said, declared</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगितलेले</p>
+  <div class="word-usage">
+    <div class="deva">गुरुणा उक्ताः शब्दाः स्मर।</div>
+    <div class="usage-iast">guruṇā uktāḥ śabdāḥ smara.</div>
+    <div class="usage-meaning lang-en">Remember the words spoken by the teacher.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंनी सांगितलेले शब्द आठव.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शरीरिणः</span>
+    <span class="word-iast">śarīriṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, genitive singular (from शरीरिन्)</span></div>
+  
+  <p class="word-meaning lang-en">of the embodied one, of the Self in the body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरीरधारीचा, देहीचा</p>
+  <div class="word-usage">
+    <div class="deva">शरीरिणः नित्यत्वं विद्धि।</div>
+    <div class="usage-iast">śarīriṇaḥ nityatvaṁ viddhi.</div>
+    <div class="usage-meaning lang-en">Know the eternity of the embodied Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देहीचे नित्यत्व जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनाशिनः</span>
+    <span class="word-iast">anāśinaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of the indestructible</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविनाशाचा</p>
+  <div class="word-usage">
+    <div class="deva">अनाशिनः आत्मनः भयं नास्ति।</div>
+    <div class="usage-iast">anāśinaḥ ātmanaḥ bhayaṁ nāsti.</div>
+    <div class="usage-meaning lang-en">The indestructible Self has no fear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविनाशी आत्म्याला भय नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अप्रमेयस्य</span>
+    <span class="word-iast">aprameyasya</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of the immeasurable, unknowable by measure</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अप्रमेयाचा</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्म अप्रमेयम्।</div>
+    <div class="usage-iast">brahma aprameyam.</div>
+    <div class="usage-meaning lang-en">Brahman is immeasurable.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म अप्रमेय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine/neuter ablative singular</span></div>
+  <div class="word-form">In this verse: तस्मात्</div>
+  <p class="word-meaning lang-en">therefore, from that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून</p>
+  <div class="word-usage">
+    <div class="deva">तस्माद् धर्मं चर।</div>
+    <div class="usage-iast">tasmād dharmaṁ cara.</div>
+    <div class="usage-meaning lang-en">Therefore practise dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून धर्म आचर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युध्यस्व</span>
+    <span class="word-iast">yudhyasva</span>
+  </div>
+  <div><span class="word-grammar">verb, √युध्, imperative 2nd person singular (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">fight (thou)!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लढ!</p>
+  <div class="word-usage">
+    <div class="deva">धर्माय युध्यस्व।</div>
+    <div class="usage-iast">dharmāya yudhyasva.</div>
+    <div class="usage-meaning lang-en">Fight for righteousness!</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्मासाठी लढ!</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भारत</span>
+    <span class="word-iast">bhārata</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O descendant of Bharata</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे भरतवंशजा</p>
+  <div class="word-usage">
+    <div class="deva">भारत, सत्यं वद।</div>
+    <div class="usage-iast">bhārata, satyaṁ vada.</div>
+    <div class="usage-meaning lang-en">O Bhārata, speak the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे भारता, सत्य बोल.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The verse draws the line with a draftsman&#x27;s precision: bodies — अन्तवन्तः, with ends; the embodied Self — नित्य, अनाशिन्, अप्रमेय, without end, indestructible, immeasurable. Grief confuses the two columns. And then the startling &#x27;therefore&#x27;: तस्माद्युध्यस्व — &#x27;therefore fight.&#x27; Metaphysics is not an escape from duty but its foundation; because the Self cannot die, the warrior&#x27;s duty cannot be refused.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्लोक रेषा नेमकेपणाने आखतो: देह — अन्तवन्तः, अंत असलेले; देही आत्मा — नित्य, अनाशिन्, अप्रमेय, अंत नसलेला, अविनाशी, अमेय. शोक या दोन स्तंभांची गल्लत करतो. आणि मग धक्कादायक &#x27;म्हणून&#x27;: तस्माद्युध्यस्व — &#x27;म्हणून लढ.&#x27; तत्त्वज्ञान कर्तव्यापासून पलायन नव्हे, तर त्याचा पाया आहे; आत्मा मरू शकत नसल्याने योद्ध्याचा धर्म नाकारता येत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva reads the verse as the Lord&#x27;s own assurance to His devotee-warrior: the bodies are declared अन्तवन्त् by scripture itself, so fighting in obedience to the Lord&#x27;s command incurs no sin. Obedience to God sanctifies the act that mere reasoning condemns.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य श्लोकाला आपल्या भक्त-योद्ध्याला भगवंताचेच आश्वासन मानतात: देह शास्त्रानेच अन्तवान् घोषित केले आहेत, म्हणून भगवंताच्या आज्ञेने लढण्यात पाप नाही. केवळ तर्क निषेधतो त्या कृतीला देवाची आज्ञापालन पवित्र करते.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak finds in this verse the Gītā&#x27;s license for righteous war: the body is अन्तवन्त् (destined to end) while the Self is नित्य — therefore the kṣatriya&#x27;s duty cannot be refused on the ground of killing. Ahimsā, for Tilak, forbids killing from hatred, never duty done without hatred.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक या श्लोकात न्याय्य युद्धासाठी गीतेची परवानगी पाहतात: देह अन्तवान् (अंत होणारा) आहे तर आत्मा नित्य — म्हणून क्षत्रियधर्म मारण्याच्या कारणाने नाकारता येत नाही. टिळकांसाठी अहिंसा द्वेषातून मारण्यास मनाई करते, द्वेषाशिवाय केलेल्या कर्तव्याला कधीही नाही.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda draws the practical moral: since the body is perishable and the Self eternal, clinging to the body is the root of all fear. तस्माद्युध्यस्व — &#x27;therefore fight&#x27; — means: act from the standpoint of the eternal, and the mortal will take care of itself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद व्यावहारिक नीती काढतात: देह नश्वर आणि आत्मा नित्य असल्याने, देहाला चिकटणे हेच सर्व भयाचे मूळ आहे. तस्माद्युध्यस्व — &#x27;म्हणून लढ&#x27; — याचा अर्थ: शाश्वताच्या भूमिकेतून कृती कर, आणि मर्त्य स्वतःची काळजी घेईल.</p></div></div>
+
+<div class="pagenav"><a href="verse-17.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 17</div></a><a class="next" href="verse-19.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 19</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

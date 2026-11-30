@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 12 — Rāmānujācārya: “परं ब्रह्म परं धाम पवित्रं परमं भवान्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 12 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 12</span>
+</div>
+<h1>Verse 12</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">अर्जुनः</span> &middot; Arjuna</div>
+<div class="verse-block">
+  <div class="deva verse-deva">परं ब्रह्म परं धाम पवित्रं परमं भवान्।<br>पुरुषं शाश्वतं दिव्यमादिदेवमजं विभुम्॥१२॥</div>
+  <div class="verse-iast">paraṁ brahma paraṁ dhāma pavitraṁ paramaṁ bhavān.<br>puruṣaṁ śāśvataṁ divyam ādidevam ajaṁ vibhum..12..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">परम् ब्रह्म परम् धाम पवित्रम् परमम् भवान्।<br>पुरुषम् शाश्वतम् दिव्यम् आदिदेवम् अजम् विभुम्॥</div><div class="vig-iast">param brahma param dhāma pavitram paramam bhavān.<br>puruṣam śāśvatam divyam ādidevam ajam vibhum..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">भवान् परम् ब्रह्म परम् धाम परमम् पवित्रम् (अस्ति) । (त्वां) शाश्वतम् दिव्यम् पुरुषम् आदिदेवम् अजम् विभुम् (आहुः) ॥</div><div class="vig-iast">bhavān param brahma param dhāma paramam pavitram (asti) | (tvāṁ) śāśvatam divyam puruṣam ādidevam ajam vibhum (āhuḥ) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>You are the supreme Brahman, the supreme abode, the supreme purifier; the eternal divine Person, the primal God, unborn, all-pervading.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तुम्ही परब्रह्म, परंधाम, परम पवित्र आहात; शाश्वत दिव्य पुरुष, आदिदेव, अज (जन्मरहित), विभु (सर्वव्यापी) आहात.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-12.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.12।।अर्जुन उवाच --<br>परं ब्रह्म<br>परं धाम परमं पवित्रम् इति यं श्रुतयो वदन्ति स हि<br>भवान्।<br>यतो वा इमानि भूतानि जायन्ते? येन जातानि जीवन्ति? यत्प्रयन्त्यभिसंविशन्ति? तद्विजिज्ञासस्व तद्ब्रह्मेति (तै0 उ<br>0<br>3।1)ब्रह्मविदाप्नोति परम् (तै0 उ<br>0<br>2।1)स यो ह वै तत्परमं ब्रह्म वेद ब्रह्मैव भवति (मु0 उ<br>0<br>3।2।9) इति।<br>तथा<br>परं धाम<br>धामशब्दो ज्योतिर्वचनः परं ज्योतिःअथ यदतः परो दिव्यो ज्योतिर्दीप्यते (छा0 उ<br>0<br>3।13।7)परं ज्योतिरूपसंपद्यस्वेन रूपेणाभिनिष्पद्यते (छा0 उ<br>0<br>8।12।2)तद् देवा ज्योतिषां ज्योतिः (बृ0 उ<br>0<br>4।4।16) इति।<br>तथा च<br>परमं पवित्रं<br>परमं पावनं स्मर्तुःअशेषकल्मषाश्लेषकरं विनाशकरं च।यथा पुष्करपलाश आपो न श्िलष्यन्त एवमेवंविदि पापं कर्म न श्िलष्यते (छा0 उ<br>0<br>4।14।3)तद्यथेषीकातूलमग्नौ प्रोतं प्रदूयेतैव्ँहास्य सर्वे पाप्मानः प्रदूयन्ते (छा0 उ<br>0<br>5।24।3)।नारायणः परं ब्रह्म तत्त्वं नारायणः परः। नारायणः परं ज्योतिरात्मा नारायणः परः।। (महाभा0 9।4) इति हि श्रुतयो वदन्ति।<br>ऋषयः च सर्वे<br>परावरतत्त्वयाथात्म्यविदः<br>त्वाम्<br>एव<br>शाश्वतं दिव्यं पुरुषम् आदिदेवम् अजं विभुम् आहुः। तथा एव देवर्षिः नारदः असितो देवलो व्यासः च।<br>एष नारायणः श्रीमान् क्षीरार्णवनिकेतनः। नागपर्यङ्कमुत्सृज्य ह्यागतो मथुरां पुरीम्।।पुण्या द्वारवती तत्र यत्रास्ते मधुसूदनः। साक्षाद्देवः पुराणोऽसौ स हि धर्मः सनातनः।।ये च वेदविदो विप्रा चे चाध्यात्मविदो जनाः। ते वदन्ति महात्मानं कृष्णं धर्मं सनातनम्।।पवित्राणां हि गोविन्दः पवित्रं परमुच्यते। पुण्यानामपि पुण्योऽसौ मङ्गलानां च मङ्गलम्।।त्रैलोक्ये पुण्डरीकाक्षो देवदेवः सनातनः। आस्ते हरिरचिन्त्यात्मा तत्रैव मधुसूदनः।। (महा0 वन0 88।2428) तथायत्र नारायणो देवः परमात्मा सनातनः। तत्र कृत्स्नं जगत्पार्थ तीर्थान्यायतनानि च।।तत्पुण्यं तत्परं ब्रह्म तत्तीर्थं तत्तपोवनम्। ৷৷. तत्र देवर्षयः सिद्धाः सर्वे चैव तपोधनाः।।आदिदेवो महायोगी यत्रास्ते मधुसूदनः। पुण्यानामपि तत्पुण्यं माभूत्ते संशयोऽत्र वै।। (महा0 वन0 90।2832)कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः। कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम्।। (महा0 सभा0 38।23) इति।<br>तथा स्वयम् एव ब्रवीषि चभूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च। अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा।। (गीता 7।4) इत्यादिना?अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते (गीता 10।8) इत्यन्तेन।</div>
+  <div class="bhashya-iast">। । 10.12 । । arjuna uvāca -- paraṃ brahma paraṃ dhāma paramaṃ pavitram iti yaṃ śrutayo vadanti sa hi bhavān । yato vā imāni bhūtāni jāyante? yena jātāni jīvanti? yatprayantyabhisaṃviśanti? tadvijijñāsasva tadbrahmeti (tai0 u 0 3 । 1)brahmavidāpnoti param (tai0 u 0 2 । 1)sa yo ha vai tatparamaṃ brahma veda brahmaiva bhavati (mu0 u 0 3 । 2 । 9) iti । tathā paraṃ dhāma dhāmaśabdo jyotirvacanaḥ paraṃ jyotiḥatha yadataḥ paro divyo jyotirdīpyate (chā0 u 0 3 । 13 । 7)paraṃ jyotirūpasaṃpadyasvena rūpeṇābhiniṣpadyate (chā0 u 0 8 । 12 । 2)tad devā jyotiṣāṃ jyotiḥ (bṛ0 u 0 4 । 4 । 16) iti । tathā ca paramaṃ pavitraṃ paramaṃ pāvanaṃ smartuḥaśeṣakalmaṣāśleṣakaraṃ vināśakaraṃ ca । yathā puṣkarapalāśa āpo na śिlaṣyanta evamevaṃvidi pāpaṃ karma na śिlaṣyate (chā0 u 0 4 । 14 । 3)tadyatheṣīkātūlamagnau protaṃ pradūyetaivṃhāsya sarve pāpmānaḥ pradūyante (chā0 u 0 5 । 24 । 3) । nārāyaṇaḥ paraṃ brahma tattvaṃ nārāyaṇaḥ paraḥ । nārāyaṇaḥ paraṃ jyotirātmā nārāyaṇaḥ paraḥ । । (mahābhā0 9 । 4) iti hi śrutayo vadanti । ṛṣayaḥ ca sarve parāvaratattvayāthātmyavidaḥ tvām eva śāśvataṃ divyaṃ puruṣam ādidevam ajaṃ vibhum āhuḥ । tathā eva devarṣiḥ nāradaḥ asito devalo vyāsaḥ ca । eṣa nārāyaṇaḥ śrīmān kṣīrārṇavaniketanaḥ । nāgaparyaṅkamutsṛjya hyāgato mathurāṃ purīm । । puṇyā dvāravatī tatra yatrāste madhusūdanaḥ । sākṣāddevaḥ purāṇo&#x27;sau sa hi dharmaḥ sanātanaḥ । । ye ca vedavido viprā ce cādhyātmavido janāḥ । te vadanti mahātmānaṃ kṛṣṇaṃ dharmaṃ sanātanam । । pavitrāṇāṃ hi govindaḥ pavitraṃ paramucyate । puṇyānāmapi puṇyo&#x27;sau maṅgalānāṃ ca maṅgalam । । trailokye puṇḍarīkākṣo devadevaḥ sanātanaḥ । āste hariracintyātmā tatraiva madhusūdanaḥ । । (mahā0 vana0 88 । 2428) tathāyatra nārāyaṇo devaḥ paramātmā sanātanaḥ । tatra kṛtsnaṃ jagatpārtha tīrthānyāyatanāni ca । । tatpuṇyaṃ tatparaṃ brahma tattīrthaṃ tattapovanam । ৷৷. tatra devarṣayaḥ siddhāḥ sarve caiva tapodhanāḥ । । ādidevo mahāyogī yatrāste madhusūdanaḥ । puṇyānāmapi tatpuṇyaṃ mābhūtte saṃśayo&#x27;tra vai । । (mahā0 vana0 90 । 2832)kṛṣṇa eva hi lokānāmutpattirapi cāpyayaḥ । kṛṣṇasya hi kṛte bhūtamidaṃ viśvaṃ carācaram । । (mahā0 sabhā0 38 । 23) iti । tathā svayam eva bravīṣi cabhūmirāpo&#x27;nalo vāyuḥ khaṃ mano buddhireva ca । ahaṃkāra itīyaṃ me bhinnā prakṛtiraṣṭadhā । । (gītā 7 । 4) ityādinā?ahaṃ sarvasya prabhavo mattaḥ sarvaṃ pravartate (gītā 10 । 8) ityantena ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Arjuna said: You are indeed He whom the śrutis call the supreme Brahman, the supreme abode, the supreme purifier. &#x27;That from which these beings are born, by which, once born, they live, and into which, when departing, they enter — seek to know that; that is Brahman&#x27; (Taittirīya 3.1); &#x27;The knower of Brahman attains the Supreme&#x27; (Taittirīya 2.1); &#x27;He who knows that supreme Brahman becomes Brahman indeed&#x27; (Muṇḍaka 3.2.9). Likewise &#x27;the supreme abode&#x27;: the word &#x27;abode&#x27; (dhāma) denotes light, the supreme light — &#x27;that divine light which shines beyond this&#x27; (Chāndogya 3.13.7), &#x27;attaining the supreme light, he is established in his own form&#x27; (Chāndogya 8.12.2), &#x27;that light of lights of the gods&#x27; (Bṛhadāraṇyaka 4.4.16). And &#x27;the supreme purifier&#x27; means the supreme purifier of the one who remembers Him, who both prevents any stain from clinging and destroys it — as water does not cling to a lotus leaf, so sinful action does not cling to such a knower (Chāndogya 4.14.3), and as reed-cotton thrust into fire is burnt away, so all his sins are burnt away (Chāndogya 5.24.3). &#x27;Nārāyaṇa is the supreme Brahman; Nārāyaṇa is the supreme reality; Nārāyaṇa is the supreme light; Nārāyaṇa is the supreme Self&#x27; — so indeed do the śrutis declare. And all the sages, who know the true nature of the higher and the lower realities, call You alone the eternal divine Person, the primal God, unborn, all-pervading; and so too do the divine sage Nārada, Asita, Devala and Vyāsa. The Mahābhārata likewise declares that this glorious Nārāyaṇa, dweller in the ocean of milk, has come to Mathurā; that blessed Dvāravatī is where Madhusūdana dwells, the ancient God in person, the eternal dharma; that those who know the Veda call Kṛṣṇa the great Self, the eternal dharma; that Govinda is called the supreme purifier among purifiers, the holy among the holy, the auspicious among the auspicious; and that Kṛṣṇa alone is the origin and the dissolution of the worlds, and that this whole world, moving and unmoving, exists for Kṛṣṇa&#x27;s sake (Vana Parva 88 and 90; Sabhā Parva 38). And You Yourself declare it, from &#x27;Earth, water, fire, air, ether, mind, intellect and ego — this is My eightfold divided nature&#x27; (7.4) through to &#x27;I am the origin of all; from Me all proceeds&#x27; (10.8).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अर्जुन म्हणाला: श्रुती ज्याला परब्रह्म, परंधाम, परम पवित्र असे म्हणतात, तो तुम्हीच आहात. &#x27;ज्यापासून ही भूते जन्माला येतात, ज्याच्यामुळे जन्माला आलेली ती जगतात, आणि जाताना ज्यात प्रवेश करतात — ते जाणण्याचा प्रयत्न कर; तेच ब्रह्म होय&#x27; (तैत्तिरीय 3.1); &#x27;ब्रह्माला जाणणारा परमाला प्राप्त होतो&#x27; (तैत्तिरीय 2.1); &#x27;जो त्या परब्रह्माला जाणतो तो खरोखर ब्रह्मच होतो&#x27; (मुण्डक 3.2.9). तसेच &#x27;परंधाम&#x27;: &#x27;धाम&#x27; या शब्दाचा अर्थ ज्योती, परम ज्योती — &#x27;याहून पलीकडे जी दिव्य ज्योती प्रकाशते&#x27; (छान्दोग्य 3.13.7), &#x27;परम ज्योतीला प्राप्त होऊन तो स्वतःच्या रूपात प्रतिष्ठित होतो&#x27; (छान्दोग्य 8.12.2), &#x27;देवांची ती ज्योतींची ज्योती&#x27; (बृहदारण्यक 4.4.16). आणि &#x27;परम पवित्र&#x27; म्हणजे स्मरण करणाऱ्याला परम पावन करणारा, जो कोणताही कल्मष चिकटूही देत नाही आणि त्याचा नाशही करतो — ज्याप्रमाणे कमळाच्या पानाला पाणी चिकटत नाही, त्याप्रमाणे अशा ज्ञात्याला पापकर्म चिकटत नाही (छान्दोग्य 4.14.3), आणि ज्याप्रमाणे अग्नीत घातलेले इषीकातूल जळून जाते, त्याप्रमाणे त्याची सर्व पापे जळून जातात (छान्दोग्य 5.24.3). &#x27;नारायण हेच परब्रह्म; नारायण हेच परतत्त्व; नारायण हीच परम ज्योती; नारायण हाच परम आत्मा&#x27; — असे खरोखर श्रुती सांगतात. आणि पर व अपर तत्त्वांचे यथार्थ स्वरूप जाणणारे सर्व ऋषी तुलाच शाश्वत दिव्य पुरुष, आदिदेव, अज, विभु असे म्हणतात; तसेच देवर्षी नारद, असित, देवल आणि व्यासही. महाभारतही तसेच सांगते की क्षीरसागरात निवास करणारा हा श्रीमान् नारायण मथुरा पुरीत आला आहे; जेथे मधुसूदन राहतो ती पुण्य द्वारवती आहे, तो साक्षात् पुराण देव, सनातन धर्म आहे; वेद जाणणारे विप्र आणि अध्यात्मविद् लोक कृष्णाला महात्मा, सनातन धर्म असे म्हणतात; पवित्रांमध्ये गोविंद परम पवित्र, पुण्यांमध्ये पुण्य, मंगलांमध्ये मंगल असे म्हटले जाते; आणि कृष्णच लोकांची उत्पत्ती आणि लय आहे, आणि हे संपूर्ण चराचर विश्व कृष्णासाठीच आहे (वनपर्व 88 व 90; सभापर्व 38). आणि तू स्वतःच ते सांगतोस — &#x27;भूमी, आप, अग्नी, वायू, आकाश, मन, बुद्धी आणि अहंकार — ही माझी आठ प्रकारे भिन्न झालेली प्रकृती आहे&#x27; (7.4) येथून &#x27;मी सर्वांचा प्रभव आहे; माझ्यापासून सर्व प्रवृत्त होते&#x27; (10.8) येथपर्यंत.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मन्</span>
+    <span class="word-iast">brahma</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: ब्रह्म</div>
+  <p class="word-meaning lang-en">Brahman, the supreme reality, the source, sustenance and dissolution of beings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म, परम तत्त्व, भूतांची उत्पत्ती, स्थिती व लय यांचे कारण</p>
+  <div class="word-usage">
+    <div class="deva">परं ब्रह्म भवान्।</div>
+    <div class="usage-iast">paraṁ brahma bhavān।</div>
+    <div class="usage-meaning lang-en">You are the supreme Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुम्हीच परब्रह्म आहात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धामन्</span>
+    <span class="word-iast">dhāma</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: धाम</div>
+  <p class="word-meaning lang-en">abode, dwelling; here, the supreme light (jyotis)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धाम, निवासस्थान; येथे परम ज्योती</p>
+  <div class="word-usage">
+    <div class="deva">परं धाम परं ज्योतिः।</div>
+    <div class="usage-iast">paraṁ dhāma paraṁ jyotiḥ।</div>
+    <div class="usage-meaning lang-en">The supreme abode is the supreme light.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परंधाम म्हणजे परम ज्योती होय.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पवित्र</span>
+    <span class="word-iast">pavitram</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: पवित्रम्</div>
+  <p class="word-meaning lang-en">supremely purifying; that which purifies the one who remembers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम पवित्र करणारे; स्मरण करणाऱ्याला पावन करणारे</p>
+  <div class="word-usage">
+    <div class="deva">भवान् परमं पवित्रं स्मर्तुः पावनम्।</div>
+    <div class="usage-iast">bhavān paramaṁ pavitraṁ smartuḥ pāvanam।</div>
+    <div class="usage-meaning lang-en">You are the supreme purifier, purifying the one who remembers You.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुम्ही परम पवित्र आहात, स्मरण करणाऱ्याला पावन करणारे आहात.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja anchors each of Arjuna&#x27;s epithets in śruti: &#x27;supreme Brahman&#x27; in the Taittirīya definition of Brahman as the origin, sustenance and dissolution of beings; &#x27;supreme abode&#x27; as the supreme light of the Upaniṣads; &#x27;supreme purifier&#x27; as the One whose remembrance both keeps stain from clinging and destroys it. Crucially, this Brahman is identified concretely as Nārāyaṇa — the personal Lord endowed with auspicious qualities — not an attributeless absolute; the testimony of śruti, of the ṛṣis and of Kṛṣṇa&#x27;s own words all converge on the same Person.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज अर्जुनाच्या प्रत्येक विशेषणाला श्रुतीत आधार देतात: &#x27;परब्रह्म&#x27; हे तैत्तिरीयातील ब्रह्माच्या व्याख्येत — भूतांची उत्पत्ती, जीवन आणि लय यांचे कारण; &#x27;परंधाम&#x27; हे उपनिषदांतील परम ज्योती; &#x27;परम पवित्र&#x27; हे स्मरण करणाऱ्याला कल्मष चिकटूही न देणारे आणि त्याचा नाशही करणारे. महत्त्वाचे म्हणजे, हे ब्रह्म ठोसपणे नारायण म्हणून — कल्याणगुणांनी युक्त व्यक्तिमान भगवंत म्हणून — ओळखले जाते, निर्गुण निराकार तत्त्व म्हणून नव्हे; श्रुती, ऋषी आणि कृष्णाचे स्वतःचे वचन या तिन्हींची साक्ष एकाच पुरुषाकडे वळते.</p></div></div><div class="recnote"><b>Textual note.</b> <p>Rāmānuja&#x27;s commentary on verses 10.12–13 is a single shared passage in this edition, printed in full under each verse; the text is kept as printed under both.</p></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परम्</span>
+    <span class="word-iast">param</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">supreme, highest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम</p>
+  <div class="word-usage">
+    <div class="deva">परं ब्रह्म सत्यम्।</div>
+    <div class="usage-iast">paraṁ brahma satyam.</div>
+    <div class="usage-meaning lang-en">The supreme Brahman is truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परब्रह्म सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्म</span>
+    <span class="word-iast">brahma</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">Brahman, the Absolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्म सत्यं जगन्मिथ्या।</div>
+    <div class="usage-iast">brahma satyaṁ jagan mithyā.</div>
+    <div class="usage-meaning lang-en">Brahman is real; the world is illusory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म सत्य, जग मिथ्या.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धाम</span>
+    <span class="word-iast">dhāma</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">abode, dwelling, seat</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धाम, निवास</p>
+  <div class="word-usage">
+    <div class="deva">परं धाम गच्छ।</div>
+    <div class="usage-iast">paraṁ dhāma gaccha.</div>
+    <div class="usage-meaning lang-en">Go to the supreme abode.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम धामाला जा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पवित्रम्</span>
+    <span class="word-iast">pavitram</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">purifier, holy, purifying</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पवित्र, पावन करणारे</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गा पवित्रं तीर्थम्।</div>
+    <div class="usage-iast">gaṅgā pavitraṁ tīrtham.</div>
+    <div class="usage-meaning lang-en">The Ganges is a purifying holy place.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगा पावन तीर्थ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परम</span>
+    <span class="word-iast">parama</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter nominative singular</span></div>
+  <div class="word-form">In this verse: परमम्</div>
+  <p class="word-meaning lang-en">supreme, highest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम, सर्वोच्च</p>
+  <div class="word-usage">
+    <div class="deva">परमं सत्यं ब्रह्मेति वदन्ति।</div>
+    <div class="usage-iast">paramaṁ satyaṁ brahmeti vadanti.</div>
+    <div class="usage-meaning lang-en">They say the supreme truth is Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम सत्य ब्रह्म आहे असे म्हणतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवान्</span>
+    <span class="word-iast">bhavān</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine nominative singular (honorific &#x27;you&#x27;)</span></div>
+  
+  <p class="word-meaning lang-en">you (reverential)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपण, तुम्ही</p>
+  <div class="word-usage">
+    <div class="deva">भवान् कुत आगतः।</div>
+    <div class="usage-iast">bhavān kuta āgataḥ.</div>
+    <div class="usage-meaning lang-en">Where have you come from?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपण कुठून आलात?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरुषम्</span>
+    <span class="word-iast">puruṣam</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">the Person, the cosmic Person</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरुष</p>
+  <div class="word-usage">
+    <div class="deva">पुरुषं शाश्वतं विदुः।</div>
+    <div class="usage-iast">puruṣaṁ śāśvataṁ viduḥ.</div>
+    <div class="usage-meaning lang-en">They know the Person as eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते पुरुषाला शाश्वत जाणतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शाश्वतम्</span>
+    <span class="word-iast">śāśvatam</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">eternal, everlasting</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शाश्वत</p>
+  <div class="word-usage">
+    <div class="deva">धर्मः शाश्वतो भवतु।</div>
+    <div class="usage-iast">dharmaḥ śāśvato bhavatu.</div>
+    <div class="usage-meaning lang-en">May dharma be eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म शाश्वत राहो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दिव्यम्</span>
+    <span class="word-iast">divyam</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">divine, heavenly, luminous</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिव्य</p>
+  <div class="word-usage">
+    <div class="deva">दिव्यं चक्षुर्देहि मे।</div>
+    <div class="usage-iast">divyaṁ cakṣur dehi me.</div>
+    <div class="usage-meaning lang-en">Give me the divine eye.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला दिव्य चक्षू दे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदिदेवम्</span>
+    <span class="word-iast">ādidevam</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine accusative singular (आदि-देव)</span></div>
+  <div class="word-form">In this verse: आदिदेवमजं (joined with अजम् by sandhi)</div>
+  <p class="word-meaning lang-en">the primal God, the first deity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदिदेव</p>
+  <div class="word-usage">
+    <div class="deva">आदिदेवं नमामि।</div>
+    <div class="usage-iast">ādidevaṁ namāmi.</div>
+    <div class="usage-meaning lang-en">I salute the primal God.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आदिदेवाला नमस्कार करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अजम्</span>
+    <span class="word-iast">ajam</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">unborn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज, जन्मरहित</p>
+  <div class="word-usage">
+    <div class="deva">अजमव्ययमात्मानम्।</div>
+    <div class="usage-iast">ajam avyayam ātmānam.</div>
+    <div class="usage-meaning lang-en">The self, unborn and imperishable.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा अजन्मा आणि अव्यय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विभुम्</span>
+    <span class="word-iast">vibhum</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">all-pervading, mighty, omnipresent</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विभु, सर्वव्यापी</p>
+  <div class="word-usage">
+    <div class="deva">विभुं सर्वगतं विदुः।</div>
+    <div class="usage-iast">vibhuṁ sarvagataṁ viduḥ.</div>
+    <div class="usage-meaning lang-en">They know Him as all-pervading, present everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते त्याला सर्वव्यापी, सर्वत्र असलेला जाणतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Arjuna answers revelation with recognition. Having heard the Lord&#x27;s glories, he confesses: You are Paraṁ Brahma (the supreme Brahman), Paraṁ Dhāma (the supreme abode), Pavitraṁ Paramam (the supreme purifier), the eternal divine Puruṣa, ādideva (the primal God), aja (unborn), vibhu (all-pervading). Faith must answer revelation — the disciple completes the teaching by owning it in a string of superlatives that sum up the Upaniṣads.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अर्जुन प्रकटीकरणाला ओळखीने उत्तर देतो. भगवंतांचे माहात्म्य ऐकून तो कबूल करतो: तुम्ही परब्रह्म (परम ब्रह्म), परंधाम (परम निवास), पवित्रं परमम् (परम पावन), शाश्वत दिव्य पुरुष, आदिदेव, अज, विभु आहात. श्रद्धेने प्रकटीकरणाला उत्तर दिलेच पाहिजे — शिष्य उपनिषदांचे सार सांगणाऱ्या विशेषणमालेत उपदेशाचा स्वीकार करून तो पूर्ण करतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara takes Arjuna&#x27;s confession as the confirmation of the teaching: Kṛṣṇa is Paraṁ Brahma — the same Brahman of the Upaniṣads. The personal Lord who speaks and the Absolute beyond speech are one; Arjuna&#x27;s string of superlatives is the Vedāntic identity of Īśvara and Brahman uttered in devotion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य अर्जुनाच्या कबुलीला उपदेशाची पुष्टी मानतात: कृष्ण हेच परब्रह्म — उपनिषदांचेच ब्रह्म. बोलणारे सगुण भगवंत आणि वाणीपलीकडचे निर्गुण ब्रह्म एकच; अर्जुनाची विशेषणमाला ही भक्तीत उच्चारलेली ईश्वर-ब्रह्माची वेदान्तिक एकता आहे.</p></div></div><div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja notes that Arjuna calls Him Paraṁ Brahma, Paraṁ Dhāma, Pavitraṁ Paramam — the supreme Brahman, the supreme abode, the supreme purifier — and then Puruṣa, the Person. For Rāmānuja this is decisive: the Absolute is not an attributeless void but the supremely auspicious Person, Nārāyaṇa.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज लक्षात घेतात की अर्जुन त्यांना परब्रह्म, परंधाम, पवित्रं परमम् — परम ब्रह्म, परम धाम, परम पवित्र — आणि मग पुरुष म्हणतो. रामानुजांच्या मते हे निर्णायक आहे: परमतत्त्व निर्गुण शून्य नसून परममंगल पुरुष — नारायण — आहे.</p></div></div><div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva treasures each epithet as establishing Viṣṇu&#x27;s unexcelled supremacy: Paraṁ Brahma — greater than all; ādideva — the primal God; aja — unborn; vibhu — all-pervading. None is equal to Him, none superior; Arjuna&#x27;s confession is the foundation of right devotion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य प्रत्येक विशेषणाला विष्णूचे अनुपम सर्वोच्चत्व स्थापित करणारे मानतात: परब्रह्म — सर्वांपेक्षा श्रेष्ठ; आदिदेव — आद्य देव; अज — जन्मरहित; विभु — सर्वव्यापी. त्यांच्याशी कोणी सम नाही, कोणी श्रेष्ठ नाही; अर्जुनाची कबुली ही सम्यक भक्तीचा पाया आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-11.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 11</div></a><a class="next" href="verse-13.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 13</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

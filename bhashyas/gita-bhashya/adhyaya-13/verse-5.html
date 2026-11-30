@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 13 — Kṣetra Kṣetrajña Vibhāga Yoga 5 — Rāmānujācārya: “ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः पृथक्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 13 — Kṣetra Kṣetrajña Vibhāga Yoga 5 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 13 — Kṣetra Kṣetrajña Vibhāga Yoga</a><span>&rsaquo;</span><span class="here">Verse 5</span>
+</div>
+<h1>Verse 5</h1>
+<p class="meta">Adhyāya 13 — Kṣetra Kṣetrajña Vibhāga Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — त्रयोदशोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः पृथक्।<br>ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः॥५॥</div>
+  <div class="verse-iast">ṛṣibhir bahudhā gītaṁ chandobhir vividhaiḥ pṛthak.<br>brahmasūtrapadaiś caiva hetumadbhir viniścitaiḥ..5..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">ऋषिभिः बहुधा गीतम् छन्दोभिः विविधैः पृथक्।<br>ब्रह्मसूत्रपदैः च एव हेतुमद्भिः विनिश्चितैः॥</div><div class="vig-iast">ṛṣibhiḥ bahudhā gītam chandobhiḥ vividhaiḥ pṛthak.<br>brahmasūtrapadaiḥ ca eva hetumadbhiḥ viniścitaiḥ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">(तत्) ऋषिभिः बहुधा, विविधैः छन्दोभिः पृथक्, हेतुमद्भिः विनिश्चितैः ब्रह्मसूत्रपदैः च एव गीतम्॥</div><div class="vig-iast">(tat) ṛṣibhiḥ bahudhā, vividhaiḥ chandobhiḥ pṛthak, hetumadbhiḥ viniścitaiḥ brahmasūtrapadaiḥ ca eva gītam ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>This has been sung by the sages in many ways, in various Vedic hymns separately, and also in the reasoned and conclusive aphorisms of the Brahma-sūtras.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे ऋषींनी अनेक प्रकारे गायले आहे, विविध वैदिक छंदांतून वेगवेगळे, आणि युक्तिवादपूर्ण व निश्चित अशा ब्रह्मसूत्रपदांतूनही.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-13/verse-5.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।13.4।।तद् इदं क्षेत्रक्षेत्रज्ञयाथात्म्यम्<br>ऋषिभिः<br>पराशरादिभिः<br>बहुधा<br>बहुप्रकारं<br>गीतम्<br>अहं त्वं च तथान्ये च भूतैरुह्याम पार्थिव। गुणप्रवाहपतितो भूतवर्गोऽपि यात्ययम्।।कर्मवश्या गुणा ह्येते सत्त्वाद्याः पृथिवीपते। अविद्यासञ्चितं कर्म तच्चाशेषेषु जन्तुषु।।आत्मा शुद्धोऽक्षरः शान्तो निर्गुणः प्रकृतेः परः। प्रवृद्ध्यपचयौ नास्य चैकस्याखिलजन्तुषु।। (वि0 पु0 2।13।69 -- 71) तथापिण्डः पृथग्यतः पुंसः शिरःपाण्यादिलक्षणः।।ततोऽहमिति कुत्रैतां संज्ञां राजन्करोम्यहम्।। (वि0 पु0 2।13।89) तथा चकिं त्वमेतच्छिरः किं नु ग्रीवा तव तथोदरम्। किमु पादादिकं त्वं वै तवैतत्किं महीपते।।समस्तावयवेम्यस्त्वं पृथक् भूप व्यवस्थितः। कोऽहमित्येव निपुणो भूत्वा चिन्तय पार्थिव।। (वि0 पु0 2।13।102103) इति।<br>एवं विविक्तयोः द्वयोः वासुदेवात्मकत्वं च आहुः -- इन्द्रियाणि मनो बुद्धिः सत्त्वं तेजो बलं धृतिः। वासुदेवात्मकान्याहुः क्षेत्रं क्षेत्रज्ञमेव च।। (महा0 शान्तिपर्व 149।136) इति।<br>छन्दोभिः विविधैः<br>पृथक् पृथग्विधैः छन्दोभिः ऋग्यजुः सामाथर्वभिः देहात्मनोः स्वरूपं<br>पृथग्<br>गीतम् -- तस्माद्वा एतस्माद् आत्मन आकाशः संभूतः आकाशाद् वायुः? वायोरग्निः? अग्नेरापः? अद्भ्यः पृथिवी? पृथिव्या ओषधयः? ओषधीभ्योऽन्नम्? अन्नात् पुरुषः? स वा एष पुरुषः अन्नरसमयः (तै0 उ<br>0<br>2।1) इति शरीरस्वरूपम् अभिधाय तस्माद् अन्तरं प्राणमयं तस्मात् च अन्तरं मनोमयम् अभिधायतस्माद्वा एतस्मान्मनोमयादन्योऽन्तर आत्मा विज्ञानमयः (तै0 उ<br>0<br>2।4) इति क्षेत्रज्ञस्वरूपम् अभिधायतस्माद्वा एतस्माद्विज्ञानमयात् अन्योऽन्तर आत्मानन्दमयः (तै0 उ<br>0<br>2।5) इति क्षेत्रज्ञस्य अपि अन्तरात्मतया आनन्दमयः परमात्मा अभिहितः।एवम् ऋक्सामाथर्वसु च तत्र तत्र क्षेत्रक्षेत्रज्ञयोः पृथग्भावः तयोः ब्रह्मात्मकत्वं च सुस्पष्टं गीतम्।<br>ब्रह्मसूत्रपदैः च एव ब्रह्मप्रतिपादनसूत्राख्यैः पदैः शारीरकसूत्रैः<br>हेतुमद्भिः<br>हेतुयुक्तैः।<br>विनिश्चितैः<br>निर्णयान्तैःन वियदश्रुतेः (ब्र0 सू0 2।3।1) इति आरभ्य क्षेत्रप्रकारनिर्णय उक्तः।नात्माऽश्रुतेर्नित्यत्वाच्च ताभ्यः (ब्र0 सू0 2।3।17) इत्यारभ्यज्ञोऽत एव (ब्र0 सू0 2।3।18) इत्यादिभिः क्षेत्रज्ञयाथात्म्यनिर्णय उक्तः।परात्तु तच्छ्रुतेः (ब्र0 सू0 2।3।41) इति च भगवत्प्रवर्त्यत्वेन भगवदात्मकत्वम् उक्तम्।एवं बहुधा गीतं क्षेत्रक्षेत्रज्ञयाथात्म्यं मया संक्षेपेण सुस्पष्टम् उच्यमानं श्रृणु इति अर्थः।</div>
+  <div class="bhashya-iast">। । 13.4 । । tad idaṃ kṣetrakṣetrajñayāthātmyam ṛṣibhiḥ parāśarādibhiḥ bahudhā bahuprakāraṃ gītam ahaṃ tvaṃ ca tathānye ca bhūtairuhyāma pārthiva । guṇapravāhapatito bhūtavargo&#x27;pi yātyayam । । karmavaśyā guṇā hyete sattvādyāḥ pṛthivīpate । avidyāsañcitaṃ karma taccāśeṣeṣu jantuṣu । । ātmā śuddho&#x27;kṣaraḥ śānto nirguṇaḥ prakṛteḥ paraḥ । pravṛddhyapacayau nāsya caikasyākhilajantuṣu । । (vi0 pu0 2 । 13 । 69 -- 71) tathāpiṇḍaḥ pṛthagyataḥ puṃsaḥ śiraḥpāṇyādilakṣaṇaḥ । । tato&#x27;hamiti kutraitāṃ saṃjñāṃ rājankaromyaham । । (vi0 pu0 2 । 13 । 89) tathā cakiṃ tvametacchiraḥ kiṃ nu grīvā tava tathodaram । kimu pādādikaṃ tvaṃ vai tavaitatkiṃ mahīpate । । samastāvayavemyastvaṃ pṛthak bhūpa vyavasthitaḥ । ko&#x27;hamityeva nipuṇo bhūtvā cintaya pārthiva । । (vi0 pu0 2 । 13 । 102103) iti । evaṃ viviktayoḥ dvayoḥ vāsudevātmakatvaṃ ca āhuḥ -- indriyāṇi mano buddhiḥ sattvaṃ tejo balaṃ dhṛtiḥ । vāsudevātmakānyāhuḥ kṣetraṃ kṣetrajñameva ca । । (mahā0 śāntiparva 149 । 136) iti । chandobhiḥ vividhaiḥ pṛthak pṛthagvidhaiḥ chandobhiḥ ṛgyajuḥ sāmātharvabhiḥ dehātmanoḥ svarūpaṃ pṛthag gītam -- tasmādvā etasmād ātmana ākāśaḥ saṃbhūtaḥ ākāśād vāyuḥ? vāyoragniḥ? agnerāpaḥ? adbhyaḥ pṛthivī? pṛthivyā oṣadhayaḥ? oṣadhībhyo&#x27;nnam? annāt puruṣaḥ? sa vā eṣa puruṣaḥ annarasamayaḥ (tai0 u 0 2 । 1) iti śarīrasvarūpam abhidhāya tasmād antaraṃ prāṇamayaṃ tasmāt ca antaraṃ manomayam abhidhāyatasmādvā etasmānmanomayādanyo&#x27;ntara ātmā vijñānamayaḥ (tai0 u 0 2 । 4) iti kṣetrajñasvarūpam abhidhāyatasmādvā etasmādvijñānamayāt anyo&#x27;ntara ātmānandamayaḥ (tai0 u 0 2 । 5) iti kṣetrajñasya api antarātmatayā ānandamayaḥ paramātmā abhihitaḥ । evam ṛksāmātharvasu ca tatra tatra kṣetrakṣetrajñayoḥ pṛthagbhāvaḥ tayoḥ brahmātmakatvaṃ ca suspaṣṭaṃ gītam । brahmasūtrapadaiḥ ca eva brahmapratipādanasūtrākhyaiḥ padaiḥ śārīrakasūtraiḥ hetumadbhiḥ hetuyuktaiḥ । viniścitaiḥ nirṇayāntaiḥna viyadaśruteḥ (bra0 sū0 2 । 3 । 1) iti ārabhya kṣetraprakāranirṇaya uktaḥ । nātmā&#x27;śruternityatvācca tābhyaḥ (bra0 sū0 2 । 3 । 17) ityārabhyajño&#x27;ta eva (bra0 sū0 2 । 3 । 18) ityādibhiḥ kṣetrajñayāthātmyanirṇaya uktaḥ । parāttu tacchruteḥ (bra0 sū0 2 । 3 । 41) iti ca bhagavatpravartyatvena bhagavadātmakatvam uktam । evaṃ bahudhā gītaṃ kṣetrakṣetrajñayāthātmyaṃ mayā saṃkṣepeṇa suspaṣṭam ucyamānaṃ śrṛṇu iti arthaḥ ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>This truth of the field and the knower of the field has been sung in many ways, in many forms, by the sages — by Parāśara and the rest — as in: &#x27;I and you and others too are carried along by beings, O king; this host of beings falls into the stream of the guṇas. The guṇas, beginning with sattva, are subject to karma, O lord of earth, and karma is heaped up by ignorance, in all creatures without remainder. The self is pure, imperishable, tranquil, without guṇas, beyond prakṛti; it has neither growth nor decay, one in all creatures&#x27; (Viṣṇu Purāṇa 2.13.69-71); and: &#x27;Since the lump, marked by head, hands and the rest, is distinct from the person, where then do I apply this designation &quot;I&quot;, O king?&#x27; (2.13.89); and: &#x27;Are you this head? Is the neck yours, and the belly? Are the feet and the rest you, O lord of earth? You stand apart from all the limbs, O king; having become discerning, reflect, O king — who am I?&#x27; (2.13.102-103). And thus they speak of the two, once distinguished, as having Vāsudeva as their self: &#x27;The senses, mind, intellect, sattva, splendour, strength and firmness — these, they say, are of the nature of Vāsudeva, both the field and the knower of the field&#x27; (Mahābhārata, Śānti Parva 149.136). By the various metres, separately — by Ṛk, Yajus, Sāman and Atharvan — the nature of body and self has been separately sung: having described the nature of the body — &#x27;From this Self, indeed, space arose; from space, air; from air, fire; from fire, water; from water, earth; from earth, plants; from plants, food; from food, man; this man is made of the essence of food&#x27; (Taittirīya 2.1) — and having described the inner prāṇamaya and manomaya, it describes the nature of the knower of the field — &#x27;From this manomaya, another inner self, the vijñānamaya&#x27; (Taittirīya 2.4) — and then declares the Supreme Self as the inner self even of the knower of the field — &#x27;From this vijñānamaya, another inner self, the ānandamaya&#x27; (Taittirīya 2.5). So too, here and there in Ṛk, Sāman and Atharvan, the distinctness of the field and the knower of the field, and their having Brahman as their self, are very clearly sung. And by the words of the Brahma-sūtras — the sūtras that teach Brahman, the Śārīraka sūtras — which are furnished with reasons and end in settled conclusions: beginning with &#x27;Not space, because there is no śruti&#x27; (Brahma-sūtra 2.3.1), the determination of the kinds of the field is stated; beginning with &#x27;Not the self, because of śruti and eternality&#x27; (2.3.17) and &#x27;The knower, for that very reason&#x27; (2.3.18), the determination of the true nature of the knower of the field is stated; and by &#x27;But from the Supreme, because of śruti&#x27; (2.3.41), its being ruled by the Lord and hence having the Lord as its self is stated. So hear the truth of the field and the knower of the field, sung in many ways, now spoken by Me briefly and clearly — that is the meaning.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>क्षेत्र आणि क्षेत्रज्ञ यांचे हे यथार्थ स्वरूप ऋषींनी — पराशरादिकांनी — बहुधा, बहुप्रकारे गायिले आहे, जसे: &#x27;मी आणि तू आणि इतरही भूतांनी वाहवले जातो, हे पार्थिवा; हा भूतवर्ग गुणप्रवाहात पडून जातो. सत्त्वादि गुण कर्माच्या वश आहेत, हे पृथ्वीपते; आणि कर्म अविद्येने संचित झालेले आहे, सर्व जन्तूंमध्ये अशेषपणे. आत्मा शुद्ध, अक्षर, शान्त, निर्गुण, प्रकृतीहून पर आहे; सर्व जन्तूंमध्ये एकाचाच त्याला वृद्धी किंवा क्षय नाही&#x27; (विष्णुपुराण 2.13.69–71); आणि: &#x27;शिर, पाणी इत्यादी लक्षणांनी युक्त पिंड पुरुषाहून पृथक् असल्यामुळे, हे राजा, &#x27;मी&#x27; ही संज्ञा मी कोठे लावू?&#x27; (2.13.89); आणि: &#x27;हे शिर तू आहेस का? ग्रीवा तुझी आहे का, तसेच उदर? पादादिक तू आहेस का, हे महीपते? सर्व अवयवांहून तू पृथक् स्थित आहेस, हे भूपा; निपुण होऊन चिंतन कर, हे पार्थिवा — मी कोण आहे?&#x27; (2.13.102–103). आणि अशा रीतीने विविक्त झालेल्या दोघांचेही वासुदेवात्मकत्व ते सांगतात: &#x27;इंद्रिये, मन, बुद्धी, सत्त्व, तेज, बल, धृती — ही वासुदेवात्मक आहेत, असे क्षेत्र आणि क्षेत्रज्ञ दोन्हींविषयी म्हणतात&#x27; (महाभारत, शांतिपर्व 149.136). विविध छंदांनी, पृथक् पृथक् — ऋग्, यजुस्, साम आणि अथर्व यांनी — देह आणि आत्मा यांचे स्वरूप पृथक् गायिले आहे: &#x27;या आत्म्यापासूनच आकाश उत्पन्न झाले; आकाशापासून वायू, वायूपासून अग्नी, अग्नीपासून आप, आपांपासून पृथ्वी, पृथ्वीपासून ओषधी, ओषधींपासून अन्न, अन्नापासून पुरुष; हा पुरुष अन्नरसमय आहे&#x27; (तैत्तिरीय 2.1) असे शरीराचे स्वरूप सांगून, त्यानंतर प्राणमय व मनोमय यांचे वर्णन करून, &#x27;या मनोमयाहून अन्य, अंतर आत्मा विज्ञानमय आहे&#x27; (तैत्तिरीय 2.4) असे क्षेत्रज्ञाचे स्वरूप सांगून, &#x27;या विज्ञानमयाहून अन्य, अंतर आत्मा आनंदमय आहे&#x27; (तैत्तिरीय 2.5) असे क्षेत्रज्ञाचाही अंतरात्मा म्हणून आनंदमय परमात्मा सांगितला आहे. अशाच रीतीने ऋक्, साम व अथर्व यांमध्येही तेथे तेथे क्षेत्र व क्षेत्रज्ञ यांचा पृथग्भाव आणि त्यांचे ब्रह्मात्मकत्व अगदी स्पष्टपणे गायिले आहे. आणि ब्रह्मसूत्रपदांनी — ब्रह्मप्रतिपादक सूत्ररूप पदांनी, शारीरक सूत्रांनी — जी हेतुयुक्त व निर्णयान्त आहेत: &#x27;न वियदश्रुतेः&#x27; (ब्रह्मसूत्र 2.3.1) येथून आरंभ करून क्षेत्राच्या प्रकारांचा निर्णय सांगितला आहे; &#x27;नात्माऽश्रुतेर्नित्यत्वाच्च ताभ्यः&#x27; (2.3.17) येथून आरंभ करून आणि &#x27;ज्ञोऽत एव&#x27; (2.3.18) इत्यादींनी क्षेत्रज्ञाच्या यथार्थ स्वरूपाचा निर्णय सांगितला आहे; आणि &#x27;परात्तु तच्छ्रुतेः&#x27; (2.3.41) याने भगवंताकडून प्रवर्तित होत असल्यामुळे त्याचे भगवदात्मकत्व सांगितले आहे. अशा रीतीने बहुधा गायिलेले क्षेत्र-क्षेत्रज्ञांचे यथार्थ स्वरूप माझ्याकडून संक्षेपाने व सुस्पष्टपणे सांगितले जात असताना ऐक — हा अर्थ आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ऋषि</span>
+    <span class="word-iast">ṛṣi</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental plural</span></div>
+  <div class="word-form">In this verse: ऋषिभिः</div>
+  <p class="word-meaning lang-en">a seer; here Parāśara and other sages whose words carry authority</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऋषी; द्रष्टा — येथे पराशरादि ऋषी, ज्यांची वचने प्रमाण आहेत</p>
+  <div class="word-usage">
+    <div class="deva">ऋषिभिः पराशरादिभिः बहुधा बहुप्रकारं गीतम्</div>
+    <div class="usage-iast">ṛṣibhiḥ parāśarādibhiḥ bahudhā bahuprakāraṁ gītam</div>
+    <div class="usage-meaning lang-en">&#x27;sung in many ways, in many forms, by the sages, by Parāśara and the rest&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;पराशरादि ऋषींनी बहुधा, बहुप्रकारे गायिलेले&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विज्ञानमय</span>
+    <span class="word-iast">vijñānamaya</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: विज्ञानमयः</div>
+  <p class="word-meaning lang-en">made of knowledge; the sheath of intellect, the knower of the field</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विज्ञानमय; ज्ञानाने बनलेला — बुद्धीचा कोश, क्षेत्रज्ञ</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा विज्ञानमयः</div>
+    <div class="usage-iast">ātmā vijñānamayaḥ</div>
+    <div class="usage-meaning lang-en">&#x27;the self is the vijñānamaya&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;आत्मा विज्ञानमय आहे&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आनन्दमय</span>
+    <span class="word-iast">ānandamaya</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: आनन्दमयः</div>
+  <p class="word-meaning lang-en">made of bliss; the innermost sheath, the Supreme Self within even the knower</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आनंदमय; आनंदाने बनलेला — सर्वांत अंतरचा कोश, क्षेत्रज्ञाचाही अंतरात्मा असलेला परमात्मा</p>
+  <div class="word-usage">
+    <div class="deva">अन्योऽन्तर आत्मानन्दमयः</div>
+    <div class="usage-iast">anyo&#x27;ntara ātmānandamayaḥ</div>
+    <div class="usage-meaning lang-en">&#x27;another inner self, the ānandamaya&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;अन्य, अंतर आत्मा आनंदमय आहे&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मसूत्र</span>
+    <span class="word-iast">brahmasūtra</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, instrumental plural</span></div>
+  <div class="word-form">In this verse: ब्रह्मसूत्रपदैः</div>
+  <p class="word-meaning lang-en">a sūtra teaching Brahman; the Śārīraka-sūtras of the Vedānta</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मसूत्र; ब्रह्माचे प्रतिपादन करणारे सूत्र — वेदान्ताची शारीरक सूत्रे</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मसूत्रपदैः च एव</div>
+    <div class="usage-iast">brahmasūtrapadaiḥ ca eva</div>
+    <div class="usage-meaning lang-en">&#x27;and by the words of the Brahma-sūtras&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;आणि ब्रह्मसूत्रपदांनी&#x27;</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja anchors the Gītā&#x27;s teaching in a threefold cord of authority — the ṛṣis (Viṣṇu Purāṇa), the Vedas (the Taittirīya kośas), and the Brahma-sūtras — and reads the kośa sequence climactically: the ānandamaya is not the jīva himself but the Supreme Self as the inner self even of the knower of the field, so that the Upaniṣadic ascent ends in the Lord within. The Viṣṇu Purāṇa verses he quotes make the field/knower distinction an exercise in self-interrogation — &#x27;who am I?&#x27; — rather than abstract metaphysics.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज गीतेच्या शिक्षणाला त्रिविध प्रमाणांच्या दोरीने बांधतात — ऋषी (विष्णुपुराण), वेद (तैत्तिरीय कोश) आणि ब्रह्मसूत्रे — आणि कोशपरंपरा शिखराकडे नेणारी म्हणून वाचतात: आनंदमय हा जीव स्वतः नसून क्षेत्रज्ञाचाही अंतरात्मा असलेला परमात्मा आहे, त्यामुळे उपनिषदांचा आरोह अंतर्यामी भगवंतात संपतो. त्यांनी उद्धृत केलेली विष्णुपुराणातील वचने क्षेत्र-क्षेत्रज्ञ भेदाला अमूर्त तत्त्वज्ञानाऐवजी आत्मचौकशीचे — &#x27;मी कोण आहे?&#x27; — साधन बनवतात.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ऋषिभिः</span>
+    <span class="word-iast">ṛṣibhiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental plural</span></div>
+  
+  <p class="word-meaning lang-en">by the seers, sages</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऋषींकडून</p>
+  <div class="word-usage">
+    <div class="deva">ऋषिभिर्दृष्टं तत्त्वम्।</div>
+    <div class="usage-iast">ṛṣibhir dṛṣṭaṁ tattvam.</div>
+    <div class="usage-meaning lang-en">The truth was seen by the seers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऋषींनी तत्त्व पाहिले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बहुधा</span>
+    <span class="word-iast">bahudhā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">in many ways, manifoldly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनेक प्रकारे</p>
+  <div class="word-usage">
+    <div class="deva">बहुधा विभक्तं जगत्।</div>
+    <div class="usage-iast">bahudhā vibhaktaṁ jagat.</div>
+    <div class="usage-meaning lang-en">The world is divided in many ways.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग अनेक प्रकारे विभागले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गीतम्</span>
+    <span class="word-iast">gītam</span>
+  </div>
+  <div><span class="word-grammar">past passive participle, neuter, nominative singular (√गै, to sing)</span></div>
+  
+  <p class="word-meaning lang-en">sung, proclaimed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गायलेले, सांगितलेले</p>
+  <div class="word-usage">
+    <div class="deva">गीता भगवता स्वयं गीता।</div>
+    <div class="usage-iast">gītā bhagavatā svayaṁ gītā.</div>
+    <div class="usage-meaning lang-en">The Gītā was sung by the Lord Himself.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गीता भगवंतांनी स्वतः गायली.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">छन्दोभिः</span>
+    <span class="word-iast">chandobhiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, instrumental plural</span></div>
+  
+  <p class="word-meaning lang-en">by the Vedic hymns/metres</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैदिक छंदांकडून</p>
+  <div class="word-usage">
+    <div class="deva">छन्दोभिर्वेदाः प्रकीर्तिताः।</div>
+    <div class="usage-iast">chandobhir vedāḥ prakīrtitāḥ.</div>
+    <div class="usage-meaning lang-en">The Vedas are proclaimed through metres.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेद छंदांद्वारे सांगितले जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विविधैः</span>
+    <span class="word-iast">vividhaiḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine/neuter, instrumental plural (विविध)</span></div>
+  
+  <p class="word-meaning lang-en">with various, manifold</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विविध, अनेक प्रकारच्या</p>
+  <div class="word-usage">
+    <div class="deva">विविधैः रत्नैः हारः शोभते।</div>
+    <div class="usage-iast">vividhaiḥ ratnaiḥ hāraḥ śobhate.</div>
+    <div class="usage-meaning lang-en">The necklace shines with various jewels.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विविध रत्नांनी हार शोभतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पृथक्</span>
+    <span class="word-iast">pṛthak</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">separately, distinctly, apart</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेगळे, स्वतंत्रपणे</p>
+  <div class="word-usage">
+    <div class="deva">तौ पृथक् पृथक् गच्छतः।</div>
+    <div class="usage-iast">tau pṛthak pṛthag gacchataḥ.</div>
+    <div class="usage-meaning lang-en">The two go separately.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते दोघे वेगवेगळे जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मसूत्रपदैः</span>
+    <span class="word-iast">brahmasūtrapadaiḥ</span>
+  </div>
+  <div><span class="word-grammar">compound noun, neuter, instrumental plural</span></div>
+  
+  <p class="word-meaning lang-en">by the aphoristic statements of the Brahma-sūtras</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मसूत्रांच्या सूत्रपदांकडून</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मसूत्रपदैर्वेदान्तो निर्णीयते।</div>
+    <div class="usage-iast">brahmasūtrapadair vedānto nirṇīyate.</div>
+    <div class="usage-meaning lang-en">Vedānta is settled by the aphorisms of the Brahma-sūtras.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मसूत्रपदांनी वेदान्ताचा निर्णय होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">विद्या च विनयः च शोभते।</div>
+    <div class="usage-iast">vidyā ca vinayaḥ ca śobhate.</div>
+    <div class="usage-meaning lang-en">Learning and humility shine.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्या आणि विनय शोभतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, only (emphasizes what precedes)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, केवळ</p>
+  <div class="word-usage">
+    <div class="deva">धर्म एव रक्षति।</div>
+    <div class="usage-iast">dharma eva rakṣati.</div>
+    <div class="usage-meaning lang-en">Dharma alone protects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्मच रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हेतुमद्भिः</span>
+    <span class="word-iast">hetumadbhiḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, instrumental plural (हेतुमत्)</span></div>
+  
+  <p class="word-meaning lang-en">endowed with reasoning, logical</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युक्तीने युक्त</p>
+  <div class="word-usage">
+    <div class="deva">हेतुमद्भिर्वाक्यैः सत्यं स्थाप्यते।</div>
+    <div class="usage-iast">hetumadbhir vākyaiḥ satyaṁ sthāpyate.</div>
+    <div class="usage-meaning lang-en">Truth is established by reasoned statements.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युक्तीपूर्ण वाक्यांनी सत्य प्रस्थापित होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विनिश्चितैः</span>
+    <span class="word-iast">viniścitaiḥ</span>
+  </div>
+  <div><span class="word-grammar">past passive participle, instrumental plural (वि-√श्चि)</span></div>
+  
+  <p class="word-meaning lang-en">well-ascertained, conclusive</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुनिश्चित, निर्णायक</p>
+  <div class="word-usage">
+    <div class="deva">विनिश्चितैः शास्त्रैर्मार्गो ज्ञायते।</div>
+    <div class="usage-iast">viniścitaiḥ śāstrair mārgo jñāyate.</div>
+    <div class="usage-meaning lang-en">The path is known through conclusive scriptures.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निश्चित शास्त्रांद्वारे मार्ग जाणला जातो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Kṛṣṇa anchors His teaching in tradition: this is no novelty but the perennial wisdom sung by seers, hymned in the Vedas, and reasoned out in the Brahma-sūtras. The seeker stands on the shoulders of an unbroken lineage.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कृष्ण आपल्या शिकवणीला परंपरेशी जोडतात: हे काही नवीन नाही तर ऋषींनी गायलेले, वेदांतून स्तवलेले आणि ब्रह्मसूत्रांतून तर्कबद्ध केलेले शाश्वत ज्ञान आहे. साधक अखंड परंपरेच्या खांद्यावर उभा आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja takes the verse as proof that the Gītā&#x27;s teaching on the body and self accords with the Upaniṣads and the Brahma-sūtras: the kṣetra-kṣetrajña doctrine is the settled Vedāntic position, not a personal innovation.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुजांच्या मते हा श्लोक पुरावा आहे की गीतेचा शरीर-आत्मा विषयक उपदेश उपनिषदे आणि ब्रह्मसूत्रांशी सुसंगत आहे: क्षेत्र-क्षेत्रज्ञ सिद्धान्त ही निश्चित वेदान्तिक भूमिका आहे, वैयक्तिक नवीनता नव्हे.</p></div></div><div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva stresses the &#x27;hetumat&#x27; (reasoned) character of the Brahma-sūtras cited here: the distinction between the Lord, the jīvas, and matter is established by both revelation and reasoning, leaving no room for monistic confusion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य येथे उद्धृत केलेल्या ब्रह्मसूत्रांच्या &#x27;हेतुमत्&#x27; (युक्तीपूर्ण) स्वरूपावर भर देतात: भगवंत, जीव आणि जड यांमधील भेद श्रुती आणि तर्क दोघांनीही प्रस्थापित आहे, अद्वैती गोंधळाला जागा नाही.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar says the Lord cites the sages and sūtras the way a king shows his royal seal: the teaching carries the authority of the entire Vedic tradition, so the disciple may receive it without doubt.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर म्हणतात की भगवंत ऋषी आणि सूत्रांचा उल्लेख राजा आपली राजमुद्रा दाखवतो तसा करतात: या शिकवणीला संपूर्ण वैदिक परंपरेचा अधिकार आहे, म्हणून शिष्याने ती शंकेविना स्वीकारावी.</p></div></div>
+
+<div class="pagenav"><a href="verse-4.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 4</div></a><a class="next" href="verse-6.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 6</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 40 — Rāmānujācārya: “नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 40 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 40</span>
+</div>
+<h1>Verse 40</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते।<br>स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्॥४०॥</div>
+  <div class="verse-iast">nehābhikramanāśo&#x27;sti pratyavāyo na vidyate.<br>svalpamapyasya dharmasya trāyate mahato bhayāt..40..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">न इह अभिक्रम नाशः अस्ति प्रत्यवायः न विद्यते।<br>स्वल्पम् अपि अस्य धर्मस्य त्रायते महतः भयात्॥</div><div class="vig-iast">na iha abhikrama nāśaḥ asti pratyavāyaḥ na vidyate.<br>svalpam api asya dharmasya trāyate mahataḥ bhayāt..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>In this (yoga) there is no loss of effort, nor is there any contrary demerit; even a little of this dharma saves one from the great fear.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>यात (योगात) प्रयत्नाचा नाश नाही, आणि प्रत्यवाय (विरुद्ध दोष) नाही; या धर्माचे थोडेही महाभयातून तारते.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-40.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">इह कर्मयोगे न अभिक्रमनाशः अस्ति। अभिक्रम आरम्भः नाशः फलसाधनभावनाशः। आरब्धस्य असमाप्तस्य विच्छिन्नस्य अपि न निष्फलत्वम्। आरब्धस्य विच्छेदे प्रत्यवायः अपि न विद्यते। अस्य कर्मयोगाख्यस्य स्व धर्मस्य स्वल्पांशः अपि महतो भयात् संसारभयात् त्रायते। अयम् अर्थः पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते। (गीता 6।40) इति उत्तरत्र प्रपञ्चयिष्यते।<br>अन्यानि हि लौकिकानिवैदिकानि च साधनानि विच्छिन्नानि न हि फलप्रसवाय भवन्ति प्रत्यवायाय च भवन्ति।<br>काम्यकर्मविषयाया बुद्धेः मोक्षसाधनभूतकर्मविषयां बुद्धिं विशिनष्टि</div>
+  <div class="bhashya-iast">iha karmayoge na abhikramanāśaḥ asti । abhikrama ārambhaḥ nāśaḥ phalasādhanabhāvanāśaḥ । ārabdhasya asamāptasya vicchinnasya api na niṣphalatvam । ārabdhasya vicchede pratyavāyaḥ api na vidyate । asya karmayogākhyasya sva dharmasya svalpāṃśaḥ api mahato bhayāt saṃsārabhayāt trāyate । ayam arthaḥ pārtha naiveha nāmutra vināśastasya vidyate । (gītā 6 । 40) iti uttaratra prapañcayiṣyate । anyāni hi laukikānivaidikāni ca sādhanāni vicchinnāni na hi phalaprasavāya bhavanti pratyavāyāya ca bhavanti । kāmyakarmaviṣayāyā buddheḥ mokṣasādhanabhūtakarmaviṣayāṃ buddhiṃ viśinaṣṭi</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>In this karma-yoga there is no loss of undertaking. &#x27;Undertaking&#x27; (abhikrama) means commencement; &#x27;loss&#x27; means the loss of its character as a means to the fruit. Even what is begun but not completed, even what is interrupted, is not fruitless. Nor is there any contrary demerit when what is begun is interrupted. Even a small portion of this one&#x27;s-own-dharma called karma-yoga saves from the great fear — the fear of saṃsāra. This point will be elaborated later: &#x27;O Pārtha, neither here nor hereafter is there destruction for him&#x27; (6.40). Other means, worldly and Vedic, when interrupted, do not yield their fruit — indeed they lead to demerit. (In the next verse) he distinguishes the intellect directed to action that is a means to liberation from the intellect directed to desire-prompted action.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>या कर्मयोगात अभिक्रमाचा (आरंभाचा) नाश नाही. &#x27;अभिक्रम&#x27; म्हणजे आरंभ; &#x27;नाश&#x27; म्हणजे फळाचे साधन असण्याच्या भावाचा नाश. आरंभलेले पण पूर्ण न झालेले, विच्छिन्न झालेलेसुद्धा निष्फळ होत नाही. आरंभलेल्याचा विच्छेद झाला तरी प्रत्यवायसुद्धा नसतो. कर्मयोग नावाच्या या स्वधर्माचा थोडासाही अंश महाभयापासून — संसारभयापासून — तारतो. हा अर्थ पुढे विस्ताराने सांगितला जाईल: &#x27;हे पार्था, त्याचा इहलोकी वा परलोकी नाश होत नाही&#x27; (6.40). इतर लौकिक आणि वैदिक साधने विच्छिन्न झाली तर फळ देत नाहीत — उलट प्रत्यवायाला कारण होतात. (पुढील श्लोकात) तो काम्यकर्मविषयक बुद्धीहून मोक्षाचे साधन असलेल्या कर्मविषयक बुद्धीला वेगळे ठरवतो.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभिक्रम</span>
+    <span class="word-iast">abhikrama</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular (stem form, in gloss)</span></div>
+  <div class="word-form">In this verse: अभिक्रम</div>
+  <p class="word-meaning lang-en">undertaking, commencement</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभिक्रम, आरंभ</p>
+  <div class="word-usage">
+    <div class="deva">अभिक्रम आरम्भः नाशः फलसाधनभावनाशः</div>
+    <div class="usage-iast">abhikrama ārambhaḥ nāśaḥ phalasādhanabhāvanāśaḥ</div>
+    <div class="usage-meaning lang-en">&#x27;undertaking&#x27; means commencement; &#x27;loss&#x27; means the loss of its character as a means to the fruit</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;अभिक्रम&#x27; म्हणजे आरंभ; &#x27;नाश&#x27; म्हणजे फळाचे साधन असण्याच्या भावाचा नाश</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रत्यवाय</span>
+    <span class="word-iast">pratyavāyaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: प्रत्यवायः</div>
+  <p class="word-meaning lang-en">contrary demerit, adverse result (of interruption)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रत्यवाय</p>
+  <div class="word-usage">
+    <div class="deva">आरब्धस्य विच्छेदे प्रत्यवायः अपि न विद्यते</div>
+    <div class="usage-iast">ārabdhasya vicchede pratyavāyaḥ api na vidyate</div>
+    <div class="usage-meaning lang-en">nor is there any demerit when what is begun is interrupted</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आरंभलेल्याचा विच्छेद झाला तरी प्रत्यवाय नसतो</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मयोग</span>
+    <span class="word-iast">karmayoge</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, locative singular</span></div>
+  <div class="word-form">In this verse: कर्मयोगे</div>
+  <p class="word-meaning lang-en">the yoga of (selfless) action</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मयोग</p>
+  <div class="word-usage">
+    <div class="deva">इह कर्मयोगे न अभिक्रमनाशः अस्ति</div>
+    <div class="usage-iast">iha karmayoge na abhikramanāśaḥ asti</div>
+    <div class="usage-meaning lang-en">in this karma-yoga there is no loss of undertaking</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या कर्मयोगात अभिक्रमाचा नाश नाही</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भय</span>
+    <span class="word-iast">bhayāt</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, ablative singular</span></div>
+  <div class="word-form">In this verse: भयात्</div>
+  <p class="word-meaning lang-en">fear; (here) the fear of saṃsāra</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भय; (येथे) संसारभय</p>
+  <div class="word-usage">
+    <div class="deva">महतो भयात् संसारभयात् त्रायते</div>
+    <div class="usage-iast">mahato bhayāt saṃsārabhayāt trāyate</div>
+    <div class="usage-meaning lang-en">saves from the great fear, the fear of saṃsāra</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महाभयापासून — संसारभयापासून — तारते</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>This is central to Rāmānuja&#x27;s soteriology: karma-yoga — one&#x27;s own dharma performed without desire for fruit — is unfailing; even interrupted, it bears fruit and incurs no pratyavāya, unlike desire-driven (kāmya) Vedic rites, which fail and demerit when broken. He explicitly contrasts the intellect aimed at action-as-means-to-liberation with the intellect aimed at desire-prompted action. For him karma is a real, reliable upāya to mokṣa — continuous with bhakti — not a merely preparatory or ultimately dispensable discipline.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामानुजांच्या मोक्षमीमांसेतील मध्यवर्ती तत्त्व आहे: कर्मयोग — फळाची इच्छा न ठेवता केलेला स्वधर्म — कधीही वाया जात नाही; विच्छिन्न झाला तरी फळ देतो आणि प्रत्यवाय आणत नाही — काम्य वैदिक कर्मांहून वेगळे, जी खंडित झाली तर फळ देत नाहीत, उलट दोष आणतात. मोक्षाचे साधन असलेल्या कर्माकडे वळलेली बुद्धी आणि काम्यकर्माकडे वळलेली बुद्धी यांत ते स्पष्ट फरक करतात. त्यांच्यासाठी कर्म हे मोक्षाचे खरे, विश्वासार्ह साधन (उपाय) आहे — भक्तीशी सलग — केवळ प्राथमिक वा शेवटी टाकाऊ शिस्त नव्हे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (negation)</span></div>
+  
+  <p class="word-meaning lang-en">not, no</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">मूढः सत्यं न जानाति।</div>
+    <div class="usage-iast">mūḍhaḥ satyaṁ na jānāti.</div>
+    <div class="usage-meaning lang-en">The fool does not know the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूढ सत्य जाणत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इह</span>
+    <span class="word-iast">iha</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">here, in this world, in this matter</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे, या जगात, याबाबतीत</p>
+  <div class="word-usage">
+    <div class="deva">इह लोके परे च सुखं वाञ्छति नरः।</div>
+    <div class="usage-iast">iha loke pare ca sukhaṁ vāñchati naraḥ.</div>
+    <div class="usage-meaning lang-en">Man desires happiness in this world and the next.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनुष्य इहलोकी आणि परलोकी सुख इच्छितो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभिक्रमनाशः</span>
+    <span class="word-iast">abhikramanāśaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">loss of undertaking, waste of effort</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रयत्नाचा नाश</p>
+  <div class="word-usage">
+    <div class="deva">योगे अभिक्रमनाशो नास्ति।</div>
+    <div class="usage-iast">yoge abhikramanāśo nāsti.</div>
+    <div class="usage-meaning lang-en">In yoga there is no loss of effort.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगात प्रयत्नाचा नाश नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभिक्रम</span>
+    <span class="word-iast">abhikrama</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">undertaking, beginning, effort</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आरंभ, प्रयत्न, उपक्रम</p>
+  <div class="word-usage">
+    <div class="deva">धर्मस्य अभिक्रमो न नश्यति।</div>
+    <div class="usage-iast">dharmasya abhikramo na naśyati.</div>
+    <div class="usage-meaning lang-en">No effort in righteousness is ever lost.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माचा प्रयत्न कधीही व्यर्थ जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नाशः</span>
+    <span class="word-iast">nāśaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">destruction, loss, ruin</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाश, हानी</p>
+  <div class="word-usage">
+    <div class="deva">अधर्मस्य नाशो ध्रुवः।</div>
+    <div class="usage-iast">adharmasya nāśo dhruvaḥ.</div>
+    <div class="usage-meaning lang-en">The ruin of unrighteousness is certain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधर्माचा नाश निश्चित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अस् (to be), present 3rd person singular</span></div>
+  <div class="word-form">In this verse: अस्ति</div>
+  <p class="word-meaning lang-en">is, exists</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गा पुण्या अस्ति।</div>
+    <div class="usage-iast">gaṅgā puṇyā asti.</div>
+    <div class="usage-meaning lang-en">The Ganges is holy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगा पवित्र आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रत्यवायः</span>
+    <span class="word-iast">pratyavāyaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">contrary demerit, sin of omission/lapse</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रत्यवाय, विरुद्ध दोष</p>
+  <div class="word-usage">
+    <div class="deva">अत्र प्रत्यवायो न विद्यते।</div>
+    <div class="usage-iast">atra pratyavāyo na vidyate.</div>
+    <div class="usage-meaning lang-en">Here there is no contrary demerit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इथे प्रत्यवाय नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्</span>
+    <span class="word-iast">vid</span>
+  </div>
+  <div><span class="word-grammar">verb, root √विद् (to be/exist), present 3rd person singular (ātmanepada)</span></div>
+  <div class="word-form">In this verse: विद्यते</div>
+  <p class="word-meaning lang-en">exists, is found</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे, आढळतो</p>
+  <div class="word-usage">
+    <div class="deva">साधुषु दया विद्यते।</div>
+    <div class="usage-iast">sādhuṣu dayā vidyate.</div>
+    <div class="usage-meaning lang-en">Compassion exists among the good.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जनांमध्ये दया असते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वल्पम्</span>
+    <span class="word-iast">svalpam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">a little, small</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>थोडे</p>
+  <div class="word-usage">
+    <div class="deva">स्वल्पमपि ज्ञानं त्रायते।</div>
+    <div class="usage-iast">svalpamapi jñānaṁ trāyate.</div>
+    <div class="usage-meaning lang-en">Even a little knowledge saves.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>थोडेही ज्ञान तारते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">also, even, too</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुद्धा, देखील, जरी</p>
+  <div class="word-usage">
+    <div class="deva">बालोऽपि सत्यं वदेत्।</div>
+    <div class="usage-iast">bālo&#x27;pi satyaṁ vadet.</div>
+    <div class="usage-meaning lang-en">Even a child should speak the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लहान मुलानेसुद्धा सत्य बोलावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, genitive singular (masculine/neuter)</span></div>
+  <div class="word-form">In this verse: अस्य</div>
+  <p class="word-meaning lang-en">of this, its</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ह्याचा, याचा</p>
+  <div class="word-usage">
+    <div class="deva">अस्य ग्रन्थस्य अर्थो गम्भीरः।</div>
+    <div class="usage-iast">asya granthasya artho gambhīraḥ.</div>
+    <div class="usage-meaning lang-en">The meaning of this book is profound.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या ग्रंथाचा अर्थ गंभीर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धर्म</span>
+    <span class="word-iast">dharma</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, genitive singular</span></div>
+  <div class="word-form">In this verse: धर्मस्य</div>
+  <p class="word-meaning lang-en">of dharma, of righteousness, of duty</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माचा</p>
+  <div class="word-usage">
+    <div class="deva">धर्मस्य रक्षणं श्रेयः।</div>
+    <div class="usage-iast">dharmasya rakṣaṇaṁ śreyaḥ.</div>
+    <div class="usage-meaning lang-en">Protecting dharma is the highest good.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माचे रक्षण हेच श्रेय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रायते</span>
+    <span class="word-iast">trāyate</span>
+  </div>
+  <div><span class="word-grammar">verb, √त्रै, present 3rd person singular (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">saves, protects, rescues</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तारते, रक्षण करते</p>
+  <div class="word-usage">
+    <div class="deva">धर्मो रक्षति त्रायते च।</div>
+    <div class="usage-iast">dharmo rakṣati trāyate ca.</div>
+    <div class="usage-meaning lang-en">Dharma protects and saves.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म रक्षण करतो आणि तारतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महतः</span>
+    <span class="word-iast">mahataḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, ablative singular</span></div>
+  
+  <p class="word-meaning lang-en">from the great (fear)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महा (भया)पासून</p>
+  <div class="word-usage">
+    <div class="deva">महतो भयात् त्रायते।</div>
+    <div class="usage-iast">mahato bhayāt trāyate.</div>
+    <div class="usage-meaning lang-en">It saves from the great fear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते महाभयातून तारते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भयात्</span>
+    <span class="word-iast">bhayāt</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, ablative singular</span></div>
+  
+  <p class="word-meaning lang-en">from fear</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयापासून</p>
+  <div class="word-usage">
+    <div class="deva">भयात् मुक्तो भव।</div>
+    <div class="usage-iast">bhayāt mukto bhava.</div>
+    <div class="usage-meaning lang-en">Be free from fear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयापासून मुक्त हो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Three immunities are granted to the karma-yogin, unheard of in ritual religion: no effort is ever lost (अभिक्रमनाशो नास्ति), no lapse incurs reverse demerit (प्रत्यवायो न विद्यते), and even a little of this dharma saves from the great fear. The spiritual path, unlike every worldly enterprise, has no sunk costs and no penalties for stumbling — only accumulation. Begin, however slightly; the beginning itself is indestructible.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कर्मयोग्याला तीन रोगप्रतिकारशक्ती दिल्या आहेत, कर्मकांड धर्मात न ऐकलेल्या: कोणताही प्रयत्न कधीही नष्ट होत नाही (अभिक्रमनाशो नास्ति), कोणत्याही चूकीतून विरुद्ध पाप लागत नाही (प्रत्यवायो न विद्यते), आणि या धर्माचे थोडेही महाभयातून तारते. आध्यात्मिक मार्गात, प्रत्येक ऐहिक उद्योगाप्रमाणे नव्हे, बुडालेले खर्च नाहीत आणि अडखळण्यासाठी दंड नाहीत — फक्त संचय आहे. सुरुवात कर, कितीही थोडी; सुरुवातच अविनाशी आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva finds the verse a charter of divine grace for beginners: even स्वल्पम् — &#x27;a little&#x27; — of this dharma sincerely practised cannot be lost. The Lord, he says, is a merchant who never cheats: the smallest coin of devotion is honoured at full value.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य श्लोकाला नवशिक्यांसाठी दैवी कृपेचा जाहीरनामा मानतात: या धर्माचे स्वल्पम् — &#x27;थोडे&#x27; — प्रामाणिकपणे आचरलेलेही नष्ट होऊ शकत नाही. भगवान, ते म्हणतात, फसवणूक न करणारा व्यापारी आहेत: भक्तीचे लहानातले लहान नाणेही पूर्ण मूल्याने सन्मानित होते.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak contrasts this with ritualism: in Vedic rites a single error ruins all (प्रत्यवाय), but in karma-yoga no effort is wasted and no lapse creates contrary sin. This asymmetry, Tilak argues, is why the Gītā&#x27;s path is open to all — it punishes nothing and wastes nothing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक याची कर्मकांडाशी तुलना करतात: वैदिक विधींत एक चूक सर्व नष्ट करते (प्रत्यवाय), पण कर्मयोगात कोणताही प्रयत्न वाया जात नाही आणि कोणतीही चूक विरुद्ध पाप निर्माण करत नाही. ही विषमता, टिळकांचा युक्तिवाद आहे, गीतेचा मार्ग सर्वांसाठी खुला असण्याचे कारण आहे — तो कशालाही शिक्षा करत नाही आणि काहीही वाया घालवत नाही.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda explains the economics of the verse: अभिक्रम — a mere beginning, the first step — can never be destroyed (नाशोऽस्ति न). Unlike worldly investments that perish with failure, spiritual effort compounds eternally; even स्वल्पम्, a little, rescues from महतो भयात, the great fear of saṁsāra.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद श्लोकाचे अर्थशास्त्र स्पष्ट करतात: अभिक्रम — केवळ सुरुवात, पहिले पाऊल — कधीही नष्ट होऊ शकत नाही. अपयशाने नष्ट होणाऱ्या ऐहिक गुंतवणुकींप्रमाणे नव्हे, आध्यात्मिक प्रयत्न शाश्वतपणे चक्रवाढ होतो; स्वल्पम्, थोडेही, महतो भयात्, संसाराच्या महाभयातून तारते.</p></div></div>
+
+<div class="pagenav"><a href="verse-39.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 39</div></a><a class="next" href="verse-41.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 41</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

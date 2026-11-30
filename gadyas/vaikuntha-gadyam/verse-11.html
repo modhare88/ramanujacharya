@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Śrī Vaikuṇṭha Gadya 11 — Rāmānujācārya: “कदाऽहं भगवन्तं नारायणं मम कुलनाथं मम कुलदैवतं मम कुलधनं मम भोग्यं मम मातरं मम पितरं मम सर्वं…” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Śrī Vaikuṇṭha Gadya 11 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="index.html">Śrī Vaikuṇṭha Gadya</a><span>&rsaquo;</span><span class="here">Section 11</span>
+</div>
+<h1>Section 11</h1>
+<p class="meta">Śrī Vaikuṇṭha Gadya &middot; <span class="deva">श्रीवैकुण्ठगद्यम्</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">कदाऽहं भगवन्तं नारायणं मम कुलनाथं मम कुलदैवतं मम कुलधनं मम भोग्यं मम मातरं मम पितरं मम सर्वं साक्षात्करवाणि चक्षुषा कदाऽहं भगवत्पादाम्बुजद्वयं शिरसा धारयिष्यामि कदाऽहं भगवत्पादाम्बुजद्वय परिचर्याशया निरस्तसमस्तेतर भोगाशः अपगत समस्त सांसारिकस्वभावः तत्पादाम्बुजद्वयं प्रवेक्ष्यामि कदाऽहं भगवत्पदाम्बुजद्वय परिचर्याकरणयोग्यः तदेकभोगः तत्पादौ परिचरिष्यामि 6 कदा मां भगवान् स्वकीयया अतिशीतलया दृशा अवलोक्य स्निग्धगम्भीर मधुरया गिरा परिचर्यायां आज्ञापयिष्यति</div>
+  <div class="verse-iast">kadā’haṃ bhagavantaṃ nārāyaṇaṃ mama kulanāthaṃ mama kuladaivataṃ mama kuladhanaṃ mama bhōgyaṃ mama mātaraṃ mama pitaraṃ mama sarvaṃ sākṣātkaravāṇi cakṣuṣā kadā’haṃ bhagavatpādāmbujadvayaṃ śirasā dhārayiṣyāmi kadā’haṃ bhagavatpādāmbujadvaya paricaryāśayā nirastasamastētara bhōgāśaḥ apagata samasta sāṃsārikasvabhāvaḥ tatpādāmbujadvayaṃ pravēkṣyāmi kadā’haṃ bhagavatpadāmbujadvaya paricaryākaraṇayōgyaḥ tadēkabhōgaḥ tatpādau paricariṣyāmi 6 kadā māṃ bhagavān svakīyayā atiśītalayā dṛśā avalōkya snigdhagambhīra madhurayā girā paricaryāyāṃ ājñāpayiṣyati</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">कदा अहम् भगवन्तम् नारायणम् मम कुलनाथम् मम कुलदैवतम् मम कुलधनम् मम भोग्यम् मम मातरम् मम पितरम् मम सर्वम् साक्षात् करवाणि चक्षुषा कदा अहम् भगवत् पाद अम्बुज द्वयम् शिरसा धारयिष्यामि कदा अहम् भगवत् पाद अम्बुज द्वय परिचर्या आशया निरस्त समस्त इतर भोग आशः अपगत समस्त सांसारिक स्वभावः तत् पाद अम्बुज द्वयम् प्रवेक्ष्यामि कदा अहम् भगवत् पद अम्बुज द्वय परिचर्या करण योग्यः तत् एक भोगः तत् पादौ परिचरिष्यामि 6 कदा माम् भगवान् स्वकीयया अति शीतलया दृशा अवलोक्य स्निग्ध गम्भीर मधुरया गिरा परिचर्यायाम् आज्ञापयिष्यति</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>When shall I behold with my own eyes Bhagavān Nārāyaṇa — the lord of my lineage, the deity of my lineage, the treasure of my lineage, my object of enjoyment, my mother, my father, my all? When shall I bear upon my head the pair of His lotus feet? When shall I — with the hope of serving that pair of lotus feet, with every longing for other enjoyments cast aside, with every worldly trait fallen away — enter into the service of that pair of lotus feet? When shall I, made fit to perform the service of that pair of lotus feet, delighting in Him alone, serve those two feet? When will the Lord, having looked upon me with His own most cooling glance, command me into service with a sweet, affectionate, profound voice?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मी माझ्या डोळ्यांनी भगवंत नारायणाला केव्हा साक्षात पाहीन — जो माझ्या कुळाचा नाथ, माझ्या कुळाचे दैवत, माझ्या कुळाचे धन, माझे भोग्य, माझी माता, माझा पिता, माझे सर्वस्व आहे? मी त्यांच्या चरणकमलांची जोडी मस्तकी केव्हा धारण करीन? त्या चरणकमलांच्या सेवेच्या आशेने, इतर भोगांच्या सर्व इच्छा टाकून, सर्व सांसारिक स्वभाव गळून पडल्यावर मी त्या चरणकमलांच्या सेवेत केव्हा प्रवेश करीन? त्या चरणकमलांच्या सेवेसाठी योग्य होऊन, एकट्या त्याच्यातच आनंद मानून मी त्या दोन चरणांची सेवा केव्हा करीन? भगवंत माझ्याकडे आपल्या अत्यंत शीतल दृष्टीने पाहून, स्निग्ध, गंभीर, मधुर वाणीने मला सेवेची आज्ञा केव्हा करतील?</p></div></div>
+</div>
+
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कदा</span>
+    <span class="word-iast">kadā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (interrogative)</span></div>
+  
+  <p class="word-meaning lang-en">when?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केव्हा?</p>
+  <div class="word-usage">
+    <div class="deva">कदा आगमिष्यति गुरुः।</div>
+    <div class="usage-iast">kadā āgamiṣyati guruḥ.</div>
+    <div class="usage-meaning lang-en">When will the teacher come?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरू केव्हा येतील?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">साक्षात्करवाणि</span>
+    <span class="word-iast">sākṣātkaravāṇi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √kṛ compounded with sākṣāt (&#x27;to make present, behold&#x27;); 1st person singular form expressing ardent wish (the Gadya&#x27;s characteristic optative-like form)</span></div>
+  
+  <p class="word-meaning lang-en">may I behold, may I directly perceive</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी साक्षात पाहावे</p>
+  <div class="word-usage">
+    <div class="deva">यदा देवं साक्षात्करवाणि तदा कृतार्थोऽस्मि।</div>
+    <div class="usage-iast">yadā devaṃ sākṣātkaravāṇi tadā kṛtārtho &#x27;smi.</div>
+    <div class="usage-meaning lang-en">When I behold the Lord face to face, then I am fulfilled.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेव्हा मी देवाला साक्षात पाहीन तेव्हा मी कृतार्थ होईन.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुलनाथ</span>
+    <span class="word-iast">kulanātha</span>
+  </div>
+  <div><span class="word-grammar">compound (tatpuruṣa: kula + nātha), masculine</span></div>
+  <div class="word-form">In this verse: कुलनाथं</div>
+  <p class="word-meaning lang-en">lord of the family, lord of the lineage</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुलनाथ, कुळाचा स्वामी</p>
+  <div class="word-usage">
+    <div class="deva">रामः रघुकुलनाथ इति ख्यातः।</div>
+    <div class="usage-iast">rāmaḥ raghukulanātha iti khyātaḥ.</div>
+    <div class="usage-meaning lang-en">Rāma is famed as the lord of the Raghu line.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम रघुकुलनाथ म्हणून प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुलदैवत</span>
+    <span class="word-iast">kuladaivata</span>
+  </div>
+  <div><span class="word-grammar">compound (tatpuruṣa: kula + daivata), neuter</span></div>
+  <div class="word-form">In this verse: कुलदैवतं</div>
+  <p class="word-meaning lang-en">the family deity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुलदैवत</p>
+  <div class="word-usage">
+    <div class="deva">अस्माकं कुलदैवतं श्रीविठ्ठलः।</div>
+    <div class="usage-iast">asmākaṃ kuladaivataṃ śrīviṭṭhalaḥ.</div>
+    <div class="usage-meaning lang-en">Our family deity is Lord Viṭṭhala.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आमचे कुलदैवत श्रीविठ्ठल आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोग्य</span>
+    <span class="word-iast">bhogya</span>
+  </div>
+  <div><span class="word-grammar">gerundive (future passive participle) of √bhuj (to enjoy), neuter</span></div>
+  
+  <p class="word-meaning lang-en">to be enjoyed; the object of enjoyment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोग्य, उपभोगाचा विषय</p>
+  <div class="word-usage">
+    <div class="deva">अन्नं सर्वेषां भोग्यम्।</div>
+    <div class="usage-iast">annaṃ sarveṣāṃ bhogyam.</div>
+    <div class="usage-meaning lang-en">Food is to be enjoyed by all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्न सर्वांनी उपभोगावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पादाम्बुज</span>
+    <span class="word-iast">pādāmbuja</span>
+  </div>
+  <div><span class="word-grammar">compound (rūpaka: pāda + ambuja, &#x27;lotus&#x27;), neuter</span></div>
+  <div class="word-form">In this verse: पादाम्बुजद्वयं</div>
+  <p class="word-meaning lang-en">lotus feet</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पादकमल, चरणकमल</p>
+  <div class="word-usage">
+    <div class="deva">भक्ताः पादाम्बुजं गुरोः सेवन्ते।</div>
+    <div class="usage-iast">bhaktāḥ pādāmbujaṃ guroḥ sevante.</div>
+    <div class="usage-meaning lang-en">Devotees serve the guru&#x27;s lotus feet.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त गुरूंच्या चरणकमलांची सेवा करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धारयिष्यामि</span>
+    <span class="word-iast">dhārayiṣyāmi</span>
+  </div>
+  <div><span class="word-grammar">verb, causative of √dhṛ (to hold), future 1st person singular</span></div>
+  
+  <p class="word-meaning lang-en">I shall bear, I shall hold</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी धारण करीन</p>
+  <div class="word-usage">
+    <div class="deva">शिरसा गुरुपादुकां धारयिष्यामि।</div>
+    <div class="usage-iast">śirasā gurupādukāṃ dhārayiṣyāmi.</div>
+    <div class="usage-meaning lang-en">I shall bear the guru&#x27;s sandals on my head.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी गुरुपादुका डोक्यावर धारण करीन.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिचर्या</span>
+    <span class="word-iast">paricaryā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine (from pari-√car, to attend)</span></div>
+  <div class="word-form">In this verse: परिचर्याशया</div>
+  <p class="word-meaning lang-en">service, reverent attendance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परिचर्या, सेवा</p>
+  <div class="word-usage">
+    <div class="deva">गुरुपरिचर्यया शिष्यः सिद्धिं लभते।</div>
+    <div class="usage-iast">guruparicaryayā śiṣyaḥ siddhiṃ labhate.</div>
+    <div class="usage-meaning lang-en">By service of the guru the disciple attains fulfillment.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंच्या सेवेनेच शिष्याला सिद्धी मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निरस्त</span>
+    <span class="word-iast">nirasta</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of nir-√as (to cast away)</span></div>
+  <div class="word-form">In this verse: निरस्तसमस्तेतरभोगाशः</div>
+  <p class="word-meaning lang-en">cast aside, abandoned</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>टाकलेला, निरस्त केलेला</p>
+  <div class="word-usage">
+    <div class="deva">निरस्तसर्वशङ्कः स प्रवृत्तोऽभवत्।</div>
+    <div class="usage-iast">nirastasarvaśaṅkaḥ sa pravṛtto &#x27;bhavat.</div>
+    <div class="usage-meaning lang-en">Having cast aside all doubt, he set out.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व शंका टाकून तो निघाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रवेक्ष्यामि</span>
+    <span class="word-iast">pravekṣyāmi</span>
+  </div>
+  <div><span class="word-grammar">verb, pra-√viś (to enter), future 1st person singular</span></div>
+  
+  <p class="word-meaning lang-en">I shall enter</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी प्रवेश करीन</p>
+  <div class="word-usage">
+    <div class="deva">अनुज्ञातः सन्निधिं प्रवेक्ष्यामि।</div>
+    <div class="usage-iast">anujñātaḥ sannidhiṃ pravekṣyāmi.</div>
+    <div class="usage-meaning lang-en">Permitted, I shall enter the presence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परवानगी मिळाल्यावर मी सान्निध्यात प्रवेश करीन.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">योग्य</span>
+    <span class="word-iast">yogya</span>
+  </div>
+  <div><span class="word-grammar">gerundive of √yuj (to yoke), masculine</span></div>
+  <div class="word-form">In this verse: परिचर्याकरणयोग्यः</div>
+  <p class="word-meaning lang-en">fit, worthy, capable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग्य, पात्र</p>
+  <div class="word-usage">
+    <div class="deva">योग्यः शिष्यो विद्यामर्हति।</div>
+    <div class="usage-iast">yogyaḥ śiṣyo vidyām arhati.</div>
+    <div class="usage-meaning lang-en">A worthy disciple deserves learning.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग्य शिष्य विद्येला पात्र असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृश्</span>
+    <span class="word-iast">dṛś</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine (from √dṛś, to see)</span></div>
+  <div class="word-form">In this verse: दृशा</div>
+  <p class="word-meaning lang-en">glance, sight</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दृष्टी, कटाक्ष</p>
+  <div class="word-usage">
+    <div class="deva">तस्य करुणापूर्णया दृशा सर्वे आश्वस्ताः।</div>
+    <div class="usage-iast">tasya karuṇāpūrṇayā dṛśā sarve āśvastāḥ.</div>
+    <div class="usage-meaning lang-en">By his compassion-filled glance all were comforted.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याच्या करुणेने भरलेल्या दृष्टीने सर्वांना धीर आला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शीतल</span>
+    <span class="word-iast">śītala</span>
+  </div>
+  <div><span class="word-grammar">adjective</span></div>
+  <div class="word-form">In this verse: अतिशीतलया</div>
+  <p class="word-meaning lang-en">cool, soothing, refreshing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शीतल, थंड</p>
+  <div class="word-usage">
+    <div class="deva">शीतलचन्दनलेपेन दाहः शाम्यति।</div>
+    <div class="usage-iast">śītalacandanlepena dāhaḥ śāmyati.</div>
+    <div class="usage-meaning lang-en">The burning is soothed by cool sandal paste.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शीतल चंदनाच्या लेपाने दाह शमतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आज्ञापयिष्यति</span>
+    <span class="word-iast">ājñāpayiṣyati</span>
+  </div>
+  <div><span class="word-grammar">verb, causative of ā-√jñā (to command), future 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">he will command, he will order</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आज्ञा करील</p>
+  <div class="word-usage">
+    <div class="deva">राजा सेवकान् कार्ये आज्ञापयिष्यति।</div>
+    <div class="usage-iast">rājā sevakān kārye ājñāpayiṣyati.</div>
+    <div class="usage-meaning lang-en">The king will command his servants to the task.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा सेवकांना कामाची आज्ञा करील.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The kadāham passage is the Gadya&#x27;s heartbeat: nine &#x27;whens&#x27; that turn philosophy into prayer. Each kadā marks a stage of the prapanna&#x27;s ascent — vision (darśana), contact (bearing the feet on the head), entry into service, fitness for service, and finally the Lord&#x27;s own command. The repeated &#x27;mama&#x27; (my) is not possessiveness but the śeṣa&#x27;s exclusive belonging: He is mine because I am His. Longing itself (āśā) is already grace at work.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;कदाहम्&#x27; हा खंड गद्याचे हृदय आहे: नऊ &#x27;केव्हा&#x27; तत्त्वज्ञानाचे प्रार्थनेत रूपांतर करतात. प्रत्येक &#x27;कदा&#x27; प्रपन्नाच्या आरोहणाची एक पायरी दर्शवतो — दर्शन, स्पर्श (चरण मस्तकी धारण करणे), सेवेत प्रवेश, सेवेसाठी योग्यता, आणि शेवटी भगवंताची स्वतःची आज्ञा. पुनःपुन्हा येणारे &#x27;मम&#x27; हे मालकीहक्क नसून शेषाचे अनन्य समर्पण आहे: तो माझा आहे कारण मी त्याचा आहे. इच्छा (आशा) हीच कृपा कार्यरत असल्याची खूण आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Nampiḷḷai</div><div class="lang-en"><div class="trans-label">English</div><p>Nampiḷḷai hears in the ninefold &#x27;mama&#x27; the śeṣa&#x27;s charter of belonging: the soul claims the Lord as mother, father, treasure, all — not by right of merit but by right of relationship. Prapatti is this claim voiced aloud: &#x27;You are mine, therefore save me.&#x27;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नम्पिळ्ळै नऊ वेळा आलेल्या &#x27;मम&#x27;मध्ये शेषाच्या अपनत्वाचे घोषणापत्र ऐकतात: जीव भगवंताला माता, पिता, धन, सर्वस्व म्हणतो — योग्यतेच्या हक्काने नव्हे, तर संबंधाच्या हक्काने. प्रपत्ती म्हणजे हा हक्क मोठ्याने सांगणे: &#x27;तू माझा आहेस, म्हणून माझे रक्षण कर.&#x27;</p></div></div><div class="commentary"><div class="src">Manavāla Māmunigal</div><div class="lang-en"><div class="trans-label">English</div><p>Māmunigal traces the ladder of longing: darśana first, then the feet upon the head, then entrance into service, then fitness, then His command. Each &#x27;when&#x27; is both a prayer and a confession — the soul knows it cannot climb by itself; every stage awaits His glance.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मामुणिगळ इच्छेची शिडी दाखवतात: आधी दर्शन, मग चरण मस्तकी, मग सेवेत प्रवेश, मग योग्यता, मग त्यांची आज्ञा. प्रत्येक &#x27;केव्हा&#x27; ही प्रार्थनाही आहे आणि कबुलीही — जीवाला माहीत आहे की तो स्वतः चढू शकत नाही; प्रत्येक पायरी त्यांच्या दृष्टीची वाट पाहते.</p></div></div><div class="commentary"><div class="src">John Carman</div><div class="lang-en"><div class="trans-label">English</div><p>Carman observes how the familial metaphors — lineage-lord, mother, father — make Viśiṣṭādvaita&#x27;s God intimate rather than merely infinite. The absolute is addressed as kin: transcendence does not cancel tenderness but carries it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कार्मन लक्ष वेधतात की कुळनाथ, माता, पिता ही कौटुंबिक रूपके विशिष्टाद्वैताच्या देवाला केवळ अनंत न ठेवता जिव्हाळ्याचा बनवतात. परम तत्त्वाला नातलग म्हणून संबोधले जाते: परत्व जिव्हाळा रद्द करत नाही, तर तोच वाहून नेतो.</p></div></div>
+
+<div class="pagenav"><a href="verse-10.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Section 10</div></a><a class="next" href="verse-12.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Section 12</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

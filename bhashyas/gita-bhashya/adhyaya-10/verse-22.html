@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 22 — Rāmānujācārya: “वेदानां सामवेदोऽस्मि देवानामस्मि वासवः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 22 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 22</span>
+</div>
+<h1>Verse 22</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">वेदानां सामवेदोऽस्मि देवानामस्मि वासवः।<br>इन्द्रियाणां मनश्चास्मि भूतानामस्मि चेतना॥२२॥</div>
+  <div class="verse-iast">vedānāṁ sāmavedo &#x27;smi devānām asmi vāsavaḥ.<br>indriyāṇāṁ manaś cāsmi bhūtānām asmi cetanā..22..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">वेदानाम् सामवेदः अस्मि देवानाम् अस्मि वासवः।<br>इन्द्रियाणाम् मनः च अस्मि भूतानाम् अस्मि चेतना॥</div><div class="vig-iast">vedānām sāmavedaḥ asmi devānām asmi vāsavaḥ.<br>indriyāṇām manaḥ ca asmi bhūtānām asmi cetanā..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">वेदानाम् सामवेदः अस्मि । देवानाम् वासवः अस्मि । इन्द्रियाणाम् मनः च अस्मि । भूतानाम् चेतना अस्मि ॥</div><div class="vig-iast">vedānām sāmavedaḥ asmi | devānām vāsavaḥ asmi | indriyāṇām manaḥ ca asmi | bhūtānām cetanā asmi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of the Vedas I am the Sāmaveda; of the gods I am Indra (Vāsava); of the senses I am the mind; and of beings I am consciousness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वेदांमध्ये मी सामवेद आहे; देवांमध्ये मी वासव (इंद्र) आहे; इंद्रियांमध्ये मी मन आहे; आणि भूतांमध्ये मी चेतना आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-22.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.22।।<br>वेदानाम्<br>ऋग्यजुःसामाथर्वणां य उत्कृष्टः<br>सामवेदः<br>सः अहम्<br>देवानाम्<br>इन्द्रः अहम्<br>अस्मि।<br>एकादशानाम्<br>इन्द्रियाणां<br>यद् उत्कृष्टं<br>मन<br>इन्द्रियं तद् अहम् अस्मि। इयम् अपि न निर्धारणे --<br>भूतानां,चेतनावतां या<br>चेतना<br>सा अहम्<br>अस्मि।</div>
+  <div class="bhashya-iast">। । 10.22 । । vedānām ṛgyajuḥsāmātharvaṇāṃ ya utkṛṣṭaḥ sāmavedaḥ saḥ aham devānām indraḥ aham asmi । ekādaśānām indriyāṇāṃ yad utkṛṣṭaṃ mana indriyaṃ tad aham asmi । iyam api na nirdhāraṇe -- bhūtānāṃ,cetanāvatāṃ yā cetanā sā aham asmi ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Among the Vedas — Ṛg, Yajus, Sāma and Atharva — the excellent Sāmaveda is I. Among the gods, Indra is I. Among the eleven senses, the excellent sense, the mind, is I. This genitive too is not partitive: among beings, that is, among conscious beings, the consciousness is I.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ऋक्, यजुस्, साम आणि अथर्व या वेदांमध्ये जो उत्कृष्ट सामवेद आहे, तो मी आहे. देवांमध्ये इंद्र मी आहे. अकरा इंद्रियांमध्ये जे उत्कृष्ट इंद्रिय, मन, आहे ते मी आहे. ही षष्ठीही निर्धारणार्थी नाही — भूतांमध्ये, म्हणजे चेतनावान् प्राण्यांमध्ये, जी चेतना आहे ती मी आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सामवेद</span>
+    <span class="word-iast">sāmavedaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: सामवेदः</div>
+  <p class="word-meaning lang-en">the Sāmaveda, the Veda of chanted hymns</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सामवेद, गायनात्मक मंत्रांचा वेद</p>
+  <div class="word-usage">
+    <div class="deva">सामवेदः वेदानाम् उत्कृष्टः अस्ति।</div>
+    <div class="usage-iast">sāmavedaḥ vedānām utkṛṣṭaḥ asti.</div>
+    <div class="usage-meaning lang-en">The Sāmaveda is the most excellent among the Vedas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सामवेद हा वेदांमध्ये उत्कृष्ट आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनस्</span>
+    <span class="word-iast">mana</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular (stem manas)</span></div>
+  <div class="word-form">In this verse: मन</div>
+  <p class="word-meaning lang-en">the mind, the inner sense that governs the other senses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन, इतर इंद्रियांवर नियंत्रण ठेवणारे अंतःकरण</p>
+  <div class="word-usage">
+    <div class="deva">मनः इन्द्रियाणाम् उत्कृष्टम् इन्द्रियम् अस्ति।</div>
+    <div class="usage-iast">manaḥ indriyāṇām utkṛṣṭam indriyam asti.</div>
+    <div class="usage-meaning lang-en">The mind is the most excellent sense among the senses.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन हे इंद्रियांमध्ये उत्कृष्ट इंद्रिय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रिय</span>
+    <span class="word-iast">indriyāṇām</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, genitive plural</span></div>
+  <div class="word-form">In this verse: इन्द्रियाणां</div>
+  <p class="word-meaning lang-en">sense-organ; a faculty of perception or action</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिय; ज्ञान किंवा कर्म करण्याची शक्ती</p>
+  <div class="word-usage">
+    <div class="deva">एकादश इन्द्रियाणि सन्ति।</div>
+    <div class="usage-iast">ekādaśa indriyāṇi santi.</div>
+    <div class="usage-meaning lang-en">There are eleven senses.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अकरा इंद्रिये आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चेतना</span>
+    <span class="word-iast">cetanā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: चेतना</div>
+  <p class="word-meaning lang-en">consciousness; the conscious self, the essential nature of the jīva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चेतना; चेतन आत्मा, जीवाचे स्वरूप</p>
+  <div class="word-usage">
+    <div class="deva">भूतानां चेतना भगवान् एव अस्ति।</div>
+    <div class="usage-iast">bhūtānāṁ cetanā bhagavān eva asti.</div>
+    <div class="usage-meaning lang-en">The consciousness of beings is the Lord Himself.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूतांची चेतना भगवान् स्वतःच आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>The non-partitive genitive returns: the Lord is not one consciousness among many but the very consciousness of conscious beings. For Viśiṣṭādvaita this matters — cetanā, the conscious self, is real and is a mode (prakāra) of Brahman, not an illusory appearance; the Lord dwells as the inner self of all that is conscious.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथेही निर्धारणार्थी नसलेली षष्ठी येते — भगवान् हा अनेक चेतनांमधील एक चेतना नसून चेतनावान् प्राण्यांची चेतनाच आहे. विशिष्टाद्वैताच्या दृष्टीने हे महत्त्वाचे आहे — चेतना, म्हणजे चेतन आत्मा, हा सत्य असून ब्रह्माचा प्रकार आहे, मायिक आभास नव्हे; सर्व चेतनावान् प्राण्यांचा अंतर्यामी म्हणून भगवान् वसतात.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेदानाम्</span>
+    <span class="word-iast">vedānām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural (of वेद)</span></div>
+  
+  <p class="word-meaning lang-en">of the Vedas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदांचा</p>
+  <div class="word-usage">
+    <div class="deva">वेदानां सामवेदः श्रेष्ठः।</div>
+    <div class="usage-iast">vedānāṁ sāmavedaḥ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Of the Vedas, the Sāmaveda is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदांमध्ये सामवेद श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सामवेदः</span>
+    <span class="word-iast">sāmavedaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: सामवेदोऽस्मि (सामवेदः + अस्मि by sandhi)</div>
+  <p class="word-meaning lang-en">the Sāmaveda (the Veda of chants)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सामवेद</p>
+  <div class="word-usage">
+    <div class="deva">सामवेदो गीयते।</div>
+    <div class="usage-iast">sāmavedo gīyate.</div>
+    <div class="usage-meaning lang-en">The Sāmaveda is sung.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सामवेद गायला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मि</span>
+    <span class="word-iast">asmi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अस्, present 1st person singular</span></div>
+  <div class="word-form">In this verse: अस्मि (after सामवेदो, elided in सामवेदोऽस्मि)</div>
+  <p class="word-meaning lang-en">I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आहे</p>
+  <div class="word-usage">
+    <div class="deva">अस्मि वासवः।</div>
+    <div class="usage-iast">asmi vāsavaḥ.</div>
+    <div class="usage-meaning lang-en">I am Vāsava.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी वासव आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवानाम्</span>
+    <span class="word-iast">devānām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural</span></div>
+  <div class="word-form">In this verse: देवानामस्मि (joined with अस्मि by sandhi)</div>
+  <p class="word-meaning lang-en">of the gods</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवांचा</p>
+  <div class="word-usage">
+    <div class="deva">देवानामस्मि वासवः।</div>
+    <div class="usage-iast">devānām asmi vāsavaḥ.</div>
+    <div class="usage-meaning lang-en">Of the gods I am Vāsava.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवांमध्ये मी वासव आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वासवः</span>
+    <span class="word-iast">vāsavaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">Vāsava (Indra, son of Aditi)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वासव (इंद्र)</p>
+  <div class="word-usage">
+    <div class="deva">वासवो देवानां राजा।</div>
+    <div class="usage-iast">vāsavo devānāṁ rājā.</div>
+    <div class="usage-meaning lang-en">Vāsava is the king of gods.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वासव देवांचा राजा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रियाणाम्</span>
+    <span class="word-iast">indriyāṇām</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter genitive plural (of इन्द्रिय)</span></div>
+  
+  <p class="word-meaning lang-en">of the senses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियांचा</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणां मनः श्रेष्ठम्।</div>
+    <div class="usage-iast">indriyāṇāṁ manaḥ śreṣṭham.</div>
+    <div class="usage-meaning lang-en">Of the senses, the mind is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियांमध्ये मन श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनः</span>
+    <span class="word-iast">manaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  <div class="word-form">In this verse: मनश् (before च, visarga becomes श्)</div>
+  <p class="word-meaning lang-en">mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मन एव मनुष्याणां कारणम्।</div>
+    <div class="usage-iast">mana eva manuṣyāṇāṁ kāraṇam.</div>
+    <div class="usage-meaning lang-en">The mind alone is the cause for men (of bondage and liberation).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनच मानवांचे (बंधन-मोक्षाचे) कारण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (conjunction)</span></div>
+  <div class="word-form">In this verse: चास्मि (च + अस्मि by sandhi)</div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">मनश्चास्मि।</div>
+    <div class="usage-iast">manaś cāsmi.</div>
+    <div class="usage-meaning lang-en">And I am the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि मी मन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूतानाम्</span>
+    <span class="word-iast">bhūtānām</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter genitive plural</span></div>
+  
+  <p class="word-meaning lang-en">of beings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूतांचा</p>
+  <div class="word-usage">
+    <div class="deva">भूतानामस्मि चेतना।</div>
+    <div class="usage-iast">bhūtānām asmi cetanā.</div>
+    <div class="usage-meaning lang-en">Of beings I am consciousness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूतांमध्ये मी चेतना आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चेतना</span>
+    <span class="word-iast">cetanā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">consciousness, sentience, awareness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चेतना, जाणीव</p>
+  <div class="word-usage">
+    <div class="deva">चेतना जीवस्य लक्षणम्।</div>
+    <div class="usage-iast">cetanā jīvasya lakṣaṇam.</div>
+    <div class="usage-meaning lang-en">Consciousness is the mark of the living being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चेतना हे जीवाचे लक्षण आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>From outer to inner: among the Vedas, the Sāmaveda — the sung Veda, richest in music and devotion; among gods, Vāsava (Indra), their king; then inward — among the senses, the mind (manas), which commands them all; and among beings, cetanā, consciousness itself. The subtlest vibhūti is awareness. The catalog is descending into inwardness, pointing toward the Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बाह्याकडून आंतरिकाकडे: वेदांमध्ये सामवेद — गायला जाणारा वेद, संगीत आणि भक्तीने सर्वांत समृद्ध; देवांमध्ये वासव (इंद्र), त्यांचा राजा; मग अंतर्मुख — इंद्रियांमध्ये मन, जे सर्वांवर शासन करते; आणि भूतांमध्ये चेतना — साक्षात जाणीव. सर्वांत सूक्ष्म विभूती म्हणजे जाणीव. यादी अंतर्मुखतेकडे उतरत आहे, आत्म्याकडे निर्देश करीत.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda&#x27;s practical reading: the mind (manas) is the chief of the senses because it commands them all — control the mind and the senses follow. And cetanā — consciousness — is the Lord&#x27;s glory in every being. See God as the awareness shining in yourself and in all; this is the Vedānta of everyday life.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांचे व्यावहारिक वाचन: मन हे इंद्रियांचे प्रमुख आहे कारण ते सर्वांवर शासन करते — मनावर ताबा मिळवा आणि इंद्रिये त्याचे अनुसरण करतील. आणि चेतना — प्रत्येक जीवातील भगवंतांचे माहात्म्य. स्वतःत आणि सर्वांत चमकणारी जाणीव म्हणून ईश्वराला पाहा; हाच दैनंदिन जीवनाचा वेदान्त आहे.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda traces the inward movement of the verse: from the Sāmaveda among scriptures and Vāsava among gods — outer excellences — to manas among the senses and cetanā among beings. The catalog descends into inwardness, pointing the meditator toward the Self within.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद श्लोकाची अंतर्मुख गती दाखवतात: शास्त्रांमध्ये सामवेद आणि देवांमध्ये वासव — बाह्य उत्कृष्टता — येथून इंद्रियांमध्ये मन आणि भूतांमध्ये चेतना याकडे. यादी अंतर्मुखतेकडे उतरते, ध्यानीला आंतरिक आत्म्याकडे निर्देश करते.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda notes the Sāmaveda is sung, not merely recited — it is the most musical and devotional of the Vedas, hence dear to the Lord. And cetanā — consciousness — is Kṛṣṇa&#x27;s supreme vibhūti in the living being: the symptom of the soul, distinguishing the living from the dead.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद लक्षात घेतात की सामवेद केवळ पठण केला जात नाही, गायला जातो — तो वेदांमध्ये सर्वांत संगीतमय आणि भक्तिपूर्ण आहे, म्हणून भगवंतांना प्रिय. आणि चेतना — जीवातील कृष्णांची परम विभूती: आत्म्याचे लक्षण, जे जिवंताला मृतापासून वेगळे करते.</p></div></div>
+
+<div class="pagenav"><a href="verse-21.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 21</div></a><a class="next" href="verse-23.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 23</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

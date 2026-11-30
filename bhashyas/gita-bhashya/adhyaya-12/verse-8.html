@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 12 — Bhakti Yoga 8 — Rāmānujācārya: “मय्येव मन आधत्स्व मयि बुद्धिं निवेशय।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 12 — Bhakti Yoga 8 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 12 — Bhakti Yoga</a><span>&rsaquo;</span><span class="here">Verse 8</span>
+</div>
+<h1>Verse 8</h1>
+<p class="meta">Adhyāya 12 — Bhakti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वादशोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">मय्येव मन आधत्स्व मयि बुद्धिं निवेशय।<br>निवसिष्यसि मय्येव अत ऊर्ध्वं न संशयः॥८॥</div>
+  <div class="verse-iast">mayy eva mana ādhatsva mayi buddhiṁ niveśaya.<br>nivasiṣyasi mayy eva ata ūrdhvaṁ na saṁśayaḥ..8..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">मयि एव मनः आधत्स्व मयि बुद्धिम् निवेशय।<br>निवसिष्यसि मयि एव अतः ऊर्ध्वम् न संशयः॥</div><div class="vig-iast">mayi eva manaḥ ādhatsva mayi buddhim niveśaya.<br>nivasiṣyasi mayi eva ataḥ ūrdhvam na saṁśayaḥ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">मयि एव मनः आधत्स्व । मयि बुद्धिं निवेशय । अतः ऊर्ध्वं मयि एव निवसिष्यसि । न संशयः ॥</div><div class="vig-iast">mayi eva manaḥ ādhatsva | mayi buddhim niveśaya | ataḥ ūrdhvam mayi eva nivasiṣyasi | na saṁśayaḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Fix your mind on Me alone; place your intellect in Me. Thereafter you shall dwell in Me alone — there is no doubt.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तुझे मन माझ्यावरच स्थिर कर; तुझी बुद्धी माझ्यात निवेशित कर. त्यानंतर तू माझ्यातच निवास करशील — यात संशय नाही.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-12/verse-8.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।12.8।।अतः अतिशयितपुरुषार्थत्वात् सुलभत्वाद् अचिरलभ्यत्वात् च<br>मयि एव मन आधत्स्व<br>-- मयि मनः समाधानं कुरु?<br>मयि बुद्धिं निवेशय<br>-- अहम् एव परमप्राप्य इति अध्यवसायं कुरु।<br>अत ऊर्ध्वं मयि एव निवसिष्यसि।<br>अहम् एव परमप्राप्य इति अध्यवसायपूर्वकमनोनिवेशनानन्तरम् एव मयि निवसिष्यसि इत्यर्थः।</div>
+  <div class="bhashya-iast">। । 12.8 । । ataḥ atiśayitapuruṣārthatvāt sulabhatvād aciralabhyatvāt ca mayi eva mana ādhatsva -- mayi manaḥ samādhānaṃ kuru? mayi buddhiṃ niveśaya -- aham eva paramaprāpya iti adhyavasāyaṃ kuru । ata ūrdhvaṃ mayi eva nivasiṣyasi । aham eva paramaprāpya iti adhyavasāyapūrvakamanoniveśanānantaram eva mayi nivasiṣyasi ityarthaḥ ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Therefore, because it is the highest human goal, because it is easy, and because it is attained before long, fix your mind on Me alone — that is, bring about the fixing of your mind on Me. Place your intellect in Me — that is, resolve firmly that I alone am the supreme goal to be attained. Thereafter you shall dwell in Me alone. That is, immediately after fixing your mind with the prior resolve that I alone am the supreme goal to be attained, you shall dwell in Me.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>म्हणून, हे सर्वोत्तम पुरुषार्थ असल्यामुळे, सुलभ असल्यामुळे आणि लवकर प्राप्त होणारे असल्यामुळे, तुझे मन माझ्यावरच स्थिर कर — म्हणजे माझ्यावर मनाचे समाधान कर. तुझी बुद्धी माझ्यात निवेशित कर — म्हणजे मीच परम प्राप्य आहे असा दृढ अध्यवसाय कर. त्यानंतर तू माझ्यातच निवास करशील. म्हणजे मीच परम प्राप्य आहे या अध्यवसायपूर्वक मनाचे निवेश केल्यानंतर लगेचच तू माझ्यात निवास करशील.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनस्</span>
+    <span class="word-iast">manaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: मनः</div>
+  <p class="word-meaning lang-en">mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मयि मनः समाधानं कुरु।</div>
+    <div class="usage-iast">mayi manaḥ samādhānaṁ kuru.</div>
+    <div class="usage-meaning lang-en">Bring about the fixing of your mind on Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्यावर मनाचे समाधान कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धि</span>
+    <span class="word-iast">buddhiṁ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, accusative singular</span></div>
+  <div class="word-form">In this verse: बुद्धिं</div>
+  <p class="word-meaning lang-en">intellect; resolving faculty</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी; निश्चय करणारी शक्ती</p>
+  <div class="word-usage">
+    <div class="deva">मयि बुद्धिं निवेशय।</div>
+    <div class="usage-iast">mayi buddhiṁ niveśaya.</div>
+    <div class="usage-meaning lang-en">Place your intellect in Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझी बुद्धी माझ्यात निवेशित कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अध्यवसाय</span>
+    <span class="word-iast">adhyavasāyaṁ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: अध्यवसायं</div>
+  <p class="word-meaning lang-en">firm resolve; settled conviction</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्यवसाय; दृढ निश्चय</p>
+  <div class="word-usage">
+    <div class="deva">अहम् एव परमप्राप्यः इति अध्यवसायं कुरु।</div>
+    <div class="usage-iast">aham eva paramaprāpyaḥ iti adhyavasāyaṁ kuru.</div>
+    <div class="usage-meaning lang-en">Resolve firmly that I alone am the supreme goal to be attained.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मीच परम प्राप्य आहे असा अध्यवसाय कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरुषार्थ</span>
+    <span class="word-iast">atiśayitapuruṣārthatvāt</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, ablative singular</span></div>
+  <div class="word-form">In this verse: अतिशयितपुरुषार्थत्वात्</div>
+  <p class="word-meaning lang-en">the state of being the highest human goal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अतिशयित पुरुषार्थत्व; सर्वोत्तम पुरुषार्थ असणे</p>
+  <div class="word-usage">
+    <div class="deva">अतिशयितपुरुषार्थत्वात् मयि मन आधत्स्व।</div>
+    <div class="usage-iast">atiśayitapuruṣārthatvāt mayi mana ādhatsva.</div>
+    <div class="usage-meaning lang-en">Because it is the highest human goal, fix your mind on Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सर्वोत्तम पुरुषार्थ असल्यामुळे मन माझ्यावर स्थिर कर.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads the verse as a practical instruction with two distinct acts: the mind is fixed on the Lord, and the intellect first resolves that He alone is the supreme goal. Dwelling in Him follows immediately upon that resolve and fixing — the attainment is not deferred to some distant state, and the Lord as a personal goal, easy and quickly attained, is the reason for the command.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज या श्लोकाला दोन भिन्न कृती असलेली व्यावहारिक आज्ञा म्हणून वाचतात: मन भगवंतावर स्थिर करायचे, आणि बुद्धीने आधी तोच परम प्राप्य आहे असा निश्चय करायचा. त्या अध्यवसाय आणि मनोनिवेशानंतर लगेचच त्याच्यात निवास होतो — प्राप्ती कोणत्यातरी दूरच्या अवस्थेपर्यंत पुढे ढकललेली नाही, आणि साकार, सुलभ, लवकर प्राप्त होणारा भगवान हेच या आज्ञेचे कारण आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, locative singular</span></div>
+  <div class="word-form">In this verse: मयि</div>
+  <p class="word-meaning lang-en">in Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्यात</p>
+  <div class="word-usage">
+    <div class="deva">चित्तं मयि समर्पय।</div>
+    <div class="usage-iast">cittaṁ mayi samarpaya.</div>
+    <div class="usage-meaning lang-en">Dedicate your heart to me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझे चित्त मला समर्पित कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">alone, only</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च</p>
+  <div class="word-usage">
+    <div class="deva">अहम् एव गमिष्यामि।</div>
+    <div class="usage-iast">aham eva gamiṣyāmi.</div>
+    <div class="usage-meaning lang-en">I myself shall go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मीच जाईन.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनस्</span>
+    <span class="word-iast">manas</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular (from मनस्)</span></div>
+  <div class="word-form">In this verse: मनः</div>
+  <p class="word-meaning lang-en">the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मनः शान्तं कुरु।</div>
+    <div class="usage-iast">manaḥ śāntaṁ kuru.</div>
+    <div class="usage-meaning lang-en">Calm the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन शांत कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आधत्स्व</span>
+    <span class="word-iast">ādhatsva</span>
+  </div>
+  <div><span class="word-grammar">verb, √धा with आ, ātmanepada imperative 2nd singular</span></div>
+  
+  <p class="word-meaning lang-en">fix, place upon</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थिर कर, ठेव</p>
+  <div class="word-usage">
+    <div class="deva">मनो हृदि आधत्स्व।</div>
+    <div class="usage-iast">mano hṛdi ādhatsva.</div>
+    <div class="usage-meaning lang-en">Fix the mind in the heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन हृदयात स्थिर कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धि</span>
+    <span class="word-iast">buddhi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, accusative singular</span></div>
+  <div class="word-form">In this verse: बुद्धिम्</div>
+  <p class="word-meaning lang-en">the intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी</p>
+  <div class="word-usage">
+    <div class="deva">सः स्वां बुद्धिं वर्धयति।</div>
+    <div class="usage-iast">saḥ svāṁ buddhiṁ vardhayati.</div>
+    <div class="usage-meaning lang-en">He sharpens his intellect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आपली बुद्धी तीक्ष्ण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निवेशय</span>
+    <span class="word-iast">niveśaya</span>
+  </div>
+  <div><span class="word-grammar">verb, √विश् with नि, imperative 2nd singular</span></div>
+  
+  <p class="word-meaning lang-en">cause to enter, place within</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निवेशित कर, आत ठेव</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धिं शास्त्रे निवेशय।</div>
+    <div class="usage-iast">buddhiṁ śāstre niveśaya.</div>
+    <div class="usage-meaning lang-en">Place the intellect in the scripture.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी शास्त्रात निवेशित कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निवसिष्यसि</span>
+    <span class="word-iast">nivasiṣyasi</span>
+  </div>
+  <div><span class="word-grammar">verb, √वस् with नि, future 2nd singular</span></div>
+  
+  <p class="word-meaning lang-en">you shall dwell</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू निवास करशील</p>
+  <div class="word-usage">
+    <div class="deva">शान्तौ निवसिष्यसि।</div>
+    <div class="usage-iast">śāntau nivasiṣyasi.</div>
+    <div class="usage-meaning lang-en">You shall dwell in peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू शांतीत निवास करशील.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अतः</span>
+    <span class="word-iast">ataḥ</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">hence, therefore, from this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून, यापासून</p>
+  <div class="word-usage">
+    <div class="deva">अतः सत्यं वद।</div>
+    <div class="usage-iast">ataḥ satyaṁ vada.</div>
+    <div class="usage-meaning lang-en">Therefore speak the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून सत्य बोल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ऊर्ध्वम्</span>
+    <span class="word-iast">ūrdhvam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">above, after, hereafter</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर, नंतर</p>
+  <div class="word-usage">
+    <div class="deva">ऊर्ध्वं गच्छति ज्ञानी।</div>
+    <div class="usage-iast">ūrdhvaṁ gacchati jñānī.</div>
+    <div class="usage-meaning lang-en">The knower goes upward.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी वर जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही</p>
+  <div class="word-usage">
+    <div class="deva">सः न गच्छति।</div>
+    <div class="usage-iast">saḥ na gacchati.</div>
+    <div class="usage-meaning lang-en">He does not go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संशयः</span>
+    <span class="word-iast">saṁśayaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">doubt</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संशय</p>
+  <div class="word-usage">
+    <div class="deva">संशयो विनश्यति ज्ञानेन।</div>
+    <div class="usage-iast">saṁśayo vinaśyati jñānena.</div>
+    <div class="usage-meaning lang-en">Doubt is destroyed by knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानाने संशय नष्ट होतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The highest practice stated as a command: surrender both feeling and reason to God. Manas chooses, buddhi judges — give Him both and nothing in you remains outside Him. The promise is absolute: you will dwell in Me; no doubt.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सर्वोच्च साधना आज्ञा म्हणून सांगितली: भावना आणि विवेक दोन्ही भगवंतांना द्या. मन निवडते, बुद्धी निर्णय घेते — दोन्ही त्यांना द्या, मग तुमच्यात काही त्यांच्याबाहेर उरत नाही. आश्वासन पूर्ण आहे: तू माझ्यातच निवास करशील; संशय नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara reads this as the direct command of bhakti-yoga: place both thought (manas) and judgment (buddhi) in the Lord, so that no inner faculty remains outside Him. Then residence in Him is not a hope but a certainty — &#x27;na saṁśayaḥ.&#x27;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य याला भक्तियोगाची थेट आज्ञा मानतात: विचार (मन) आणि निर्णय (बुद्धी) दोन्ही भगवंतांत ठेवा, म्हणजे कोणतीही आंतरिक शक्ती त्यांच्याबाहेर उरणार नाही. मग त्यांच्यात निवास ही आशा नव्हे, तर निश्चिती आहे — &#x27;न संशयः&#x27;.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi drew from this verse his daily practice of dedicating every thought to God. To &#x27;fix the mind in Me&#x27; means no compartment of life stays secular — work, speech, and rest all become offering.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधींनी या श्लोकातून प्रत्येक विचार भगवंतांना अर्पण करण्याची दैनंदिन साधना घेतली. &#x27;मन माझ्यात स्थिर कर&#x27; म्हणजे जीवनाचा कोणताही भाग लौकिक उरत नाही — कार्य, वाणी आणि विश्रांती सर्व अर्पण बनते.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda taught that this verse describes perfect concentration: when mind and intellect are both poured into the Ideal, the yogī literally lives in God, here and now — not after death.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंद शिकवत की हा श्लोक परिपूर्ण एकाग्रतेचे वर्णन करतो: मन आणि बुद्धी दोन्ही आदर्शात ओतली की योगी प्रत्यक्ष भगवंतांत जगतो — मृत्यूनंतर नव्हे, तर येथे आणि आत्ताच.</p></div></div>
+
+<div class="pagenav"><a href="verse-7.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 7</div></a><a class="next" href="verse-9.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 9</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

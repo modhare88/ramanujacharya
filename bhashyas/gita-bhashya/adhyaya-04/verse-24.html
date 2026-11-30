@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 4 — Jñāna Karma Saṃnyāsa Yoga 24 — Rāmānujācārya: “ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 4 — Jñāna Karma Saṃnyāsa Yoga 24 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 4 — Jñāna Karma Saṃnyāsa Yoga</a><span>&rsaquo;</span><span class="here">Verse 24</span>
+</div>
+<h1>Verse 24</h1>
+<p class="meta">Adhyāya 4 — Jñāna Karma Saṃnyāsa Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — चतुर्थोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम्।<br>ब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना॥२४॥</div>
+  <div class="verse-iast">brahmārpaṇaṁ brahma havir brahmāgnau brahmaṇā hutam.<br>brahmaiva tena gantavyaṁ brahma-karma-samādhinā..24..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">ब्रह्म अर्पणं ब्रह्म हविः ब्रह्म अग्नौ ब्रह्मणा हुतम्।<br>ब्रह्म एव तेन गन्तव्यं ब्रह्मकर्मसमाधिना॥</div><div class="vig-iast">brahma arpaṇaṁ brahma haviḥ brahma agnau brahmaṇā hutam.<br>brahma eva tena gantavyaṁ brahmakarmasamādhinā..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Brahman is the offering, Brahman the oblation; by Brahman it is offered into the fire of Brahman. Brahman alone is to be reached by him whose absorption is in Brahman-action.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ब्रह्म हेच अर्पण, ब्रह्म हेच हवि; ब्रह्मरूपी अग्नीत ब्रह्माकडून ते हवन केले जाते. ब्रह्मकर्मात समाधिस्थ असलेल्याला ब्रह्मच प्राप्तव्य आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-04/verse-24.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।4.24।।हविः विशेष्यते अर्प्यते अनेन इति अर्पणं स्रुगादि तद् ब्रह्मकार्यत्वाद् ब्रह्म ब्रह्म यस्य हविषः अर्पणं तद्<br>ब्रह्मार्पणम्।<br>ब्रह्म हविः<br>स्वयं च ब्रह्मभूतं<br>ब्रह्माग्नौ<br>ब्रह्मभूते अग्नौ<br>ब्रह्मणा<br>कर्त्रा<br>हुतम्<br>इति सर्वं कर्मब्रह्मात्मकत्वाद् ब्रह्ममयम्  इति यः समाधत्ते स ब्रह्मकर्मसमाधिः।<br>तेन ब्रह्मकर्मसमाधिना ब्रह्म एव गन्तव्यम्।<br>ब्रह्मात्मकतया ब्रह्मभूतम् आत्मस्वरूपं गन्तव्यम्। मुमुक्षूणां क्रियमाणं कर्म परब्रह्मात्मकम् एव इत्यनुसन्धानयुक्ततया ज्ञानाकारं साक्षादात्मावलोकनसाधनम् न ज्ञाननिष्ठाव्यवधानेन इत्यर्थः।एवं कर्मणो ज्ञानाकारतां प्रतिपाद्य कर्मयोगभेदान् आह</div>
+  <div class="bhashya-iast">। । 4.24 । । haviḥ viśeṣyate arpyate anena iti arpaṇaṃ srugādi tad brahmakāryatvād brahma brahma yasya haviṣaḥ arpaṇaṃ tad brahmārpaṇam । brahma haviḥ svayaṃ ca brahmabhūtaṃ brahmāgnau brahmabhūte agnau brahmaṇā kartrā hutam iti sarvaṃ karmabrahmātmakatvād brahmamayam iti yaḥ samādhatte sa brahmakarmasamādhiḥ । tena brahmakarmasamādhinā brahma eva gantavyam । brahmātmakatayā brahmabhūtam ātmasvarūpaṃ gantavyam । mumukṣūṇāṃ kriyamāṇaṃ karma parabrahmātmakam eva ityanusandhānayuktatayā jñānākāraṃ sākṣādātmāvalokanasādhanam na jñānaniṣṭhāvyavadhānena ityarthaḥ । evaṃ karmaṇo jñānākāratāṃ pratipādya karmayogabhedān āha</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;That by which the oblation is distinguished, is offered&#x27; — arpaṇa means the ladle and the like. Since it is an effect of Brahman, it is Brahman; that of which the offering of the oblation is Brahman is &#x27;brahmārpaṇa&#x27;. &#x27;Brahman is the oblation&#x27; — itself become Brahman; &#x27;in the fire of Brahman&#x27; — in fire become Brahman; &#x27;offered by Brahman&#x27; — by the agent. He who firmly holds that all is full of Brahman, since all karma is of the nature of Brahman — he is &#x27;brahmakarmasamādhi&#x27;. By that brahmakarmasamādhi, Brahman alone is to be reached — the self&#x27;s nature, become Brahman through being of Brahman&#x27;s nature, is to be reached. Karma performed by seekers of liberation, endowed with the contemplation that it is of the nature of the supreme Brahman alone, is of the form of knowledge and a direct means to self-vision — not through the intervention of steadfastness in knowledge — this is the meaning. Having thus established the knowledge-form of karma, he states the varieties of karma-yoga:</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;ज्याने हवी विशेष केला जातो, अर्पण केला जातो&#x27; — अर्पण म्हणजे स्रुक् इत्यादी. ते ब्रह्माचे कार्य असल्याने ब्रह्मच आहे; ज्या हवीचे अर्पण ब्रह्म आहे ते &#x27;ब्रह्मार्पण&#x27;. &#x27;ब्रह्म हविः&#x27; — स्वतःच ब्रह्मभूत; &#x27;ब्रह्माग्नौ&#x27; — ब्रह्मभूत अग्नीत; &#x27;ब्रह्मणा हुतम्&#x27; — कर्त्याने. सर्व कर्म ब्रह्मात्मक असल्याने सर्व ब्रह्ममय आहे असे जो दृढ धरतो तो &#x27;ब्रह्मकर्मसमाधि&#x27;. त्या ब्रह्मकर्मसमाधीने ब्रह्मच गन्तव्य — ब्रह्मात्मक असल्याने ब्रह्मभूत झालेल आत्मस्वरूप गन्तव्य. मुमुक्षूंनी केलेले कर्म परब्रह्मात्मकच आहे या अनुसंधानाने युक्त असल्याने ज्ञानाकार आणि साक्षात् आत्मावलोकनाचे साधन आहे — ज्ञाननिष्ठेच्या व्यवधानाने नव्हे — असा अर्थ आहे. अशा प्रकारे कर्माचा ज्ञानाकार प्रतिपादन करून तो कर्मयोगाचे भेद सांगतो:</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मार्पण</span>
+    <span class="word-iast">brahmārpaṇam</span>
+  </div>
+  <div><span class="word-grammar">bahuvrīhi compound noun, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: ब्रह्मार्पणम्</div>
+  <p class="word-meaning lang-en">the offering whose ladle is Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मच ज्याचे अर्पण (स्रुक्) आहे ते</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्म यस्य हविषः अर्पणं तद् ब्रह्मार्पणम्।</div>
+    <div class="usage-iast">brahma yasya haviṣaḥ arpaṇaṃ tad brahmārpaṇam।</div>
+    <div class="usage-meaning lang-en">That of which the offering of the oblation is Brahman is brahmārpaṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्या हवीचे अर्पण ब्रह्म आहे ते ब्रह्मार्पण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मकर्मसमाधि</span>
+    <span class="word-iast">brahmakarmasamādhiḥ</span>
+  </div>
+  <div><span class="word-grammar">compound noun (bahuvrīhi), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: ब्रह्मकर्मसमाधिः</div>
+  <p class="word-meaning lang-en">one whose absorption is in Brahman-as-karma</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मरूप कर्मात ज्याची समाधी लागली आहे असा</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं ब्रह्ममयम् इति यः समाधत्ते स ब्रह्मकर्मसमाधिः।</div>
+    <div class="usage-iast">sarvaṃ brahmamayam iti yaḥ samādhatte sa brahmakarmasamādhiḥ।</div>
+    <div class="usage-meaning lang-en">He who firmly holds that all is full of Brahman is brahmakarmasamādhi.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व ब्रह्ममय आहे असे जो दृढ धरतो तो ब्रह्मकर्मसमाधि.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुसन्धान</span>
+    <span class="word-iast">anusandhānayuktatayā</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter; here in instrumental of manner</span></div>
+  <div class="word-form">In this verse: अनुसन्धानयुक्ततया (in इत्यनुसन्धानयुक्ततया)</div>
+  <p class="word-meaning lang-en">contemplation, reflective holding of a truth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुसंधान, तत्त्वाचे चिंतन</p>
+  <div class="word-usage">
+    <div class="deva">परब्रह्मात्मकम् एव इत्यनुसन्धानयुक्ततया कर्म ज्ञानाकारम्।</div>
+    <div class="usage-iast">parabrahmātmakam eva ityanusandhānayuktatayā karma jñānākāram।</div>
+    <div class="usage-meaning lang-en">Karma, endowed with the contemplation &#x27;it is of the nature of the supreme Brahman alone,&#x27; is of the form of knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परब्रह्मात्मकच आहे या अनुसंधानाने युक्त कर्म ज्ञानाकार आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>For Rāmānuja, &#x27;Brahman&#x27; here is not the attributeless absolute but the supreme Brahman — the Lord — whose body all these things are (śarīra-śarīri-bhāva); hence &#x27;sarvaṃ karmabrahmātmakatvāt brahmamayam&#x27;. And the verse stays inside karma-yoga: such contemplation makes karma itself jñānākāra and a direct (sākṣāt) means to self-vision, with no need for jñāna-niṣṭhā as intermediary.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुजांसाठी येथील &#x27;ब्रह्म&#x27; निर्गुण निराकार नव्हे तर परब्रह्म — भगवान — ज्यांचे शरीर या सर्व वस्तू आहेत (शरीर-शरीरी-भाव); म्हणून &#x27;सर्वं कर्मब्रह्मात्मकत्वात् ब्रह्ममयम्&#x27;. आणि हा श्लोक कर्मयोगातच राहतो: असे अनुसंधान कर्मालाच ज्ञानाकार आणि आत्मावलोकनाचे साक्षात् साधन बनवते, ज्ञाननिष्ठा मध्यस्थ म्हणून नको.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मन्</span>
+    <span class="word-iast">brahman</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: ब्रह्म</div>
+  <p class="word-meaning lang-en">Brahman, the Absolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म</p>
+  <div class="word-usage">
+    <div class="deva">योगी ब्रह्म ध्यायति।</div>
+    <div class="usage-iast">yogī brahma dhyāyati.</div>
+    <div class="usage-meaning lang-en">The yogi meditates on Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी ब्रह्माचे ध्यान करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्पणम्</span>
+    <span class="word-iast">arpaṇam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">the offering, the act of offering, the ladle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्पण; स्रुवा</p>
+  <div class="word-usage">
+    <div class="deva">अर्पणं ब्रह्मेति ध्यायेत्।</div>
+    <div class="usage-iast">arpaṇaṁ brahmeti dhyāyet.</div>
+    <div class="usage-meaning lang-en">One should meditate: the offering is Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्पण हेच ब्रह्म असे ध्यान करावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्पण</span>
+    <span class="word-iast">arpaṇa</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: अर्पणं</div>
+  <p class="word-meaning lang-en">the act of offering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्पण</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः देवाय पुष्पार्पणं करोति।</div>
+    <div class="usage-iast">bhaktaḥ devāya puṣpārpaṇaṁ karoti.</div>
+    <div class="usage-meaning lang-en">The devotee offers flowers to God.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त देवाला फुले अर्पण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हविः</span>
+    <span class="word-iast">haviḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">the oblation, the sacrificial offering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हवि</p>
+  <div class="word-usage">
+    <div class="deva">हविरग्नौ जुहोति।</div>
+    <div class="usage-iast">havir agnau juhoti.</div>
+    <div class="usage-meaning lang-en">He offers the oblation into the fire.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो हवीचा अग्नीत होम करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्नौ</span>
+    <span class="word-iast">agnau</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, locative singular</span></div>
+  
+  <p class="word-meaning lang-en">in the fire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नीत</p>
+  <div class="word-usage">
+    <div class="deva">अग्नौ हविः क्षिपति।</div>
+    <div class="usage-iast">agnau haviḥ kṣipati.</div>
+    <div class="usage-meaning lang-en">He casts the oblation into the fire.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो हवी अग्नीत टाकतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मन्</span>
+    <span class="word-iast">brahman</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, instrumental singular</span></div>
+  <div class="word-form">In this verse: ब्रह्मणा</div>
+  <p class="word-meaning lang-en">by Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्माकडून</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मणा इदं सर्वं व्याप्तम्।</div>
+    <div class="usage-iast">brahmaṇā idaṁ sarvaṁ vyāptam.</div>
+    <div class="usage-meaning lang-en">All this is pervaded by Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सर्व ब्रह्माने व्यापलेले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हुतम्</span>
+    <span class="word-iast">hutam</span>
+  </div>
+  <div><span class="word-grammar">past passive participle, neuter, nominative/accusative singular (√हु)</span></div>
+  
+  <p class="word-meaning lang-en">offered, sacrificed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हवन केलेले</p>
+  <div class="word-usage">
+    <div class="deva">हुतं हविर्देवान् प्रीणाति।</div>
+    <div class="usage-iast">hutaṁ havir devān prīṇāti.</div>
+    <div class="usage-meaning lang-en">The offered oblation pleases the gods.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हवन केलेले हवि देवांना प्रसन्न करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">only, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, केवळ</p>
+  <div class="word-usage">
+    <div class="deva">अहिंसा एव परमो धर्मः।</div>
+    <div class="usage-iast">ahiṁsā eva paramo dharmaḥ.</div>
+    <div class="usage-meaning lang-en">Non-violence alone is the highest dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अहिंसाच परम धर्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 3rd person, instrumental singular</span></div>
+  <div class="word-form">In this verse: तेन</div>
+  <p class="word-meaning lang-en">by him, thereby</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याच्याकडून</p>
+  <div class="word-usage">
+    <div class="deva">तेन सह अहं गमिष्यामि।</div>
+    <div class="usage-iast">tena saha ahaṁ gamiṣyāmi.</div>
+    <div class="usage-meaning lang-en">I shall go with him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी त्याच्याबरोबर जाईन.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गन्तव्यम्</span>
+    <span class="word-iast">gantavyam</span>
+  </div>
+  <div><span class="word-grammar">gerundive, neuter, nominative/accusative singular (√गम्)</span></div>
+  
+  <p class="word-meaning lang-en">to be reached, the goal to be attained</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्तव्य; गाठायचे</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मैव गन्तव्यं योगिनः।</div>
+    <div class="usage-iast">brahmaiva gantavyaṁ yoginaḥ.</div>
+    <div class="usage-meaning lang-en">Brahman alone is the yogī&#x27;s goal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मच योगाचे प्राप्तव्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गम्</span>
+    <span class="word-iast">gam</span>
+  </div>
+  <div><span class="word-grammar">verb, root √गम् (to go), gerundive, neuter nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: गन्तव्यं</div>
+  <p class="word-meaning lang-en">to be reached, attainable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गाठण्याजोगे</p>
+  <div class="word-usage">
+    <div class="deva">लक्ष्यं प्रयत्नेन गन्तव्यम्।</div>
+    <div class="usage-iast">lakṣyaṁ prayatnena gantavyam.</div>
+    <div class="usage-meaning lang-en">The goal is to be reached by effort.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ध्येय प्रयत्नाने गाठण्याजोगे आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मकर्मसमाधिना</span>
+    <span class="word-iast">brahmakarmasamādhinā</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">by one absorbed in Brahman-action</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मकर्मात समाधिस्थ असलेल्याकडून</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मकर्मसमाधिना ब्रह्म प्राप्यते।</div>
+    <div class="usage-iast">brahmakarmasamādhinā brahma prāpyate.</div>
+    <div class="usage-meaning lang-en">Brahman is attained by absorption in Brahman-action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मकर्मसमाधीने ब्रह्म प्राप्त होते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The jñānī&#x27;s vision dissolves every duality of the sacrifice: ladle, oblation, fire, offerer, and goal — all are Brahman. When action itself is seen as Brahman, the actor reaches Brahman; the means and the end are one.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानीची दृष्टी यज्ञाच्या प्रत्येक द्वैताला विरघळवते: स्रुवा, हवि, अग्नी, होता आणि ध्येय — सर्व ब्रह्म आहेत. जेव्हा कर्मच ब्रह्म म्हणून पाहिले जाते तेव्हा कर्ता ब्रह्माला पोहोचतो; साधन आणि साध्य एकच आहेत.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara expounds the famous brahmārpaṇam: for the jñānī the ladle, the oblation, the fire, and the offerer are all Brahman — and the goal attained through such samādhi in action is Brahman alone. The verse describes the knower&#x27;s vision in the very act of sacrifice.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य प्रसिद्ध ब्रह्मार्पणम् उलगडतात: ज्ञानीसाठी स्रुवा, हवि, अग्नी आणि होता सर्व ब्रह्म आहेत — आणि अशा कर्मसमाधीतून प्राप्त होणारे ध्येयही ब्रह्मच आहे. हा श्लोक यज्ञक्रियेतच ज्ञानीच्या दृष्टीचे वर्णन करतो.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo teaches that the whole sacrifice is the Divine — the act of offering is itself the Absolute. This is the vision of the jñānī for whom all life becomes yajña: every act, seen as Brahman, leads to Brahman.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद शिकवतात की संपूर्ण यज्ञ हेच दिव्य आहे — अर्पणाची क्रियाच परब्रह्म आहे. ज्याच्यासाठी सर्व जीवन यज्ञ बनते त्या ज्ञानीची ही दृष्टी आहे: ब्रह्म म्हणून पाहिलेले प्रत्येक कर्म ब्रह्माकडे नेते.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekananda&#x27;s reading: everything is Brahman — the giver, the gift, the fire. To see this in every act of daily life is the highest worship; the verse turns the humblest work into a sacrament when done with this vision.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांचे वाचन: सर्व ब्रह्म आहे — दाता, दान, अग्नी. दैनंदिन जीवनाच्या प्रत्येक कर्मात हे पाहणे हीच सर्वोच्च उपासना आहे; या दृष्टीने केलेले क्षुद्रतम कार्यही संस्कार बनते, असे हा श्लोक सांगतो.</p></div></div>
+
+<div class="pagenav"><a href="verse-23.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 23</div></a><a class="next" href="verse-25.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 25</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

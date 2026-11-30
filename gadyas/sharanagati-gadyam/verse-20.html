@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Śaraṇāgati Gadya 20 — Rāmānujācārya: “&quot;तेषां ज्ञानी नित्ययुक्तः एकभक्तिर्विशिष्यते ।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Śaraṇāgati Gadya 20 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="index.html">Śaraṇāgati Gadya</a><span>&rsaquo;</span><span class="here">Section 20</span>
+</div>
+<h1>Section 20</h1>
+<p class="meta">Śaraṇāgati Gadya &middot; <span class="deva">शरणागतिगद्यम्</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">&quot;तेषां ज्ञानी नित्ययुक्तः एकभक्तिर्विशिष्यते ।<br>प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः ॥<br>उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम् ।<br>आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम् ॥<br>बहूनां जन्मनामस्ते ज्ञानवान् मां प्रपद्यते ।<br>वासुदेवः सर्वमिति स महात्मा सुदुर्लभः &quot; ॥<br>इति श्लोकत्रयोदितज्ञानिनं मां कुरुष्व ।</div>
+  <div class="verse-iast">&quot;teṣāṃ jñānī nityayuktaḥ ekabhaktirviśiṣyate । priyo hi jñānino&#x27;tyarthamahaṃ sa ca mama priyaḥ ॥ udārāḥ sarva evaite jñānī tvātmaiva me matam । āsthitaḥ sa hi yuktātmā māmevānuttamāṃ gatim ॥ bahūnāṃ janmanāmaste jñānavān māṃ prapadyate । vāsudevaḥ sarvamiti sa mahātmā sudurlabhaḥ &quot; ॥ iti ślokatrayoditajñāninaṃ māṃ kuruṣva ।</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">तेषाम् ज्ञानी नित्य युक्तः एक भक्तिः विशिष्यते ।<br>प्रियः हि ज्ञानिनः अत्यर्थम् अहम् सः च मम प्रियः ॥<br>उदाराः सर्वे एव एते ज्ञानी तु आत्मा एव मे मतम् ।<br>आस्थितः सः हि युक्त आत्मा माम् एव अनुत्तमाम् गतिम् ॥<br>बहूनाम् जन्मनाम् अन्ते ज्ञानवान् माम् प्रपद्यते ।<br>वासुदेवः सर्वम् इति सः महात्मा सुदुर्लभः ॥<br>इति श्लोक त्रय उदित ज्ञानिनम् माम् कुरुष्व ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Among these, the jñānī — ever steadfast, single in devotion — stands apart. For I am exceedingly dear to the jñānī, and he is dear to Me. (7.17)
+All these are noble indeed; but the jñānī is, in My view, My very self — for with disciplined mind he takes refuge in Me alone as the unsurpassed goal. (7.18)
+At the end of many births, the man of knowledge takes refuge in Me, [realizing] &#x27;Vāsudeva is all.&#x27; Such a great soul is very hard to find. (7.19)
+Make me the jñānī proclaimed in these three verses.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्यांच्यामध्ये ज्ञानी — नित्य युक्त, एकनिष्ठ भक्ती असलेला — विशेष आहे. कारण ज्ञान्याला मी अत्यंत प्रिय आहे आणि तो मला प्रिय आहे. (7.17)
+हे सर्व उदारच आहेत; पण ज्ञानी तर माझ्या मते माझाच आत्मा आहे — कारण युक्त चित्ताने तो एकमेव अनुपम गती म्हणून माझाच आश्रय घेतो. (7.18)
+अनेक जन्मांच्या शेवटी ज्ञानवान मला शरण येतो — &#x27;वासुदेवच सर्व आहे&#x27; [असे जाणून]. असा महात्मा फार दुर्लभ आहे. (7.19)
+या तीन श्लोकांत सांगितलेला ज्ञानी मला करा.</p></div></div>
+</div>
+
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानी</span>
+    <span class="word-iast">jñānī</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular (√jñā + in)</span></div>
+  
+  <p class="word-meaning lang-en">the knower, the wise devotee</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी, ज्ञाता भक्त</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानी भक्तः हरेः प्रियः।</div>
+    <div class="usage-iast">jñānī bhaktaḥ hareḥ priyaḥ.</div>
+    <div class="usage-meaning lang-en">The wise devotee is dear to Hari.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी भक्त हरीला प्रिय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नित्ययुक्त</span>
+    <span class="word-iast">nityayukta</span>
+  </div>
+  <div><span class="word-grammar">compound adjective (bahuvrīhi)</span></div>
+  <div class="word-form">In this verse: नित्ययुक्तः</div>
+  <p class="word-meaning lang-en">ever steadfast, constantly disciplined</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य युक्त, सदैव संयमी</p>
+  <div class="word-usage">
+    <div class="deva">नित्ययुक्तः योगी शान्तिं लभते।</div>
+    <div class="usage-iast">nityayuktaḥ yogī śāntiṃ labhate.</div>
+    <div class="usage-meaning lang-en">The ever-disciplined yogī attains peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य युक्त योगी शांती प्राप्त करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकभक्ति</span>
+    <span class="word-iast">ekabhakti</span>
+  </div>
+  <div><span class="word-grammar">compound adjective (bahuvrīhi), feminine nominative singular</span></div>
+  <div class="word-form">In this verse: एकभक्तिर्विशिष्यते (एकभक्तिः विशिष्यते)</div>
+  <p class="word-meaning lang-en">of single-pointed devotion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकनिष्ठ भक्ती असलेला</p>
+  <div class="word-usage">
+    <div class="deva">एकभक्तिः परमा मतः।</div>
+    <div class="usage-iast">ekabhaktiḥ paramā mataḥ.</div>
+    <div class="usage-meaning lang-en">Single-pointed devotion is deemed supreme.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकनिष्ठ भक्ती श्रेष्ठ मानली आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विशिष्यते</span>
+    <span class="word-iast">viśiṣyate</span>
+  </div>
+  <div><span class="word-grammar">verb, vi + √śiṣ, present 3rd person singular (ātmanepada/passive)</span></div>
+  
+  <p class="word-meaning lang-en">is distinguished, stands apart, excels</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विशेष ठरतो</p>
+  <div class="word-usage">
+    <div class="deva">गुणैः सः सर्वेभ्यः विशिष्यते।</div>
+    <div class="usage-iast">guṇaiḥ saḥ sarvebhyaḥ viśiṣyate.</div>
+    <div class="usage-meaning lang-en">By his virtues he is distinguished above all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणांनी तो सर्वांहून विशेष ठरतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उदार</span>
+    <span class="word-iast">udāra</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine nominative plural</span></div>
+  <div class="word-form">In this verse: उदाराः</div>
+  <p class="word-meaning lang-en">noble, generous, exalted</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उदार, थोर</p>
+  <div class="word-usage">
+    <div class="deva">उदाराः जनाः पूज्याः।</div>
+    <div class="usage-iast">udārāḥ janāḥ pūjyāḥ.</div>
+    <div class="usage-meaning lang-en">Noble people are worthy of honor.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उदार लोक पूजनीय आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātman</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: आत्मैव (आत्मा एव)</div>
+  <p class="word-meaning lang-en">the self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा नित्यः अजः।</div>
+    <div class="usage-iast">ātmā nityaḥ ajaḥ.</div>
+    <div class="usage-meaning lang-en">The self is eternal, unborn.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा नित्य, अज आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मत</span>
+    <span class="word-iast">mata</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular (√man + ta)</span></div>
+  <div class="word-form">In this verse: मतम्</div>
+  <p class="word-meaning lang-en">view, opinion, doctrine</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मत, अभिप्राय</p>
+  <div class="word-usage">
+    <div class="deva">इदं मे मतम्।</div>
+    <div class="usage-iast">idaṃ me matam.</div>
+    <div class="usage-meaning lang-en">This is my view.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे माझे मत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युक्तात्मन्</span>
+    <span class="word-iast">yuktātman</span>
+  </div>
+  <div><span class="word-grammar">compound adjective (bahuvrīhi), masculine nominative singular</span></div>
+  <div class="word-form">In this verse: युक्तात्मा</div>
+  <p class="word-meaning lang-en">of disciplined mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युक्त चित्ताचा</p>
+  <div class="word-usage">
+    <div class="deva">युक्तात्मा ध्याने रमते।</div>
+    <div class="usage-iast">yuktātmā dhyāne ramate.</div>
+    <div class="usage-meaning lang-en">The disciplined-minded delights in meditation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युक्त चित्ताचा ध्यानात रमतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुत्तम</span>
+    <span class="word-iast">anuttama</span>
+  </div>
+  <div><span class="word-grammar">adjective (na + uttama), feminine accusative singular</span></div>
+  <div class="word-form">In this verse: अनुत्तमाम्</div>
+  <p class="word-meaning lang-en">unsurpassed, highest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुपम, सर्वोच्च</p>
+  <div class="word-usage">
+    <div class="deva">मोक्षः अनुत्तमा गतिः।</div>
+    <div class="usage-iast">mokṣaḥ anuttamā gatiḥ.</div>
+    <div class="usage-meaning lang-en">Liberation is the unsurpassed goal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोक्ष ही अनुपम गती आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गति</span>
+    <span class="word-iast">gati</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, accusative singular</span></div>
+  <div class="word-form">In this verse: गतिम्</div>
+  <p class="word-meaning lang-en">goal, refuge, destination</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गती, आश्रय</p>
+  <div class="word-usage">
+    <div class="deva">हरिः एव परमा गतिः।</div>
+    <div class="usage-iast">hariḥ eva paramā gatiḥ.</div>
+    <div class="usage-meaning lang-en">Hari alone is the supreme goal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरीच परम गती आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्त</span>
+    <span class="word-iast">anta</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, locative singular</span></div>
+  <div class="word-form">In this verse: अन्ते</div>
+  <p class="word-meaning lang-en">end</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शेवट, अंत</p>
+  <div class="word-usage">
+    <div class="deva">कथायाः अन्ते सत्यं जयति।</div>
+    <div class="usage-iast">kathāyāḥ ante satyaṃ jayati.</div>
+    <div class="usage-meaning lang-en">At the story&#x27;s end, truth triumphs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कथेच्या शेवटी सत्याचा विजय होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानवत्</span>
+    <span class="word-iast">jñānavat</span>
+  </div>
+  <div><span class="word-grammar">possessive adjective (-vat), masculine nominative singular</span></div>
+  <div class="word-form">In this verse: ज्ञानवान्</div>
+  <p class="word-meaning lang-en">possessed of knowledge, wise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानवान, ज्ञानी</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानवान् सुखी भवति।</div>
+    <div class="usage-iast">jñānavān sukhī bhavati.</div>
+    <div class="usage-meaning lang-en">The man of knowledge becomes happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानवान सुखी होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रपद्यते</span>
+    <span class="word-iast">prapadyate</span>
+  </div>
+  <div><span class="word-grammar">verb, pra + √pad, present 3rd person singular (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">takes refuge, surrenders</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरण जातो</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः हरिं शरणं प्रपद्यते।</div>
+    <div class="usage-iast">bhaktaḥ hariṃ śaraṇaṃ prapadyate.</div>
+    <div class="usage-meaning lang-en">The devotee takes refuge in Hari.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त हरीला शरण जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुदुर्लभ</span>
+    <span class="word-iast">sudurlabha</span>
+  </div>
+  <div><span class="word-grammar">compound adjective (su + durlabha)</span></div>
+  <div class="word-form">In this verse: सुदुर्लभः</div>
+  <p class="word-meaning lang-en">very hard to find, exceedingly rare</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फार दुर्लभ</p>
+  <div class="word-usage">
+    <div class="deva">सुदुर्लभः सन्तः लोके।</div>
+    <div class="usage-iast">sudurlabhaḥ santaḥ loke.</div>
+    <div class="usage-meaning lang-en">Saints are very hard to find in the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जगात संत फार दुर्लभ आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुरुष्व</span>
+    <span class="word-iast">kuruṣva</span>
+  </div>
+  <div><span class="word-grammar">verb, √kṛ, imperative 2nd person singular (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">make!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर!</p>
+  <div class="word-usage">
+    <div class="deva">मां तव दासं कुरुष्व।</div>
+    <div class="usage-iast">māṃ tava dāsaṃ kuruṣva.</div>
+    <div class="usage-meaning lang-en">Make me Your servant.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला तुझा दास कर.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja anchors his prayer in Kṛṣṇa&#x27;s own words: the jñānī — not the dry knower but the devotee whose knowledge has ripened into single-pointed love — is &#x27;My very self&#x27; to the Lord, and at the end of many births such a one takes refuge knowing &#x27;Vāsudeva is all.&#x27; To pray &#x27;make me this jñānī&#x27; is to ask for the crown of the Gītā&#x27;s teaching: not mere knowledge, but knowledge matured into prapatti. The rarity (&#x27;sudurlabha&#x27;) only sharpens the plea — such grace cannot be earned, only begged.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज आपली प्रार्थना कृष्णांच्याच शब्दांत रोवतात: ज्ञानी — कोरडा ज्ञाता नव्हे तर ज्याचे ज्ञान एकनिष्ठ प्रेमात परिपक्व झाले आहे असा भक्त — भगवंताला &#x27;माझाच आत्मा&#x27; आहे, आणि अनेक जन्मांच्या शेवटी असा जीव &#x27;वासुदेवच सर्व आहे&#x27; जाणून शरण येतो. &#x27;मला असा ज्ञानी करा&#x27; अशी प्रार्थना म्हणजे गीतेच्या शिकवणीचा मुकुट मागणे: केवळ ज्ञान नव्हे तर प्रपत्तीत परिपक्व झालेले ज्ञान. दुर्लभता (&#x27;सुदुर्लभ&#x27;) विनंती अधिकच तीव्र करते — अशी कृपा मिळवता येत नाही, फक्त भीक मागता येते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Periyavāccān Pillai</div><div class="lang-en"><div class="trans-label">English</div><p>Pillai explains &#x27;ekabhakti&#x27; — the jñānī&#x27;s devotion has no second object and no second motive; that is why Kṛṣṇa calls him &#x27;ātmaiva&#x27; — My very self. To pray &#x27;make me this jñānī&#x27; is therefore to ask for the rarest thing in the Gītā: a love with no ulterior end.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पिळ्ळै &#x27;एकभक्ती&#x27;चे स्पष्टीकरण करतात — ज्ञान्याच्या भक्तीला दुसरा विषय नाही आणि दुसरा हेतू नाही; म्हणूनच कृष्ण त्याला &#x27;आत्मैव&#x27; — माझाच आत्मा — म्हणतात. &#x27;मला असा ज्ञानी करा&#x27; अशी प्रार्थना म्हणजे गीतेतील दुर्मिळात दुर्मिळ गोष्ट मागणे: कोणताही गुप्त हेतू नसलेले प्रेम.</p></div></div><div class="commentary"><div class="src">Nampiḷḷai</div><div class="lang-en"><div class="trans-label">English</div><p>Nampiḷḷai savors &#x27;vāsudevaḥ sarvam&#x27;: at the end of many births, multiplicity collapses into the single vision that Vāsudeva is all. &#x27;Sudurlabha&#x27; is not meant to discourage but to magnify the gift — what is hardest to find is exactly what the prapanna dares to beg.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नम्पिळ्ळै &#x27;वासुदेवः सर्वम्&#x27;चा आस्वाद घेतात: अनेक जन्मांच्या शेवटी बहुविधता एकाच दर्शनात विलीन होते — वासुदेवच सर्व आहे. &#x27;सुदुर्लभ&#x27; हे निरुत्साहित करण्यासाठी नसून देणगीचे महत्त्व वाढवण्यासाठी आहे — जे सापडणे कठीण तेच प्रपन्न मागण्याचे धाडस करतो.</p></div></div><div class="commentary"><div class="src">S. M. Srinivasa Chari</div><div class="lang-en"><div class="trans-label">English</div><p>Chari shows how Rāmānuja reads &#x27;jñānī&#x27; here as the bhakta par excellence: knowledge that has not yet ripened into love is incomplete, and love without knowledge is blind. The three verses together define the Gītā&#x27;s ideal — and Rāmānuja claims it not by merit but by refuge.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चारी दाखवतात की रामानुज येथील &#x27;ज्ञानी&#x27;ला भक्तश्रेष्ठ म्हणून वाचतात: प्रेमात परिपक्व न झालेले ज्ञान अपूर्ण आहे, आणि ज्ञानाविना प्रेम आंधळे आहे. तिन्ही श्लोक मिळून गीतेचा आदर्श व्याख्यायित करतात — आणि रामानुज तो गुणवत्तेने नव्हे तर शरणागतीने मागतात.</p></div></div>
+
+<div class="pagenav"><a href="verse-19.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Section 19</div></a><a class="next" href="verse-21.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Section 21</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

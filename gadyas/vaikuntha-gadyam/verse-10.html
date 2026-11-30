@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Śrī Vaikuṇṭha Gadya 10 — Rāmānujācārya: “आत्मभोगेनाननुसंहित परादिकालम् दिव्यामल कोमलावलोकनेन विश्वमाह्लादयन्तम् ईषदुन्मीलित…” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Śrī Vaikuṇṭha Gadya 10 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="index.html">Śrī Vaikuṇṭha Gadya</a><span>&rsaquo;</span><span class="here">Section 10</span>
+</div>
+<h1>Section 10</h1>
+<p class="meta">Śrī Vaikuṇṭha Gadya &middot; <span class="deva">श्रीवैकुण्ठगद्यम्</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">आत्मभोगेनाननुसंहित परादिकालम् दिव्यामल कोमलावलोकनेन विश्वमाह्लादयन्तम् ईषदुन्मीलित मुखाम्बुजोदरविनिर्गतेन दिव्याननारविन्द शोभाजनकेन दिव्यगाम्भीर्यौदार्य सौन्दर्य माधुर्याद्यनवधिक गुणगणविभूषितेन अतिमनोहरदिव्यभावगर्भेण दिव्यलीलालापामृतेन अखिलजनहृदयान्तराण्यापूरयन्तं भगवन्तं नारायणं ध्यानयोगेन दृष्ट्वा ततो भगवतो नित्यस्वाम्यम् आत्मनो नित्यदास्यं च यथावस्थितमनुसन्धाय</div>
+  <div class="verse-iast">ātmabhōgēnānanusaṃhita parādikālam divyāmala kōmalāvalōkanēna viśvamāhlādayantam īṣadunmīlita mukhāmbujōdaravinirgatēna divyānanāravinda śōbhājanakēna divyagāmbhīryaudārya saundarya mādhuryādyanavadhika guṇagaṇavibhūṣitēna atimanōharadivyabhāvagarbhēṇa divyalīlālāpāmṛtēna akhilajanahṛdayāntarāṇyāpūrayantaṃ bhagavantaṃ nārāyaṇaṃ dhyānayōgēna dṛṣṭvā tatō bhagavatō nityasvāmyam ātmanō nityadāsyaṃ ca yathāvasthitamanusandhāya</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">आत्म भोगेन अननुसंहित पर आदि कालम् दिव्य अमल कोमल अवलोकनेन विश्वम् आह्लादयन्तम् ईषत् उन्मीलित मुख अम्बुज उदर विनिर्गतेन दिव्य आनन अरविन्द शोभा जनकेन दिव्य गाम्भीर्य औदार्य सौन्दर्य माधुर्य आदि अनवधिक गुण गण विभूषितेन अति मनोहर दिव्य भाव गर्भेण दिव्य लीला लाप अमृतेन अखिल जन हृदय अन्तराणि आपूरयन्तम् भगवन्तम् नारायणम् ध्यान योगेन दृष्ट्वा ततः भगवतः नित्य स्वाम्यम् आत्मनः नित्य दास्यम् च यथा अवस्थितम् अनुसन्धाय</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Having beheld, through the yoga of meditation, Bhagavān Nārāyaṇa — untouched by all time through the bliss of His own self; delighting the universe with His divine, stainless, tender glance; the nectar of His divine playful converse issuing from within His slightly blossomed lotus-mouth — which lends beauty to His divine lotus-face, which is adorned with the endless host of qualities, divine profundity, magnanimity, beauty, sweetness and the rest, and which holds within it a most enchanting divine inner mood — filling the innermost hearts of all beings — then, contemplating exactly as it is the Lord&#x27;s eternal lordship and his own eternal servitude…</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ध्यानयोगाने भगवंत नारायणाला पाहून — जो आपल्या आत्मानंदामुळे सर्व काळाशी असंबद्ध आहे; जो आपल्या दिव्य, निर्मळ, कोमल दृष्टिक्षेपाने विश्वाला आनंद देतो; ज्याच्या किंचित उमललेल्या मुखकमलाच्या आतून निघणारे दिव्य लीलामय वाणीचे अमृत त्याच्या दिव्य मुखकमलाला शोभा देते, जे दिव्य गांभीर्य, औदार्य, सौंदर्य, माधुर्य इत्यादी अमर्याद गुणसमूहांनी विभूषित आहे आणि अत्यंत मनोहर दिव्य भावांनी परिपूर्ण आहे, जे सर्व लोकांच्या अंतःकरणांना भरून टाकते — (अशा त्याला पाहून) मग भगवंताचे नित्य स्वामित्व आणि स्वतःचे नित्य दास्य जसे आहे तसे चिंतन करून…</p></div></div>
+</div>
+
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ध्यानयोग</span>
+    <span class="word-iast">dhyānayoga</span>
+  </div>
+  <div><span class="word-grammar">compound (tatpuruṣa: dhyāna + yoga), masculine</span></div>
+  <div class="word-form">In this verse: ध्यानयोगेन</div>
+  <p class="word-meaning lang-en">the discipline of meditation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ध्यानयोग, ध्यानाची साधना</p>
+  <div class="word-usage">
+    <div class="deva">ध्यानयोगेन युक्तो मुनिरात्मानं पश्यति।</div>
+    <div class="usage-iast">dhyānayogena yukto munir ātmānaṃ paśyati.</div>
+    <div class="usage-meaning lang-en">The sage, yoked by the discipline of meditation, beholds the self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ध्यानयोगाने युक्त झालेला मुनी आत्म्याला पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृष्ट्वा</span>
+    <span class="word-iast">dṛṣṭvā</span>
+  </div>
+  <div><span class="word-grammar">absolutive (gerund) of √dṛś (to see), indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">having seen, having beheld</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहून</p>
+  <div class="word-usage">
+    <div class="deva">गुरुं दृष्ट्वा शिष्यः प्रणमति।</div>
+    <div class="usage-iast">guruṃ dṛṣṭvā śiṣyaḥ praṇamati.</div>
+    <div class="usage-meaning lang-en">Having seen the teacher, the disciple bows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूंना पाहून शिष्य नमन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवलोकन</span>
+    <span class="word-iast">avalokana</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (from ava-√lok)</span></div>
+  <div class="word-form">In this verse: कोमलावलोकनेन</div>
+  <p class="word-meaning lang-en">a glance, the act of seeing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दृष्टिक्षेप, पाहणे</p>
+  <div class="word-usage">
+    <div class="deva">तस्य कोमलावलोकनेन सर्वे सुखिनोऽभवन्।</div>
+    <div class="usage-iast">tasya komalāvalokanena sarve sukhino &#x27;bhavan.</div>
+    <div class="usage-meaning lang-en">By his tender glance, all became happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याच्या कोमल दृष्टिक्षेपाने सर्व सुखी झाले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आह्लादयन्त्</span>
+    <span class="word-iast">āhlādayant</span>
+  </div>
+  <div><span class="word-grammar">present participle (causative of √hlād, to gladden), masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: विश्वमाह्लादयन्तम्</div>
+  <p class="word-meaning lang-en">delighting, gladdening</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आनंद देणारा</p>
+  <div class="word-usage">
+    <div class="deva">नद्यः सागरमापूरयन्त्यः प्रवहन्ति।</div>
+    <div class="usage-iast">nadyaḥ sāgaram āpūrayantyaḥ pravahanti.</div>
+    <div class="usage-meaning lang-en">The rivers flow, filling the ocean.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नद्या समुद्राला भरत वाहतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उन्मीलित</span>
+    <span class="word-iast">unmīlita</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of ud-√mīl (to open, bloom)</span></div>
+  <div class="word-form">In this verse: ईषदुन्मीलित</div>
+  <p class="word-meaning lang-en">opened, bloomed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उमललेला, उघडलेला</p>
+  <div class="word-usage">
+    <div class="deva">प्रभाते पद्ममुन्मीलितं दृश्यते।</div>
+    <div class="usage-iast">prabhāte padmam unmīlitaṃ dṛśyate.</div>
+    <div class="usage-meaning lang-en">At dawn the lotus is seen opened.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पहाटे कमळ उमललेले दिसते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुखाम्बुज</span>
+    <span class="word-iast">mukhāmbuja</span>
+  </div>
+  <div><span class="word-grammar">compound (rūpaka: mukha + ambuja, &#x27;lotus&#x27;), neuter</span></div>
+  <div class="word-form">In this verse: मुखाम्बुजोदरविनिर्गतेन</div>
+  <p class="word-meaning lang-en">the lotus-like mouth, lotus-face</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुखकमल</p>
+  <div class="word-usage">
+    <div class="deva">तस्य मुखाम्बुजं चन्द्र इव शोभते।</div>
+    <div class="usage-iast">tasya mukhāmbujaṃ candra iva śobhate.</div>
+    <div class="usage-meaning lang-en">His lotus-face shines like the moon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचे मुखकमल चंद्राप्रमाणे शोभते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गाम्भीर्य</span>
+    <span class="word-iast">gāmbhīrya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (from gambhīra)</span></div>
+  
+  <p class="word-meaning lang-en">profundity, depth of character</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गांभीर्य, खोली</p>
+  <div class="word-usage">
+    <div class="deva">गाम्भीर्यं महतां लक्षणम्।</div>
+    <div class="usage-iast">gāmbhīryaṃ mahatāṃ lakṣaṇam.</div>
+    <div class="usage-meaning lang-en">Profundity is the mark of the great.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गांभीर्य हे थोरांचे लक्षण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">औदार्य</span>
+    <span class="word-iast">audārya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (from udāra)</span></div>
+  
+  <p class="word-meaning lang-en">generosity, magnanimity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>औदार्य, उदारता</p>
+  <div class="word-usage">
+    <div class="deva">औदार्येण दीनान् रक्षति नृपः।</div>
+    <div class="usage-iast">audāryeṇa dīnān rakṣati nṛpaḥ.</div>
+    <div class="usage-meaning lang-en">The king protects the poor with generosity.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा औदार्याने दिनांचे रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुणगणविभूषित</span>
+    <span class="word-iast">guṇagaṇavibhūṣita</span>
+  </div>
+  <div><span class="word-grammar">compound (tatpuruṣa), past passive participle of vi-√bhūṣ</span></div>
+  <div class="word-form">In this verse: गुणगणविभूषितेन</div>
+  <p class="word-meaning lang-en">adorned with the host of qualities</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणसमूहांनी विभूषित</p>
+  <div class="word-usage">
+    <div class="deva">गुणगणविभूषितः सभां प्रविवेश।</div>
+    <div class="usage-iast">guṇagaṇavibhūṣitaḥ sabhāṃ praviveśa.</div>
+    <div class="usage-meaning lang-en">Adorned with a host of virtues, he entered the assembly.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणसमूहांनी विभूषित असा तो सभेत शिरला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृत</span>
+    <span class="word-iast">amṛta</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter</span></div>
+  <div class="word-form">In this verse: लापामृतेन</div>
+  <p class="word-meaning lang-en">nectar, the deathless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृत</p>
+  <div class="word-usage">
+    <div class="deva">तस्य वाणी अमृतमिव मधुरा।</div>
+    <div class="usage-iast">tasya vāṇī amṛtam iva madhurā.</div>
+    <div class="usage-meaning lang-en">His speech is sweet like nectar.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याची वाणी अमृताप्रमाणे मधुर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आपूरयन्त्</span>
+    <span class="word-iast">āpūrayant</span>
+  </div>
+  <div><span class="word-grammar">present participle (causative of ā-√pṝ, to fill), masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: अन्तराण्यापूरयन्तम्</div>
+  <p class="word-meaning lang-en">filling, suffusing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भरणारा</p>
+  <div class="word-usage">
+    <div class="deva">कविः स्वकाव्येन श्रोतॄनापूरयन् मोदते।</div>
+    <div class="usage-iast">kaviḥ svakāvyena śrotṝn āpūrayan modate.</div>
+    <div class="usage-meaning lang-en">The poet rejoices, filling his listeners with his poem.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कवी आपल्या काव्याने श्रोत्यांना भरून आनंदित होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नित्यस्वाम्य</span>
+    <span class="word-iast">nityasvāmya</span>
+  </div>
+  <div><span class="word-grammar">compound (karmadhāraya: nitya + svāmya), neuter</span></div>
+  <div class="word-form">In this verse: नित्यस्वाम्यम्</div>
+  <p class="word-meaning lang-en">eternal lordship</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य स्वामित्व</p>
+  <div class="word-usage">
+    <div class="deva">भगवतो नित्यस्वाम्यं श्रुतिः प्रतिपादयति।</div>
+    <div class="usage-iast">bhagavato nityasvāmyaṃ śrutiḥ pratipādayati.</div>
+    <div class="usage-meaning lang-en">Scripture establishes the Lord&#x27;s eternal lordship.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रुती भगवंताचे नित्य स्वामित्व प्रतिपादन करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नित्यदास्य</span>
+    <span class="word-iast">nityadāsya</span>
+  </div>
+  <div><span class="word-grammar">compound (karmadhāraya: nitya + dāsya), neuter</span></div>
+  <div class="word-form">In this verse: नित्यदास्यम्</div>
+  <p class="word-meaning lang-en">eternal servitude</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य दास्य</p>
+  <div class="word-usage">
+    <div class="deva">जीवस्य नित्यदास्यं स्वाभाविकं मतम्।</div>
+    <div class="usage-iast">jīvasya nityadāsyaṃ svābhāvikaṃ matam.</div>
+    <div class="usage-meaning lang-en">The soul&#x27;s eternal servitude is held to be natural.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीवाचे नित्य दास्य स्वाभाविक मानले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुसन्धाय</span>
+    <span class="word-iast">anusandhāya</span>
+  </div>
+  <div><span class="word-grammar">absolutive of anu-sam-√dhā (to consider, contemplate), indeclinable</span></div>
+  <div class="word-form">In this verse: यथावस्थितमनुसन्धाय</div>
+  <p class="word-meaning lang-en">having contemplated, having considered</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चिंतन करून</p>
+  <div class="word-usage">
+    <div class="deva">शास्त्रार्थमनुसन्धाय आचार्यो निर्णीतवान्।</div>
+    <div class="usage-iast">śāstrārtham anusandhāya ācāryo nirṇītavān.</div>
+    <div class="usage-meaning lang-en">Having considered the scriptural meaning, the teacher decided.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शास्त्रार्थाचे चिंतन करून आचार्यांनी निर्णय दिला.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the pivot of the Gadya: dhyāna becomes darśana. Rāmānuja does not meditate on an abstract absolute but on the qualified Lord — His glance, His speech, His qualities — and the vision culminates not in union but in clarity of relation: His eternal lordship, my eternal servitude. In Viśiṣṭādvaita, meditation does not dissolve the &#x27;I&#x27;; it heals it, restoring the natural śeṣa-śeṣi bond that beginningless ignorance had obscured.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा गद्याचा कळस आहे: ध्यानाचे दर्शन होते. रामानुज एखाद्या अमूर्त तत्त्वाचे नव्हे, तर गुणांनी युक्त भगवंताचे — त्यांच्या दृष्टीचे, वाणीचे, गुणांचे — ध्यान करतात, आणि त्या दर्शनाची परिणती ऐक्यात नव्हे, तर संबंधाच्या स्पष्टतेत होते: त्यांचे नित्य स्वामित्व, माझे नित्य दास्य. विशिष्टाद्वैतात ध्यान &#x27;मी&#x27;पण विरघळवत नाही; ते त्याला बरे करते — अनादि अज्ञानाने झाकलेला नैसर्गिक शेष-शेषी संबंध पुन्हा प्रस्थापित करते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Vedānta Deśika</div><div class="lang-en"><div class="trans-label">English</div><p>Deśika teaches that dhyānayogena dṛṣṭvā is no metaphor: the Lord, though beyond the senses, makes Himself present to the meditating mind by His own resolve. Meditation is not the soul&#x27;s achievement but the Lord&#x27;s gift — He descends into the dhyāna as surely as He descends into the arcā.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>देशिक शिकवतात की &#x27;ध्यानयोगेन दृष्ट्वा&#x27; हे रूपक नाही: इंद्रियांच्या पलीकडचा भगवंत स्वतःच्या संकल्पाने ध्यानी मनासमोर प्रकट होतो. ध्यान ही जीवाची कर्तबगारी नसून भगवंताची देणगी आहे — जसा तो अर्चेत अवतरतो, तसाच ध्यानातही अवतरतो.</p></div></div><div class="commentary"><div class="src">Pillai Lokācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Lokācārya stresses the order: first the vision of the qualified Lord, then the reflection on nityasvāmya and nityadāsya. The relation is not produced by meditation; it is beginningless. Dhyāna only washes away the forgetting, like wiping dust from a mirror — the face was always there.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>लोकाचार्य क्रमावर भर देतात: आधी गुणयुक्त भगवंताचे दर्शन, मग नित्यस्वाम्य आणि नित्यदास्य यांचे चिंतन. हा संबंध ध्यानाने निर्माण होत नाही; तो अनादी आहे. ध्यान फक्त विस्मरण धुऊन टाकते — आरशावरची धूळ पुसण्यासारखे; चेहरा तिथेच होता.</p></div></div><div class="commentary"><div class="src">S. M. Srinivasa Chari</div><div class="lang-en"><div class="trans-label">English</div><p>Chari notes the long chain of instrumentals — glance, speech, qualities — as the very grammar of Viśiṣṭādvaita meditation. Where Advaita meditation negates attributes, Rāmānuja&#x27;s dhyāna enumerates them: the kalyāṇa-guṇas are not obstacles to Brahman but the content of beholding Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चारी लक्ष वेधतात की दृष्टी, वाणी, गुण यांची ही लांब करण-शृंखला हीच विशिष्टाद्वैती ध्यानाची व्याकरणे आहे. अद्वैताचे ध्यान गुणांचा निषेध करते, तर रामानुजांचे ध्यान त्यांची गणना करते: कल्याणगुण ब्रह्माच्या आड येत नाहीत; तेच त्याला पाहण्याचा विषय आहेत.</p></div></div>
+
+<div class="pagenav"><a href="verse-9.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Section 9</div></a><a class="next" href="verse-11.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Section 11</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

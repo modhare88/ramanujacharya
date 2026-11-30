@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 15 — Rāmānujācārya: “यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 15 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 15</span>
+</div>
+<h1>Verse 15</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ।<br>समदुःखसुखं धीरं सोऽमृतत्वाय कल्पते॥१५॥</div>
+  <div class="verse-iast">yaṁ hi na vyathayantyete puruṣaṁ puruṣarṣabha.<br>samaduḥkhasukhaṁ dhīraṁ so&#x27;mṛtatvāya kalpate..15..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">यम् हि न व्यथयन्ति एते पुरुषम् पुरुषर्षभ।<br>सम दुःख सुखम् धीरम् सः अमृतत्वाय कल्पते॥</div><div class="vig-iast">yam hi na vyathayanti ete puruṣam puruṣarṣabha.<br>sama duḥkha sukham dhīram saḥ amṛtatvāya kalpate..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>That person whom these do not torment, O best of men — who is the same in pleasure and pain, the steadfast — he becomes fit for immortality.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे पुरुषश्रेष्ठा, ज्याला हे (शीतोष्णादि) व्यथित करत नाहीत — जो दुःखात आणि सुखात सम आहे, तो धीर — तो अमृतत्वाला योग्य होतो.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-15.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">यं पुरुषं धैर्ययुक्तम् अवर्जनीयदुःखं सुखवन्मन्यमानम् अमृतत्वसाधनतया स्ववर्णोचितं युद्धादिकर्म अनभिसंहितफलं कुर्वाणं तदन्तर्गताः शस्त्रपातादिमृढुक्रूरस्पर्शा न व्यथयन्ति स एव अमृतत्वं साधयति न त्वादृशो दुःखासहिष्णुः इत्यर्थः। अतः आत्मनां नित्यत्वाद् एतावद् अत्र कर्तव्यम् इत्यर्थः।<br>यत्तु आत्मनां नित्यत्वं देहानां स्वाभाविकं नाशित्वं च शोकानिमित्तिम् उक्तम्गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः (गीता 2।11) इति तद् उपपादयितुम् आरभते</div>
+  <div class="bhashya-iast">yaṃ puruṣaṃ dhairyayuktam avarjanīyaduḥkhaṃ sukhavanmanyamānam amṛtatvasādhanatayā svavarṇocitaṃ yuddhādikarma anabhisaṃhitaphalaṃ kurvāṇaṃ tadantargatāḥ śastrapātādimṛḍhukrūrasparśā na vyathayanti sa eva amṛtatvaṃ sādhayati na tvādṛśo duḥkhāsahiṣṇuḥ ityarthaḥ । ataḥ ātmanāṃ nityatvād etāvad atra kartavyam ityarthaḥ । yattu ātmanāṃ nityatvaṃ dehānāṃ svābhāvikaṃ nāśitvaṃ ca śokānimittim uktamgatāsūnagatāsūṃśca nānuśocanti paṇḍitāḥ (gītā 2 । 11) iti tad upapādayitum ārabhate</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>The man endowed with steadfastness — who regards unavoidable suffering as if it were pleasure, who performs his caste-ordained duty such as war, without aiming at the fruit, as a means to immortality — him the soft and cruel touches occurring therein, such as the fall of weapons, do not torment. He alone accomplishes immortality, not one like you who cannot endure suffering — this is the meaning. Therefore, because the selves are eternal, this much is to be done here — this is the meaning. But what was said in 2.11 — that the eternity of the selves and the natural destructibility of bodies is the reason there is no cause for grief — to establish that, (the Lord) now begins.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>धैर्याने युक्त असलेला जो पुरुष — अपरिहार्य दुःखाला सुखाप्रमाणे मानणारा, अमृतत्वाचे साधन म्हणून आपल्या वर्णाला उचित युद्धादि कर्म फलाची अभिसंधी न ठेवता करणारा — त्याला त्यात घडणारे शस्त्रपातादि मृदु-क्रूर स्पर्श व्यथित करत नाहीत. तोच अमृतत्व साध्य करतो, तुझ्यासारखा दुःख सहन न करू शकणारा नव्हे — हा अर्थ आहे. म्हणून आत्मे नित्य असल्यामुळे येथे एवढेच कर्तव्य आहे — हा अर्थ आहे. पण 2.11 मध्ये जे सांगितले — आत्म्यांचे नित्यत्व आणि देहांचे स्वाभाविक नाशित्व हेच शोकाला निमित्त नसण्याचे कारण — त्याचे प्रतिपादन करण्यासाठी (भगवान्) आता प्रारंभ करतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धैर्य</span>
+    <span class="word-iast">dhairya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular (in compound)</span></div>
+  <div class="word-form">In this verse: धैर्ययुक्तम्</div>
+  <p class="word-meaning lang-en">steadfastness, fortitude</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धैर्य; स्थिरता</p>
+  <div class="word-usage">
+    <div class="deva">यं पुरुषं धैर्ययुक्तम् ... न व्यथयन्ति</div>
+    <div class="usage-iast">yaṃ puruṣaṃ dhairyayuktam ... na vyathayanti</div>
+    <div class="usage-meaning lang-en">&#x27;the man endowed with steadfastness ... they do not torment&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;धैर्याने युक्त असलेल्या पुरुषाला ... ते व्यथित करत नाहीत&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनभिसंहितफल</span>
+    <span class="word-iast">anabhisaṃhitaphala</span>
+  </div>
+  <div><span class="word-grammar">adjective (bahuvrīhi), neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: अनभिसंहितफलं</div>
+  <p class="word-meaning lang-en">not aiming at the fruit; without desire for the result</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फलाची अभिसंधी न ठेवलेला; फळाची इच्छा नसलेला</p>
+  <div class="word-usage">
+    <div class="deva">युद्धादिकर्म अनभिसंहितफलं कुर्वाणम्</div>
+    <div class="usage-iast">yuddhādikarma anabhisaṃhitaphalaṃ kurvāṇam</div>
+    <div class="usage-meaning lang-en">&#x27;performing war and other duties without aiming at the fruit&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;फलाची अभिसंधी न ठेवता युद्धादि कर्म करणारा&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतत्व</span>
+    <span class="word-iast">amṛtatva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, instrumental singular (in compound)</span></div>
+  <div class="word-form">In this verse: अमृतत्वसाधनतया</div>
+  <p class="word-meaning lang-en">immortality; the state of liberation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृतत्व; मोक्षावस्था</p>
+  <div class="word-usage">
+    <div class="deva">अमृतत्वसाधनतया स्ववर्णोचितं युद्धादिकर्म कुर्वाणम्</div>
+    <div class="usage-iast">amṛtatvasādhanatayā svavarṇocitaṃ yuddhādikarma kurvāṇam</div>
+    <div class="usage-meaning lang-en">&#x27;performing caste-ordained war etc. as a means to immortality&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;अमृतत्वाचे साधन म्हणून वर्णोचित युद्धादि कर्म करणारा&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवर्जनीयदुःख</span>
+    <span class="word-iast">avarjanīyaduḥkha</span>
+  </div>
+  <div><span class="word-grammar">adjective (tatpuruṣa), neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: अवर्जनीयदुःखं</div>
+  <p class="word-meaning lang-en">unavoidable suffering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपरिहार्य दुःख; टाळता न येणारे दुःख</p>
+  <div class="word-usage">
+    <div class="deva">अवर्जनीयदुःखं सुखवत् मन्यमानम्</div>
+    <div class="usage-iast">avarjanīyaduḥkhaṃ sukhavat manyamānam</div>
+    <div class="usage-meaning lang-en">&#x27;regarding unavoidable suffering as if it were pleasure&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;अपरिहार्य दुःखाला सुखाप्रमाणे मानणारा&#x27;</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja defines the dhīra in practical, karmayogic terms: steadfastness is shown by one who performs his varṇa-duty, regarding unavoidable pain as pleasure, without seeking the fruit — and such performance is itself the sādhana of amṛtatva. He also frames 2.16 ff. as the upapādana (reasoned establishment) of the self&#x27;s eternity asserted in 2.11.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज धीराची व्याख्या व्यावहारिक कर्मयोगपरिभाषेत करतात: अपरिहार्य दुःख सुखाप्रमाणे मानून फलेच्छेशिवाय वर्णधर्म पाळणाऱ्यात धैर्य दिसते — आणि असेच आचरण अमृतत्वाचे साधन आहे. तसेच 2.16 पुढील श्लोकांना ते 2.11 मध्ये सांगितलेल्या आत्म्याच्या नित्यत्वाचे उपपादन (युक्तिबद्ध प्रतिपादन) म्हणून मांडतात.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यद्</span>
+    <span class="word-iast">yad</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun, masculine accusative singular</span></div>
+  <div class="word-form">In this verse: यम्</div>
+  <p class="word-meaning lang-en">whom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याला</p>
+  <div class="word-usage">
+    <div class="deva">यं पश्यसि स मम भ्राता।</div>
+    <div class="usage-iast">yaṁ paśyasi sa mama bhrātā.</div>
+    <div class="usage-meaning lang-en">He whom you see is my brother.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याला तू पाहतोस तो माझा भाऊ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">indeed, surely (emphatic)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर, निश्चयाने</p>
+  <div class="word-usage">
+    <div class="deva">स हि ज्ञानी।</div>
+    <div class="usage-iast">sa hi jñānī.</div>
+    <div class="usage-meaning lang-en">He is indeed wise.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो खरोखर ज्ञानी आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">negative particle</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">न शोकं कुरु।</div>
+    <div class="usage-iast">na śokaṁ kuru.</div>
+    <div class="usage-meaning lang-en">Do not grieve.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शोक करू नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यथयन्ति</span>
+    <span class="word-iast">vyathayanti</span>
+  </div>
+  <div><span class="word-grammar">verb, √व्यथ्, present 3rd person plural (with न)</span></div>
+  
+  <p class="word-meaning lang-en">they torment, they agitate (&#x27;do not torment&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते व्यथित करतात (व्यथित करत नाहीत)</p>
+  <div class="word-usage">
+    <div class="deva">दुःखानि धीरं न व्यथयन्ति।</div>
+    <div class="usage-iast">duḥkhāni dhīraṁ na vyathayanti.</div>
+    <div class="usage-meaning lang-en">Sorrows do not torment the steady man.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःखे धीराला व्यथित करत नाहीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतद्</span>
+    <span class="word-iast">etad</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine nominative plural</span></div>
+  <div class="word-form">In this verse: एते</div>
+  <p class="word-meaning lang-en">these</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">एते वृक्षाः फलवन्तः।</div>
+    <div class="usage-iast">ete vṛkṣāḥ phalavantaḥ.</div>
+    <div class="usage-meaning lang-en">These trees are fruitful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही झाडे फळांनी युक्त आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरुष</span>
+    <span class="word-iast">puruṣa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: पुरुषम्</div>
+  <p class="word-meaning lang-en">man, person</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरुष</p>
+  <div class="word-usage">
+    <div class="deva">पुरुषं धर्मः रक्षति।</div>
+    <div class="usage-iast">puruṣaṁ dharmaḥ rakṣati.</div>
+    <div class="usage-meaning lang-en">Dharma protects the person.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म पुरुषाचे रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरुषर्षभ</span>
+    <span class="word-iast">puruṣarṣabha</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O best among men, O noblest of men</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे पुरुषश्रेष्ठा</p>
+  <div class="word-usage">
+    <div class="deva">पुरुषर्षभ, सत्यं वद।</div>
+    <div class="usage-iast">puruṣarṣabha, satyaṁ vada.</div>
+    <div class="usage-meaning lang-en">O best of men, speak the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे पुरुषश्रेष्ठा, सत्य बोल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सम</span>
+    <span class="word-iast">sama</span>
+  </div>
+  <div><span class="word-grammar">adjective</span></div>
+  
+  <p class="word-meaning lang-en">equal, even, same</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समान</p>
+  <div class="word-usage">
+    <div class="deva">समं भावं धारय सर्वत्र।</div>
+    <div class="usage-iast">samaṁ bhāvaṁ dhāraya sarvatra.</div>
+    <div class="usage-meaning lang-en">Keep an even attitude everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वत्र समभाव ठेव.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुःख</span>
+    <span class="word-iast">duḥkha</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter</span></div>
+  
+  <p class="word-meaning lang-en">pain, suffering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःख</p>
+  <div class="word-usage">
+    <div class="deva">दुःखं सहते धीरः।</div>
+    <div class="usage-iast">duḥkhaṁ sahate dhīraḥ.</div>
+    <div class="usage-meaning lang-en">The wise one endures suffering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धीर दुःख सहन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समदुःखसुखम्</span>
+    <span class="word-iast">samaduḥkhasukham</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">the same in sorrow and joy, even-minded in pleasure and pain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःखात आणि सुखात सम</p>
+  <div class="word-usage">
+    <div class="deva">समदुःखसुखः योगी शान्तः।</div>
+    <div class="usage-iast">samaduḥkhasukhaḥ yogī śāntaḥ.</div>
+    <div class="usage-meaning lang-en">The yogī, same in pain and pleasure, is at peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःखसुखात सम असलेला योगी शांत असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुख</span>
+    <span class="word-iast">sukha</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: सुखम्</div>
+  <p class="word-meaning lang-en">pleasure</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख</p>
+  <div class="word-usage">
+    <div class="deva">सुखं दुःखं च समं पश्य।</div>
+    <div class="usage-iast">sukhaṁ duḥkhaṁ ca samaṁ paśya.</div>
+    <div class="usage-meaning lang-en">See pleasure and pain as equal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख आणि दुःख समान पाहा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धीर</span>
+    <span class="word-iast">dhīra</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine accusative singular</span></div>
+  <div class="word-form">In this verse: धीरम्</div>
+  <p class="word-meaning lang-en">wise, steady</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धीर</p>
+  <div class="word-usage">
+    <div class="deva">धीरं जनं सर्वे पूजयन्ति।</div>
+    <div class="usage-iast">dhīraṁ janaṁ sarve pūjayanti.</div>
+    <div class="usage-meaning lang-en">All honor the steady man.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व धीर माणसाचा सन्मान करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: सः</div>
+  <p class="word-meaning lang-en">he</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">सः ग्रामं गच्छति।</div>
+    <div class="usage-iast">saḥ grāmaṁ gacchati.</div>
+    <div class="usage-meaning lang-en">He goes to the village.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो गावाला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतत्वाय</span>
+    <span class="word-iast">amṛtatvāya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, dative singular</span></div>
+  
+  <p class="word-meaning lang-en">for immortality, for the deathless state</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमरत्वासाठी</p>
+  <div class="word-usage">
+    <div class="deva">योगी अमृतत्वाय यतते।</div>
+    <div class="usage-iast">yogī amṛtatvāya yatate.</div>
+    <div class="usage-meaning lang-en">The yogī strives for immortality.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी अमृतत्वासाठी प्रयत्न करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कल्पते</span>
+    <span class="word-iast">kalpate</span>
+  </div>
+  <div><span class="word-grammar">verb, √कॢप्, present 3rd person singular (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">becomes fit for, is qualified for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग्य होतो</p>
+  <div class="word-usage">
+    <div class="deva">स मोक्षाय कल्पते।</div>
+    <div class="usage-iast">sa mokṣāya kalpate.</div>
+    <div class="usage-meaning lang-en">He becomes fit for liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मोक्षाला योग्य होतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Here is the Gītā&#x27;s promise in one line: equanimity is the doorway to immortality. Not ritual, not learning, but the trained inability to be thrown off balance by fortune&#x27;s swings. The one who meets gain and loss with the same inner posture has already died to the mortal part of himself — what remains is अमृत, the deathless.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>इथे एका ओळीत गीतेचे आश्वासन आहे: समत्व हेच अमरत्वाचे द्वार आहे. कर्मकांड नव्हे, पांडित्य नव्हे, तर नशिबाच्या हेलकाव्यांनी ढळू न शकण्याची शिकलेली क्षमता. लाभ-हानीला समान आंतरिक स्थितीने भेटणारा आपल्या मर्त्य भागाला आधीच मेला आहे — जे उरते ते अमृत, मृत्युरहित आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda explains कल्पते as &#x27;becomes fit for&#x27;: immortality is not manufactured but uncovered. Just as the sun needs no making, only the parting of clouds, the Self needs only the stilling of agitation — and समदुःखसुखम् is that stilling.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद कल्पते चे स्पष्टीकरण &#x27;योग्य होतो&#x27; असे देतात: अमरत्व निर्माण केले जात नाही, तर उघड केले जाते. ज्याप्रमाणे सूर्याला निर्मिती नको, फक्त ढगांचे दूर होणे हवे, त्याप्रमाणे आत्म्याला फक्त अस्वस्थतेचे शमन हवे — आणि समदुःखसुखम् तेच शमन आहे.</p></div></div><div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja connects the verse to devotion: the धीर who bears joy and sorrow alike is fit for अमृतत्व — release into the Lord&#x27;s eternal service. Equanimity, for Rāmānuja, is not cold indifference but the warmth of one whose happiness is anchored in God, not in circumstance.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज श्लोकाला भक्तीशी जोडतात: सुखदुःख समान मानणारा धीर अमृतत्वाला — भगवंताच्या नित्य सेवेतील मुक्तीला — योग्य आहे. रामानुजांसाठी समत्व ही थंड उदासीनता नव्हे, तर ज्याचा आनंद परिस्थितीत नव्हे तर देवात स्थिरावला आहे त्याची उब आहे.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak draws the ethical conclusion: the man who is unshaken by pleasure and pain has earned the right to immortality — not as a reward but as a recognition. अमृतत्व is not given; it is the natural state revealed when the waves of feeling no longer hide the ocean of the Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक नैतिक निष्कर्ष काढतात: सुखदुःखांनी न डगमगणाऱ्याने अमरत्वाचा हक्क मिळवला आहे — बक्षीस म्हणून नव्हे, तर ओळख म्हणून. अमृतत्व दिले जात नाही; भावनांच्या लाटा आत्म्याचा सागर लपवेनाशा झाल्या की प्रकटणारी ती नैसर्गिक अवस्था आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-14.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 14</div></a><a class="next" href="verse-16.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 16</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

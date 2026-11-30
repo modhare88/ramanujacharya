@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Karma Yoga 32 — Rāmānujācārya: “ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 3 — Karma Yoga 32 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Karma Yoga</a><span>&rsaquo;</span><span class="here">Verse 32</span>
+</div>
+<h1>Verse 32</h1>
+<p class="meta">Adhyāya 3 — Karma Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — तृतीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम्।<br>सर्वज्ञानविमूढांस्तान्विद्धि नष्टानचेतसः॥३२॥</div>
+  <div class="verse-iast">ye tv etad abhyasūyanto nānutiṣṭhanti me matam.<br>sarvajñānavimūḍhāṁs tān viddhi naṣṭān acetasaḥ..32..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">ये तु एतत् अभ्यसूयन्तः न अनुतिष्ठन्ति मे मतम्।<br>सर्वज्ञानविमूढान् तान् विद्धि नष्टान् अचेतसः॥</div><div class="vig-iast">ye tu etat abhyasūyantaḥ na anutiṣṭhanti me matam.<br>sarvajñānavimūḍhān tān viddhi naṣṭān acetasaḥ..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>But those who, cavilling, do not follow this teaching of Mine — know them, deluded in all knowledge, to be lost and mindless.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पण जे या माझ्या मताबद्दल असूया बाळगून त्याचे अनुष्ठान करत नाहीत — सर्व ज्ञानात विमूढ, नष्ट आणि अचेतस (विवेकहीन) असे त्यांना जाण.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-03/verse-32.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">ये तु एतत् सर्वम् आत्मवस्तु मच्छरीरतया मदाधारं मच्छेषभूतं मदेकप्रवर्त्त्यम् इति मे मतं न अनुतिष्ठन्ति न एवम् अनुसन्धाय सर्वाणि कर्माणि कुर्वते ये च न श्रद्दधते ये च अभ्यसूयन्तो वर्तन्ते तान् सर्वेषु ज्ञानेषु विशेषेण मूढान् तत एव नष्टान् अचेतसो विद्धि। चेतःकार्यं हि वस्तुयाथात्म्यनिश्चयः तदभावाद् अचेतसः विपरीतज्ञानाः सर्वत्र विमूढाश्च।एवं प्रकृतिसंसर्गिणः तद्गुणोद्रेककृतं कर्तृत्वं तच्च परमपुरुषायत्तम् इति अनुसन्धाय कर्मयोगयोग्येन ज्ञानयोगयोग्येन च कर्मयोगस्य सुशकत्वाद् अप्रमादत्वाद् अन्तर्गतात्मज्ञानतया निरपेक्षत्वाद् इतरस्य दुःशकत्वात् सप्रमादत्वात् शरीरधारणाद्यर्थतया कर्मापेक्षत्वात् कर्मयोग एव कर्तव्यः। व्यपदेश्यस्य तु विशेषतः स एव कर्तव्य इति च उक्तम्। अतः परम् अध्यायशेषेण ज्ञानयोगस्य दुःशकतया सप्रमादता उच्यते</div>
+  <div class="bhashya-iast">ye tu etat sarvam ātmavastu maccharīratayā madādhāraṃ maccheṣabhūtaṃ madekapravarttyam iti me mataṃ na anutiṣṭhanti na evam anusandhāya sarvāṇi karmāṇi kurvate ye ca na śraddadhate ye ca abhyasūyanto vartante tān sarveṣu jñāneṣu viśeṣeṇa mūḍhān tata eva naṣṭān acetaso viddhi । cetaḥkāryaṃ hi vastuyāthātmyaniścayaḥ tadabhāvād acetasaḥ viparītajñānāḥ sarvatra vimūḍhāśca । evaṃ prakṛtisaṃsargiṇaḥ tadguṇodrekakṛtaṃ kartṛtvaṃ tacca paramapuruṣāyattam iti anusandhāya karmayogayogyena jñānayogayogyena ca karmayogasya suśakatvād apramādatvād antargatātmajñānatayā nirapekṣatvād itarasya duḥśakatvāt sapramādatvāt śarīradhāraṇādyarthatayā karmāpekṣatvāt karmayoga eva kartavyaḥ । vyapadeśyasya tu viśeṣataḥ sa eva kartavya iti ca uktam । ataḥ param adhyāyaśeṣeṇa jñānayogasya duḥśakatayā sapramādatā ucyate</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>But those who do not practice this doctrine of Mine — that all this reality of selves, as My body, is supported by Me, is My remainder (śeṣa), and is impelled by Me alone — who do not act performing all karmas with this reflection, and who neither have faith nor indeed cavil as they go on: know them as especially deluded in all knowledges, hence lost, and mindless (acetasaḥ). For the mind&#x27;s function is ascertainment of a thing&#x27;s true nature; in its absence they are mindless — of perverted knowledge, deluded everywhere. Thus, reflecting that agency, produced by the predominance of the guṇas, belongs to one in contact with prakṛti, and that it is dependent on the Supreme Person — both by one fit for karma-yoga and by one fit for jñāna-yoga, karma-yoga alone is to be done: because it is easy, because it is safe, because self-knowledge is included within it and hence it is independent; while the other (jñāna-yoga) is hard, is risky, and depends on karma for bodily maintenance and the like. And especially by the exemplary one, it alone is to be done — this too was said. Hereafter, to the end of the chapter, the difficulty and risk of jñāna-yoga will be stated.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पण जे हे माझे मत — की हे सर्व आत्मवस्तु माझे शरीर या नात्याने माझ्याकडून धारण केलेले, माझे शेषभूत, केवळ माझ्याकडूनच प्रवर्तित — अनुष्ठित नाहीत, असे अनुसंधान करून सर्व कर्मे करीत नाहीत, आणि जे श्रद्धा ठेवत नाहीत व जे अभ्यसूया (असूया) करत राहतात: त्यांना सर्व ज्ञानांत विशेषतः मूढ, त्यामुळेच नष्ट, अचेतस (विवेकशून्य) असे जाण. कारण चित्ताचे कार्य वस्तुयाथात्म्यनिश्चय हेच; त्याच्या अभावी ते अचेतस — विपरीतज्ञानी, सर्वत्र विमूढ. अशा प्रकारे प्रकृतिसंसर्गीचे, गुणांच्या उद्रेकाने झालेले कर्तृत्व — आणि ते परमपुरुषाला अधीन आहे — असे अनुसंधान करून, कर्मयोगयोग्याने आणि ज्ञानयोगयोग्यानेही कर्मयोगच करावा: कारण तो सुशक आहे, अप्रमाद आहे, त्यात आत्मज्ञान अंतर्भूत असल्याने तो निरपेक्ष आहे; तर इतर (ज्ञानयोग) दुःशक आहे, सप्रमाद आहे, आणि शरीरधारणादींसाठी कर्मावर अवलंबून आहे. आणि व्यपदेश्याने तर विशेषतः तोच करावा — हेसुद्धा सांगितले. यानंतर अध्यायशेषाने ज्ञानयोगाची दुःशकता व सप्रमादता सांगितली जाईल.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मच्छेषभूत</span>
+    <span class="word-iast">maccheṣabhūta</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: मच्छेषभूतं</div>
+  <p class="word-meaning lang-en">being My remainder, existing for My purpose</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझे शेषभूत</p>
+  <div class="word-usage">
+    <div class="deva">सर्वम् आत्मवस्तु मच्छरीरतया मच्छेषभूतम्।</div>
+    <div class="usage-iast">sarvam ātmavastu maccharīratayā maccheṣabhūtam.</div>
+    <div class="usage-meaning lang-en">All self-reality, as My body, exists for My purpose.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व आत्मवस्तु माझे शरीर या नात्याने माझे शेषभूत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मदेकप्रवर्त्य</span>
+    <span class="word-iast">madekapravartya</span>
+  </div>
+  <div><span class="word-grammar">gerundive, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: मदेकप्रवर्त्त्यम्</div>
+  <p class="word-meaning lang-en">to be impelled by Me alone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ माझ्याकडून प्रवर्तनीय</p>
+  <div class="word-usage">
+    <div class="deva">आत्मवस्तु मदेकप्रवर्त्यम् इति मे मतम्।</div>
+    <div class="usage-iast">ātmavastu madekapravartyam iti me matam.</div>
+    <div class="usage-meaning lang-en">&#x27;Self-reality is impelled by Me alone&#x27; — this is My doctrine.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;आत्मवस्तु केवळ माझ्याकडून प्रवर्तनीय&#x27; — हे माझे मत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अचेतस्</span>
+    <span class="word-iast">acetas</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative/accusative plural</span></div>
+  <div class="word-form">In this verse: अचेतसः</div>
+  <p class="word-meaning lang-en">mindless, without discernment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अचेतस्, विवेकशून्य</p>
+  <div class="word-usage">
+    <div class="deva">वस्तुयाथात्म्यनिश्चयाभावात् अचेतसः।</div>
+    <div class="usage-iast">vastuyāthātmyaniścayābhāvāt acetasaḥ.</div>
+    <div class="usage-meaning lang-en">For lack of ascertaining things&#x27; true nature, they are mindless.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वस्तुयाथात्म्यनिश्चयाच्या अभावी ते अचेतस आहेत.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja condenses his whole Vedānta into &#x27;my doctrine&#x27; (me matam): selves as śarīra, ādhāra-supported, śeṣa, mad-eka-pravartya. To reject this is not mere disagreement but acetastva — mindlessness — because the mind&#x27;s very function (vastu-yāthātmya-niścaya) fails. The verse&#x27;s threat is thus philosophical, not personal: losing the śarīra-śarīri vision is losing reality itself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज आपले संपूर्ण वेदान्त &#x27;माझे मत&#x27; (मे मतम्) यात संक्षिप्त करतात: आत्मे शरीर म्हणून, आधाराने धारण केलेले, शेष, मदेकप्रवर्त्य. याचा नकार म्हणजे केवळ मतभेद नव्हे, तर अचेतस्त्व — विवेकशून्यता — कारण चित्ताचेच कार्य (वस्तुयाथात्म्यनिश्चय) निष्फळ ठरते. श्लोकातील धमकी त्यामुळे वैयक्तिक नसून तात्त्विक आहे: शरीर-शरीरी दृष्टी गमावणे म्हणजे वास्तवच गमावणे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar">pronoun (relative), masculine nominative plural</span></div>
+  <div class="word-form">In this verse: ये</div>
+  <p class="word-meaning lang-en">who</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे</p>
+  <div class="word-usage">
+    <div class="deva">ये न पठन्ति ते न जानन्ति।</div>
+    <div class="usage-iast">ye na paṭhanti te na jānanti.</div>
+    <div class="usage-meaning lang-en">Those who do not read do not know.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे वाचत नाहीत ते जाणत नाहीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">but</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण</p>
+  <div class="word-usage">
+    <div class="deva">ये तु निन्दन्ति ते पतन्ति।</div>
+    <div class="usage-iast">ye tu nindanti te patanti.</div>
+    <div class="usage-meaning lang-en">Those who revile, however, fall.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण जे निंदा करतात ते पडतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar">pronoun (demonstrative), neuter accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">एतत् सत्यं जानीहि।</div>
+    <div class="usage-iast">etat satyaṁ jānīhi.</div>
+    <div class="usage-meaning lang-en">Know this to be true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे सत्य म्हणून जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभ्यसूयन्तः</span>
+    <span class="word-iast">abhyasūyantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle, masculine, nominative plural (अभि-असूयत्)</span></div>
+  <div class="word-form">In this verse: त्वेतदभ्यसूयन्तो (तु + एतत् + अभ्यसूयन्तः)</div>
+  <p class="word-meaning lang-en">cavilling at, finding fault with</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असूया बाळगणारे</p>
+  <div class="word-usage">
+    <div class="deva">गुरुमभ्यसूयन्तो मूढाः।</div>
+    <div class="usage-iast">gurum abhyasūyanto mūḍhāḥ.</div>
+    <div class="usage-meaning lang-en">The deluded carp at the teacher.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूढ गुरूवर दोष काढतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही</p>
+  <div class="word-usage">
+    <div class="deva">न कुर्यात् पापम्।</div>
+    <div class="usage-iast">na kuryāt pāpam.</div>
+    <div class="usage-meaning lang-en">One should not commit sin.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाप करू नये.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्था</span>
+    <span class="word-iast">sthā</span>
+  </div>
+  <div><span class="word-grammar">verb, root अनु-√स्था (to follow, practise), present, 3rd person plural</span></div>
+  <div class="word-form">In this verse: अनुतिष्ठन्ति</div>
+  <p class="word-meaning lang-en">they follow, practise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते आचरतात</p>
+  <div class="word-usage">
+    <div class="deva">शिष्याः गुरुम् अनुतिष्ठन्ति।</div>
+    <div class="usage-iast">śiṣyāḥ gurum anutiṣṭhanti.</div>
+    <div class="usage-meaning lang-en">Pupils follow the teacher.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिष्य गुरुंचे अनुकरण करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, genitive singular</span></div>
+  <div class="word-form">In this verse: मे</div>
+  <p class="word-meaning lang-en">my</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझे</p>
+  <div class="word-usage">
+    <div class="deva">मे वचनं पालय।</div>
+    <div class="usage-iast">me vacanaṁ pālaya.</div>
+    <div class="usage-meaning lang-en">Keep my word.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझे वचन पाळ.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मतम्</span>
+    <span class="word-iast">matam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: मे मतम् (मे + मतम्)</div>
+  <p class="word-meaning lang-en">teaching, doctrine, considered view</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मत, तत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">गुरोर्मतमनुतिष्ठ।</div>
+    <div class="usage-iast">guror matam anutiṣṭha.</div>
+    <div class="usage-meaning lang-en">Follow the teacher’s doctrine.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूच्या मताचे अनुष्ठान कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वज्ञानविमूढान्</span>
+    <span class="word-iast">sarvajñānavimūḍhān</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, accusative plural</span></div>
+  <div class="word-form">In this verse: सर्वज्ञानविमूढांस्तान् (सर्वज्ञानविमूढान् + तान्)</div>
+  <p class="word-meaning lang-en">deluded in all knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व ज्ञानात विमूढ</p>
+  <div class="word-usage">
+    <div class="deva">सर्वज्ञानविमूढान् त्यज।</div>
+    <div class="usage-iast">sarvajñānavimūḍhān tyaja.</div>
+    <div class="usage-meaning lang-en">Abandon those deluded in all knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व ज्ञानात विमूढांचा त्याग कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun (demonstrative), masculine accusative plural</span></div>
+  <div class="word-form">In this verse: तान्</div>
+  <p class="word-meaning lang-en">them</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांना</p>
+  <div class="word-usage">
+    <div class="deva">तान् मा निन्द।</div>
+    <div class="usage-iast">tān mā ninda.</div>
+    <div class="usage-meaning lang-en">Do not revile them.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांची निंदा करू नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्धि</span>
+    <span class="word-iast">viddhi</span>
+  </div>
+  <div><span class="word-grammar">verb, √विद्, imperative 2nd person singular</span></div>
+  <div class="word-form">In this verse: तान्विद्धि (तान् + विद्धि)</div>
+  <p class="word-meaning lang-en">know</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाण</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वं विद्धि।</div>
+    <div class="usage-iast">tattvaṁ viddhi.</div>
+    <div class="usage-meaning lang-en">Know the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्व जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नष्टान्</span>
+    <span class="word-iast">naṣṭān</span>
+  </div>
+  <div><span class="word-grammar">past passive participle, masculine, accusative plural (√नश् + क्त)</span></div>
+  <div class="word-form">In this verse: नष्टानचेतसः (नष्टान् + अचेतसः)</div>
+  <p class="word-meaning lang-en">lost, ruined, destroyed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नष्ट झालेले</p>
+  <div class="word-usage">
+    <div class="deva">नष्टान् मा शोच।</div>
+    <div class="usage-iast">naṣṭān mā śoca.</div>
+    <div class="usage-meaning lang-en">Do not grieve for the lost.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नष्टांसाठी शोक करू नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अचेतसः</span>
+    <span class="word-iast">acetasaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, accusative plural (अ-चेतस्)</span></div>
+  
+  <p class="word-meaning lang-en">mindless, devoid of discernment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अचेतस, विवेकहीन</p>
+  <div class="word-usage">
+    <div class="deva">अचेतसः पतन्ति।</div>
+    <div class="usage-iast">acetasaḥ patanti.</div>
+    <div class="usage-meaning lang-en">The mindless fall.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विवेकहीन पडतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The stern converse of the promise: contempt for the teaching is self-destruction. Asūyā — carping, fault-finding — is not intellectual honesty but a disease of the heart that closes the very ears through which salvation might enter.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आश्वासनाची कठोर उलट बाजू: शिक्षणाचा तिरस्कार म्हणजे आत्मनाश. असूया — कुरकुर, दोषदृष्टी — ही बौद्धिक प्रामाणिकता नसून हृदयाचा रोग आहे जो मोक्ष प्रवेश करू शकेल तेच कान बंद करतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara identifies asūyā — fault-finding toward the teaching — as the subtlest poison: it blocks even the hearing that could save. The caviller does not merely disagree; he seals his own ears.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य असूया — शिक्षणाबद्दल दोषदृष्टी — हा सूक्ष्मतम विष मानतात: ती वाचवू शकणाऱ्या श्रवणालाच अडवते. दोष काढणारा केवळ मतभेद करत नाही; तो आपलेच कान बंद करतो.</p></div></div><div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva is severe: rejection of the Lord&#x27;s word is the root of ruin. The asūyaka cuts his own lifeline — deluded in all knowledge, he drifts toward destruction by his own choice.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य कठोर आहेत: भगवंताच्या वचनाचा नकार हाच नाशाचे मूळ. असूयक आपलीच जीवनरेषा तोडतो — सर्व ज्ञानात विमूढ होऊन तो आपल्याच निवडीने नाशाकडे वाहतो.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvarī&#x27;s image: the caviller is like one who spits at the moon — the moon is undefiled; only his own face is soiled. Contempt for the teaching harms no one but the contemner.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वरीचे उदाहरण: दोष काढणारा चंद्रावर थुंकणाऱ्यासारखा — चंद्र अमलिनच राहतो; केवळ त्याचेच तोंड माखते. शिक्षणाचा तिरस्कार तिरस्कार करणाऱ्याव्यतिरिक्त कोणालाही हानी करत नाही.</p></div></div>
+
+<div class="pagenav"><a href="verse-31.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 31</div></a><a class="next" href="verse-33.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 33</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

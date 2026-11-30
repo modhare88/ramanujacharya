@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 30 — Rāmānujācārya: “प्रह्लादश्चास्मि दैत्यानां कालः कलयतामहम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 30 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 30</span>
+</div>
+<h1>Verse 30</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">प्रह्लादश्चास्मि दैत्यानां कालः कलयतामहम्।<br>मृगाणां च मृगेन्द्रोऽहं वैनतेयश्च पक्षिणाम्॥३०॥</div>
+  <div class="verse-iast">prahlādaś cāsmi daityānāṁ kālaḥ kalayatām aham.<br>mṛgāṇāṁ ca mṛgendro &#x27;haṁ vainateyaś ca pakṣiṇām..30..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">प्रह्लादः च अस्मि दैत्यानाम् कालः कलयताम् अहम्।<br>मृगाणाम् च मृगेन्द्रः अहम् वैनतेयः च पक्षिणाम्॥</div><div class="vig-iast">prahlādaḥ ca asmi daityānām kālaḥ kalayatām aham.<br>mṛgāṇām ca mṛgendraḥ aham vainateyaḥ ca pakṣiṇām..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">दैत्यानाम् प्रह्लादः च अस्मि । कलयताम् कालः अहम् । मृगाणाम् च मृगेन्द्रः अहम् । पक्षिणाम् वैनतेयः च (अस्मि) ॥</div><div class="vig-iast">daityānām prahlādaḥ ca asmi | kalayatām kālaḥ aham | mṛgāṇām ca mṛgendraḥ aham | pakṣiṇām vainateyaḥ ca (asmi) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of the Daityas I am Prahlāda; of reckoners I am Time; of beasts I am the lion; and of birds, Garuḍa (Vainateya).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दैत्यांमध्ये मी प्रह्लाद आहे; कलयतांमध्ये (गणना करणाऱ्यांमध्ये) मी काल आहे; पशूंमध्ये मी मृगेंद्र (सिंह) आहे; आणि पक्ष्यांमध्ये वैनतेय (गरुड) आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-30.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.30।।अनर्थप्रेप्सुतया गणयतां मध्ये<br>कालः<br>मृत्युः अहम्।</div>
+  <div class="bhashya-iast">। । 10.30 । । anarthaprepsutayā gaṇayatāṃ madhye kālaḥ mṛtyuḥ aham ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Among those who reckon (calculate), impelled by desire for what is harmful, Time — that is, Death — is I.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अनर्थाची इच्छा बाळगून गणना करणाऱ्यांमध्ये काल, म्हणजे मृत्यू, मी आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनर्थप्रेप्सु</span>
+    <span class="word-iast">anarthaprepsutayā</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine, instrumental singular (an-artha + pra-√āp, desiderative)</span></div>
+  <div class="word-form">In this verse: अनर्थप्रेप्सुतया</div>
+  <p class="word-meaning lang-en">desiring what is harmful or useless; impelled by desire for evil</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनर्थप्रेप्सु, अनर्थाची (अहिताची) इच्छा बाळगणारा</p>
+  <div class="word-usage">
+    <div class="deva">अनर्थप्रेप्सुतया गणयतां मध्ये कालः मृत्युः अस्ति।</div>
+    <div class="usage-iast">anarthaprepsutayā gaṇayatāṁ madhye kālaḥ mṛtyuḥ asti.</div>
+    <div class="usage-meaning lang-en">Among those who reckon out of desire for what is harmful, Time is Death.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनर्थाची इच्छा बाळगून गणना करणाऱ्यांमध्ये काल हा मृत्यू आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गणयत्</span>
+    <span class="word-iast">gaṇayatām</span>
+  </div>
+  <div><span class="word-grammar">present participle, masculine, genitive plural (√gaṇ)</span></div>
+  <div class="word-form">In this verse: गणयतां</div>
+  <p class="word-meaning lang-en">one who counts, reckons or calculates</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गणना करणारा, मोजणारा</p>
+  <div class="word-usage">
+    <div class="deva">गणयतां मध्ये कालः अस्ति।</div>
+    <div class="usage-iast">gaṇayatāṁ madhye kālaḥ asti.</div>
+    <div class="usage-meaning lang-en">Among those who reckon, Time is present.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गणना करणाऱ्यांमध्ये काल आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृत्यु</span>
+    <span class="word-iast">mṛtyuḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular (√mṛ)</span></div>
+  <div class="word-form">In this verse: मृत्युः</div>
+  <p class="word-meaning lang-en">death; here, Time as death</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृत्यू; येथे मृत्युरूप काल</p>
+  <div class="word-usage">
+    <div class="deva">कालः मृत्युः अस्ति।</div>
+    <div class="usage-iast">kālaḥ mṛtyuḥ asti.</div>
+    <div class="usage-meaning lang-en">Time is Death.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काल हा मृत्यू आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja glosses kāla as death (mṛtyu), and pointedly as the death that overtakes those who calculate out of desire for what is harmful (anarthaprepsutayā) — Time is the Lord as the reckoner who brings the schemer&#x27;s plans to nothing. Note that the commentary as supplied glosses only this clause; Prahlāda, the lion and Garuḍa receive no explicit gloss here.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज कालाचा अर्थ मृत्यू असा करतात — आणि विशेषतः अनर्थाची इच्छा बाळगून गणना करणाऱ्यांवर येणारा मृत्यू — काळ हा भगवान् आहे, जो कुटिल योजनाकारांच्या योजना निष्फळ करणारा गणनाकार आहे. येथे दिलेले भाष्य केवळ या भागाचे स्पष्टीकरण करते, हे लक्षात घ्यावे; प्रह्लाद, सिंह आणि गरुड यांचे येथे स्पष्ट स्पष्टीकरण दिलेले नाही.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रह्लादः</span>
+    <span class="word-iast">prahlādaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: प्रह्लादश् (before च, visarga becomes श्)</div>
+  <p class="word-meaning lang-en">Prahlāda (the devotee-son of Hiraṇyakaśipu)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रह्लाद</p>
+  <div class="word-usage">
+    <div class="deva">प्रह्लादो भक्तश्रेष्ठः।</div>
+    <div class="usage-iast">prahlādo bhaktaśreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Prahlāda is the chief of devotees.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रह्लाद भक्तांमध्ये श्रेष्ठ आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (conjunction)</span></div>
+  <div class="word-form">In this verse: चास्मि (च + अस्मि by sandhi)</div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">प्रह्लादश्चास्मि।</div>
+    <div class="usage-iast">prahlādaś cāsmi.</div>
+    <div class="usage-meaning lang-en">And I am Prahlāda.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि मी प्रह्लाद आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मि</span>
+    <span class="word-iast">asmi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अस्, present 1st person singular</span></div>
+  
+  <p class="word-meaning lang-en">I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आहे</p>
+  <div class="word-usage">
+    <div class="deva">अस्मि प्रह्लादः।</div>
+    <div class="usage-iast">asmi prahlādaḥ.</div>
+    <div class="usage-meaning lang-en">I am Prahlāda.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी प्रह्लाद आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दैत्यानाम्</span>
+    <span class="word-iast">daityānām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural (of दैत्य)</span></div>
+  
+  <p class="word-meaning lang-en">of the Daityas (demons, sons of Diti)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दैत्यांचा</p>
+  <div class="word-usage">
+    <div class="deva">दैत्यानां प्रह्लादः श्रेष्ठः।</div>
+    <div class="usage-iast">daityānāṁ prahlādaḥ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Of the Daityas, Prahlāda is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दैत्यांमध्ये प्रह्लाद श्रेष्ठ आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कालः</span>
+    <span class="word-iast">kālaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">Time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काल</p>
+  <div class="word-usage">
+    <div class="deva">कालः सर्वं कलयति।</div>
+    <div class="usage-iast">kālaḥ sarvaṁ kalayati.</div>
+    <div class="usage-meaning lang-en">Time reckons (counts) all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काळ सर्वांची गणना करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कलयताम्</span>
+    <span class="word-iast">kalayatām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural</span></div>
+  <div class="word-form">In this verse: कलयतामहम् (joined with अहम् by sandhi)</div>
+  <p class="word-meaning lang-en">of reckoners, of those who count/measure</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कलयतांचा (गणना करणाऱ्यांचा)</p>
+  <div class="word-usage">
+    <div class="deva">कलयतामहं कालः।</div>
+    <div class="usage-iast">kalayatām ahaṁ kālaḥ.</div>
+    <div class="usage-meaning lang-en">Of reckoners I am Time.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गणना करणाऱ्यांमध्ये मी काल आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं कालः।</div>
+    <div class="usage-iast">ahaṁ kālaḥ.</div>
+    <div class="usage-meaning lang-en">I am Time.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी काल आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृगाणाम्</span>
+    <span class="word-iast">mṛgāṇām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural (of मृग)</span></div>
+  
+  <p class="word-meaning lang-en">of beasts, of wild animals</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पशूंचा</p>
+  <div class="word-usage">
+    <div class="deva">मृगाणां मृगेन्द्रः श्रेष्ठः।</div>
+    <div class="usage-iast">mṛgāṇāṁ mṛgendraḥ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Of beasts, the lion is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पशूंमध्ये सिंह श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृगेन्द्रः</span>
+    <span class="word-iast">mṛgendraḥ</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine nominative singular (मृग-इन्द्र)</span></div>
+  <div class="word-form">In this verse: मृगेन्द्रोऽहं (मृगेन्द्रः + अहम् by sandhi)</div>
+  <p class="word-meaning lang-en">king of beasts, the lion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृगेंद्र (सिंह)</p>
+  <div class="word-usage">
+    <div class="deva">मृगेन्द्रो वनराजः।</div>
+    <div class="usage-iast">mṛgendro vanarājaḥ.</div>
+    <div class="usage-meaning lang-en">The lion is the king of the forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सिंह वनराज आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वैनतेयः</span>
+    <span class="word-iast">vainateyaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine nominative singular (विनता-पुत्र)</span></div>
+  <div class="word-form">In this verse: वैनतेयश् (before च, visarga becomes श्)</div>
+  <p class="word-meaning lang-en">Vainateya (Garuḍa, son of Vinatā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैनतेय (गरुड)</p>
+  <div class="word-usage">
+    <div class="deva">वैनतेयः पक्षिराजः।</div>
+    <div class="usage-iast">vainateyaḥ pakṣirājaḥ.</div>
+    <div class="usage-meaning lang-en">Vainateya is the king of birds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैनतेय पक्षिराज आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पक्षिणाम्</span>
+    <span class="word-iast">pakṣiṇām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural (of पक्षिन्)</span></div>
+  
+  <p class="word-meaning lang-en">of birds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पक्ष्यांचा</p>
+  <div class="word-usage">
+    <div class="deva">पक्षिणां वैनतेयः श्रेष्ठः।</div>
+    <div class="usage-iast">pakṣiṇāṁ vainateyaḥ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Of birds, Vainateya is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पक्ष्यांमध्ये वैनतेय श्रेष्ठ आहेत.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Among the Daityas (demons), Prahlāda — the child-devotee who would not abandon Hari though born in a demonic house: devotion outshines birth. Among reckoners, Kāla — Time, that counts and consumes all (the prelude to the cosmic form of chapter 11). Among beasts, the lion (mṛgendra, king of animals); among birds, Vainateya — Garuḍa, son of Vinatā, the Lord&#x27;s own mount.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दैत्यांमध्ये (दानवांमध्ये) प्रह्लाद — दानवी घरात जन्मूनही हरीला न सोडणारा बालभक्त: भक्ती जन्मापेक्षा तेजस्वी ठरते. कलयतांमध्ये (गणना करणाऱ्यांमध्ये) काल — सर्वांची गणना करणारा आणि भक्षण करणारा काळ (अकराव्या अध्यायाच्या विश्वरूपाची पूर्वतयारी). पशूंमध्ये मृगेंद्र (सिंह); पक्ष्यांमध्ये वैनतेय — गरुड, विनतेचा पुत्र, भगवंतांचे स्वतःचे वाहन.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda&#x27;s beloved example: Prahlāda, the great devotee born in a demonic family — devotion, not birth, determines excellence. Among Daityas the Lord&#x27;s glory shines as the child-saint who would not abandon Hari. And kālaḥ kalayatām — Time among reckoners — the all-devouring Time that will be revealed in chapter 11.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपादांचे लाडके उदाहरण: प्रह्लाद, दानवी कुळात जन्मलेला महान भक्त — जन्म नव्हे, भक्तीच उत्कृष्टता ठरवते. दैत्यांमध्ये भगवंतांचे माहात्म्य हरीला न सोडणाऱ्या बालसंताच्या रूपात चमकते. आणि कालः कलयताम् — गणना करणाऱ्यांमध्ये काळ — अकराव्या अध्यायात प्रकट होणारा सर्वभक्षक काळ.</p></div></div><div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara notes the two poles: Prahlāda among Daityas — the devotee supreme even among demons, proving devotion transcends birth — and kāla among reckoners, Time that counts and consumes all. Mṛgendra among beasts, Vainateya among birds: each class yields its king to the Lord&#x27;s glory.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य दोन ध्रुव लक्षात घेतात: दैत्यांमध्ये प्रह्लाद — दानवांमध्येही सर्वोच्च भक्त, जे भक्ती जन्मापलीकडे जाते हे सिद्ध करते — आणि कलयतांमध्ये काल, सर्वांची गणना करणारा आणि भक्षण करणारा काळ. पशूंमध्ये मृगेंद्र, पक्ष्यांमध्ये वैनतेय: प्रत्येक वर्ग आपला राजा भगवंतांच्या माहात्म्याला अर्पण करतो.</p></div></div><div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja dwells on Prahlāda: the Lord&#x27;s glory among the Daityas is not their might but their devotee. This is the heart of Rāmānuja&#x27;s teaching — the Lord cherishes the prapanna wherever he is born, and the humblest devotee outshines the mightiest demon.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज प्रह्लादावर स्थिर होतात: दैत्यांमध्ये भगवंतांचे माहात्म्य त्यांचे बळ नसून त्यांचा भक्त आहे. हेच रामानुजांच्या शिकवणीचे हृदय आहे — भगवंत प्रपन्नाला तो कुठेही जन्मला तरी जपतात, आणि नम्रतम भक्तही बलाढ्यतम दानवापेक्षा तेजस्वी ठरतो.</p></div></div>
+
+<div class="pagenav"><a href="verse-29.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 29</div></a><a class="next" href="verse-31.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 31</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

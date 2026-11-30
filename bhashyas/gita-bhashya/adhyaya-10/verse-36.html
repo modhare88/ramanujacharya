@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 36 — Rāmānujācārya: “द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 36 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 36</span>
+</div>
+<h1>Verse 36</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">द्यूतं छलयतामस्मि तेजस्तेजस्विनामहम्।<br>जयोऽस्मि व्यवसायोऽस्मि सत्त्वं सत्त्ववतामहम्॥३६॥</div>
+  <div class="verse-iast">dyūtaṁ chalayatām asmi tejas tejasvinām aham.<br>jayo &#x27;smi vyavasāyo &#x27;smi sattvaṁ sattvavatām aham..36..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">द्यूतम् छलयताम् अस्मि तेजः तेजस्विनाम् अहम्।<br>जयः अस्मि व्यवसायः अस्मि सत्त्वम् सत्त्ववताम् अहम्॥</div><div class="vig-iast">dyūtam chalayatām asmi tejaḥ tejasvinām aham.<br>jayaḥ asmi vyavasāyaḥ asmi sattvam sattvavatām aham..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">छलयताम् द्यूतम् अस्मि । तेजस्विनाम् तेजः अहम् । जयः अस्मि । व्यवसायः अस्मि । सत्त्ववताम् सत्त्वम् अहम् ॥</div><div class="vig-iast">chalayatām dyūtam asmi | tejasvinām tejaḥ aham | jayaḥ asmi | vyavasāyaḥ asmi | sattvavatām sattvam aham ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of cheats I am gambling; of the splendid I am splendour; I am victory, I am resolve; I am the goodness of the good.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>छलयतांमध्ये (फसवणाऱ्यांमध्ये) मी द्यूत आहे; तेजस्व्यांमध्ये मी तेज आहे; मी जय आहे; मी व्यवसाय (निश्चय) आहे; सत्त्ववतांमध्ये (सज्जनांमध्ये) मी सत्त्व आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-36.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.36।।छलं कुर्वतां छलास्पदेषु अक्षादिलक्षणम्<br>द्यूतम्<br>अहम्। जेतृ़णां<br>जयः<br>अस्मि? व्यवसायिनां<br>व्यवसायः,<br>अस्मि? सत्त्वतां सत्त्वं<br>महामनस्त्वम्।</div>
+  <div class="bhashya-iast">। । 10.36 । । chalaṃ kurvatāṃ chalāspadeṣu akṣādilakṣaṇam dyūtam aham । jetṛ़ṇāṃ jayaḥ asmi? vyavasāyināṃ vyavasāyaḥ, asmi? sattvatāṃ sattvaṃ mahāmanastvam ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Among those who practise deceit, I am gambling — dice and the like — which is the resort of deceit. I am victory among conquerors, and resolve among the resolute. Among the good I am goodness, that is, greatness of mind.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>छल करणाऱ्यांमध्ये, छलाचे आश्रयस्थान असलेले अक्षादी (फासे इत्यादी) लक्षण असलेले द्यूत मी आहे. जेत्यांमध्ये मी जय आहे, आणि व्यवसायी (निश्चयी) लोकांमध्ये मी व्यवसाय (निश्चय) आहे. सत्त्ववान लोकांमध्ये मी सत्त्व आहे, म्हणजे मनाची थोरवी.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द्यूत</span>
+    <span class="word-iast">dyūtam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: द्यूतम्</div>
+  <p class="word-meaning lang-en">gambling, play with dice</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>द्यूत, फासांचा खेळ, जुगार</p>
+  <div class="word-usage">
+    <div class="deva">द्यूतम् छलस्य आस्पदम् अस्ति।</div>
+    <div class="usage-iast">dyūtam chalasya āspadam asti.</div>
+    <div class="usage-meaning lang-en">Gambling is the resort of deceit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>द्यूत हे छलाचे आश्रयस्थान आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जय</span>
+    <span class="word-iast">jayaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: जयः</div>
+  <p class="word-meaning lang-en">victory, conquest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विजय</p>
+  <div class="word-usage">
+    <div class="deva">जेतृणां जयः भगवान् एव।</div>
+    <div class="usage-iast">jetṛṇāṁ jayaḥ bhagavān eva.</div>
+    <div class="usage-meaning lang-en">The victory of conquerors is the Lord Himself.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेत्यांचा जय हा भगवानच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यवसाय</span>
+    <span class="word-iast">vyavasāyaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: व्यवसायः</div>
+  <p class="word-meaning lang-en">resolve, firm determination, enterprise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निश्चय, दृढ संकल्प</p>
+  <div class="word-usage">
+    <div class="deva">व्यवसायः सिद्धेः मूलम् अस्ति।</div>
+    <div class="usage-iast">vyavasāyaḥ siddheḥ mūlam asti.</div>
+    <div class="usage-meaning lang-en">Resolve is the root of success.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निश्चय हे सिद्धीचे मूळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्त्व</span>
+    <span class="word-iast">sattvaṁ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: सत्त्वं</div>
+  <p class="word-meaning lang-en">goodness, strength and greatness of mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्त्व, मनाची थोरवी</p>
+  <div class="word-usage">
+    <div class="deva">सत्त्वं महामनस्त्वम् इति उच्यते।</div>
+    <div class="usage-iast">sattvaṁ mahāmanastvam iti ucyate.</div>
+    <div class="usage-meaning lang-en">&#x27;Sattva&#x27; is called greatness of mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;सत्त्व&#x27; म्हणजे मनाची थोरवी असे म्हणतात.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Nothing sharply distinctive here: Rāmānuja glosses the verse word by word, without drawing a doctrinal contrast. His one notable touch is reading sattva as mahāmanastva — greatness of mind — so the Lord&#x27;s presence among the good is His magnanimity of spirit.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथे विशेष वेगळे असे काही नाही: रामानुजाचार्य श्लोकाचा शब्दशः अर्थ सांगतात, कोणताही सैद्धान्तिक विरोध मांडत नाहीत. त्यांची एक लक्षणीय नोंद म्हणजे सत्त्वाचा अर्थ &#x27;महामनस्त्व&#x27; — मनाची थोरवी — असा करणे; म्हणजे सज्जनांमध्ये भगवंताची उपस्थिती ही त्यांच्या मनाच्या थोरवीच्या रूपात आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द्यूतम्</span>
+    <span class="word-iast">dyūtam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter accusative/nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">gambling, dice-play</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>द्यूत</p>
+  <div class="word-usage">
+    <div class="deva">द्यूतं छलयतां श्रेष्ठम्।</div>
+    <div class="usage-iast">dyūtaṁ chalayatāṁ śreṣṭham.</div>
+    <div class="usage-meaning lang-en">Gambling is the chief of cheats.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फसवणाऱ्यांमध्ये द्यूत श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">छलयताम्</span>
+    <span class="word-iast">chalayatām</span>
+  </div>
+  <div><span class="word-grammar">present participle of √छल् (to deceive), masculine genitive plural</span></div>
+  <div class="word-form">In this verse: छलयतामस्मि (joined with अस्मि by sandhi)</div>
+  <p class="word-meaning lang-en">of cheats, of deceivers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>छलयतांचा</p>
+  <div class="word-usage">
+    <div class="deva">छलयतामस्मि द्यूतम्।</div>
+    <div class="usage-iast">chalayatām asmi dyūtam.</div>
+    <div class="usage-meaning lang-en">Of cheats I am gambling.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फसवणाऱ्यांमध्ये मी द्यूत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मि</span>
+    <span class="word-iast">asmi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अस्, present 1st person singular</span></div>
+  
+  <p class="word-meaning lang-en">I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आहे</p>
+  <div class="word-usage">
+    <div class="deva">अस्मि तेजः।</div>
+    <div class="usage-iast">asmi tejaḥ.</div>
+    <div class="usage-meaning lang-en">I am splendour.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी तेज आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तेजः</span>
+    <span class="word-iast">tejaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  <div class="word-form">In this verse: तेजस्तेजस्विनाम् (joined with तेजस्विनाम् by sandhi)</div>
+  <p class="word-meaning lang-en">splendour, radiance, brilliance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेज</p>
+  <div class="word-usage">
+    <div class="deva">तेजस्तेजस्विनामहम्।</div>
+    <div class="usage-iast">tejas tejasvinām aham.</div>
+    <div class="usage-meaning lang-en">I am the splendour of the splendid.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी तेजस्व्यांचे तेज आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तेजस्विनाम्</span>
+    <span class="word-iast">tejasvinām</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine genitive plural (of तेजस्विन्)</span></div>
+  <div class="word-form">In this verse: तेजस्विनामहम् (joined with अहम् by sandhi)</div>
+  <p class="word-meaning lang-en">of the splendid, of the brilliant</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेजस्व्यांचा</p>
+  <div class="word-usage">
+    <div class="deva">तेजस्विनामहं तेजः।</div>
+    <div class="usage-iast">tejasvinām ahaṁ tejaḥ.</div>
+    <div class="usage-meaning lang-en">Of the splendid I am the splendour.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेजस्व्यांमध्ये मी तेज आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं जयः।</div>
+    <div class="usage-iast">ahaṁ jayaḥ.</div>
+    <div class="usage-meaning lang-en">I am victory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जयः</span>
+    <span class="word-iast">jayaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: जयोऽस्मि (जयः + अस्मि by sandhi)</div>
+  <p class="word-meaning lang-en">victory</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जय</p>
+  <div class="word-usage">
+    <div class="deva">जयोऽस्मि।</div>
+    <div class="usage-iast">jayo &#x27;smi.</div>
+    <div class="usage-meaning lang-en">I am victory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यवसायः</span>
+    <span class="word-iast">vyavasāyaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: व्यवसायोऽस्मि (व्यवसायः + अस्मि by sandhi)</div>
+  <p class="word-meaning lang-en">resolve, determined effort, enterprise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यवसाय, निश्चय</p>
+  <div class="word-usage">
+    <div class="deva">व्यवसायोऽस्मि।</div>
+    <div class="usage-iast">vyavasāyo &#x27;smi.</div>
+    <div class="usage-meaning lang-en">I am resolve.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी निश्चय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्त्वम्</span>
+    <span class="word-iast">sattvam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">goodness, essence, reality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">सत्त्वं सत्त्ववतामहम्।</div>
+    <div class="usage-iast">sattvaṁ sattvavatām aham.</div>
+    <div class="usage-meaning lang-en">I am the goodness of the good.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी सज्जनांचे सत्त्व आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्त्ववताम्</span>
+    <span class="word-iast">sattvavatām</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine genitive plural (of सत्त्ववत्)</span></div>
+  <div class="word-form">In this verse: सत्त्ववतामहम् (joined with अहम् by sandhi)</div>
+  <p class="word-meaning lang-en">of the good, of the virtuous</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्त्ववतांचा</p>
+  <div class="word-usage">
+    <div class="deva">सत्त्ववतामहं सत्त्वम्।</div>
+    <div class="usage-iast">sattvavatām ahaṁ sattvam.</div>
+    <div class="usage-meaning lang-en">Of the good I am the goodness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जनांमध्ये मी सत्त्व आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The most startling claim of the chapter: dyūtaṁ chalayatām — &#x27;of cheats, I am gambling.&#x27; Even in the gambler&#x27;s daring there is a divine spark — the Lord is the excellence in everything, not the vice itself. Then the ascent: tejas — the splendour of the splendid; jaya — victory; vyavasāya — resolute will; sattvaṁ sattvavatām — the goodness of the good. Nothing is utterly godless; yet the verse leads the eye upward, from the lowest excellence to the highest.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अध्यायाचा सर्वांत धक्कादायक दावा: द्यूतं छलयताम् — &#x27;फसवणाऱ्यांमध्ये मी द्यूत आहे.&#x27; जुगाऱ्याच्या धाडसातही दिव्य ठिणगी आहे — भगवंत प्रत्येक गोष्टीतील उत्कृष्टता आहेत, दुर्गुण स्वतः नव्हे. मग चढण: तेज — तेजस्व्यांचे तेज; जय — विजय; व्यवसाय — निश्चयी संकल्प; सत्त्वं सत्त्ववताम् — सज्जनांचे सत्त्व. काहीही पूर्णपणे ईश्वररहित नाही; तरीही श्लोक दृष्टी वर नेतो — खालच्या उत्कृष्टतेपासून वरच्याकडे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi read dyūtaṁ chalayatām with unflinching honesty: the Gītā does not pretend evil does not exist — even gambling among cheats has its pre-eminence, and the Lord is present there too. But the verse then ascends: tejas, jaya, vyavasāya, sattva — the divine qualities the seeker must cultivate. See God everywhere, but choose the good.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधी &#x27;द्यूतं छलयताम्&#x27; निर्भीड प्रामाणिकपणे वाचायचे: गीता पाप अस्तित्वात नाही असे भासवत नाही — फसवणाऱ्यांमधील द्यूतालाही श्रेष्ठत्व असते, आणि तिथेही भगवंत उपस्थित असतात. पण मग श्लोक चढतो: तेज, जय, व्यवसाय, सत्त्व — साधकाने जोपासावी अशी दिव्य गुण. ईश्वराला सर्वत्र पाहा, पण चांगल्याची निवड करा.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo&#x27;s integral vision: even dyūta — gambling — among cheats is a godhead in its perverse way, for the Divine excludes nothing. But the verse moves upward through tejas (splendour), jaya (victory), vyavasāya (resolve) to sattvaṁ sattvavatām — the essential goodness of the good — where the Divine is most at home.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंदांची समग्र दृष्टी: फसवणाऱ्यांमधील द्यूतही त्याच्या विकृत रीतीने देवतत्त्वच आहे, कारण दिव्य काहीही वगळत नाही. पण श्लोक तेज, जय, व्यवसाय यातून सत्त्वं सत्त्ववताम् — सज्जनांचे सारभूत सत्त्व — कडे चढतो, जिथे दिव्य सर्वांत घरी असते.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda drew courage from the verse&#x27;s ascent: from the gambler&#x27;s daring to tejas (the splendour of the splendid), jaya (victory), vyavasāya (resolute will) — these are the Lord&#x27;s glories in man. Cultivate resolve and splendour of character; the divine spark in you demands greatness, not littleness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंद श्लोकाच्या चढणीतून धैर्य घ्यायचे: जुगाऱ्याच्या धाडसापासून तेज (तेजस्व्यांचे तेज), जय, व्यवसाय (निश्चयी संकल्प) — हे मानवातील भगवंतांचे माहात्म्य आहे. निश्चय आणि चारित्र्याचे तेज जोपासा; तुमच्यातील दिव्य ठिणगी महानतेची मागणी करते, क्षुद्रतेची नव्हे.</p></div></div>
+
+<div class="pagenav"><a href="verse-35.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 35</div></a><a class="next" href="verse-37.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 37</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

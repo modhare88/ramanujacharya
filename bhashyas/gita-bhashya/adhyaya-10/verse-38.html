@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 38 — Rāmānujācārya: “दण्डो दमयतामस्मि नीतिरस्मि जिगीषताम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 38 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 38</span>
+</div>
+<h1>Verse 38</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">दण्डो दमयतामस्मि नीतिरस्मि जिगीषताम्।<br>मौनं चैवास्मि गुह्यानां ज्ञानं ज्ञानवतामहम्॥३८॥</div>
+  <div class="verse-iast">daṇḍo damayatām asmi nītir asmi jigīṣatām.<br>maunaṁ caivāsmi guhyānāṁ jñānaṁ jñānavatām aham..38..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">दण्डः दमयताम् अस्मि नीतिः अस्मि जिगीषताम्।<br>मौनम् च एव अस्मि गुह्यानाम् ज्ञानम् ज्ञानवताम् अहम्॥</div><div class="vig-iast">daṇḍaḥ damayatām asmi nītiḥ asmi jigīṣatām.<br>maunam ca eva asmi guhyānām jñānam jñānavatām aham..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">दमयताम् दण्डः अस्मि । जिगीषताम् नीतिः अस्मि । गुह्यानाम् मौनम् च एव अस्मि । ज्ञानवताम् ज्ञानम् अहम् ॥</div><div class="vig-iast">damayatām daṇḍaḥ asmi | jigīṣatām nītiḥ asmi | guhyānām maunam ca eva asmi | jñānavatām jñānam aham ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of punishers I am the rod (punishment); of those who seek victory I am statesmanship; of secrets I am silence; of the wise I am wisdom.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दमयतांमध्ये (दमन करणाऱ्यांमध्ये) मी दण्ड आहे; जिगीषतांमध्ये (विजय इच्छिणाऱ्यांमध्ये) मी नीती आहे; गुह्यांमध्ये (रहस्यांमध्ये) मी मौन आहे; ज्ञानवतांमध्ये मी ज्ञान आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-38.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.38।।नियमातिक्रमणे दण्डं कुर्वतां<br>दण्डः<br>अहम्। विजिगीषूणां जयोपायभूता<br>नीतिः अस्मि। गुह्यानां<br>सम्बन्धिषु गोपनेषु<br>मौनम् अस्मि? ज्ञानवतां ज्ञानं च अहम्।</div>
+  <div class="bhashya-iast">। । 10.38 । । niyamātikramaṇe daṇḍaṃ kurvatāṃ daṇḍaḥ aham । vijigīṣūṇāṃ jayopāyabhūtā nītiḥ asmi । guhyānāṃ sambandhiṣu gopaneṣu maunam asmi? jñānavatāṃ jñānaṃ ca aham ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Among those who inflict punishment for transgression of the rules, I am punishment. Among those desiring victory, I am statesmanship (nīti), which serves as the means to victory. Among secret things, in matters of concealment, I am silence. And among the wise, I am knowledge.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नियमांचे उल्लंघन झाल्यावर दण्ड करणाऱ्यांमध्ये मी दण्ड आहे. विजयाची इच्छा करणाऱ्यांमध्ये मी नीती आहे, जी विजयाचे साधन आहे. गुप्त गोष्टींमध्ये, गोपनाच्या बाबतींत, मी मौन आहे. आणि ज्ञानवान लोकांमध्ये मी ज्ञान आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दण्ड</span>
+    <span class="word-iast">daṇḍaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: दण्डः</div>
+  <p class="word-meaning lang-en">punishment, the rod of discipline</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दण्ड, शिक्षा</p>
+  <div class="word-usage">
+    <div class="deva">नियमातिक्रमे दण्डः क्रियते।</div>
+    <div class="usage-iast">niyamātikrame daṇḍaḥ kriyate.</div>
+    <div class="usage-meaning lang-en">Punishment is inflicted for transgression of rules.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नियमाचे उल्लंघन झाल्यावर दण्ड केला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नीति</span>
+    <span class="word-iast">nītiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: नीतिः</div>
+  <p class="word-meaning lang-en">statesmanship, policy, right conduct</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नीती, राजनय</p>
+  <div class="word-usage">
+    <div class="deva">नीतिः जयस्य उपायः अस्ति।</div>
+    <div class="usage-iast">nītiḥ jayasya upāyaḥ asti.</div>
+    <div class="usage-meaning lang-en">Policy is the means to victory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नीती हे विजयाचे साधन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मौन</span>
+    <span class="word-iast">maunam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: मौनम्</div>
+  <p class="word-meaning lang-en">silence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मौन</p>
+  <div class="word-usage">
+    <div class="deva">गुह्येषु मौनम् एव रक्षणम्।</div>
+    <div class="usage-iast">guhyeṣu maunam eva rakṣaṇam.</div>
+    <div class="usage-meaning lang-en">In secret matters, silence itself is the protection.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुप्त गोष्टींमध्ये मौन हेच रक्षण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञान</span>
+    <span class="word-iast">jñānaṁ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: ज्ञानं</div>
+  <p class="word-meaning lang-en">knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानवतां ज्ञानं भगवतः विभूतिः।</div>
+    <div class="usage-iast">jñānavatāṁ jñānaṁ bhagavataḥ vibhūtiḥ.</div>
+    <div class="usage-meaning lang-en">The knowledge of the wise is the Lord&#x27;s glory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी लोकांचे ज्ञान ही भगवंताची विभूती आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>No sharp doctrinal contrast here; Rāmānuja reads the verse as a straightforward catalogue, glossing nīti as the means to victory and silence as the guarding of secrets. The emphasis is simply that the Lord is present as the best of each kind, including the disciplines that restrain and order human life.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथे कोणताही तीव्र सैद्धान्तिक विरोध नाही; रामानुजाचार्य श्लोक एक सरळ सूची म्हणून वाचतात — नीती म्हणजे विजयाचे साधन आणि मौन म्हणजे रहस्यांचे रक्षण असे स्पष्ट करतात. भर एवढाच आहे की मानवी जीवनाला शिस्त लावणाऱ्या आणि सुव्यवस्थित करणाऱ्या शास्त्रांसह प्रत्येक प्रकारातील श्रेष्ठ रूपात भगवान उपस्थित आहेत.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दण्डः</span>
+    <span class="word-iast">daṇḍaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: दण्डो (before दमयताम्, visarga becomes ओ)</div>
+  <p class="word-meaning lang-en">rod, punishment, chastisement</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दण्ड</p>
+  <div class="word-usage">
+    <div class="deva">दण्डो दमयतां श्रेष्ठः।</div>
+    <div class="usage-iast">daṇḍo damayatāṁ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">The rod is the chief of punishers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिक्षा करणाऱ्यांमध्ये दण्ड श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दमयताम्</span>
+    <span class="word-iast">damayatām</span>
+  </div>
+  <div><span class="word-grammar">present participle of √दम् (causative), masculine genitive plural</span></div>
+  <div class="word-form">In this verse: दमयतामस्मि (joined with अस्मि by sandhi)</div>
+  <p class="word-meaning lang-en">of punishers, of those who restrain/subdue</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दमयतांचा</p>
+  <div class="word-usage">
+    <div class="deva">दमयतामस्मि दण्डः।</div>
+    <div class="usage-iast">damayatām asmi daṇḍaḥ.</div>
+    <div class="usage-meaning lang-en">Of punishers I am the rod.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिक्षा करणाऱ्यांमध्ये मी दण्ड आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मि</span>
+    <span class="word-iast">asmi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अस्, present 1st person singular</span></div>
+  
+  <p class="word-meaning lang-en">I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आहे</p>
+  <div class="word-usage">
+    <div class="deva">अस्मि नीतिः।</div>
+    <div class="usage-iast">asmi nītiḥ.</div>
+    <div class="usage-meaning lang-en">I am statesmanship.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी नीती आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नीतिः</span>
+    <span class="word-iast">nītiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine nominative singular</span></div>
+  <div class="word-form">In this verse: नीतिर् (before अस्मि, visarga becomes र्)</div>
+  <p class="word-meaning lang-en">policy, statesmanship, right conduct</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नीती</p>
+  <div class="word-usage">
+    <div class="deva">नीतिरस्मि जिगीषताम्।</div>
+    <div class="usage-iast">nītir asmi jigīṣatām.</div>
+    <div class="usage-meaning lang-en">I am statesmanship among those who seek victory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विजय इच्छिणाऱ्यांमध्ये मी नीती आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जिगीषताम्</span>
+    <span class="word-iast">jigīṣatām</span>
+  </div>
+  <div><span class="word-grammar">desiderative participle of √जि (to conquer), masculine genitive plural</span></div>
+  
+  <p class="word-meaning lang-en">of those who desire victory</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जिगीषतांचा</p>
+  <div class="word-usage">
+    <div class="deva">जिगीषतां नीतिः श्रेष्ठा।</div>
+    <div class="usage-iast">jigīṣatāṁ nītiḥ śreṣṭhā.</div>
+    <div class="usage-meaning lang-en">Of those who seek victory, statesmanship is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विजय इच्छिणाऱ्यांमध्ये नीती श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मौनम्</span>
+    <span class="word-iast">maunam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">silence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मौन</p>
+  <div class="word-usage">
+    <div class="deva">मौनं गुह्यानां श्रेष्ठम्।</div>
+    <div class="usage-iast">maunaṁ guhyānāṁ śreṣṭham.</div>
+    <div class="usage-meaning lang-en">Silence is the chief of secrets.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रहस्यांमध्ये मौन श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (conjunction)</span></div>
+  <div class="word-form">In this verse: चैवास्मि (च + एव + अस्मि by sandhi)</div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">मौनं चैवास्मि।</div>
+    <div class="usage-iast">maunaṁ caivāsmi.</div>
+    <div class="usage-meaning lang-en">And I am indeed silence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि मीच मौन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, only</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">अहमेव ज्ञानम्।</div>
+    <div class="usage-iast">aham eva jñānam.</div>
+    <div class="usage-meaning lang-en">I am indeed wisdom.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मीच ज्ञान आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुह्यानाम्</span>
+    <span class="word-iast">guhyānām</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter genitive plural (of गुह्य)</span></div>
+  
+  <p class="word-meaning lang-en">of secrets, of mysteries</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुह्यांचा</p>
+  <div class="word-usage">
+    <div class="deva">गुह्यानां मौनं श्रेष्ठम्।</div>
+    <div class="usage-iast">guhyānāṁ maunaṁ śreṣṭham.</div>
+    <div class="usage-meaning lang-en">Of secrets, silence is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रहस्यांमध्ये मौन श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानम्</span>
+    <span class="word-iast">jñānam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">wisdom, knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानं ज्ञानवतामहम्।</div>
+    <div class="usage-iast">jñānaṁ jñānavatām aham.</div>
+    <div class="usage-meaning lang-en">I am the wisdom of the wise.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी ज्ञानींचे ज्ञान आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानवताम्</span>
+    <span class="word-iast">jñānavatām</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine genitive plural (of ज्ञानवत्)</span></div>
+  <div class="word-form">In this verse: ज्ञानवतामहम् (joined with अहम् by sandhi)</div>
+  <p class="word-meaning lang-en">of the wise, of the knowledgeable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानवतांचा</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानवतामहं ज्ञानम्।</div>
+    <div class="usage-iast">jñānavatām ahaṁ jñānam.</div>
+    <div class="usage-meaning lang-en">Of the wise I am wisdom.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानींमध्ये मी ज्ञान आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं ज्ञानम्।</div>
+    <div class="usage-iast">ahaṁ jñānam.</div>
+    <div class="usage-meaning lang-en">I am wisdom.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी ज्ञान आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The catalog closes with the inward and the ethical: daṇḍa — the rod, just punishment — among those who restrain evil; nīti — wise policy, statesmanship — among those who seek (rightful) victory; mauna — silence — among secrets, the deepest secret of all; jñāna — wisdom — among the wise, their supreme possession. The greatest vibhūtis are silence and wisdom: the outer catalog resolves into inner stillness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>यादी आंतरिक आणि नैतिकतेने संपते: दण्ड — शिक्षा — दमयतांमध्ये (दमन करणाऱ्यांमध्ये); नीती — शहाणी राजनीती — जिगीषतांमध्ये (विजय इच्छिणाऱ्यांमध्ये); मौन — रहस्यांमध्ये, सर्वांत खोल रहस्य; ज्ञान — ज्ञानवतांमध्ये, त्यांचे सर्वोच्च धन. सर्वांत मोठी विभूती म्हणजे मौन आणि ज्ञान: बाह्य यादी आंतरिक शांतीत विरघळते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja sees the catalog&#x27;s crown: daṇḍa — just punishment that restrains the wicked; nīti — wise statesmanship for those who seek rightful victory; mauna — silence, the deepest of secrets; jñāna — wisdom, the supreme possession of the wise. The Lord&#x27;s glories culminate not in power but in righteousness, silence, and wisdom.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज यादीचा मुकुट पाहतात: दण्ड — दुष्टांना आवरणारी न्याय्य शिक्षा; नीती — योग्य विजय इच्छिणाऱ्यांसाठी शहाणपणाची राजनीती; मौन — रहस्यांमध्ये खोलतम; ज्ञान — ज्ञानींचे सर्वोच्च धन. भगवंतांची माहात्म्ये सत्तेत नव्हे, तर न्याय, मौन आणि ज्ञानात कळस पावतात.</p></div></div><div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva stresses daṇḍaḥ damayatām — the rod among punishers: the Lord as the upholder of justice who restrains evil. Power is His vibhūti only as righteous restraint; and jñānaṁ jñānavatām — wisdom among the wise — for true knowledge of Viṣṇu is the highest excellence of the intelligent.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य &#x27;दण्डः दमयताम्&#x27; वर भर देतात — शिक्षा करणाऱ्यांमध्ये दण्ड: पापाला आवरणारे न्यायाचे रक्षक म्हणून भगवंत. सत्ता त्यांची विभूती तेव्हाच असते जेव्हा ती न्याय्य संयमन असते; आणि ज्ञानं ज्ञानवताम् — ज्ञानींमध्ये ज्ञान — कारण विष्णूंचे खरे ज्ञान हेच बुद्धिमंतांची सर्वोच्च उत्कृष्टता आहे.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta contemplates maunaṁ guhyānām — silence among secrets — as the supreme mystery: the unsaid that contains all saying, the silence of consciousness in which all words dissolve. And jñāna among the wise: the self-luminous awareness that needs no other proof.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त &#x27;मौनं गुह्यानाम्&#x27; — रहस्यांमध्ये मौन — याचे परम रहस्य म्हणून चिंतन करतात: सर्व कथन सामावलेले अकथित, चैतन्याचे मौन ज्यात सर्व शब्द विरघळतात. आणि ज्ञानींमध्ये ज्ञान: स्वयंप्रकाश जाणीव जिला दुसऱ्या प्रमाणाची गरज नाही.</p></div></div>
+
+<div class="pagenav"><a href="verse-37.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 37</div></a><a class="next" href="verse-39.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 39</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 12 — Bhakti Yoga 5 — Rāmānujācārya: “क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 12 — Bhakti Yoga 5 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 12 — Bhakti Yoga</a><span>&rsaquo;</span><span class="here">Verse 5</span>
+</div>
+<h1>Verse 5</h1>
+<p class="meta">Adhyāya 12 — Bhakti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वादशोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">क्लेशोऽधिकतरस्तेषामव्यक्तासक्तचेतसाम्।<br>अव्यक्ता हि गतिर्दुःखं देहवद्भिरवाप्यते॥५॥</div>
+  <div class="verse-iast">kleśo &#x27;dhikataras teṣām avyaktāsakta-cetasām.<br>avyaktā hi gatir duḥkhaṁ dehavadbhir avāpyate..5..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">क्लेशः अधिकतरः तेषाम् अव्यक्तासक्तचेतसाम्।<br>अव्यक्ता हि गतिः दुःखम् देहवद्भिः अवाप्यते॥</div><div class="vig-iast">kleśaḥ adhikataraḥ teṣām avyaktāsaktacetasām.<br>avyaktā hi gatiḥ duḥkham dehavadbhiḥ avāpyate..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">अव्यक्तासक्तचेतसां तेषां क्लेशः अधिकतरः । अव्यक्ता गतिः हि देहवद्भिः दुःखम् अवाप्यते ॥</div><div class="vig-iast">avyaktāsaktacetasām teṣām kleśaḥ adhikataraḥ | avyaktā gatiḥ hi dehavadbhiḥ duḥkham avāpyate ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Greater is the toil for those whose minds are attached to the Unmanifest; for the goal of the Unmanifest is hard to attain for the embodied.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अव्यक्तावर ज्यांचे चित्त आसक्त आहे त्यांना मार्गात अधिकच कष्ट आहेत; कारण देहधाऱ्यांना अव्यक्ताची गती कष्टाने प्राप्त होते.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-12/verse-5.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।12.5।।<br>तेषाम् अव्यक्तासक्तचेतसां क्लेशः<br>तु अधिकतरः?<br>अव्यक्ता हि गतिः<br>अव्यक्तविषया मनोवृत्तिः<br>देहवद्भिः<br>देहात्माभिमानयुक्तैः दुःखेन<br>अवाप्यते<br>देहवन्तो हि देहम् एव आत्मानं मन्यन्ते।भगवन्तम् उपासीनानां युक्ततमत्वं सुव्यक्तम् आह --</div>
+  <div class="bhashya-iast">। । 12.5 । । teṣām avyaktāsaktacetasāṃ kleśaḥ tu adhikataraḥ? avyaktā hi gatiḥ avyaktaviṣayā manovṛttiḥ dehavadbhiḥ dehātmābhimānayuktaiḥ duḥkhena avāpyate dehavanto hi deham eva ātmānaṃ manyante । bhagavantam upāsīnānāṃ yuktatamatvaṃ suvyaktam āha --</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>But for those whose minds are attached to the unmanifest, the toil is greater. For the goal that is the unmanifest — a mental activity directed at the unmanifest — is attained with difficulty by the embodied, by those who identify the body with the self. For the embodied take the body itself to be the self. The Lord now states clearly how the worshippers of the Lord are the most perfect in yoga.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>परंतु ज्यांचे चित्त अव्यक्तावर आसक्त आहे, त्यांना कष्ट अधिकच आहे. कारण अव्यक्त ही गती — अव्यक्ताविषयीची मनोवृत्ती — देहधाऱ्यांना, देहाला आत्मा मानणाऱ्यांना, कष्टाने प्राप्त होते. देहधारी देहालाच आत्मा मानतात. भगवान आता स्पष्टपणे सांगतात की भगवंताचे उपासक योगात सर्वश्रेष्ठ कसे आहेत.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्लेश</span>
+    <span class="word-iast">kleśaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: क्लेशः</div>
+  <p class="word-meaning lang-en">toil; hardship, affliction</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्लेश; कष्ट, त्रास</p>
+  <div class="word-usage">
+    <div class="deva">अव्यक्तासक्तचेतसां क्लेशः अधिकतरः भवति।</div>
+    <div class="usage-iast">avyaktāsaktacetasāṁ kleśaḥ adhikataraḥ bhavati.</div>
+    <div class="usage-meaning lang-en">For those whose minds are attached to the unmanifest, the toil is greater.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यक्तावर आसक्त चित्त असलेल्यांना क्लेश अधिकच असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अव्यक्त</span>
+    <span class="word-iast">avyaktāsaktacetasāṁ</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, genitive plural (in compound)</span></div>
+  <div class="word-form">In this verse: अव्यक्तासक्तचेतसां</div>
+  <p class="word-meaning lang-en">the unmanifest; not revealed to the senses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यक्त; इंद्रियांना प्रकट न होणारा</p>
+  <div class="word-usage">
+    <div class="deva">अव्यक्ता गतिः देहवद्भिः दुःखेन अवाप्यते।</div>
+    <div class="usage-iast">avyaktā gatiḥ dehavadbhiḥ duḥkhena avāpyate.</div>
+    <div class="usage-meaning lang-en">The unmanifest goal is attained with difficulty by the embodied.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यक्त गती देहधाऱ्यांना कष्टाने प्राप्त होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देहवत्</span>
+    <span class="word-iast">dehavadbhiḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, instrumental plural</span></div>
+  <div class="word-form">In this verse: देहवद्भिः</div>
+  <p class="word-meaning lang-en">the embodied; those possessing a body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देहधारी; देह असलेले</p>
+  <div class="word-usage">
+    <div class="deva">देहवद्भिः देहम् एव आत्मानं मन्यन्ते।</div>
+    <div class="usage-iast">dehavadbhiḥ deham eva ātmānaṁ manyante.</div>
+    <div class="usage-meaning lang-en">The embodied take the body itself to be the self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देहधारी देहालाच आत्मा मानतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देहात्माभिमान</span>
+    <span class="word-iast">dehātmābhimānayuktaiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental plural</span></div>
+  <div class="word-form">In this verse: देहात्माभिमानयुक्तैः</div>
+  <p class="word-meaning lang-en">identification of the body with the self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देहात्माभिमान; देहालाच आत्मा मानणे</p>
+  <div class="word-usage">
+    <div class="deva">देहात्माभिमानयुक्तैः अव्यक्ता गतिः दुःखेन अवाप्यते।</div>
+    <div class="usage-iast">dehātmābhimānayuktaiḥ avyaktā gatiḥ duḥkhena avāpyate.</div>
+    <div class="usage-meaning lang-en">By those who identify the body with the self, the unmanifest goal is attained with difficulty.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देहात्माभिमानयुक्तांना अव्यक्त गती कष्टाने प्राप्त होते.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja locates the difficulty of the unmanifest path in the worshipper&#x27;s condition, not in the object: the embodied take the body for the self, so a mental activity directed at what no sense reveals is hard for them. The unmanifest is not dismissed as unreal, and its worshippers do attain — but their path is more toilsome, which is why the Lord&#x27;s worshippers are called the most perfect in yoga.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज अव्यक्त मार्गाची अडचण उपास्य वस्तूत नव्हे, तर उपासकाच्या स्थितीत शोधतात: देहधारी देहालाच आत्मा मानतात, म्हणून इंद्रियांना प्रकट न होणाऱ्या वस्तूवर मनोवृत्ती स्थिर करणे त्यांना कठीण जाते. अव्यक्त असत्य म्हणून नाकारले जात नाही, आणि त्याचे उपासकही प्राप्त करतात — परंतु त्यांचा मार्ग अधिक कष्टाचा आहे, म्हणूनच भगवंताचे उपासक योगात सर्वश्रेष्ठ म्हटले जातात.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्लेशः</span>
+    <span class="word-iast">kleśaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular (√क्लिश्)</span></div>
+  
+  <p class="word-meaning lang-en">toil, hardship, affliction</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कष्ट, क्लेश</p>
+  <div class="word-usage">
+    <div class="deva">योगे क्लेशः फलायते।</div>
+    <div class="usage-iast">yoge kleśaḥ phalāyate.</div>
+    <div class="usage-meaning lang-en">Toil in yoga bears fruit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगातील कष्ट फळ देतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधिकतरः</span>
+    <span class="word-iast">adhikataraḥ</span>
+  </div>
+  <div><span class="word-grammar">comparative adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">greater, more</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधिक</p>
+  <div class="word-usage">
+    <div class="deva">अधिकतरं फलं भक्तेः।</div>
+    <div class="usage-iast">adhikataraṁ phalaṁ bhakteḥ.</div>
+    <div class="usage-meaning lang-en">Greater is the fruit of devotion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्तीचे फळ अधिक आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine, genitive plural</span></div>
+  <div class="word-form">In this verse: तेषाम्</div>
+  <p class="word-meaning lang-en">of them, their</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांचे</p>
+  <div class="word-usage">
+    <div class="deva">तेषां यशः सर्वत्र गीयते।</div>
+    <div class="usage-iast">teṣāṁ yaśaḥ sarvatra gīyate.</div>
+    <div class="usage-meaning lang-en">Their fame is sung everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांची कीर्ती सर्वत्र गायली जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अव्यक्तासक्तचेतसाम्</span>
+    <span class="word-iast">avyaktāsaktacetasām</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, neuter, genitive plural</span></div>
+  
+  <p class="word-meaning lang-en">of those whose minds are attached to the Unmanifest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्यांचे चित्त अव्यक्तावर आसक्त आहे अशांचे</p>
+  <div class="word-usage">
+    <div class="deva">अव्यक्तासक्तचेतसां मार्गः कठिनः।</div>
+    <div class="usage-iast">avyaktāsaktacetasāṁ mārgaḥ kaṭhinaḥ.</div>
+    <div class="usage-meaning lang-en">The path of those attached to the Unmanifest is hard.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यक्तासक्तांचा मार्ग कठीण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अव्यक्त</span>
+    <span class="word-iast">avyakta</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: अव्यक्ता</div>
+  <p class="word-meaning lang-en">the Unmanifest (goal)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यक्त (गती)</p>
+  <div class="word-usage">
+    <div class="deva">गतिः अव्यक्ता दुर्गमा च अस्ति।</div>
+    <div class="usage-iast">gatiḥ avyaktā durgamā ca asti.</div>
+    <div class="usage-meaning lang-en">The unmanifest goal is hard to reach.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यक्त गती गाठणे कठीण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">विद्या हि परमं बलम्।</div>
+    <div class="usage-iast">vidyā hi paramaṁ balam.</div>
+    <div class="usage-meaning lang-en">Knowledge is indeed the highest strength.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्या हेच खरे परम बळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गतिः</span>
+    <span class="word-iast">gatiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">goal, course, destination</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गती, लक्ष्य</p>
+  <div class="word-usage">
+    <div class="deva">मोक्षो गतिः साधूनाम्।</div>
+    <div class="usage-iast">mokṣo gatiḥ sādhūnām.</div>
+    <div class="usage-meaning lang-en">Liberation is the goal of seekers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोक्ष हेच साधकांचे लक्ष्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुःख</span>
+    <span class="word-iast">duḥkha</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular (adverbial use)</span></div>
+  <div class="word-form">In this verse: दुःखम्</div>
+  <p class="word-meaning lang-en">with pain, painfully</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कष्टाने</p>
+  <div class="word-usage">
+    <div class="deva">सः दुःखम् अनुभवति।</div>
+    <div class="usage-iast">saḥ duḥkham anubhavati.</div>
+    <div class="usage-meaning lang-en">He experiences pain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो दुःख अनुभवतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देहवद्भिः</span>
+    <span class="word-iast">dehavadbhiḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, instrumental plural (देह + वत्)</span></div>
+  
+  <p class="word-meaning lang-en">by the embodied</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देहधाऱ्यांकडून</p>
+  <div class="word-usage">
+    <div class="deva">देहवद्भिः कर्म कर्तव्यम्।</div>
+    <div class="usage-iast">dehavadbhiḥ karma kartavyam.</div>
+    <div class="usage-meaning lang-en">Action must be done by the embodied.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देहधाऱ्यांनी कर्म केलेच पाहिजे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवाप्यते</span>
+    <span class="word-iast">avāpyate</span>
+  </div>
+  <div><span class="word-grammar">verb, √आप् with अव, passive present 3rd singular</span></div>
+  
+  <p class="word-meaning lang-en">is attained</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त होते</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानमवाप्यते यत्नात्।</div>
+    <div class="usage-iast">jñānam avāpyate yatnāt.</div>
+    <div class="usage-meaning lang-en">Knowledge is attained through effort.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यत्नाने ज्ञान प्राप्त होते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This is Kṛṣṇa&#x27;s honest warning, not a condemnation: the embodied mind needs a form to hold. To meditate on the formless while wearing a body is like climbing without handholds. The toil is greater — but the summit, as verse 4 said, is the same.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा कृष्णांचा प्रामाणिक इशारा आहे, निंदा नव्हे: देहधारी मनाला धरायला रूप हवे असते. देह घालून निराकाराचे ध्यान करणे म्हणजे आधाराविना चढाई करण्यासारखे आहे. कष्ट अधिक आहेत — पण श्लोक 4 म्हणाला तसे शिखर तेच आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva takes this as scriptural proof that meditation on the formless is possible but markedly harder; the Lord therefore compassionately recommends the easier, surer path of devotion to Himself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य याला शास्त्रीय पुरावा मानतात की निराकाराचे ध्यान शक्य आहे पण ठळकपणे कठीण; म्हणून भगवंत करुणेने स्वतःवरील भक्तीचा सोपा, निश्चित मार्ग सुचवतात.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda agreed the impersonal path suits only the rare, heroic few; for most, the mind must have a concrete ideal to cling to, and bhakti supplies exactly that foothold.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंद मान्य करतात की निराकार मार्ग फक्त दुर्मिळ, वीर थोड्यांसाठी आहे; बहुतेकांना मनाला चिकटायला ठोस आदर्श हवा असतो, आणि भक्ती तेच आधार देते.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda explains that the embodied jīva inevitably objectifies; asking it to rest on pure abstraction fights its very constitution, hence the &#x27;adhikatara kleśa&#x27; — the extra toil.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद स्पष्ट करतात की देहधारी जीव अनिवार्यपणे वस्तुरूप करतो; त्याला शुद्ध अमूर्तावर स्थिर व्हायला सांगणे त्याच्या स्वभावाशीच लढण्यासारखे आहे — म्हणून &#x27;अधिकतर क्लेश&#x27;.</p></div></div>
+
+<div class="pagenav"><a href="verse-4.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 4</div></a><a class="next" href="verse-6.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 6</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

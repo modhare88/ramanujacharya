@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Karma Yoga 5 — Rāmānujācārya: “न हि कश्चित्क्षणमपि जातु तिष्ठत्यकर्मकृत्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 3 — Karma Yoga 5 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Karma Yoga</a><span>&rsaquo;</span><span class="here">Verse 5</span>
+</div>
+<h1>Verse 5</h1>
+<p class="meta">Adhyāya 3 — Karma Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — तृतीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">न हि कश्चित्क्षणमपि जातु तिष्ठत्यकर्मकृत्।<br>कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः॥५॥</div>
+  <div class="verse-iast">na hi kaścit kṣaṇam api jātu tiṣṭhaty akarmakṛt.<br>kāryate hy avaśaḥ karma sarvaḥ prakṛtijair guṇaiḥ..5..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">न हि कश्चित् क्षणम् अपि जातु तिष्ठति अकर्मकृत्।<br>कार्यते हि अवशः कर्म सर्वः प्रकृतिजैः गुणैः॥</div><div class="vig-iast">na hi kaścit kṣaṇam api jātu tiṣṭhati akarmakṛt.<br>kāryate hi avaśaḥ karma sarvaḥ prakṛtijaiḥ guṇaiḥ..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>For no one, not even for a moment, can remain without performing action; everyone is helplessly driven to act by the guṇas born of prakṛti.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कारण कोणीही क्षणभरही कर्म न करता राहू शकत नाही; प्रकृतिजन्य गुणांकडून प्रत्येकजण अवश होऊन कर्म करवले जाते.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-03/verse-5.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">न हि अस्मिन् लोके वर्तमानः पुरुषः कश्चित् कदाचित् अपि कर्म अकुर्वाणः तिष्ठति।न किञ्चित्करोमि इति व्यवसितः अपि सर्वः पुरुषः प्रकृतिसमुद्भवैः सत्त्वरजस्तमोभिः प्राक्तनकर्मानुगुणं प्रवृद्धैः गुणैः स्वोचितं कर्म प्रति अवशः कार्यते प्रवर्त्यते। अत उक्तलक्षणेन कर्मयोगेन प्राचीनं पापसञ्चयं नाशयित्वा गुणांश्च सत्त्वादीन् वशे कृत्वा निर्मलान्तःकरणेन संपाद्यो ज्ञानयोगः।अन्यथा ज्ञानयोगाय प्रवृत्तः अपि मिथ्याचारो भवति इति आह</div>
+  <div class="bhashya-iast">na hi asmin loke vartamānaḥ puruṣaḥ kaścit kadācit api karma akurvāṇaḥ tiṣṭhati । na kiñcitkaromi iti vyavasitaḥ api sarvaḥ puruṣaḥ prakṛtisamudbhavaiḥ sattvarajastamobhiḥ prāktanakarmānuguṇaṃ pravṛddhaiḥ guṇaiḥ svocitaṃ karma prati avaśaḥ kāryate pravartyate । ata uktalakṣaṇena karmayogena prācīnaṃ pāpasañcayaṃ nāśayitvā guṇāṃśca sattvādīn vaśe kṛtvā nirmalāntaḥkaraṇena saṃpādyo jñānayogaḥ । anyathā jñānayogāya pravṛttaḥ api mithyācāro bhavati iti āha</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>For no person living in this world ever remains without performing action. Even one resolved, &#x27;I shall do nothing&#x27; — every person is helplessly driven, impelled, toward the action proper to him by the guṇas — sattva, rajas, tamas — born of prakṛti and grown strong in conformity with past karma. Therefore, by karma-yoga of the stated character, having destroyed the accumulated heap of past sin and brought the guṇas, beginning with sattva, under control, jñāna-yoga is to be accomplished with a purified mind. Otherwise, even one set out toward jñāna-yoga becomes a hypocrite (mithyācāra) — so He says.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कारण या लोकात वावरणारा कोणीही पुरुष कधीही कर्म न करता राहत नाही. &#x27;मी काहीही करणार नाही&#x27; असा निश्चय केलेलाही — प्रत्येक पुरुष प्रकृतिपासून उत्पन्न झालेल्या, प्राचीन कर्माला अनुसरून वाढलेल्या सत्त्व-रजस्-तमस् गुणांकडून स्वतःला योग्य अशा कर्माकडे अवश होऊन करवला जातो, प्रवृत्त केला जातो. म्हणून वर सांगितलेल्या लक्षणांच्या कर्मयोगाने प्राचीन पापसंचयाचा नाश करून आणि सत्त्वादी गुणांना वश करून, निर्मल अंतःकरणाने ज्ञानयोग साध्य करावा. अन्यथा ज्ञानयोगाकडे प्रवृत्त झालेलाही मिथ्याचारी ठरतो — असे ते म्हणतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवश</span>
+    <span class="word-iast">avaśa</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: अवशः</div>
+  <p class="word-meaning lang-en">helpless, not independent, compelled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवश, पराधीन, विवश</p>
+  <div class="word-usage">
+    <div class="deva">गुणैः अवशः पुरुषः कर्म कार्यते।</div>
+    <div class="usage-iast">guṇaiḥ avaśaḥ puruṣaḥ karma kāryate.</div>
+    <div class="usage-meaning lang-en">Helpless, man is made to act by the guṇas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवश होऊन पुरुष गुणांकडून कर्म करवला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राक्तनकर्म</span>
+    <span class="word-iast">prāktanakarma</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (in compound, adverbial accusative)</span></div>
+  <div class="word-form">In this verse: प्राक्तनकर्मानुगुणं</div>
+  <p class="word-meaning lang-en">past karma, karma of former births</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राक्तनकर्म, पूर्वजन्मीचे कर्म</p>
+  <div class="word-usage">
+    <div class="deva">प्राक्तनकर्मानुगुणं गुणाः प्रवृद्धाः।</div>
+    <div class="usage-iast">prāktanakarmānuguṇaṁ guṇāḥ pravṛddhāḥ.</div>
+    <div class="usage-meaning lang-en">The guṇas have grown strong in keeping with past karma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राक्तनकर्माला अनुसरून गुण प्रबळ झाले आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मिथ्याचार</span>
+    <span class="word-iast">mithyācāra</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: मिथ्याचारो</div>
+  <p class="word-meaning lang-en">hypocrite, one whose conduct is false (outward renunciation, inward indulgence)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मिथ्याचारी, ढोंगी</p>
+  <div class="word-usage">
+    <div class="deva">कर्म त्यक्त्वा ध्यायन् मिथ्याचारो भवति।</div>
+    <div class="usage-iast">karma tyaktvā dhyāyan mithyācāro bhavati.</div>
+    <div class="usage-meaning lang-en">Abandoning action yet brooding (on objects), one becomes a hypocrite.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म सोडून (विषयांचे) चिंतन करणारा मिथ्याचारी ठरतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निर्मलान्तःकरण</span>
+    <span class="word-iast">nirmalāntaḥkaraṇa</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, instrumental singular</span></div>
+  <div class="word-form">In this verse: निर्मलान्तःकरणेन</div>
+  <p class="word-meaning lang-en">(with) a purified inner organ, a cleansed mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्मल अंतःकरण</p>
+  <div class="word-usage">
+    <div class="deva">निर्मलान्तःकरणेन ज्ञानयोगः संपाद्यः।</div>
+    <div class="usage-iast">nirmalāntaḥkaraṇena jñānayogaḥ saṁpādyaḥ.</div>
+    <div class="usage-meaning lang-en">Jñāna-yoga is to be accomplished with a purified mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्मल अंतःकरणाने ज्ञानयोग साध्य करावा.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja grounds the necessity of karma-yoga in moral psychology rather than mere metaphysics: the guṇas, swollen by past karma, compel action, so premature &#x27;renunciation&#x27; is self-deception (mithyācāra). Karma-yoga is thus the indispensable purifier — destroying the heap of past sin and taming the guṇas — that makes the mind fit for jñāna. Action is not a concession but the prescribed therapy.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कर्मयोगाची आवश्यकता रामानुज केवळ तत्त्वज्ञानात नव्हे, तर मानसशास्त्रीय भूमीवर ठरवतात: प्राचीन कर्माने फुगलेले गुण कर्म करायला भाग पाडतात, म्हणून अकाली &#x27;त्याग&#x27; ही आत्मवंचना (मिथ्याचार) ठरते. कर्मयोग हा अपरिहार्य शुद्धिकारक आहे — प्राचीन पापसंचयाचा नाश करून गुणांना वश करणारा — जो मनाला ज्ञानासाठी योग्य बनवतो. कर्म ही सवलत नसून विहित चिकित्साच आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही</p>
+  <div class="word-usage">
+    <div class="deva">अहं न पठामि।</div>
+    <div class="usage-iast">ahaṁ na paṭhāmi.</div>
+    <div class="usage-meaning lang-en">I do not read.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी वाचत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable emphatic particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, for, because</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर, कारण</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं हि जयते।</div>
+    <div class="usage-iast">satyaṁ hi jayate.</div>
+    <div class="usage-meaning lang-en">Truth indeed triumphs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्याचाच विजय होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कश्चित्</span>
+    <span class="word-iast">kaścit</span>
+  </div>
+  <div><span class="word-grammar">indefinite pronoun, masculine, nominative singular (किम् + चित्)</span></div>
+  
+  <p class="word-meaning lang-en">someone, anyone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणीतरी, कोणीही</p>
+  <div class="word-usage">
+    <div class="deva">कश्चिद् वदति।</div>
+    <div class="usage-iast">kaścid vadati.</div>
+    <div class="usage-meaning lang-en">Someone speaks.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणीतरी बोलतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्षणम्</span>
+    <span class="word-iast">kṣaṇam</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular (of duration)</span></div>
+  
+  <p class="word-meaning lang-en">for a moment, an instant</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्षणभर</p>
+  <div class="word-usage">
+    <div class="deva">क्षणं तिष्ठ।</div>
+    <div class="usage-iast">kṣaṇaṁ tiṣṭha.</div>
+    <div class="usage-meaning lang-en">Wait a moment.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्षणभर थांब.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">also, even</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुद्धा, देखील</p>
+  <div class="word-usage">
+    <div class="deva">बालकः अपि धावति।</div>
+    <div class="usage-iast">bālakaḥ api dhāvati.</div>
+    <div class="usage-meaning lang-en">Even the child runs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लहान मूल सुद्धा धावते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जातु</span>
+    <span class="word-iast">jātu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">ever, at any time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कधीही</p>
+  <div class="word-usage">
+    <div class="deva">जातु न विस्मरामि।</div>
+    <div class="usage-iast">jātu na vismarāmi.</div>
+    <div class="usage-meaning lang-en">I never forget.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी कधीही विसरत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तिष्ठति</span>
+    <span class="word-iast">tiṣṭhati</span>
+  </div>
+  <div><span class="word-grammar">verb, √स्था, present 3rd person singular</span></div>
+  <div class="word-form">In this verse: तिष्ठत्यकर्मकृत् (तिष्ठति + अकर्मकृत्)</div>
+  <p class="word-meaning lang-en">stands, remains, stays</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राहतो, उभा राहतो</p>
+  <div class="word-usage">
+    <div class="deva">वृक्षस्तिष्ठति।</div>
+    <div class="usage-iast">vṛkṣas tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">The tree stands.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाड उभे आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अकर्मकृत्</span>
+    <span class="word-iast">akarmakṛt</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular (अ-कर्मन्-कृ)</span></div>
+  
+  <p class="word-meaning lang-en">not doing action, abstaining from work</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म न करणारा</p>
+  <div class="word-usage">
+    <div class="deva">अकर्मकृन्न भव।</div>
+    <div class="usage-iast">akarmakṛn na bhava.</div>
+    <div class="usage-meaning lang-en">Do not be one who shirks action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म टाळणारा होऊ नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कार्यते</span>
+    <span class="word-iast">kāryate</span>
+  </div>
+  <div><span class="word-grammar">verb, √कृ causative passive, present 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">is made to act, is driven to act</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करवला जातो</p>
+  <div class="word-usage">
+    <div class="deva">यंत्रेण कार्यते कार्यम्।</div>
+    <div class="usage-iast">yantreṇa kāryate kāryam.</div>
+    <div class="usage-meaning lang-en">The work is got done by the machine.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यंत्राकडून काम करवले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवशः</span>
+    <span class="word-iast">avaśaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">helpless, not self-controlled, impelled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवश, पराधीन</p>
+  <div class="word-usage">
+    <div class="deva">अवशः शिशुः रोदिति।</div>
+    <div class="usage-iast">avaśaḥ śiśuḥ roditi.</div>
+    <div class="usage-meaning lang-en">The helpless infant cries.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अवश बालक रडते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मन्</span>
+    <span class="word-iast">karman</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular (from कर्मन्)</span></div>
+  <div class="word-form">In this verse: कर्म</div>
+  <p class="word-meaning lang-en">action, work</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म</p>
+  <div class="word-usage">
+    <div class="deva">प्रातः कर्म आरभते कृषकः।</div>
+    <div class="usage-iast">prātaḥ karma ārabhate kṛṣakaḥ.</div>
+    <div class="usage-meaning lang-en">The farmer begins work in the morning.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शेतकरी सकाळी कामाला सुरुवात करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">adjective/pronoun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: सर्वः</div>
+  <p class="word-meaning lang-en">all, every</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व, सगळा</p>
+  <div class="word-usage">
+    <div class="deva">सर्वः जनः सुखं वाञ्छति।</div>
+    <div class="usage-iast">sarvaḥ janaḥ sukhaṁ vāñchati.</div>
+    <div class="usage-meaning lang-en">Every person desires happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रत्येक माणूस सुखाची इच्छा करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकृतिजैः</span>
+    <span class="word-iast">prakṛtijaiḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, instrumental plural (प्रकृति-ज)</span></div>
+  
+  <p class="word-meaning lang-en">by those born of prakṛti (nature)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृतीपासून उत्पन्न झालेल्यांकडून</p>
+  <div class="word-usage">
+    <div class="deva">प्रकृतिजैर्गुणैर्बद्धो जीवः।</div>
+    <div class="usage-iast">prakṛtijair guṇair baddho jīvaḥ.</div>
+    <div class="usage-meaning lang-en">The soul is bound by the guṇas born of nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृतिजन्य गुणांनी जीव बद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुणैः</span>
+    <span class="word-iast">guṇaiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental plural</span></div>
+  
+  <p class="word-meaning lang-en">by the guṇas (qualities/strands of nature)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणांकडून</p>
+  <div class="word-usage">
+    <div class="deva">गुणैः सर्वं क्रियते।</div>
+    <div class="usage-iast">guṇaiḥ sarvaṁ kriyate.</div>
+    <div class="usage-meaning lang-en">Everything is done by the guṇas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व काही गुणांकडून केले जाते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Even breathing, digesting, and thinking are actions — the living being cannot opt out of doing. Since inaction is impossible, the only real choice is the quality of action: done in bondage to desire, or offered in freedom. The verse quietly shifts the whole debate from whether to act to how to act.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्वासोच्छ्वास, पचन आणि विचार हेसुद्धा कर्मच आहे — जिवंत प्राणी कर्मातून बाहेर पडू शकत नाही. अकर्म अशक्य असल्याने एकमेव खरा पर्याय कर्माच्या गुणवत्तेचा आहे: इच्छेच्या बंधनात केलेले, की मुक्तपणे अर्पण केलेले. हा श्लोक संपूर्ण वाद कर्म करावे की नाही यावरून कसे करावे याकडे शांतपणे वळवतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja notes that even the embodied self cannot cease activity — knowing, willing, and living are themselves action. The jīva&#x27;s very nature involves engagement; the question is never whether to act but in what spirit, and for whom.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज लक्षात आणून देतात की देहधारी स्वतः क्रिया थांबवूच शकत नाही — जाणणे, इच्छिणे आणि जगणे हेच कर्म आहे. जीवाच्या स्वभावातच प्रवृत्ती आहे; प्रश्न कर्म करायचे की नाही हा कधीच नसतो, तर कोणत्या भावनेने आणि कोणासाठी हा असतो.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi drew from this verse that ceaseless service is man&#x27;s nature and idleness is unnatural. His own life of unbroken labour — spinning, writing, nursing — was his commentary: the body is given for service, and to withhold it is to violate nature.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधींनी या श्लोकातून काढले की अखंड सेवा ही मानवाची प्रकृती आहे आणि आळस अप्राकृतिक आहे. सूतकताई, लेखन, सेवा — त्यांचे अखंड श्रम हेच त्यांचे भाष्य होते: शरीर सेवेसाठी दिले आहे, आणि ते रोखणे म्हणजे प्रकृतीचा भंग आहे.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak wields this verse against the quietist reading of the Gītā: nature herself compels action through the guṇas, so the debate is not action versus inaction but selfish versus selfless action. The Gītā commands karma — the only open question is its spirit.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक या श्लोकाचा वापर गीतेच्या निवृत्तिपर वाचनाविरुद्ध करतात: प्रकृतीच गुणांद्वारे कर्माला भाग पाडते, म्हणून वाद कर्म विरुद्ध अकर्म हा नसून स्वार्थी विरुद्ध निःस्वार्थ कर्म हा आहे. गीता कर्माची आज्ञा देते — एकमेव खुला प्रश्न त्याची भावना कोणती हा आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-4.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 4</div></a><a class="next" href="verse-6.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 6</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

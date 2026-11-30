@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Karma Yoga 42 — Rāmānujācārya: “इन्द्रियाणि पराण्याहुरिन्द्रियेभ्यः परं मनः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 3 — Karma Yoga 42 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Karma Yoga</a><span>&rsaquo;</span><span class="here">Verse 42</span>
+</div>
+<h1>Verse 42</h1>
+<p class="meta">Adhyāya 3 — Karma Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — तृतीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">इन्द्रियाणि पराण्याहुरिन्द्रियेभ्यः परं मनः।<br>मनसस्तु परा बुद्धिर्यो बुद्धेः परतस्तु सः॥४२॥</div>
+  <div class="verse-iast">indriyāṇi parāṇy āhur indriyebhyaḥ paraṁ manaḥ.<br>manasas tu parā buddhir yo buddheḥ paratas tu saḥ..42..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">इन्द्रियाणि पराणि आहुः इन्द्रियेभ्यः परम् मनः।<br>मनसः तु परा बुद्धिः यः बुद्धेः परतः तु सः॥</div><div class="vig-iast">indriyāṇi parāṇi āhuḥ indriyebhyaḥ param manaḥ.<br>manasaḥ tu parā buddhiḥ yaḥ buddheḥ parataḥ tu saḥ..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The senses are said to be superior; superior to the senses is the mind; superior to the mind is the intellect; and superior to the intellect is He (the Self).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>इंद्रिये श्रेष्ठ (पर) म्हटली आहेत; इंद्रियांहून मन पर आहे; मनाहून बुद्धी पर आहे; आणि बुद्धीहून पर तो (आत्मा) आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-03/verse-42.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">ज्ञानविरोधे प्रधानानि इन्द्रियाणि आहुः यत इन्द्रियेषु विषयव्यापृतेषु आत्मनि ज्ञानं न प्रवर्तते इन्द्रियेभ्यः परं मनः इन्द्रियेषु उपरतेषु अपि मनसि विषयप्रवणे आत्मज्ञानं न संभवति। मनसः तु परा बुद्धिः मनसि विषयान्तरविमुखे अपि विपरीताध्यवसायप्रवृत्तायां बुद्धौ न आत्मज्ञानं प्रवर्तते। सर्वेषु बुद्धिपर्यन्तेषु उपरतेषु अपि इच्छापर्यायः कामो रजःसमुद्भवो वर्तते चेत् स एव एतानि इन्द्रियादीनि अपि स्वविषयेषु वर्तयित्वा आत्मज्ञानं निरुणद्धि तदिदम् उच्यते यो बुद्धेः परतः तु सः इति बुद्धेः अपि यः परः स काम इत्यर्थः।</div>
+  <div class="bhashya-iast">jñānavirodhe pradhānāni indriyāṇi āhuḥ yata indriyeṣu viṣayavyāpṛteṣu ātmani jñānaṃ na pravartate indriyebhyaḥ paraṃ manaḥ indriyeṣu uparateṣu api manasi viṣayapravaṇe ātmajñānaṃ na saṃbhavati । manasaḥ tu parā buddhiḥ manasi viṣayāntaravimukhe api viparītādhyavasāyapravṛttāyāṃ buddhau na ātmajñānaṃ pravartate । sarveṣu buddhiparyanteṣu uparateṣu api icchāparyāyaḥ kāmo rajaḥsamudbhavo vartate cet sa eva etāni indriyādīni api svaviṣayeṣu vartayitvā ātmajñānaṃ niruṇaddhi tadidam ucyate yo buddheḥ parataḥ tu saḥ iti buddheḥ api yaḥ paraḥ sa kāma ityarthaḥ ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>They declare the senses to be chief in obstructing knowledge, because when the senses are engaged with objects, knowledge does not arise in the self. Superior to the senses is the mind: even when the senses have withdrawn, if the mind is inclined toward objects, self-knowledge is impossible. Superior to the mind is the intellect: even when the mind is turned away from other objects, if the intellect is engaged in perverse determination, self-knowledge does not arise. Even when all, up to and including the intellect, have withdrawn — if kāma, the synonym of desire, born of rajas, persists — it alone sets even these, beginning with the senses, back into their objects and blocks self-knowledge. This is what is stated by &#x27;but he who is beyond the intellect&#x27;: &#x27;he who is beyond even the intellect is kāma&#x27; — this is the meaning.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानाच्या विरोधात इंद्रिये प्रधान आहेत, असे ते सांगतात; कारण इंद्रिये विषयांत व्यापृत असताना आत्म्यात ज्ञान प्रवृत्त होत नाही. इंद्रियांहून मन पर आहे: इंद्रिये उपरत झाली तरी मन विषयप्रवण असेल तर आत्मज्ञान संभवत नाही. मनाहून बुद्धी पर आहे: मन विषयांतरांपासून विमुख झाले तरी बुद्धी विपरीत अध्यवसायात प्रवृत्त असेल तर आत्मज्ञान प्रवृत्त होत नाही. बुद्धीपर्यंत सर्व उपरत झाले तरी — इच्छेचा पर्याय असलेला, रजोगुणातून उत्पन्न झालेला काम जर असेल — तोच इंद्रियादिकांनाही त्यांच्या विषयांत परत वळवून आत्मज्ञानाला अडवतो. हेच &#x27;यो बुद्धेः परतस्तु सः&#x27; याने सांगितले आहे: &#x27;बुद्धीहूनही जो पर आहे तो काम आहे&#x27; — हा अर्थ.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानविरोध</span>
+    <span class="word-iast">jñānavirodha</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine; verse form is locative singular</span></div>
+  <div class="word-form">In this verse: ज्ञानविरोधे</div>
+  <p class="word-meaning lang-en">obstruction of knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानाचा विरोध</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणि ज्ञानविरोधे प्रधानानि।</div>
+    <div class="usage-iast">indriyāṇi jñānavirodhe pradhānāni.</div>
+    <div class="usage-meaning lang-en">The senses are chief in obstructing knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानविरोधात इंद्रिये प्रधान आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विपरीताध्यवसाय</span>
+    <span class="word-iast">viparītādhyavasāya</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine; verse form is locative singular feminine of the compound adjective</span></div>
+  <div class="word-form">In this verse: विपरीताध्यवसायप्रवृत्तायां</div>
+  <p class="word-meaning lang-en">perverse, wrong determination</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विपरीत अध्यवसाय</p>
+  <div class="word-usage">
+    <div class="deva">विपरीताध्यवसाये बुद्धौ न आत्मज्ञानम्।</div>
+    <div class="usage-iast">viparītādhyavasāye buddhau na ātmajñānam.</div>
+    <div class="usage-meaning lang-en">In intellect engaged in wrong determination, no self-knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विपरीत अध्यवसायात असलेल्या बुद्धीत आत्मज्ञान नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रजःसमुद्भव</span>
+    <span class="word-iast">rajaḥsamudbhava</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: रजःसमुद्भवः</div>
+  <p class="word-meaning lang-en">born of rajas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रजोगुणातून उत्पन्न</p>
+  <div class="word-usage">
+    <div class="deva">कामो रजःसमुद्भवः।</div>
+    <div class="usage-iast">kāmo rajaḥsamudbhavaḥ.</div>
+    <div class="usage-meaning lang-en">Desire is born of rajas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काम रजःसमुद्भव आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इच्छापर्याय</span>
+    <span class="word-iast">icchāparyāya</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: इच्छापर्यायः</div>
+  <p class="word-meaning lang-en">synonym of desire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इच्छेचा पर्याय</p>
+  <div class="word-usage">
+    <div class="deva">इच्छापर्यायः कामः।</div>
+    <div class="usage-iast">icchāparyāyaḥ kāmaḥ.</div>
+    <div class="usage-meaning lang-en">Kāma is the synonym of desire.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इच्छापर्याय म्हणजे काम.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>A genuinely distinctive reading: where Śaṅkara takes &#x27;he who is beyond the intellect&#x27; to be the supreme Self, Rāmānuja reads it as kāma — the enemy lurking beyond even buddhi, who must be slain (3.43). The hierarchy is thus not a ladder of ascent but a map of obstruction, and the verse sets up the chapter&#x27;s climactic call to kill desire.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>खरोखर वैशिष्ट्यपूर्ण वाचन: शंकर &#x27;बुद्धीहून पर&#x27; याचा अर्थ परमात्मा घेतात, तिथे रामानुज त्याचा अर्थ काम घेतात — बुद्धीच्याही पलीकडे दडलेला शत्रू, ज्याचा वध करायचा आहे (3.43). अशा प्रकारे ही श्रेणी आरोहणाची शिडी नसून अडथळ्यांचा नकाशा ठरते, आणि श्लोक अध्यायाच्या कळसाला — वासनावधाच्या हाकेला — तयार करतो.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रिय</span>
+    <span class="word-iast">indriya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative plural</span></div>
+  <div class="word-form">In this verse: इन्द्रियाणि</div>
+  <p class="word-meaning lang-en">the senses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिये</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणि विषयान् इच्छन्ति।</div>
+    <div class="usage-iast">indriyāṇi viṣayān icchanti.</div>
+    <div class="usage-meaning lang-en">The senses desire objects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिये विषयांची इच्छा करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पराणि</span>
+    <span class="word-iast">parāṇi</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">superior, higher, beyond</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पर, श्रेष्ठ</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणि पराणि।</div>
+    <div class="usage-iast">indriyāṇi parāṇi.</div>
+    <div class="usage-meaning lang-en">The senses are superior.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिये श्रेष्ठ आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आहुः</span>
+    <span class="word-iast">āhuḥ</span>
+  </div>
+  <div><span class="word-grammar">verb, √अह् (defective, to say), present 3rd person plural</span></div>
+  <div class="word-form">In this verse: पराण्याहुः (पराणि + आहुः)</div>
+  <p class="word-meaning lang-en">they say, it is said</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणतात</p>
+  <div class="word-usage">
+    <div class="deva">इत्याहुः।</div>
+    <div class="usage-iast">ity āhuḥ.</div>
+    <div class="usage-meaning lang-en">Thus they say.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे म्हणतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रियेभ्यः</span>
+    <span class="word-iast">indriyebhyaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, ablative plural (from इन्द्रिय)</span></div>
+  <div class="word-form">In this verse: आहुरिन्द्रियेभ्यः (आहुः + इन्द्रियेभ्यः)</div>
+  <p class="word-meaning lang-en">than the senses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियांहून</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियेभ्यः परं मनः।</div>
+    <div class="usage-iast">indriyebhyaḥ paraṁ manaḥ.</div>
+    <div class="usage-meaning lang-en">The mind is superior to the senses.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन इंद्रियांहून श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पर</span>
+    <span class="word-iast">para</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter accusative singular</span></div>
+  <div class="word-form">In this verse: परम्</div>
+  <p class="word-meaning lang-en">higher, superior</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रेष्ठ, वरचे</p>
+  <div class="word-usage">
+    <div class="deva">परं ज्ञानं दुर्लभम्।</div>
+    <div class="usage-iast">paraṁ jñānaṁ durlabham.</div>
+    <div class="usage-meaning lang-en">Higher knowledge is rare.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उच्च ज्ञान दुर्मिळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनस्</span>
+    <span class="word-iast">manas</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular (from मनस्)</span></div>
+  <div class="word-form">In this verse: मनः</div>
+  <p class="word-meaning lang-en">mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मनः शान्तं कुरु।</div>
+    <div class="usage-iast">manaḥ śāntaṁ kuru.</div>
+    <div class="usage-meaning lang-en">Make the mind calm.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन शांत कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनसः</span>
+    <span class="word-iast">manasaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, ablative singular (from मनस्)</span></div>
+  <div class="word-form">In this verse: मनसस्तु (मनसः + तु)</div>
+  <p class="word-meaning lang-en">than the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनाहून</p>
+  <div class="word-usage">
+    <div class="deva">मनसः परा बुद्धिः।</div>
+    <div class="usage-iast">manasaḥ parā buddhiḥ.</div>
+    <div class="usage-meaning lang-en">The intellect is superior to the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी मनाहून श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">but, however</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण</p>
+  <div class="word-usage">
+    <div class="deva">सः तु न आगच्छति।</div>
+    <div class="usage-iast">saḥ tu na āgacchati.</div>
+    <div class="usage-meaning lang-en">He, however, does not come.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण तो येत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परा</span>
+    <span class="word-iast">parā</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">superior (feminine, agreeing with बुद्धिः)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परा, श्रेष्ठ</p>
+  <div class="word-usage">
+    <div class="deva">परा बुद्धिः।</div>
+    <div class="usage-iast">parā buddhiḥ.</div>
+    <div class="usage-meaning lang-en">The intellect is superior.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धि</span>
+    <span class="word-iast">buddhi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: बुद्धिः</div>
+  <p class="word-meaning lang-en">intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धिः निर्णयं करोति।</div>
+    <div class="usage-iast">buddhiḥ nirṇayaṁ karoti.</div>
+    <div class="usage-meaning lang-en">The intellect decides.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी निर्णय घेते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar">pronoun (relative), masculine nominative singular</span></div>
+  <div class="word-form">In this verse: यः</div>
+  <p class="word-meaning lang-en">who</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+  <div class="word-usage">
+    <div class="deva">यः यत्नं करोति सः जयति।</div>
+    <div class="usage-iast">yaḥ yatnaṁ karoti saḥ jayati.</div>
+    <div class="usage-meaning lang-en">He who strives, conquers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो प्रयत्न करतो तो जिंकतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धेः</span>
+    <span class="word-iast">buddheḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, ablative singular</span></div>
+  <div class="word-form">In this verse: बुद्धिर्यो बुद्धेः (बुद्धिः + यः + बुद्धेः)</div>
+  <p class="word-meaning lang-en">than the intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धीहून</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धेः पर आत्मा।</div>
+    <div class="usage-iast">buddheḥ para ātmā.</div>
+    <div class="usage-meaning lang-en">The Self is beyond the intellect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा बुद्धीहून पर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परतः</span>
+    <span class="word-iast">parataḥ</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (पर + तस्)</span></div>
+  <div class="word-form">In this verse: परतस्तु (परतः + तु)</div>
+  <p class="word-meaning lang-en">beyond, on the farther side</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पलीकडे</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धेः परतः सः।</div>
+    <div class="usage-iast">buddheḥ parataḥ saḥ.</div>
+    <div class="usage-meaning lang-en">He is beyond the intellect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो बुद्धीहून पलीकडे आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun (demonstrative), masculine nominative singular</span></div>
+  <div class="word-form">In this verse: सः</div>
+  <p class="word-meaning lang-en">that (one), he</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">सः आत्मा नित्यः।</div>
+    <div class="usage-iast">saḥ ātmā nityaḥ.</div>
+    <div class="usage-meaning lang-en">That self is eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आत्मा नित्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परं</span>
+    <span class="word-iast">param</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">superior, higher</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पर</p>
+  <div class="word-usage">
+    <div class="deva">परं पदम्।</div>
+    <div class="usage-iast">paraṁ padam.</div>
+    <div class="usage-meaning lang-en">The supreme state.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम पद.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The ladder of the inner kingdom: senses, mind, intellect — each subtler and mightier — and beyond them all, He, the Self. Desire can occupy every rung but the last; anchored there, the seeker fights from unassailable ground.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आंतरिक राज्याची शिडी: इंद्रिये, मन, बुद्धी — प्रत्येक अधिक सूक्ष्म आणि बलवान — आणि त्या सर्वांपलीकडे तो, आत्मा. इच्छा शेवटची पायरी सोडून प्रत्येक पायरी व्यापू शकते; तिथे रोवलेला साधक अभेद्य भूमीवरून लढतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara maps the hierarchy of the inner instrument: each level is subtler and stronger than the last, and beyond them all stands the Self — the true thou, untouched by desire, the fortress from which the battle is finally won.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य आंतरिक साधनांची श्रेणी मांडतात: प्रत्येक पातळी मागीलपेक्षा सूक्ष्म आणि बलवान, आणि त्या सर्वांपलीकडे आत्मा उभा आहे — खरा तू, इच्छेने अस्पृष्ट, जिथून लढाई शेवटी जिंकली जाते तो गड.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta reads the ascent from outer to inner as the return of consciousness to itself: senses, mind, intellect — each a contraction — until the recognition of the Self beyond them all, where the limited knower dissolves into the universal.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त बाहेरून आत जाणारी चढण म्हणजे चैतन्याचे स्वतःकडे परतणे असे वाचतात: इंद्रिये, मन, बुद्धी — प्रत्येक एक संकुचन — जोपर्यंत त्या सर्वांपलीकडील आत्म्याची ओळख होत नाही, जिथे मर्यादित ज्ञाता वैश्विकात विरघळतो.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo sees the graded powers of being mapped for the yogī&#x27;s climb: from the gross instruments to the Self beyond. The hierarchy is not abstract metaphysics but the actual ladder the seeker must ascend, rung by rung.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद योगाच्या चढणीसाठी अस्तित्वाच्या श्रेणीबद्ध शक्ती मांडलेल्या पाहतात: स्थूल साधनांपासून पलीकडील आत्म्यापर्यंत. ही श्रेणी अमूर्त तत्त्वज्ञान नसून साधकाने पायरीपायरीने चढायची प्रत्यक्ष शिडी आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-41.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 41</div></a><a class="next" href="verse-43.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 43</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

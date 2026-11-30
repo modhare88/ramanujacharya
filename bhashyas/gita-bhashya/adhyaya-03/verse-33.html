@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Karma Yoga 33 — Rāmānujācārya: “सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 3 — Karma Yoga 33 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Karma Yoga</a><span>&rsaquo;</span><span class="here">Verse 33</span>
+</div>
+<h1>Verse 33</h1>
+<p class="meta">Adhyāya 3 — Karma Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — तृतीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि।<br>प्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति॥३३॥</div>
+  <div class="verse-iast">sadṛśaṁ ceṣṭate svasyāḥ prakṛter jñānavān api.<br>prakṛtiṁ yānti bhūtāni nigrahaḥ kiṁ kariṣyati..33..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सदृशम् चेष्टते स्वस्याः प्रकृतेः ज्ञानवान् अपि।<br>प्रकृतिम् यान्ति भूतानि निग्रहः किम् करिष्यति॥</div><div class="vig-iast">sadṛśam ceṣṭate svasyāḥ prakṛteḥ jñānavān api.<br>prakṛtim yānti bhūtāni nigrahaḥ kim kariṣyati..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Even the wise man acts in conformity with his own nature; beings follow nature — what can restraint do?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानीसुद्धा स्वतःच्या प्रकृतीला अनुसरूनच वागतो; प्राणी प्रकृतीलाच जातात — निग्रह (बाह्य दडपशाही) काय करणार?</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-03/verse-33.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">प्रकृतिविविक्तम् ईदृशम् आत्मस्वरूपम् तदेव सर्वदानुसन्धेयम् इति च शास्त्राणि प्रतिपादयन्ति इति ज्ञानवान् अपि स्वस्याः प्रकृतेः प्राचीनवासनायाः सदृशं प्राकृतविषयेषु एव चेष्टते कुतः प्रकृतिं यान्ति भूतानि अचित्संसृष्टा जन्तवः अनादिकालप्रवृत्तवासनाम् एव यान्ति तानि वासनानुयायीनि भूतानि शास्त्रकृतो निग्रहः किं करिष्यति।प्रकृत्यनुयायित्वप्रकारम् आह</div>
+  <div class="bhashya-iast">prakṛtiviviktam īdṛśam ātmasvarūpam tadeva sarvadānusandheyam iti ca śāstrāṇi pratipādayanti iti jñānavān api svasyāḥ prakṛteḥ prācīnavāsanāyāḥ sadṛśaṃ prākṛtaviṣayeṣu eva ceṣṭate kutaḥ prakṛtiṃ yānti bhūtāni acitsaṃsṛṣṭā jantavaḥ anādikālapravṛttavāsanām eva yānti tāni vāsanānuyāyīni bhūtāni śāstrakṛto nigrahaḥ kiṃ kariṣyati । prakṛtyanuyāyitvaprakāram āha</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>And the scriptures teach that this — the true nature of the self, distinct from prakṛti — is alone to be contemplated always. Yet even the wise man acts only in conformity with his own prakṛti, his ancient vāsanās, toward objects of prakṛti. Why? &#x27;Beings follow prakṛti&#x27; — creatures conjoined with the insentient follow only the vāsanās operative from beginningless time; those beings follow their vāsanās — what will restraint imposed by scripture accomplish? He now states the manner of following prakṛti.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आणि शास्त्रे प्रतिपादन करतात की प्रकृतीपासून विविक्त असलेले हे आत्मस्वरूपच सर्वदा अनुसंधेय आहे. तरीही ज्ञानीसुद्धा स्वतःच्या प्रकृतीला — प्राचीन वासनांना — अनुसरूनच प्राकृत विषयांकडेच वागतो. का? &#x27;प्राणी प्रकृतीला जातात&#x27; — अचित्संसृष्ट जीव अनादिकालापासून चालत आलेल्या वासनांनाच जातात; ती भूते वासनानुयायी आहेत — शास्त्राने घातलेला निग्रह काय करणार? आता ते प्रकृतीचे अनुयायित्व कसे असते ते सांगतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राचीनवासना</span>
+    <span class="word-iast">prācīnavāsanā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine; verse form is genitive singular of the compound</span></div>
+  <div class="word-form">In this verse: प्राचीनवासनायाः</div>
+  <p class="word-meaning lang-en">ancient latent impression</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राचीन वासना</p>
+  <div class="word-usage">
+    <div class="deva">प्राचीनवासनायाः सदृशं चेष्टते।</div>
+    <div class="usage-iast">prācīnavāsanāyāḥ sadṛśaṃ ceṣṭate.</div>
+    <div class="usage-meaning lang-en">He acts in conformity with his ancient vāsanās.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राचीन वासनांना अनुसरून तो वागतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकृतिविविक्त</span>
+    <span class="word-iast">prakṛtivivikta</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: प्रकृतिविविक्तम्</div>
+  <p class="word-meaning lang-en">distinct, separate from prakṛti</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृतीपासून विविक्त (वेगळा)</p>
+  <div class="word-usage">
+    <div class="deva">आत्मस्वरूपं प्रकृतिविविक्तम्।</div>
+    <div class="usage-iast">ātmasvarūpaṃ prakṛtiviviktam.</div>
+    <div class="usage-meaning lang-en">The self&#x27;s true nature is distinct from prakṛti.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मस्वरूप हे प्रकृतिविविक्त आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वासना</span>
+    <span class="word-iast">vāsanā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, accusative singular</span></div>
+  <div class="word-form">In this verse: वासनाम्</div>
+  <p class="word-meaning lang-en">latent impression, tendency</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वासना</p>
+  <div class="word-usage">
+    <div class="deva">अनादिकालप्रवृत्तवासनाम् एव यान्ति।</div>
+    <div class="usage-iast">anādikālapravṛttavāsanām eva yānti.</div>
+    <div class="usage-meaning lang-en">They follow only beginninglessly operative vāsanās.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनादिकालापासून चालत आलेल्या वासनांनाच ते जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निग्रह</span>
+    <span class="word-iast">nigraha</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: निग्रहः</div>
+  <p class="word-meaning lang-en">restraint, suppression</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निग्रह, दडपशाही</p>
+  <div class="word-usage">
+    <div class="deva">शास्त्रकृतो निग्रहः किं करिष्यति।</div>
+    <div class="usage-iast">śāstrakṛto nigrahaḥ kiṃ kariṣyati.</div>
+    <div class="usage-meaning lang-en">What will scripture-imposed restraint accomplish?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शास्त्राने घातलेला निग्रह काय करणार?</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja is strikingly honest about moral psychology: even the jñānin&#x27;s conduct follows beginningless vāsanā, and mere scriptural restraint cannot override it. This is why the chapter must dig deeper — to kāma, the root force — rather than stopping at willpower. Grace and right understanding, not suppression, are his answer.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज नीतिमानसशास्त्राबाबत धक्कादायक प्रामाणिक आहेत: ज्ञान्याचे वर्तनही अनादि वासनांनाच अनुसरते, आणि केवळ शास्त्रीय निग्रह त्यावर मात करू शकत नाही. म्हणूनच या अध्यायाला खोल जावे लागते — काम या मूळ शक्तीपर्यंत — केवळ इच्छाशक्तीवर थांबून चालत नाही. दडपशाही नव्हे, तर कृपा आणि सम्यक् ज्ञान हेच त्यांचे उत्तर आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदृशं</span>
+    <span class="word-iast">sadṛśam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (adverbial accusative)</span></div>
+  
+  <p class="word-meaning lang-en">in conformity with, similarly to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुसार, प्रमाणे</p>
+  <div class="word-usage">
+    <div class="deva">सदृशं वर्तते।</div>
+    <div class="usage-iast">sadṛśaṁ vartate.</div>
+    <div class="usage-meaning lang-en">He behaves accordingly.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो त्याप्रमाणे वागतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदृश</span>
+    <span class="word-iast">sadṛśa</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter accusative singular (used adverbially)</span></div>
+  <div class="word-form">In this verse: सदृशम्</div>
+  <p class="word-meaning lang-en">in conformity with, according to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुरूप</p>
+  <div class="word-usage">
+    <div class="deva">सदृशं वेषं धारय।</div>
+    <div class="usage-iast">sadṛśaṁ veṣaṁ dhāraya.</div>
+    <div class="usage-meaning lang-en">Wear dress befitting the occasion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रसंगानुरूप वेश धारण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चेष्टते</span>
+    <span class="word-iast">ceṣṭate</span>
+  </div>
+  <div><span class="word-grammar">verb, √चेष्ट्, present 3rd person singular (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">acts, strives, exerts himself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वागतो, प्रयत्न करतो</p>
+  <div class="word-usage">
+    <div class="deva">बालश्चेष्टते।</div>
+    <div class="usage-iast">bālaś ceṣṭate.</div>
+    <div class="usage-meaning lang-en">The child strives.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बालक प्रयत्न करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वस्याः</span>
+    <span class="word-iast">svasyāḥ</span>
+  </div>
+  <div><span class="word-grammar">pronoun, feminine, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of his/her own</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःच्या</p>
+  <div class="word-usage">
+    <div class="deva">स्वस्याः प्रकृतेः।</div>
+    <div class="usage-iast">svasyāḥ prakṛteḥ.</div>
+    <div class="usage-meaning lang-en">Of his own nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःच्या प्रकृतीच्या.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकृतिं</span>
+    <span class="word-iast">prakṛtim</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">nature (as object: they follow nature)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृतीला</p>
+  <div class="word-usage">
+    <div class="deva">प्रकृतिं यान्ति।</div>
+    <div class="usage-iast">prakṛtiṁ yānti.</div>
+    <div class="usage-meaning lang-en">They follow nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते प्रकृतीला जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकृतेः</span>
+    <span class="word-iast">prakṛteḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, genitive singular</span></div>
+  <div class="word-form">In this verse: प्रकृतेर्ज्ञानवानपि (प्रकृतेः + ज्ञानवान् + अपि)</div>
+  <p class="word-meaning lang-en">of nature, of one&#x27;s inborn constitution</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृतीच्या</p>
+  <div class="word-usage">
+    <div class="deva">स्वस्याः प्रकृतेः सदृशं चेष्टते।</div>
+    <div class="usage-iast">svasyāḥ prakṛteḥ sadṛśaṁ ceṣṭate.</div>
+    <div class="usage-meaning lang-en">He acts in conformity with his own nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो स्वतःच्या प्रकृतीला अनुसरून वागतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानवान्</span>
+    <span class="word-iast">jñānavān</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular (√ज्ञा + वत्)</span></div>
+  
+  <p class="word-meaning lang-en">the wise, possessor of knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानवान् मुच्यते।</div>
+    <div class="usage-iast">jñānavān mucyate.</div>
+    <div class="usage-meaning lang-en">The wise is freed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी मुक्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">even</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानवान् अपि मुह्यति।</div>
+    <div class="usage-iast">jñānavān api muhyati.</div>
+    <div class="usage-meaning lang-en">Even the wise man is deluded.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानीसुद्धा मोहित होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकृति</span>
+    <span class="word-iast">prakṛti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, accusative singular</span></div>
+  <div class="word-form">In this verse: प्रकृतिम्</div>
+  <p class="word-meaning lang-en">nature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृती</p>
+  <div class="word-usage">
+    <div class="deva">सर्वे प्रकृतिम् अनुवर्तन्ते।</div>
+    <div class="usage-iast">sarve prakṛtim anuvartante.</div>
+    <div class="usage-meaning lang-en">All follow their nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वजण प्रकृतीचे अनुसरण करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">या</span>
+    <span class="word-iast">yā</span>
+  </div>
+  <div><span class="word-grammar">verb, root √या (to go), present, 3rd person plural</span></div>
+  <div class="word-form">In this verse: यान्ति</div>
+  <p class="word-meaning lang-en">they go</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते जातात</p>
+  <div class="word-usage">
+    <div class="deva">गावः क्षेत्रं यान्ति।</div>
+    <div class="usage-iast">gāvaḥ kṣetraṁ yānti.</div>
+    <div class="usage-meaning lang-en">The cows go to the field.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गाई शेतात जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूत</span>
+    <span class="word-iast">bhūta</span>
+  </div>
+  <div><span class="word-grammar">noun (past participle of √भू), neuter nominative plural</span></div>
+  <div class="word-form">In this verse: भूतानि</div>
+  <p class="word-meaning lang-en">beings, creatures</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राणी</p>
+  <div class="word-usage">
+    <div class="deva">भूतानि निद्रां यान्ति रात्रौ।</div>
+    <div class="usage-iast">bhūtāni nidrāṁ yānti rātrau.</div>
+    <div class="usage-meaning lang-en">Beings go to sleep at night.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राणी रात्री झोपी जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निग्रहः</span>
+    <span class="word-iast">nigrahaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">restraint, suppression, coercion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निग्रह, दडपशाही</p>
+  <div class="word-usage">
+    <div class="deva">निग्रहः किं करिष्यति।</div>
+    <div class="usage-iast">nigrahaḥ kiṁ kariṣyati.</div>
+    <div class="usage-meaning lang-en">What will suppression do?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निग्रह काय करणार?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar">pronoun (interrogative), neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">what?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय?</p>
+  <div class="word-usage">
+    <div class="deva">किं करिष्यति वृष्टिः?</div>
+    <div class="usage-iast">kiṁ kariṣyati vṛṣṭiḥ?</div>
+    <div class="usage-meaning lang-en">What will the rain accomplish?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाऊस काय करणार?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करिष्यति</span>
+    <span class="word-iast">kariṣyati</span>
+  </div>
+  <div><span class="word-grammar">verb, √कृ, future 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">will do</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करेल</p>
+  <div class="word-usage">
+    <div class="deva">किं करिष्यति।</div>
+    <div class="usage-iast">kiṁ kariṣyati.</div>
+    <div class="usage-meaning lang-en">What will he do?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो काय करेल?</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Nature&#x27;s momentum is mighty — even the wise man&#x27;s outer life follows his deep-formed tendencies. The verse is not fatalism but realism: brute suppression (nigraha) fails; what works is the deeper transformation taught in the verses that follow — mastering rāga-dveṣa and slaying kāma at its root.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रकृतीचा वेग प्रबळ आहे — ज्ञानी माणसाचे बाह्य जीवनही त्याच्या खोलवर घडलेल्या प्रवृत्तींनाच अनुसरते. हा श्लोक नियतिवाद नसून वास्तववाद आहे: क्रूर दडपशाही (निग्रह) अयशस्वी होते; जे कार्य करते ते पुढील श्लोकांत शिकवलेले खोलवरचे रूपांतर आहे — रागद्वेषांवर प्रभुत्व आणि कामाचा मुळातच वध.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara reads prakṛti here as the saṁskāras — the deep impressions of past lives. Even the jñānin&#x27;s body-mind follows them; hence mere outer restraint (nigraha) of the unripe is futile. Transformation must reach the roots, not prune the branches.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य इथे प्रकृती म्हणजे संस्कार — पूर्वजन्मांच्या खोल ठसा — असे वाचतात. ज्ञानीचे शरीर-मनही त्यांनाच अनुसरते; म्हणून अपरिपक्वाचा केवळ बाह्य निग्रह व्यर्थ आहे. रूपांतर मुळांपर्यंत पोहोचले पाहिजे, फांद्या छाटून नव्हे.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo&#x27;s key distinction: surface repression cannot change nature — it only drives it underground. Only the higher consciousness, descending into the being, can transform prakṛti; until then, one must work with nature, not merely against it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंदांचा मुख्य भेद: वरवरचे दडपण प्रकृती बदलू शकत नाही — ते तिला फक्त भूमिगत करते. अस्तित्वात उतरणारे उच्च चैतन्यच प्रकृतीचे रूपांतर करू शकते; तोपर्यंत प्रकृतीबरोबर काम केले पाहिजे, केवळ तिच्याविरुद्ध नव्हे.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda warned against violent self-suppression: do not crush nature — understand and redirect it. Repression breeds explosion; the wise man channels his prakṛti&#x27;s force toward the ideal instead of damming it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंद हिंसक आत्मदडपशाहीपासून सावध करत होते: प्रकृतीला चिरडू नका — तिला समजून घ्या आणि वळवा. दडपण स्फोट जन्माला घालते; शहाणा माणूस आपल्या प्रकृतीची शक्ती अडवण्याऐवजी आदर्शाकडे वळवतो.</p></div></div>
+
+<div class="pagenav"><a href="verse-32.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 32</div></a><a class="next" href="verse-34.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 34</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

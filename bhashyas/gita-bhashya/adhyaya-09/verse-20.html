@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 9 — Rāja Vidyā Rāja Guhya Yoga 20 — Rāmānujācārya: “त्रैविद्या मां सोमपाः पूतपापा यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 9 — Rāja Vidyā Rāja Guhya Yoga 20 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 9 — Rāja Vidyā Rāja Guhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 20</span>
+</div>
+<h1>Verse 20</h1>
+<p class="meta">Adhyāya 9 — Rāja Vidyā Rāja Guhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — नवमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">त्रैविद्या मां सोमपाः पूतपापा यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते।<br>ते पुण्यमासाद्य सुरेन्द्रलोकमश्नन्ति दिव्यान्दिवि देवभोगान्॥२०॥</div>
+  <div class="verse-iast">traividyā māṁ soma-pāḥ pūta-pāpā yajñair iṣṭvā svargatiṁ prārthayante.<br>te puṇyam āsādya surendra-lokam aśnanti divyān divi deva-bhogān..20..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">त्रैविद्याः मां सोमपाः पूतपापाः यज्ञैः इष्ट्वा स्वर्गतिं प्रार्थयन्ते।<br>ते पुण्यं आसाद्य सुरेन्द्रलोकं अश्नन्ति दिव्यान् दिवि देवभोगान्॥</div><div class="vig-iast">traividyāḥ māṁ somapāḥ pūtapāpāḥ yajñaiḥ iṣṭvā svargatiṁ prārthayante.<br>te puṇyaṁ āsādya surendralokaṁ aśnanti divyān divi devabhogān..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">त्रैविद्याः सोमपाः पूतपापाः मां यज्ञैः इष्ट्वा स्वर्गतिं प्रार्थयन्ते । ते पुण्यं सुरेन्द्रलोकं आसाद्य दिवि दिव्यान् देवभोगान् अश्नन्ति ॥</div><div class="vig-iast">traividyāḥ somapāḥ pūtapāpāḥ māṁ yajñaiḥ iṣṭvā svargatiṁ prārthayante | te puṇyaṁ surendralokaṁ āsādya divi divyān devabhogān aśnanti ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The knowers of the three Vedas, drinkers of soma, purified of sin, worship Me with sacrifices and pray for heaven. Reaching the meritorious world of Indra, they enjoy in heaven the divine enjoyments of the gods.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तिन्ही वेद जाणणारे, सोमपान करणारे, पाप धुऊन टाकलेले लोक यज्ञांनी माझे यजन करून स्वर्गाची प्रार्थना करतात. पुण्याने सुरेन्द्रलोक प्राप्त करून ते स्वर्गात देवांच्या दिव्य भोगांचा उपभोग घेतात.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-09/verse-20.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।9.20।।ऋग्यजुः सामरूपाः तिस्रो विद्याः त्रिविद्यम्? केवलं त्रिविद्यनिष्ठाः<br>त्रैविद्याः।<br>न तु त्रय्यन्तं निष्ठाः? त्रय्यन्तनिष्ठा हि महात्मानः पूर्वोक्तप्रकारेण अखिलवेदवेद्यं माम् एव ज्ञात्वा अतिमात्रमद्भक्तिकारितकीर्तनादिभिः ज्ञानयज्ञेन च मदेकप्राप्या माम् एव उपासते।त्रैविद्याः तु वेदप्रतिपाद्यकेवलेन्द्रादियागशिष्टसोमान् पिबन्तः<br>पूतपापाः<br>स्वर्गादिप्राप्तिविरोधिपापात् पूताः तैः केवलेन्द्रादिदैवत्यतया अनुसंहितैः<br>यज्ञैः<br>वस्तुतः तद्रूपं<br>माम् इष्ट्वा<br>तथा अवस्थितं माम् अजानन्तः<br>स्वर्गतिं प्रार्थयन्ते। ते पुण्यं<br>दुःखासंभिन्नं<br>सुरेन्द्रलोकं<br>प्राप्य तत्र<br>दिव्यान् देवभोगान्<br>अश्नन्ति।</div>
+  <div class="bhashya-iast">। । 9.20 । । ṛgyajuḥ sāmarūpāḥ tisro vidyāḥ trividyam? kevalaṃ trividyaniṣṭhāḥ traividyāḥ । na tu trayyantaṃ niṣṭhāḥ? trayyantaniṣṭhā hi mahātmānaḥ pūrvoktaprakāreṇa akhilavedavedyaṃ mām eva jñātvā atimātramadbhaktikāritakīrtanādibhiḥ jñānayajñena ca madekaprāpyā mām eva upāsate । traividyāḥ tu vedapratipādyakevalendrādiyāgaśiṣṭasomān pibantaḥ pūtapāpāḥ svargādiprāptivirodhipāpāt pūtāḥ taiḥ kevalendrādidaivatyatayā anusaṃhitaiḥ yajñaiḥ vastutaḥ tadrūpaṃ mām iṣṭvā tathā avasthitaṃ mām ajānantaḥ svargatiṃ prārthayante । te puṇyaṃ duḥkhāsaṃbhinnaṃ surendralokaṃ prāpya tatra divyān devabhogān aśnanti ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>The three knowledges in the form of Ṛk, Yajus and Sāman are the &#x27;threefold knowledge&#x27;; those devoted to that threefold knowledge alone are the &#x27;knowers of the three Vedas&#x27; — but they are not devoted to the end of the three Vedas. For those devoted to the end of the three Vedas are the great-souled ones, who, knowing Me alone as the one to be known by the whole Veda, in the manner described before, worship Me alone, with glorification and the rest brought about by exceeding devotion to Me, and with the sacrifice of knowledge, as the one to be attained by Me alone. The knowers of the three Vedas, however, drink the soma left over from sacrifices to Indra and the other gods alone, as taught by the Veda, and, purified of sin — purified of the sin that obstructs the attainment of heaven and the like — worship Me, who in reality am the form of those gods, with those sacrifices contemplated as having Indra and the other gods alone as their deities, without knowing Me as abiding in that way, and pray for heaven. Reaching the meritorious world of Indra, unmixed with sorrow, they enjoy there the divine enjoyments of the gods.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ऋक्, यजुस् व साम रूप असलेल्या तिन्ही विद्या म्हणजे त्रिविद्य; केवळ त्या त्रिविद्येत निष्ठा असलेले ते त्रैविद्य — पण ते त्रय्यन्तात निष्ठा असलेले नाहीत. कारण त्रय्यन्तनिष्ठ हे महात्मे असतात, जे संपूर्ण वेदाने वेद्य असलेल्या मलाच पूर्वोक्त प्रकारे जाणून, माझ्याविषयीच्या अतिशय भक्तीमुळे घडलेल्या कीर्तनादींनी व ज्ञानयज्ञाने, मीच एकमेव प्राप्य असल्यामुळे माझीच उपासना करतात. त्रैविद्य मात्र वेदप्रतिपाद्य केवळ इंद्रादी यागांतून शिल्लक राहिलेला सोम पितात, आणि पापांपासून शुद्ध होऊन — स्वर्गादी प्राप्तीला विरोध करणाऱ्या पापापासून शुद्ध होऊन — केवळ इंद्रादी देवताच त्या यज्ञांच्या देवता आहेत असे अनुसंधान करून, वस्तुतः त्या देवतांचे रूप असलेल्या माझे यजन करून, मी तशा प्रकारे राहिलो आहे हे न जाणता स्वर्गाची प्रार्थना करतात. पुण्यरूप, दुःखाने असंभिन्न असलेला सुरेन्द्रलोक प्राप्त करून ते तेथे दिव्य देवभोगांचा उपभोग घेतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रैविद्य</span>
+    <span class="word-iast">traividyāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun/adjective, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: त्रैविद्याः</div>
+  <p class="word-meaning lang-en">knowers of the three Vedas, those devoted to the threefold knowledge alone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रैविद्य, तिन्ही वेद जाणणारे, केवळ त्रिविद्येत निष्ठा असलेले</p>
+  <div class="word-usage">
+    <div class="deva">केवलं त्रिविद्यनिष्ठाः त्रैविद्याः।</div>
+    <div class="usage-iast">kevalaṃ trividyaniṣṭhāḥ traividyāḥ।</div>
+    <div class="usage-meaning lang-en">Those devoted to the threefold knowledge alone are the knowers of the three Vedas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ त्रिविद्येत निष्ठा असलेले ते त्रैविद्य आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूतपाप</span>
+    <span class="word-iast">pūtapāpāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: पूतपापाः</div>
+  <p class="word-meaning lang-en">purified of sin, cleansed of the sin obstructing heaven</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूतपाप, पाप धुऊन टाकलेले, स्वर्गप्राप्तीला अडथळा आणणाऱ्या पापापासून शुद्ध</p>
+  <div class="word-usage">
+    <div class="deva">स्वर्गादिप्राप्तिविरोधिपापात् पूताः पूतपापाः।</div>
+    <div class="usage-iast">svargādiprāptivirodhipāpāt pūtāḥ pūtapāpāḥ।</div>
+    <div class="usage-meaning lang-en">Purified of the sin obstructing the attainment of heaven, they are purified of sin.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वर्गादी प्राप्तीला विरोध करणाऱ्या पापापासून शुद्ध झालेले ते पूतपाप आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महात्मन्</span>
+    <span class="word-iast">mahātmānaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: महात्मानः</div>
+  <p class="word-meaning lang-en">great-souled ones, those devoted to the end of the three Vedas who worship the Lord alone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महात्मे, त्रय्यन्तात निष्ठा असलेले व केवळ भगवंताची उपासना करणारे महानुभाव</p>
+  <div class="word-usage">
+    <div class="deva">त्रय्यन्तनिष्ठा हि महात्मानः माम् एव उपासते।</div>
+    <div class="usage-iast">trayyantaniṣṭhā hi mahātmānaḥ mām eva upāsate।</div>
+    <div class="usage-meaning lang-en">Those devoted to the end of the three Vedas are indeed the great-souled ones who worship Me alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रय्यन्तनिष्ठ हेच महात्मे माझीच उपासना करतात.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja draws a sharp contrast between the traividyas and the mahātmans: the former are devoted to the three Vedas alone, not to their end (trayyanta), so they worship the Lord unknowingly, as Indra and the other gods, and pray only for heaven; the latter know Him as the one to be known by the whole Veda and worship Him alone. Even the traividyas&#x27; sacrifices do in reality reach the Lord, since He is the form of those gods — but without that knowledge their reward is only heaven.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज त्रैविद्य व महात्मे यांच्यात तीक्ष्ण विरोध मांडतात: त्रैविद्य केवळ तिन्ही वेदांत निष्ठा असलेले असतात, त्यांच्या अंतात (त्रय्यन्तात) नव्हे, त्यामुळे ते इंद्रादी देवता म्हणून, न जाणता, भगवंताचेच यजन करतात आणि केवळ स्वर्गाची प्रार्थना करतात; महात्मे मात्र संपूर्ण वेदाने वेद्य असलेल्या भगवंताला जाणून त्याचीच उपासना करतात. त्रैविद्यांचे यज्ञही वस्तुतः भगवंतालाच पोहोचतात, कारण त्या देवतांचे रूप तेच आहेत — पण त्या ज्ञानाविना त्यांचे फळ केवळ स्वर्गच असते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रैविद्याः</span>
+    <span class="word-iast">traividyāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative plural (त्रयी-विद्या)</span></div>
+  
+  <p class="word-meaning lang-en">knowers of the three Vedas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रयी विद्या जाणणारे</p>
+  <div class="word-usage">
+    <div class="deva">त्रैविद्या यज्ञेषु कुशलाः।</div>
+    <div class="usage-iast">traividyā yajñeṣu kuśalāḥ.</div>
+    <div class="usage-meaning lang-en">The knowers of the three Vedas are skilled in sacrifices.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रैविद्य यज्ञांत कुशल असतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, accusative singular</span></div>
+  <div class="word-form">In this verse: मां</div>
+  <p class="word-meaning lang-en">me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला</p>
+  <div class="word-usage">
+    <div class="deva">मां पूजयन्ति भक्ताः।</div>
+    <div class="usage-iast">māṁ pūjayanti bhaktāḥ.</div>
+    <div class="usage-meaning lang-en">Devotees worship me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त माझी पूजा करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सोमपाः</span>
+    <span class="word-iast">somapāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative plural (सोम-पा, √पा to drink)</span></div>
+  
+  <p class="word-meaning lang-en">drinkers of soma</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोमपान करणारे</p>
+  <div class="word-usage">
+    <div class="deva">सोमपाः सुरा मोदन्ते।</div>
+    <div class="usage-iast">somapāḥ surā modante.</div>
+    <div class="usage-meaning lang-en">The soma-drinking gods rejoice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोमपान करणारे देव आनंदित होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूतपापाः</span>
+    <span class="word-iast">pūtapāpāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative plural (पूत-पाप)</span></div>
+  
+  <p class="word-meaning lang-en">whose sins are cleansed, purified of sin</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाप धुऊन टाकलेले</p>
+  <div class="word-usage">
+    <div class="deva">पूतपापाः सन्तो निर्मलाः।</div>
+    <div class="usage-iast">pūtapāpāḥ santo nirmalāḥ.</div>
+    <div class="usage-meaning lang-en">Saints purified of sin are spotless.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पापमुक्त संत निर्मळ असतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यज्ञ</span>
+    <span class="word-iast">yajña</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental plural</span></div>
+  <div class="word-form">In this verse: यज्ञैः</div>
+  <p class="word-meaning lang-en">with sacrifices</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञांनी</p>
+  <div class="word-usage">
+    <div class="deva">यज्ञैः देवाः तुष्यन्ति।</div>
+    <div class="usage-iast">yajñaiḥ devāḥ tuṣyanti.</div>
+    <div class="usage-meaning lang-en">The gods are pleased by sacrifices.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञांनी देव प्रसन्न होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इष्ट्वा</span>
+    <span class="word-iast">iṣṭvā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable, absolutive of √यज् (to worship)</span></div>
+  
+  <p class="word-meaning lang-en">having worshipped, having sacrificed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यजन करून</p>
+  <div class="word-usage">
+    <div class="deva">देवानिष्ट्वा गृहमागतः।</div>
+    <div class="usage-iast">devān iṣṭvā gṛham āgataḥ.</div>
+    <div class="usage-meaning lang-en">Having worshipped the gods, he returned home.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवांचे यजन करून तो घरी आला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वर्गतिं</span>
+    <span class="word-iast">svargatim</span>
+  </div>
+  <div><span class="word-grammar">compound noun, feminine, accusative singular (स्वर्ग-गति)</span></div>
+  
+  <p class="word-meaning lang-en">the path to heaven, heavenly destiny</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वर्गप्राप्ती</p>
+  <div class="word-usage">
+    <div class="deva">पुण्येन स्वर्गतिं लभते नरः।</div>
+    <div class="usage-iast">puṇyena svargatiṁ labhate naraḥ.</div>
+    <div class="usage-meaning lang-en">By merit a man attains heaven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुण्याने माणूस स्वर्गप्राप्ती करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्थ्</span>
+    <span class="word-iast">arth</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अर्थ् (10th class, with prefix प्र-, to seek, pray for), present middle, 3rd person plural</span></div>
+  <div class="word-form">In this verse: प्रार्थयन्ते</div>
+  <p class="word-meaning lang-en">they pray for, they seek</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते प्रार्थना करतात</p>
+  <div class="word-usage">
+    <div class="deva">जनाः सुखं प्रार्थयन्ते।</div>
+    <div class="usage-iast">janāḥ sukhaṁ prārthayante.</div>
+    <div class="usage-meaning lang-en">People pray for happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोक सुखाची प्रार्थना करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: ते</div>
+  <p class="word-meaning lang-en">they</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते</p>
+  <div class="word-usage">
+    <div class="deva">ते ग्रामं गच्छन्ति।</div>
+    <div class="usage-iast">te grāmaṁ gacchanti.</div>
+    <div class="usage-meaning lang-en">They go to the village.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते गावाला जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुण्य</span>
+    <span class="word-iast">puṇya</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: पुण्यं</div>
+  <p class="word-meaning lang-en">meritorious, holy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुण्यकारक</p>
+  <div class="word-usage">
+    <div class="deva">पुण्यं कर्म कुरु सदा।</div>
+    <div class="usage-iast">puṇyaṁ karma kuru sadā.</div>
+    <div class="usage-meaning lang-en">Always do meritorious deeds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी पुण्यकर्म कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सद्</span>
+    <span class="word-iast">sad</span>
+  </div>
+  <div><span class="word-grammar">absolutive of आ-√सद् (with prefix आ-, to reach), indeclinable</span></div>
+  <div class="word-form">In this verse: आसाद्य</div>
+  <p class="word-meaning lang-en">having reached, having attained</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त करून</p>
+  <div class="word-usage">
+    <div class="deva">नगरं आसाद्य सः विश्रामं लेभे।</div>
+    <div class="usage-iast">nagaraṁ āsādya saḥ viśrāmaṁ lebhe.</div>
+    <div class="usage-meaning lang-en">Having reached the city, he found rest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शहरात पोहोचून त्याला विश्रांती मिळाली.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुरेन्द्रलोक</span>
+    <span class="word-iast">surendraloka</span>
+  </div>
+  <div><span class="word-grammar">compound noun (सुर + इन्द्र + लोक), masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: सुरेन्द्रलोकं</div>
+  <p class="word-meaning lang-en">the world of Indra, lord of gods</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रलोक</p>
+  <div class="word-usage">
+    <div class="deva">पुण्येन सुरेन्द्रलोकं यान्ति जनाः।</div>
+    <div class="usage-iast">puṇyena surendralokaṁ yānti janāḥ.</div>
+    <div class="usage-meaning lang-en">By merit people go to Indra&#x27;s world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुण्याने लोक इंद्रलोकाला जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अश्</span>
+    <span class="word-iast">aś</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अश् (9th class, to enjoy), present, 3rd person plural</span></div>
+  <div class="word-form">In this verse: अश्नन्ति</div>
+  <p class="word-meaning lang-en">they enjoy, partake of</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते भोगतात</p>
+  <div class="word-usage">
+    <div class="deva">देवाः हविः अश्नन्ति।</div>
+    <div class="usage-iast">devāḥ haviḥ aśnanti.</div>
+    <div class="usage-meaning lang-en">The gods partake of the oblation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव हवी भोगतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दिव्य</span>
+    <span class="word-iast">divya</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, accusative plural</span></div>
+  <div class="word-form">In this verse: दिव्यान्</div>
+  <p class="word-meaning lang-en">divine, heavenly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिव्य</p>
+  <div class="word-usage">
+    <div class="deva">दिव्यान् भोगान् लभन्ते पुण्यवन्तः।</div>
+    <div class="usage-iast">divyān bhogān labhante puṇyavantaḥ.</div>
+    <div class="usage-meaning lang-en">The meritorious obtain divine enjoyments.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुण्यवंत दिव्य भोग मिळवतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दिव्</span>
+    <span class="word-iast">div</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, locative singular</span></div>
+  <div class="word-form">In this verse: दिवि</div>
+  <p class="word-meaning lang-en">in heaven</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वर्गात</p>
+  <div class="word-usage">
+    <div class="deva">दिवि देवाः वसन्ति।</div>
+    <div class="usage-iast">divi devāḥ vasanti.</div>
+    <div class="usage-meaning lang-en">The gods dwell in heaven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव स्वर्गात राहतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवभोगान्</span>
+    <span class="word-iast">devabhogān</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, accusative plural (देव-भोग)</span></div>
+  
+  <p class="word-meaning lang-en">the enjoyments of the gods, divine pleasures</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवांचे भोग</p>
+  <div class="word-usage">
+    <div class="deva">देवभोगान् भुक्त्वा पुनरायान्ति।</div>
+    <div class="usage-iast">devabhogān bhuktvā punar āyānti.</div>
+    <div class="usage-meaning lang-en">Having enjoyed divine pleasures, they return again.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवभोग भोगून ते पुन्हा परत येतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Kṛṣṇa now draws the great contrast of the chapter: ritualists who worship him for heaven&#x27;s pleasures get heaven — a real but exhaustible reward. The verse is in the noble upajāti metre, as if to dignify even this lower worship before showing its limit. Desire, even pious desire, keeps the wheel turning.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कृष्ण आता अध्यायाचा महान विरोध मांडतात: स्वर्गसुखांसाठी त्यांची उपासना करणाऱ्या याज्ञिकांना स्वर्ग मिळतो — खरे पण संपणारे फळ. हा श्लोक उदात्त उपजाती छंदात आहे, जणू या खालच्या उपासनेलाही तिची मर्यादा दाखवण्यापूर्वी गौरव देण्यासाठी. इच्छा — धार्मिक इच्छाही — चक्र फिरवत ठेवते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva is blunt: the Vedic ritualist who seeks heaven gets exactly what he asks — and nothing more. Heaven is a real reward but a temporary one; only devotion to Viṣṇu, not ritual bargaining, leads beyond the cycle.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य स्पष्ट सांगतात: स्वर्गाची इच्छा करणाऱ्या वैदिक याज्ञिकाला तो नेमके जे मागतो तेच मिळते — आणि त्यापेक्षा अधिक काही नाही. स्वर्ग हे खरे पण तात्पुरते फळ आहे; कर्माचा सौदा नव्हे, तर विष्णूभक्तीच चक्रापलीकडे नेते.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta reads the soma-drinkers as those who enjoy the bliss of limited consciousness: their heaven is real but bounded, like a dream&#x27;s pleasure. True awakening begins when one tires of even divine enjoyments and seeks the enjoyer himself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त सोमपान करणाऱ्यांना मर्यादित चैतन्याच्या आनंदाचा भोग घेणारे मानतात: त्यांचा स्वर्ग खरा पण सीमित आहे, स्वप्नातील सुखासारखा. खरे जागरण तेव्हा सुरू होते जेव्हा दिव्य भोगांचाही कंटाळा येतो आणि भोक्त्यालाच शोधले जाते.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvara pities the ritualist: he labours hard, climbs to heaven, enjoys its pleasures — then falls like a bird whose wings tire mid-sky. How much better to seek the Lord, whose gift never exhausts and whose heaven has no fall!</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वरांना याज्ञिकाची कीव येते: तो कठोर कष्ट करतो, स्वर्गात चढतो, त्याच्या सुखांचा भोग घेतो — मग आकाशात पंख थकलेल्या पक्ष्यासारखा पडतो. भगवंतांना शोधणे किती तरी बरे, ज्यांची देणगी कधी संपत नाही आणि ज्यांच्या स्वर्गात पडणे नाही!</p></div></div>
+
+<div class="pagenav"><a href="verse-19.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 19</div></a><a class="next" href="verse-21.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 21</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 14 — Guṇa Traya Vibhāga Yoga — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 14 — Guṇa Traya Vibhāga Yoga</a><span>&rsaquo;</span><span class="here">Adhyāya 14 — Guṇa Traya Vibhāga Yoga</span>
+</div>
+<h1>Adhyāya 14 — Guṇa Traya Vibhāga Yoga</h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">श्रीमद्भगवद्गीताभाष्यम् — चतुर्दशोऽध्यायः</div>
+<p class="meta">Rāmānuja&#x27;s commentary on Guṇa Traya Vibhāga Yoga (27 verses) &middot; 27 verses</p>
+<p>Rāmānuja&#x27;s Gītā Bhāṣya on the fourteenth adhyāya — Guṇa Traya Vibhāga Yoga. The Lord teaches the three guṇas and how each binds the embodied self — sattva by attachment to happiness and knowledge, rajas by attachment to action, tamas by delusion (14.5–9) — then the marks of the dominant guṇa, its fruit, and the after-death destination (14.10–18). The guṇātīta follows: one who transcends the guṇas, equal in honour and dishonour, firm in the Self (14.19–25), and the chapter closes on bhakti as the means of transcendence, with Kṛṣṇa as the abode of Brahman (14.26–27). Includes his reading of 14.2 (sādharmya as matsāmya — likeness to the Lord, not merger into identity) and 14.19 (mad-bhāva as attaining the Lord&#x27;s state, the self remaining distinct).</p>
+<div class="recnote"><b>Textual note.</b> Bhāṣya text follows the Gita Supersite (IIT Kanpur) edition of Rāmānuja&#x27;s Sanskrit commentary, as preserved in its GitHub mirror. One shared passage (14.24–25) is printed in full under each verse in this edition and is kept as printed, with notes on-page; GRETIL confirms the passage occurs once there, as a single combined passage (BhGR_14.24–25). Minor digitization artifacts — stray &#x27;?&#x27; marks where sentence punctuation would be expected (heaviest in vv. 16–20), garbled citation numbers, run-together compounds — are left unaltered and translated per the intended reading. The v27 citation is printed as &#x27;Gītā 8.9&#x27; though the phrase quoted (vāsudevaḥ sarvam) is Gītā 7.19; it is rendered as printed and flagged.</div>
+<ul class="themes"><li>The three guṇas and how each binds the embodied self (verses 5–9)</li><li>Marks of the dominant guṇa, its fruit, and the after-death destination (verses 10–18)</li><li>Transcending the guṇas; the marks of the guṇātīta (verses 19–25)</li><li>Bhakti as the means of transcendence; Kṛṣṇa as the abode of Brahman (verses 26–27)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="27"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="27" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">Verse 1</span>
+  <span><span class="deva verse-first">परं भूयः प्रवक्ष्यामि ज्ञानानां ज्ञानमुत्तमम्।</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">Verse 2</span>
+  <span><span class="deva verse-first">इदं ज्ञानमुपाश्रित्य मम साधर्म्यमागताः।</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">Verse 3</span>
+  <span><span class="deva verse-first">मम योनिर्महद्ब्रह्म तस्मिन्गर्भं दधाम्यहम्।</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">Verse 4</span>
+  <span><span class="deva verse-first">सर्वयोनिषु कौन्तेय मूर्तयः सम्भवन्ति याः।</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">Verse 5</span>
+  <span><span class="deva verse-first">सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः।</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">Verse 6</span>
+  <span><span class="deva verse-first">तत्र सत्त्वं निर्मलत्वात्प्रकाशकमनामयम्।</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">Verse 7</span>
+  <span><span class="deva verse-first">रजो रागात्मकं विद्धि तृष्णासङ्गसमुद्भवम्।</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">Verse 8</span>
+  <span><span class="deva verse-first">तमस्त्वज्ञानजं विद्धि मोहनं सर्वदेहिनाम्।</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">Verse 9</span>
+  <span><span class="deva verse-first">सत्त्वं सुखे सञ्जयति रजः कर्मणि भारत।</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">Verse 10</span>
+  <span><span class="deva verse-first">रजस्तमश्चाभिभूय सत्त्वं भवति भारत।</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">Verse 11</span>
+  <span><span class="deva verse-first">सर्वद्वारेषु देहेऽस्मिन्प्रकाश उपजायते।</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">Verse 12</span>
+  <span><span class="deva verse-first">लोभः प्रवृत्तिरारम्भः कर्मणामशमः स्पृहा।</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">Verse 13</span>
+  <span><span class="deva verse-first">अप्रकाशोऽप्रवृत्तिश्च प्रमादो मोह एव च।</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">Verse 14</span>
+  <span><span class="deva verse-first">यदा सत्त्वे प्रवृद्धे तु प्रलयं याति देहभृत्।</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">Verse 15</span>
+  <span><span class="deva verse-first">रजसि प्रलयं गत्वा कर्मसङ्गिषु जायते।</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">Verse 16</span>
+  <span><span class="deva verse-first">कर्मणः सुकृतस्याहुः सात्त्विकं निर्मलं फलम्।</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">Verse 17</span>
+  <span><span class="deva verse-first">सत्त्वात्सञ्जायते ज्ञानं रजसो लोभ एव च।</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">Verse 18</span>
+  <span><span class="deva verse-first">ऊर्ध्वं गच्छन्ति सत्त्वस्था मध्ये तिष्ठन्ति राजसाः।</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">Verse 19</span>
+  <span><span class="deva verse-first">नान्यं गुणेभ्यः कर्तारं यदा द्रष्टानुपश्यति।</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">Verse 20</span>
+  <span><span class="deva verse-first">गुणानेतानतीत्य त्रीन्देही देहसमुद्भवान्।</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">Verse 21</span>
+  <span><span class="deva verse-first">कैर्लिङ्गैस्त्रीन्गुणानेतानतीतो भवति प्रभो।</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">Verse 22</span>
+  <span><span class="deva verse-first">प्रकाशं च प्रवृत्तिं च मोहमेव च पाण्डव।</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">Verse 23</span>
+  <span><span class="deva verse-first">उदासीनवदासीनो गुणैर्यो न विचाल्यते।</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">Verse 24</span>
+  <span><span class="deva verse-first">समदुःखसुखः स्वस्थः समलोष्टाश्मकाञ्चनः।</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">Verse 25</span>
+  <span><span class="deva verse-first">मानापमानयोस्तुल्यस्तुल्यो मित्रारिपक्षयोः।</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">Verse 26</span>
+  <span><span class="deva verse-first">मां च योऽव्यभिचारेण भक्तियोगेन सेवते।</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">Verse 27</span>
+  <span><span class="deva verse-first">ब्रह्मणो हि प्रतिष्ठाहममृतस्याव्ययस्य च।</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-13/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 13 — Kṣetra Kṣetrajña Vibhāga Yoga</div></a><a class="next" href="../adhyaya-15/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 15 — Puruṣottama Yoga</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

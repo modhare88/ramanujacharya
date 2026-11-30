@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 41 — Rāmānujācārya: “व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 41 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 41</span>
+</div>
+<h1>Verse 41</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन।<br>बहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम्॥४१॥</div>
+  <div class="verse-iast">vyavasāyātmikā buddhirekeha kurunandana.<br>bahuśākhā hyanantāśca buddhayo&#x27;vyavasāyinām..41..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">व्यवसाय आत्मिका बुद्धिः एका इह कुरुनन्दन।<br>बहु शाखाः हि अनन्ताः च बुद्धयः अव्यवसायिनाम्॥</div><div class="vig-iast">vyavasāya ātmikā buddhiḥ ekā iha kurunandana.<br>bahu śākhāḥ hi anantāḥ ca buddhayaḥ avyavasāyinām..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The resolute intellect is one-pointed, O joy of the Kurus; the thoughts of the irresolute are many-branched and endless.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे कुरुनंदना, निश्चयात्मक बुद्धी एक (एकाग्र) असते; अनिश्चयींच्या बुद्धी अनेक फांद्यांच्या आणि अनंत असतात.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-41.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">इह शास्त्रीये सर्वस्मिन् कर्मणि व्यवसायात्मिका बुद्धिः एका। मुमुक्षुणा अनुष्ठेये कर्मणि बुद्धिः व्यवसायात्मिका बुद्धिः। व्यवसायो निश्चयः सा हि बुद्धिः आत्मयाथात्म्यनिश्चयपूर्विका। काम्यकर्मविषया तु बुद्धिः अव्यवसायात्मिका। तत्र हि कामाधिकारे देहाद् अतिरिक्तात्मास्तित्वमात्रम् अपेक्षितम् न आत्मस्वरूपयाथात्म्यनिश्चयः स्वरूपयाथात्म्यानिश्चये अपि स्वर्गादिफलार्थित्वतत्साधनानुष्ठान तत्फलानुभवानां संभवाद् अविरोधाच्च।<br>सा इयं व्यवसायात्मिका बुद्धिः एकफलसाधनविषयतया एका। एकस्मै मोक्षफलाय हि मुमुक्षोः सर्वाणि कर्माणि विधीयन्ते।<br>अतः शास्त्रार्थस्य एकत्वात् सर्वकर्मविषया बुद्धिः एका एव। यथा एकफलसाधनतया आग्नेयादीनां षण्णां सेतिकर्तव्यताकानाम् एकशास्त्रार्थतया तद्विषया बुद्धिः एका तद्वद् इत्यर्थः।<br>अव्यवसायिनां तु स्वर्गपुत्रपश्वन्नादिफलसाधनकर्माधिकृतानां बुद्धयः फलानन्त्याद् अनन्ताः तत्रापि बहुशाखाः। एकस्मै फलाय चोदिते अपि दर्शपूर्णमासादौ कर्मणिआयुराशास्ते सुप्रजस्त्वमाशास्ते इत्याद्यवगतावान्तरफलभेदेन बहुशाखात्वं च विद्यते। अतः अव्यवसायिनां बुद्धयः अनन्ता बहुशाखाश्च।<br>एतद् उक्तं भवति नित्येषु नैमित्तिकेषु कर्मसु प्रधानफलानि अवान्तरफलानि च यानि श्रूयमाणानि तानि सर्वाणि परित्यज्य मोक्षैकफलतया सर्वाणि कर्माणि एकशास्त्रार्थतया अनुष्ठेयानि। काम्यानि च स्ववर्णाश्रमोचितानि तत्तत्फलानि परित्यज्य मोक्षफलसाधनतया नित्यनैमित्तिकैः एकीकृत्य यथाबलम् अनुष्ठेयानि इति।<br>अथ काम्यकर्माधिकृतान् निन्दति</div>
+  <div class="bhashya-iast">iha śāstrīye sarvasmin karmaṇi vyavasāyātmikā buddhiḥ ekā । mumukṣuṇā anuṣṭheye karmaṇi buddhiḥ vyavasāyātmikā buddhiḥ । vyavasāyo niścayaḥ sā hi buddhiḥ ātmayāthātmyaniścayapūrvikā । kāmyakarmaviṣayā tu buddhiḥ avyavasāyātmikā । tatra hi kāmādhikāre dehād atiriktātmāstitvamātram apekṣitam na ātmasvarūpayāthātmyaniścayaḥ svarūpayāthātmyāniścaye api svargādiphalārthitvatatsādhanānuṣṭhāna tatphalānubhavānāṃ saṃbhavād avirodhācca । sā iyaṃ vyavasāyātmikā buddhiḥ ekaphalasādhanaviṣayatayā ekā । ekasmai mokṣaphalāya hi mumukṣoḥ sarvāṇi karmāṇi vidhīyante । ataḥ śāstrārthasya ekatvāt sarvakarmaviṣayā buddhiḥ ekā eva । yathā ekaphalasādhanatayā āgneyādīnāṃ ṣaṇṇāṃ setikartavyatākānām ekaśāstrārthatayā tadviṣayā buddhiḥ ekā tadvad ityarthaḥ । avyavasāyināṃ tu svargaputrapaśvannādiphalasādhanakarmādhikṛtānāṃ buddhayaḥ phalānantyād anantāḥ tatrāpi bahuśākhāḥ । ekasmai phalāya codite api darśapūrṇamāsādau karmaṇiāyurāśāste suprajastvamāśāste ityādyavagatāvāntaraphalabhedena bahuśākhātvaṃ ca vidyate । ataḥ avyavasāyināṃ buddhayaḥ anantā bahuśākhāśca । etad uktaṃ bhavati nityeṣu naimittikeṣu karmasu pradhānaphalāni avāntaraphalāni ca yāni śrūyamāṇāni tāni sarvāṇi parityajya mokṣaikaphalatayā sarvāṇi karmāṇi ekaśāstrārthatayā anuṣṭheyāni । kāmyāni ca svavarṇāśramocitāni tattatphalāni parityajya mokṣaphalasādhanatayā nityanaimittikaiḥ ekīkṛtya yathābalam anuṣṭheyāni iti । atha kāmyakarmādhikṛtān nindati</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Here, in all action enjoined by scripture, the resolute intellect is one. In the action to be performed by the mumukṣu, the intellect is the resolute intellect. Vyavasāya is determination; that intellect is preceded by determination of the true nature of the self. But the intellect whose object is desire-prompted (kāmya) action is irresolute. For in the sphere of desire, only the mere existence of a self distinct from the body is required — not determination of the true nature of the self&#x27;s essence — since even without determining the true nature of the essence, desiring heaven and the like, performing the means thereto, and experiencing their fruits are possible and unobjectionable. This resolute intellect is one because its object is the means to a single fruit. For all the mumukṣu&#x27;s actions are enjoined for the single fruit, liberation. Therefore, because the scriptural teaching is one, the intellect regarding all action is one alone. Just as, in the case of the six rites beginning with the Āgneya, performed with their subsidiaries, as being means to a single fruit, the intellect regarding them — as having a single scriptural meaning — is one, so it is here. But for the irresolute — those entitled to actions that are means to fruits such as heaven, sons, cattle, and food — their intellects are endless because of the endlessness of fruits, and also many-branched in each case. Even when enjoined for a single fruit, as in the Darśa-pūrṇamāsa rite, there is many-branchedness due to the difference of subordinate fruits understood from &#x27;he hopes for long life, he hopes for good offspring&#x27; and the like. Therefore the intellects of the irresolute are endless and many-branched. This is what is said: in the nitya and naimittika rites, abandoning all the principal and subordinate fruits heard of in scripture, all actions are to be performed as having a single scriptural meaning, with liberation as the sole fruit. And kāmya rites, appropriate to one&#x27;s varṇa and āśrama, abandoning their respective fruits, are to be performed according to one&#x27;s capacity as means to the fruit of liberation, unified with the nitya and naimittika. Now he censures those entitled to kāmya rites.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथे शास्त्राने विहित असलेल्या सर्व कर्मात व्यवसायात्मिका बुद्धी एक आहे. मुमुक्षूने आचरावयाच्या कर्मात बुद्धी व्यवसायात्मिका असते. व्यवसाय म्हणजे निश्चय; ती बुद्धी आत्म्याच्या यथार्थ स्वरूपाच्या निश्चयपूर्वक असते. पण काम्यकर्मविषयक बुद्धी अव्यवसायात्मिका असते. कारण कामाधिकारात देहाहून भिन्न आत्म्याचे केवळ अस्तित्व अपेक्षित असते — आत्म्याच्या स्वरूपाच्या यथार्थतेचा निश्चय नव्हे — कारण स्वरूपयथार्थतेचा निश्चय नसतानाही स्वर्गादि फलांची इच्छा, त्यांची साधने आचरणे आणि त्यांच्या फलांचा अनुभव संभवतो व त्यात विरोध नाही. ही व्यवसायात्मिका बुद्धी एकफलसाधनविषयक असल्यामुळे एक आहे. कारण मुमुक्षूची सर्व कर्मे एकाच मोक्षफलासाठी विहित आहेत. म्हणून शास्त्रार्थ एक असल्यामुळे सर्वकर्मविषयक बुद्धी एकच आहे. जसे एकाच फलाचे साधन म्हणून सेतिकर्तव्यताक आग्नेयादि सहा (यागां)बाबत एकशास्त्रार्थत्वामुळे त्याविषयक बुद्धी एक असते, तसेच येथेही — हा अर्थ आहे. पण अव्यवसायी — स्वर्ग, पुत्र, पशु, अन्नादि फलसाधन कर्मांचे अधिकारी — यांच्या बुद्धी फलांच्या अनंततेमुळे अनंत असतात आणि प्रत्येकात बहुशाखही असतात. एकाच फलासाठी चोदित असतानाही, दर्शपूर्णमासादि कर्मात &#x27;आयुष्याची आशा करतो, सुप्रजस्त्वाची आशा करतो&#x27; इत्यादींनी ज्ञात होणाऱ्या अवांतर फलभेदामुळे बहुशाखत्व असते. म्हणून अव्यवसायींच्या बुद्धी अनंत आणि बहुशाख असतात. यात हे सांगितले आहे: नित्य व नैमित्तिक कर्मांत श्रूयमाण प्रधान व अवांतर फले सर्व टाकून मोक्ष हेच एक फल मानून सर्व कर्मे एकशास्त्रार्थ मानून आचरावीत. आणि वर्णाश्रमोचित काम्य कर्मे त्यांची तत्तत् फले टाकून मोक्षफलाची साधने म्हणून नित्यनैमित्तिकांशी एकरूप करून यथाशक्ति आचरावीत. आता काम्यकर्माधिकाऱ्यांची निंदा करतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यवसाय</span>
+    <span class="word-iast">vyavasāya</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular (in compound)</span></div>
+  <div class="word-form">In this verse: व्यवसायात्मिका</div>
+  <p class="word-meaning lang-en">determination; resolute decision</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यवसाय; निश्चय</p>
+  <div class="word-usage">
+    <div class="deva">व्यवसायो निश्चयः</div>
+    <div class="usage-iast">vyavasāyo niścayaḥ</div>
+    <div class="usage-meaning lang-en">&#x27;Vyavasāya is determination&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;व्यवसाय म्हणजे निश्चय&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुमुक्षु</span>
+    <span class="word-iast">mumukṣu</span>
+  </div>
+  <div><span class="word-grammar">desiderative noun/adjective, masculine, instrumental singular</span></div>
+  <div class="word-form">In this verse: मुमुक्षुणा</div>
+  <p class="word-meaning lang-en">one desiring liberation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुमुक्षू; मोक्षेच्छू</p>
+  <div class="word-usage">
+    <div class="deva">मुमुक्षुणा अनुष्ठेये कर्मणि बुद्धिः व्यवसायात्मिका</div>
+    <div class="usage-iast">mumukṣuṇā anuṣṭheye karmaṇi buddhiḥ vyavasāyātmikā</div>
+    <div class="usage-meaning lang-en">&#x27;In the action to be performed by the mumukṣu, the intellect is resolute&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;मुमुक्षूने आचरावयाच्या कर्मात बुद्धी व्यवसायात्मिका असते&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकशास्त्रार्थ</span>
+    <span class="word-iast">ekaśāstrārtha</span>
+  </div>
+  <div><span class="word-grammar">noun (compound), masculine, instrumental singular (with -tā)</span></div>
+  <div class="word-form">In this verse: एकशास्त्रार्थतया</div>
+  <p class="word-meaning lang-en">having a single scriptural meaning or purpose</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकशास्त्रार्थत्व; एकच शास्त्रीय प्रयोजन असणे</p>
+  <div class="word-usage">
+    <div class="deva">मोक्षैकफलतया सर्वाणि कर्माणि एकशास्त्रार्थतया अनुष्ठेयानि</div>
+    <div class="usage-iast">mokṣaikaphalatayā sarvāṇi karmāṇi ekaśāstrārthatayā anuṣṭheyāni</div>
+    <div class="usage-meaning lang-en">&#x27;All actions are to be performed as having a single scriptural purpose, with liberation as the sole fruit&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;मोक्ष हेच एक फल मानून सर्व कर्मे एकशास्त्रार्थ मानून आचरावीत&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">काम्यकर्म</span>
+    <span class="word-iast">kāmyakarman</span>
+  </div>
+  <div><span class="word-grammar">noun (tatpuruṣa compound), neuter, nominative singular (in compound)</span></div>
+  <div class="word-form">In this verse: काम्यकर्मविषया</div>
+  <p class="word-meaning lang-en">desire-motivated Vedic rite</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काम्यकर्म; कामनेने प्रेरित वैदिक कर्म</p>
+  <div class="word-usage">
+    <div class="deva">काम्यकर्मविषया तु बुद्धिः अव्यवसायात्मिका</div>
+    <div class="usage-iast">kāmyakarmaviṣayā tu buddhiḥ avyavasāyātmikā</div>
+    <div class="usage-meaning lang-en">&#x27;But the intellect whose object is kāmya action is irresolute&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;पण काम्यकर्मविषयक बुद्धी अव्यवसायात्मिका असते&#x27;</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>This is a signature Rāmānuja passage: he reorganizes the entire Vedic ritual order around the mumukṣu — nitya, naimittika, and even kāmya rites, stripped of their stated fruits, become a single śāstrārtha with mokṣa as the sole fruit, and hence the buddhi regarding them is &#x27;one.&#x27; Against Śaṅkara, for whom kāmya-karma belongs to the ignorant and knowledge alone liberates, Rāmānuja makes all karma, performed niṣkāma, serve the seeker&#x27;s single aim — arguing in Mīmāṃsā style from the analogy of the six Āgneya rites.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे रामानुजांचे स्वाक्षरीपरिच्छेद आहे: ते संपूर्ण वैदिक कर्मकांड मुमुक्षूभोवती पुनर्रचित करतात — नित्य, नैमित्तिक आणि काम्य कर्मेही त्यांची श्रुत फले टाकून मोक्ष हेच एक फल असलेला एकशास्त्रार्थ बनतात, म्हणून त्याविषयक बुद्धी &#x27;एक&#x27; असते. शंकरांच्या मते काम्यकर्म अज्ञान्यांचे असून केवळ ज्ञान मोक्ष देते; याविरुद्ध रामानुज निष्कामपणे केलेले सर्व कर्म साधकाच्या एकाच ध्येयाला वाहिलेले मानतात — आग्नेयादि सहा यागांच्या दृष्टान्ताने मीमांसापद्धतीने युक्तिवाद करून.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यवसायात्मिका</span>
+    <span class="word-iast">vyavasāyātmikā</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, feminine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">of the nature of resolve, resolute</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निश्चयात्मक, व्यवसायात्मक</p>
+  <div class="word-usage">
+    <div class="deva">व्यवसायात्मिका बुद्धिः एका।</div>
+    <div class="usage-iast">vyavasāyātmikā buddhiḥ ekā.</div>
+    <div class="usage-meaning lang-en">The resolute intellect is one-pointed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निश्चयात्मक बुद्धी एकाग्र असते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यवसाय</span>
+    <span class="word-iast">vyavasāya</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">resolve, determined effort, enterprise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निश्चय, दृढ प्रयत्न</p>
+  <div class="word-usage">
+    <div class="deva">व्यवसायेन सिद्धिः लभ्यते।</div>
+    <div class="usage-iast">vyavasāyena siddhiḥ labhyate.</div>
+    <div class="usage-meaning lang-en">Success is gained through determined effort.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निश्चयाने सिद्धी मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मिक</span>
+    <span class="word-iast">ātmika</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: आत्मिका</div>
+  <p class="word-meaning lang-en">consisting of, characterized by, of the nature of</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वरूपाची, -मय</p>
+  <div class="word-usage">
+    <div class="deva">सा बुद्धिः व्यवसायात्मिका।</div>
+    <div class="usage-iast">sā buddhiḥ vyavasāyātmikā.</div>
+    <div class="usage-meaning lang-en">That intellect is of the nature of resolve.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ती बुद्धी निश्चयस्वरूप आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धि</span>
+    <span class="word-iast">buddhi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: बुद्धिः</div>
+  <p class="word-meaning lang-en">intellect, discernment, understanding</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी, विवेक</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धिः श्रेष्ठा सर्वेषु अङ्गेषु।</div>
+    <div class="usage-iast">buddhiḥ śreṣṭhā sarveṣu aṅgeṣu.</div>
+    <div class="usage-meaning lang-en">The intellect is the noblest of all faculties.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी ही सर्व इंद्रियांमध्ये श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एका</span>
+    <span class="word-iast">ekā</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">one, single, one-pointed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक, एकाग्र</p>
+  <div class="word-usage">
+    <div class="deva">एका बुद्धिः सिद्धिं ददाति।</div>
+    <div class="usage-iast">ekā buddhiḥ siddhiṁ dadāti.</div>
+    <div class="usage-meaning lang-en">One-pointed intellect grants success.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकाग्र बुद्धी सिद्धी देते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इह</span>
+    <span class="word-iast">iha</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">here, in this path</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे, या मार्गात</p>
+  <div class="word-usage">
+    <div class="deva">इह यत्नः फलति।</div>
+    <div class="usage-iast">iha yatnaḥ phalati.</div>
+    <div class="usage-meaning lang-en">Effort bears fruit here.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे प्रयत्न फळ देतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुरुनन्दन</span>
+    <span class="word-iast">kurunandana</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O joy/delight of the Kurus; Arjuna</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे कुरुनंदना</p>
+  <div class="word-usage">
+    <div class="deva">कुरुनन्दन, शृणु।</div>
+    <div class="usage-iast">kurunandana, śṛṇu.</div>
+    <div class="usage-meaning lang-en">O joy of the Kurus, listen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे कुरुनंदना, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बहुशाखाः</span>
+    <span class="word-iast">bahuśākhāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, feminine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">many-branched</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनेक फांद्यांच्या</p>
+  <div class="word-usage">
+    <div class="deva">बहुशाखा बुद्धयः भ्रमन्ति।</div>
+    <div class="usage-iast">bahuśākhā buddhayaḥ bhramanti.</div>
+    <div class="usage-meaning lang-en">Many-branched thoughts wander.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनेक फांद्यांच्या बुद्धी भटकतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बहु</span>
+    <span class="word-iast">bahu</span>
+  </div>
+  <div><span class="word-grammar">adjective, nominative plural (feminine, with शाखाः)</span></div>
+  
+  <p class="word-meaning lang-en">many, manifold</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनेक, पुष्कळ</p>
+  <div class="word-usage">
+    <div class="deva">बहवः मार्गाः एकं लक्ष्यं यान्ति।</div>
+    <div class="usage-iast">bahavaḥ mārgāḥ ekaṁ lakṣyaṁ yānti.</div>
+    <div class="usage-meaning lang-en">Many paths lead to one goal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनेक मार्ग एकाच ध्येयाकडे जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शाखा</span>
+    <span class="word-iast">śākhā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative plural</span></div>
+  <div class="word-form">In this verse: शाखाः</div>
+  <p class="word-meaning lang-en">branches</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फांद्या, शाखा</p>
+  <div class="word-usage">
+    <div class="deva">वृक्षस्य शाखाः बहुधा प्रसृताः।</div>
+    <div class="usage-iast">vṛkṣasya śākhāḥ bahudhā prasṛtāḥ.</div>
+    <div class="usage-meaning lang-en">The tree&#x27;s branches spread in many directions.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाडाच्या फांद्या अनेक दिशांना पसरलेल्या आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, surely, for (emphatic reason)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर, कारण, तर</p>
+  <div class="word-usage">
+    <div class="deva">धर्मो हि रक्षति रक्षितः।</div>
+    <div class="usage-iast">dharmo hi rakṣati rakṣitaḥ.</div>
+    <div class="usage-meaning lang-en">Dharma indeed protects when protected.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रक्षित केलेला धर्मच रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनन्ताः</span>
+    <span class="word-iast">anantāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">endless, infinite</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनंत</p>
+  <div class="word-usage">
+    <div class="deva">अनन्ताः कामाः।</div>
+    <div class="usage-iast">anantāḥ kāmāḥ.</div>
+    <div class="usage-meaning lang-en">Desires are endless.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामना अनंत आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and, also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि, व</p>
+  <div class="word-usage">
+    <div class="deva">धर्मः अर्थः च पुरुषार्थौ।</div>
+    <div class="usage-iast">dharmaḥ arthaḥ ca puruṣārthau.</div>
+    <div class="usage-meaning lang-en">Dharma and wealth are aims of life.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म आणि अर्थ हे पुरुषार्थ आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धि</span>
+    <span class="word-iast">buddhi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative plural</span></div>
+  <div class="word-form">In this verse: बुद्धयः</div>
+  <p class="word-meaning lang-en">intellects, minds (plural)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी (अनेकवचन)</p>
+  <div class="word-usage">
+    <div class="deva">अव्यवसायिनां बुद्धयो बहुधा भवन्ति।</div>
+    <div class="usage-iast">avyavasāyinām buddhayo bahudhā bhavanti.</div>
+    <div class="usage-meaning lang-en">The minds of the irresolute are many-branched.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनिश्चयी लोकांच्या बुद्धी अनेक प्रकारच्या असतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अव्यवसायिनाम्</span>
+    <span class="word-iast">avyavasāyinām</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, genitive plural</span></div>
+  
+  <p class="word-meaning lang-en">of the irresolute, of those without resolve</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनिश्चयींच्या</p>
+  <div class="word-usage">
+    <div class="deva">अव्यवसायिनां बुद्धयः चञ्चलाः।</div>
+    <div class="usage-iast">avyavasāyināṁ buddhayaḥ cañcalāḥ.</div>
+    <div class="usage-meaning lang-en">The thoughts of the irresolute are fickle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनिश्चयींच्या बुद्धी चंचल असतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The resolute intellect is one-pointed — एका, single — while the irresolute mind is बहुशाखा, many-branched, and अनन्त, endless. Every desire grows a new branch of thought; the mind becomes a banyan of distractions. Liberation is simplification: one aim, one resolve, one direction. The verse diagnoses the modern mind perfectly — infinite tabs open, none of them the Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>निश्चयी बुद्धी एकाग्र आहे — एका, एकटी — तर अनिश्चयी मन बहुशाखा, अनेक फांद्यांचे आणि अनन्त, अनंत आहे. प्रत्येक इच्छा विचाराची नवी फांदी वाढवते; मन विक्षेपांचे वडाचे झाड बनते. मोक्ष म्हणजे सरलीकरण: एक ध्येय, एक निश्चय, एक दिशा. श्लोक आधुनिक मनाचे अचूक निदान करतो — अनंत टॅब उघडे, त्यांपैकी एकही आत्मा नव्हे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo reads व्यवसायात्मिका बुद्धिः as the one-pointed will of the consecrated being: the divine worker has a single aim — the Divine&#x27;s work — while the ordinary mind has a thousand. Spiritual progress is largely this simplification: from the many-branched to the one-pointed.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद व्यवसायात्मिका बुद्धिः ला समर्पित जीवाची एकाग्र इच्छा मानतात: दैवी कार्यकर्त्याचे एकच ध्येय असते — दैवी कार्य — तर सामान्य मनाची हजारो असतात. आध्यात्मिक प्रगती मुख्यत्वे हे सरलीकरण आहे: अनेक फांद्यांकडून एकाग्रतेकडे.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda is severe with the अव्यवसायिन् — the irresolute: their intelligence, branching endlessly after sense objects, is intelligence misused. One-pointed devotion to Kṛṣṇa, he says, is the only व्यवसाय — the only resolve that counts; all else is mental wandering dignified as thought.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद अव्यवसायिन् — अनिश्चयी — बद्दल कठोर आहेत: इंद्रियविषयांमागे अनंतपणे फांद्या फोडणारी त्यांची बुद्धी ही दुरुपयोगलेली बुद्धी आहे. कृष्णांवरील एकाग्र भक्ती हाच एकमेव व्यवसाय आहे — मोजला जाणारा एकमेव निश्चय; बाकी सर्व विचार म्हणून गौरवलेले मानसिक भटकणे आहे.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta traces the many-branched intellect to the fragmentation of the one will: when consciousness forgets its unity, it shatters into infinite desires, each sprouting its own branch of thought. व्यवसायात्मिका बुद्धिः is the will recollected into oneness — the many branches grafted back onto the single trunk of the Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त अनेक फांद्यांच्या बुद्धीचे मूळ एका इच्छेच्या विखंडनात पाहतात: जेव्हा चैतन्य आपली एकता विसरते, तेव्हा ते अनंत इच्छांत फुटते, प्रत्येक आपली विचारफांदी फोडते. व्यवसायात्मिका बुद्धिः म्हणजे एकतेत परत गोळा झालेली इच्छा — अनेक फांद्या आत्म्याच्या एकाच खोडावर परत कलम केलेल्या.</p></div></div>
+
+<div class="pagenav"><a href="verse-40.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 40</div></a><a class="next" href="verse-42.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 42</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

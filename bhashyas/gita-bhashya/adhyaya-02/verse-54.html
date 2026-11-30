@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 54 — Rāmānujācārya: “स्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 54 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 54</span>
+</div>
+<h1>Verse 54</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">अर्जुनः</span> &middot; Arjuna</div>
+<div class="verse-block">
+  <div class="deva verse-deva">स्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव।<br>स्थितधीः किं प्रभाषेत किमासीत व्रजेत किम्॥५४॥</div>
+  <div class="verse-iast">sthitaprajñasya kā bhāṣā samādhisthasya keśava.<br>sthitadhīḥ kiṁ prabhāṣeta kimāsīta vrajeta kim..54..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">स्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव।<br>स्थितधीः किम् प्रभाषेत किम् आसीत व्रजेत किम्॥</div><div class="vig-iast">sthitaprajñasya kā bhāṣā samādhisthasya keśava.<br>sthitadhīḥ kim prabhāṣeta kim āsīta vrajeta kim..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>What is the description of the steady-minded, established in samādhi, O Keśava? How does the steady-minded speak, how sit, how walk?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे केशवा, समाधीत स्थिर झालेल्या स्थितप्रज्ञाचे वर्णन काय आहे? स्थितधी (स्थिरबुद्धी) कसा बोलेल, कसा बसेल, कसा चालेल?</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-54.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">अर्जुन उवाच समाधिस्थस्य स्थितप्रज्ञस्य का भाषा को वाचकः शब्दः तस्य स्वरूपं कीदृशम् इत्यर्थः। स्थितप्रज्ञः किं च भाषणादिकं करोति।<br>वृत्तिविशेषकथनेन स्वरूपम् अपि उक्तं भवति इति वृत्तिविशेष उच्यते</div>
+  <div class="bhashya-iast">arjuna uvāca samādhisthasya sthitaprajñasya kā bhāṣā ko vācakaḥ śabdaḥ tasya svarūpaṃ kīdṛśam ityarthaḥ । sthitaprajñaḥ kiṃ ca bhāṣaṇādikaṃ karoti । vṛttiviśeṣakathanena svarūpam api uktaṃ bhavati iti vṛttiviśeṣa ucyate</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Arjuna said: Of one established in samādhi, of steady wisdom, what is the &#x27;bhāṣā&#x27; — what word denotes him; what is his nature — this is the meaning. And what speech and the like does the sthitaprajña perform? Since by stating the particular mode of functioning, the nature too is stated, the particular functioning is now stated.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अर्जुन म्हणाला: समाधिस्थ, स्थितप्रज्ञ (असलेल्या)ची &#x27;भाषा&#x27; काय — त्याला सांगणारा शब्द कोणता; त्याचे स्वरूप कसे — हा अर्थ आहे. आणि स्थितप्रज्ञ भाषणादि काय करतो? वृत्तिविशेषाच्या कथनाने स्वरूपही उक्त होते म्हणून (आता) वृत्तिविशेष सांगितला जातो.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थितप्रज्ञ</span>
+    <span class="word-iast">sthitaprajña</span>
+  </div>
+  <div><span class="word-grammar">adjective (bahuvrīhi), masculine, genitive singular</span></div>
+  <div class="word-form">In this verse: स्थितप्रज्ञस्य</div>
+  <p class="word-meaning lang-en">one of steady wisdom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थितप्रज्ञ; स्थिरबुद्धी असलेला</p>
+  <div class="word-usage">
+    <div class="deva">समाधिस्थस्य स्थितप्रज्ञस्य का भाषा</div>
+    <div class="usage-iast">samādhisthasya sthitaprajñasya kā bhāṣā</div>
+    <div class="usage-meaning lang-en">&#x27;What is the description of the sthitaprajña established in samādhi?&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;समाधिस्थ स्थितप्रज्ञाची भाषा काय?&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाषा</span>
+    <span class="word-iast">bhāṣā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: भाषा</div>
+  <p class="word-meaning lang-en">description; defining word</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भाषा; वर्णन; वाचक शब्द</p>
+  <div class="word-usage">
+    <div class="deva">का भाषा को वाचकः शब्दः</div>
+    <div class="usage-iast">kā bhāṣā ko vācakaḥ śabdaḥ</div>
+    <div class="usage-meaning lang-en">&#x27;What is the bhāṣā — what word denotes him?&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;भाषा काय — वाचक शब्द कोणता?&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वृत्ति</span>
+    <span class="word-iast">vṛtti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, instrumental singular (in compound)</span></div>
+  <div class="word-form">In this verse: वृत्तिविशेषकथनेन</div>
+  <p class="word-meaning lang-en">mode of functioning; mental operation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वृत्ती; कार्यपद्धती</p>
+  <div class="word-usage">
+    <div class="deva">वृत्तिविशेषकथनेन स्वरूपम् अपि उक्तं भवति</div>
+    <div class="usage-iast">vṛttiviśeṣakathanena svarūpam api uktaṃ bhavati</div>
+    <div class="usage-meaning lang-en">&#x27;By stating the particular mode of functioning, the nature too is stated&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;वृत्तिविशेषाच्या कथनाने स्वरूपही उक्त होते&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वरूप</span>
+    <span class="word-iast">svarūpa</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: स्वरूपम्</div>
+  <p class="word-meaning lang-en">essential nature; true form</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वरूप; यथार्थ रूप</p>
+  <div class="word-usage">
+    <div class="deva">तस्य स्वरूपं कीदृशम् इत्यर्थः</div>
+    <div class="usage-iast">tasya svarūpaṃ kīdṛśam ityarthaḥ</div>
+    <div class="usage-meaning lang-en">&#x27;what is his nature — this is the meaning&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;त्याचे स्वरूप कसे — हा अर्थ आहे&#x27;</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja offers a hermeneutical remark rather than a doctrinal contrast: Arjuna asks both for the defining word (vācaka śabda) and for conduct, and the Lord will answer by describing vṛtti-viśeṣa — characteristic functioning — through which the svarūpa, the essential nature of the sthitaprajña, is conveyed. The emphasis is on lived steadiness, not on a metaphysical definition alone.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज येथे तात्त्विक विरोधाऐवजी अर्थशास्त्रीय टीप देतात: अर्जुन वाचक शब्द आणि आचरण दोन्ही विचारतो, आणि भगवान् वृत्तिविशेष — वैशिष्ट्यपूर्ण कार्यपद्धती — वर्णन करून उत्तर देतील, ज्यातून स्थितप्रज्ञाचे स्वरूप व्यक्त होईल. भर केवळ तात्त्विक व्याख्येवर नसून जगलेल्या स्थिरतेवर आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थितप्रज्ञस्य</span>
+    <span class="word-iast">sthitaprajñasya</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of the steady-minded, of one whose wisdom is established</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थितप्रज्ञाचा</p>
+  <div class="word-usage">
+    <div class="deva">स्थितप्रज्ञस्य लक्षणानि शृणु।</div>
+    <div class="usage-iast">sthitaprajñasya lakṣaṇāni śṛṇu.</div>
+    <div class="usage-meaning lang-en">Hear the marks of the steady-minded.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थितप्रज्ञाची लक्षणे ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar">interrogative pronoun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: का</div>
+  <p class="word-meaning lang-en">what (feminine subject)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय (स्त्रीलिंगी)</p>
+  <div class="word-usage">
+    <div class="deva">का भाषा स्थितप्रज्ञस्य।</div>
+    <div class="usage-iast">kā bhāṣā sthitaprajñasya.</div>
+    <div class="usage-meaning lang-en">What is the speech of the steady-minded?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थितप्रज्ञाची भाषा काय असते?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाषा</span>
+    <span class="word-iast">bhāṣā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">description, definition, mark</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्णन, लक्षण</p>
+  <div class="word-usage">
+    <div class="deva">का भाषा ज्ञानी।</div>
+    <div class="usage-iast">kā bhāṣā jñānī.</div>
+    <div class="usage-meaning lang-en">What is the description of the knower?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानीचे वर्णन काय?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समाधिस्थस्य</span>
+    <span class="word-iast">samādhisthasya</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of one established in samādhi</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समाधीत स्थिर झालेल्याचा</p>
+  <div class="word-usage">
+    <div class="deva">समाधिस्थस्य न विकारः।</div>
+    <div class="usage-iast">samādhisthasya na vikāraḥ.</div>
+    <div class="usage-meaning lang-en">One established in samādhi has no agitation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समाधिस्थाला विकार नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">केशव</span>
+    <span class="word-iast">keśava</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O Keśava (Kṛṣṇa, slayer of the demon Keśin)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे केशवा (कृष्णा)</p>
+  <div class="word-usage">
+    <div class="deva">केशव, मां पाहि।</div>
+    <div class="usage-iast">keśava, māṁ pāhi.</div>
+    <div class="usage-meaning lang-en">O Keśava, protect me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे केशवा, माझे रक्षण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थितधीः</span>
+    <span class="word-iast">sthitadhīḥ</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the steady-minded, one of firm intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थितधी, स्थिरबुद्धी</p>
+  <div class="word-usage">
+    <div class="deva">स्थितधीः न मुह्यति।</div>
+    <div class="usage-iast">sthitadhīḥ na muhyati.</div>
+    <div class="usage-meaning lang-en">The steady-minded are not deluded.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थितधी संभ्रमित होत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar">interrogative pronoun, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">what?, how?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय?</p>
+  <div class="word-usage">
+    <div class="deva">किं करोषि अत्र।</div>
+    <div class="usage-iast">kiṁ karoṣi atra.</div>
+    <div class="usage-meaning lang-en">What are you doing here?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू येथे काय करतोस?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाष्</span>
+    <span class="word-iast">bhāṣ</span>
+  </div>
+  <div><span class="word-grammar">verb, root √भाष् (to speak) with प्र, optative 3rd person singular</span></div>
+  <div class="word-form">In this verse: प्रभाषेत</div>
+  <p class="word-meaning lang-en">how would he speak, he should speak</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो कसा बोलेल, त्याने बोलावे</p>
+  <div class="word-usage">
+    <div class="deva">विद्वान् मृदु प्रभाषेत।</div>
+    <div class="usage-iast">vidvān mṛdu prabhāṣeta.</div>
+    <div class="usage-meaning lang-en">A learned man should speak gently.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्वानाने मृदूपणे बोलावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आस्</span>
+    <span class="word-iast">ās</span>
+  </div>
+  <div><span class="word-grammar">verb, root √आस् (to sit), optative 3rd person singular</span></div>
+  <div class="word-form">In this verse: आसीत</div>
+  <p class="word-meaning lang-en">how would he sit, he should sit</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो कसा बसेल</p>
+  <div class="word-usage">
+    <div class="deva">योगी एकान्ते आसीत।</div>
+    <div class="usage-iast">yogī ekānte āsīta.</div>
+    <div class="usage-meaning lang-en">The yogī should sit in solitude.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग्याने एकांतात बसावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्रजेत्</span>
+    <span class="word-iast">vrajet</span>
+  </div>
+  <div><span class="word-grammar">verb, √व्रज्, optative 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">might walk, would walk</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चालेल</p>
+  <div class="word-usage">
+    <div class="deva">स कथम् व्रजेत्।</div>
+    <div class="usage-iast">sa katham vrajet.</div>
+    <div class="usage-meaning lang-en">How might he walk?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो कसा चालेल?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्रज्</span>
+    <span class="word-iast">vraj</span>
+  </div>
+  <div><span class="word-grammar">verb, root √व्रज् (to go, walk), optative 3rd person singular</span></div>
+  <div class="word-form">In this verse: व्रजेत</div>
+  <p class="word-meaning lang-en">how would he walk, he should go</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो कसा चालेल</p>
+  <div class="word-usage">
+    <div class="deva">साधुः सत्पथं व्रजेत।</div>
+    <div class="usage-iast">sādhuḥ satpathaṁ vrajet.</div>
+    <div class="usage-meaning lang-en">A good man should walk the right path.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जनाने सन्मार्गाने चालावे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Arjuna&#x27;s question shifts the Gītā from doctrine to biography: स्थितप्रज्ञस्य का भाषा — &#x27;what is the description of the steady-minded?&#x27; Not &#x27;what is truth?&#x27; but &#x27;how does the knower live — how does he speak, sit, walk?&#x27; This is the most practical question in the Gītā, and the next eighteen verses answer it. Spirituality is tested not in samādhi but in speech, posture, and movement — in the ordinary hours.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अर्जुनाचा प्रश्न गीतेला सिद्धान्तापासून चरित्राकडे वळवतो: स्थितप्रज्ञस्य का भाषा — &#x27;स्थितप्रज्ञाचे वर्णन काय?&#x27; &#x27;सत्य काय आहे?&#x27; नव्हे, तर &#x27;ज्ञानी कसा जगतो — कसा बोलतो, बसतो, चालतो?&#x27; हा गीतेतील सर्वांत व्यावहारिक प्रश्न आहे, आणि पुढील अठरा श्लोक त्याचे उत्तर देतात. आध्यात्मिकतेची कसोटी समाधीत नव्हे, तर बोलण्या, बसण्या आणि चालण्यात लागते — सामान्य तासांत.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi loved this verse because Arjuna asks for the marks of the sthitaprajña in the most practical terms: how does he speak, sit, walk? For Gandhi the Gītā&#x27;s test of spirituality was always conduct — the inner state must translate into the outer life, or it is counterfeit.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधींना हा श्लोक प्रिय होता कारण अर्जुन स्थितप्रज्ञाची लक्षणे अत्यंत व्यावहारिक शब्दांत विचारतो: तो कसा बोलतो, बसतो, चालतो? गांधींसाठी गीतेची आध्यात्मिकतेची कसोटी नेहमी आचरण होती — आंतरिक स्थिती बाह्य जीवनात उतरली पाहिजे, नाहीतर ती बनावट आहे.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda observes that स्थितप्रज्ञस्य का भाषा — &#x27;what is the description of the steady-minded?&#x27; — is Arjuna asking for a living portrait, not a definition. The next eighteen verses are Kṛṣṇa&#x27;s answer: not metaphysics but biography — the life of wisdom described from the inside.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद नोंदवतात की स्थितप्रज्ञस्य का भाषा — &#x27;स्थितप्रज्ञाचे वर्णन काय?&#x27; — हे अर्जुन जिवंत चित्र मागत आहे, व्याख्या नव्हे. पुढील अठरा श्लोक कृष्णांचे उत्तर आहेत: तत्त्वज्ञान नव्हे, तर चरित्र — आतून वर्णन केलेले ज्ञानाचे जीवन.</p></div></div><div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva notes that Arjuna&#x27;s four questions are the perfect disciple&#x27;s questions: not &#x27;what is the truth?&#x27; but &#x27;how does the knower live?&#x27; — भाषा, how he speaks; आसीत, how he sits; व्रजेत, how he walks. Liberation, for Madhva, must be visible in conduct, or it is not liberation.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य नोंदवतात की अर्जुनाचे चार प्रश्न परिपूर्ण शिष्याचे प्रश्न आहेत: &#x27;सत्य काय आहे?&#x27; नव्हे, तर &#x27;ज्ञानी कसा जगतो?&#x27; — भाषा, तो कसा बोलतो; आसीत, तो कसा बसतो; व्रजेत, तो कसा चालतो. मध्वाचार्यांसाठी मोक्ष आचरणात दिसलाच पाहिजे, नाहीतर तो मोक्षच नव्हे.</p></div></div>
+
+<div class="pagenav"><a href="verse-53.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 53</div></a><a class="next" href="verse-55.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 55</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

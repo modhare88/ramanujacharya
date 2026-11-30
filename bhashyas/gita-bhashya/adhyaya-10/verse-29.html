@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 29 — Rāmānujācārya: “अनन्तश्चास्मि नागानां वरुणो यादसामहम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 29 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 29</span>
+</div>
+<h1>Verse 29</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">अनन्तश्चास्मि नागानां वरुणो यादसामहम्।<br>पितॄणामर्यमा चास्मि यमः संयमतामहम्॥२९॥</div>
+  <div class="verse-iast">anantaś cāsmi nāgānāṁ varuṇo yādasām aham.<br>pitṝṇām aryamā cāsmi yamaḥ saṁyamatām aham..29..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अनन्तः च अस्मि नागानाम् वरुणः यादसाम् अहम्।<br>पितॄणाम् अर्यमा च अस्मि यमः संयमताम् अहम्॥</div><div class="vig-iast">anantaḥ ca asmi nāgānām varuṇaḥ yādasām aham.<br>pitṝṇām aryamā ca asmi yamaḥ saṁyamatām aham..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">नागानाम् अनन्तः च अस्मि । यादसाम् वरुणः अहम् । पितॄणाम् अर्यमा च अस्मि । संयमताम् यमः अहम् ॥</div><div class="vig-iast">nāgānām anantaḥ ca asmi | yādasām varuṇaḥ aham | pitṝṇām aryamā ca asmi | saṁyamatām yamaḥ aham ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of Nāgas I am Ananta; of water-dwellers I am Varuṇa; of the manes I am Aryamā; and of rulers I am Yama.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नागांमध्ये मी अनंत आहे; यादसांमध्ये (जलचरांमध्ये) मी वरुण आहे; पितरांमध्ये मी अर्यमा आहे; आणि संयमतांमध्ये (संयमन करणाऱ्यांमध्ये) मी यम आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-29.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.29।।नागा बहुशिरसः? यादांसि जलवासिनः? तेषां<br>वरुणः अहम्?<br>अत्र अपि न निर्धारणे षष्ठी? दण्डयतां वैवस्वतः अहम्।</div>
+  <div class="bhashya-iast">। । 10.29 । । nāgā bahuśirasaḥ? yādāṃsi jalavāsinaḥ? teṣāṃ varuṇaḥ aham? atra api na nirdhāraṇe ṣaṣṭhī? daṇḍayatāṃ vaivasvataḥ aham ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Nāgas are the many-headed ones; yādas are the dwellers in water. Among them, Varuṇa is I. Here too the genitive is not partitive. Among those who punish, Vaivasvata (Yama) is I.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नाग म्हणजे बहुशिर असलेले; यादस् म्हणजे जलवासी. त्यांमध्ये वरुण मी आहे. येथेदेखील षष्ठी निर्धारणार्थी नाही. दंड देणाऱ्यांमध्ये वैवस्वत (यम) मी आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नाग</span>
+    <span class="word-iast">nāgā</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: नागा</div>
+  <p class="word-meaning lang-en">nāga, a serpent, here the many-headed serpents</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाग, सर्प; येथे बहुशिर सर्प</p>
+  <div class="word-usage">
+    <div class="deva">नागाः बहुशिरसः भवन्ति।</div>
+    <div class="usage-iast">nāgāḥ bahuśirasaḥ bhavanti.</div>
+    <div class="usage-meaning lang-en">Nāgas are many-headed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाग बहुशिर असतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यादस्</span>
+    <span class="word-iast">yādāṁsi</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative plural (stem yādas)</span></div>
+  <div class="word-form">In this verse: यादांसि</div>
+  <p class="word-meaning lang-en">water-dweller, an aquatic creature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यादस्, जलचर, जलवासी प्राणी</p>
+  <div class="word-usage">
+    <div class="deva">यादांसि जलवासिनः भवन्ति।</div>
+    <div class="usage-iast">yādāṁsi jalavāsinaḥ bhavanti.</div>
+    <div class="usage-meaning lang-en">Yādas are dwellers in water.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यादस् हे जलवासी असतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वरुण</span>
+    <span class="word-iast">varuṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: वरुणः</div>
+  <p class="word-meaning lang-en">Varuṇa, lord of the waters</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वरुण, जलांचा स्वामी</p>
+  <div class="word-usage">
+    <div class="deva">वरुणः यादसां पतिः अस्ति।</div>
+    <div class="usage-iast">varuṇaḥ yādasāṁ patiḥ asti.</div>
+    <div class="usage-meaning lang-en">Varuṇa is the lord of the water-dwellers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वरुण हा यादसांचा पति आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वैवस्वत</span>
+    <span class="word-iast">vaivasvataḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: वैवस्वतः</div>
+  <p class="word-meaning lang-en">Yama, son of Vivasvat (the Sun), lord of death and punishment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैवस्वत, विवस्वानाचा पुत्र यम, मृत्यू व दंड यांचा स्वामी</p>
+  <div class="word-usage">
+    <div class="deva">वैवस्वतः दण्डयतां मध्ये उत्कृष्टः अस्ति।</div>
+    <div class="usage-iast">vaivasvataḥ daṇḍayatāṁ madhye utkṛṣṭaḥ asti.</div>
+    <div class="usage-meaning lang-en">Vaivasvata (Yama) is the foremost among those who punish.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैवस्वत हा दंड देणाऱ्यांमध्ये श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>The non-partitive genitive is invoked a third time, and Yama is glossed as Vaivasvata among those who punish. Note that the commentary as supplied here is terse: it defines nāgas and yādas and glosses Varuṇa and Yama, but leaves Ananta and Aryamā without an explicit gloss, taking their pre-eminence in their classes as evident.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>निर्धारणार्थी नसलेली षष्ठी तिसऱ्यांदा सांगितली आहे, आणि दंड देणाऱ्यांमध्ये यम हा वैवस्वत म्हणून स्पष्ट केला आहे. येथे दिलेले भाष्य संक्षिप्त आहे, हे लक्षात घ्यावे — त्यात नाग आणि यादस् यांची व्याख्या केली आहे आणि वरुण व यम यांचे स्पष्टीकरण केले आहे, परंतु अनंत आणि अर्यमा यांचे स्पष्ट स्पष्टीकरण दिलेले नाही; त्यांची आपापल्या वर्गातील श्रेष्ठता स्पष्ट मानली आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनन्तः</span>
+    <span class="word-iast">anantaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: अनन्तश् (before च, visarga becomes श्)</div>
+  <p class="word-meaning lang-en">Ananta (the Endless; the world-bearing serpent)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनंत</p>
+  <div class="word-usage">
+    <div class="deva">अनन्तो नागानां श्रेष्ठः।</div>
+    <div class="usage-iast">ananto nāgānāṁ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Ananta is the chief of Nāgas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनंत नागांमध्ये श्रेष्ठ आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (conjunction)</span></div>
+  <div class="word-form">In this verse: चास्मि (च + अस्मि by sandhi)</div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">अनन्तश्चास्मि।</div>
+    <div class="usage-iast">anantaś cāsmi.</div>
+    <div class="usage-meaning lang-en">And I am Ananta.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि मी अनंत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मि</span>
+    <span class="word-iast">asmi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अस्, present 1st person singular</span></div>
+  
+  <p class="word-meaning lang-en">I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आहे</p>
+  <div class="word-usage">
+    <div class="deva">अस्मि वरुणः।</div>
+    <div class="usage-iast">asmi varuṇaḥ.</div>
+    <div class="usage-meaning lang-en">I am Varuṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी वरुण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नागानाम्</span>
+    <span class="word-iast">nāgānām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural (of नाग)</span></div>
+  
+  <p class="word-meaning lang-en">of the Nāgas (serpent-beings)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नागांचा</p>
+  <div class="word-usage">
+    <div class="deva">नागानामनन्तः श्रेष्ठः।</div>
+    <div class="usage-iast">nāgānām anantaḥ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Of the Nāgas, Ananta is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नागांमध्ये अनंत श्रेष्ठ आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वरुणः</span>
+    <span class="word-iast">varuṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: वरुणो (before यादसाम्, visarga becomes ओ)</div>
+  <p class="word-meaning lang-en">Varuṇa (lord of waters, guardian of cosmic order)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वरुण</p>
+  <div class="word-usage">
+    <div class="deva">वरुणो यादसां पतिः।</div>
+    <div class="usage-iast">varuṇo yādasāṁ patiḥ.</div>
+    <div class="usage-meaning lang-en">Varuṇa is the lord of water-dwellers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वरुण जलचरांचे स्वामी आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यादसाम्</span>
+    <span class="word-iast">yādasām</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter genitive plural (of यादस्)</span></div>
+  <div class="word-form">In this verse: यादसामहम् (joined with अहम् by sandhi)</div>
+  <p class="word-meaning lang-en">of water-dwellers, of aquatic beings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यादसांचा, जलचरांचा</p>
+  <div class="word-usage">
+    <div class="deva">यादसामहं वरुणः।</div>
+    <div class="usage-iast">yādasām ahaṁ varuṇaḥ.</div>
+    <div class="usage-meaning lang-en">Of water-dwellers I am Varuṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जलचरांमध्ये मी वरुण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं यमः।</div>
+    <div class="usage-iast">ahaṁ yamaḥ.</div>
+    <div class="usage-meaning lang-en">I am Yama.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी यम आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पितॄणाम्</span>
+    <span class="word-iast">pitṝṇām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural (of पितृ)</span></div>
+  <div class="word-form">In this verse: पितॄणामर्यमा (joined with अर्यमा by sandhi)</div>
+  <p class="word-meaning lang-en">of the manes, of the ancestors</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पितरांचा</p>
+  <div class="word-usage">
+    <div class="deva">पितॄणामर्यमा श्रेष्ठः।</div>
+    <div class="usage-iast">pitṝṇām aryamā śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Of the manes, Aryamā is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पितरांमध्ये अर्यमा श्रेष्ठ आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्यमा</span>
+    <span class="word-iast">aryamā</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">Aryamā (chief of the manes)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्यमा</p>
+  <div class="word-usage">
+    <div class="deva">अर्यमा पितॄणां पतिः।</div>
+    <div class="usage-iast">aryamā pitṝṇāṁ patiḥ.</div>
+    <div class="usage-meaning lang-en">Aryamā is the lord of the manes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्यमा पितरांचे स्वामी आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यमः</span>
+    <span class="word-iast">yamaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">Yama (god of death, the restrainer/judge)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यम</p>
+  <div class="word-usage">
+    <div class="deva">यमः संयमतां श्रेष्ठः।</div>
+    <div class="usage-iast">yamaḥ saṁyamatāṁ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Yama is the chief of restrainers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यम संयमन करणाऱ्यांमध्ये श्रेष्ठ आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संयमताम्</span>
+    <span class="word-iast">saṁyamatām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural</span></div>
+  <div class="word-form">In this verse: संयमतामहम् (joined with अहम् by sandhi)</div>
+  <p class="word-meaning lang-en">of those who restrain/control</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संयमतांचा</p>
+  <div class="word-usage">
+    <div class="deva">संयमतामहं यमः।</div>
+    <div class="usage-iast">saṁyamatām ahaṁ yamaḥ.</div>
+    <div class="usage-meaning lang-en">Of restrainers I am Yama.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संयमन करणाऱ्यांमध्ये मी यम आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Among Nāgas (serpent-beings), Ananta — the Endless, who bears the worlds; among water-dwellers, Varuṇa, lord of waters and guardian of cosmic order; among the manes (pitṛs), Aryamā, their chief; among those who restrain, Yama — the judge, and death itself. Even death and judgment are the Lord&#x27;s glories; nothing in the moral universe stands outside Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नागांमध्ये अनंत — अंतहीन, जगांना धारण करणारे; यादसांमध्ये (जलचरांमध्ये) वरुण, जलांचे स्वामी आणि वैश्विक सुव्यवस्थेचे रक्षक; पितरांमध्ये अर्यमा, त्यांचे प्रमुख; संयमतांमध्ये (संयमन करणाऱ्यांमध्ये) यम — न्यायाधीश, आणि साक्षात मृत्यू. मृत्यू आणि न्यायही भगवंतांची माहात्म्ये आहेत; नैतिक विश्वात काहीही त्यांच्याबाहेर नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta contemplates Ananta — the Endless, the serpent who bears the worlds — as the image of consciousness supporting all manifestation. Varuṇa among water-dwellers, lord of the encompassing waters; Aryamā among the manes; Yama among restrainers — each cosmic function is a throb of the one Awareness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त अनंताचे — अंतहीन, जगांना धारण करणाऱ्या सर्पाचे — चिंतन सर्व प्रकटीकरणाला आधार देणाऱ्या चैतन्याची प्रतिमा म्हणून करतात. जलचरांमध्ये वरुण, व्यापक जलांचे स्वामी; पितरांमध्ये अर्यमा; संयमन करणाऱ्यांमध्ये यम — प्रत्येक वैश्विक कार्य हे एकाच जाणिवेचा स्पंदन आहे.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar sings of Ananta, on whom the earth rests as a mustard seed on the fingertip — yet the Lord calls this infinite bearer His own vibhūti. How vast, then, is He whose glory Ananta is! The devotee&#x27;s wonder grows with every name.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर अनंतांचे गायन करतात, ज्यांच्यावर पृथ्वी मोहरीच्या दाण्यासारखी बोटाच्या टोकावर विसावते — तरीही भगवंत या अनंत धारकाला आपलीच विभूती म्हणतात. मग ज्यांची विभूती अनंत आहे ते किती विशाल! प्रत्येक नावाने भक्ताचा विस्मय वाढतो.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak notes the verse gathers the powers of cosmic order: Varuṇa, the Vedic guardian of ṛta (cosmic-moral order); Aryamā, chief of the ancestors; Yama, the restrainer and judge. The Gītā&#x27;s Lord is the sovereign of the moral universe — dharma&#x27;s guardians are His glories.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक लक्षात घेतात की हा श्लोक वैश्विक सुव्यवस्थेच्या शक्ती एकत्र आणतो: वरुण, ऋताचे (वैश्विक-नैतिक सुव्यवस्थेचे) वैदिक रक्षक; अर्यमा, पितरांचे प्रमुख; यम, संयमनकर्ता आणि न्यायाधीश. गीतेचे भगवंत नैतिक विश्वाचे सार्वभौम आहेत — धर्माचे रक्षक त्यांची माहात्म्ये आहेत.</p></div></div>
+
+<div class="pagenav"><a href="verse-28.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 28</div></a><a class="next" href="verse-30.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 30</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

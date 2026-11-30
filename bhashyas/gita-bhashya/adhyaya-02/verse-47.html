@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 47 — Rāmānujācārya: “कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 47 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 47</span>
+</div>
+<h1>Verse 47</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।<br>मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥४७॥</div>
+  <div class="verse-iast">karmaṇyevādhikāraste mā phaleṣu kadācana.<br>mā karmaphalaheturbhūrmā te saṅgo&#x27;stvakarmaṇi..47..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">कर्मणि एव अधिकारः ते मा फलेषु कदाचन।<br>मा कर्मफलहेतुः भूः मा ते सङ्गः अस्तु अकर्मणि॥</div><div class="vig-iast">karmaṇi eva adhikāraḥ te mā phaleṣu kadācana.<br>mā karmaphalahetuḥ bhūḥ mā te saṅgaḥ astu akarmaṇi..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>You have a right to action alone, never to its fruits. Never let the fruits of action be your motive, and never let there be attachment to inaction in you.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तुला केवळ कर्म करण्याचाच अधिकार आहे, त्याच्या फळांवर कधीही नाही. कर्मफळाची इच्छा ही तुझ्या कर्माची प्रेरणा होऊ देऊ नकोस, आणि अकर्मातही (कर्म न करण्यातही) आसक्ती बाळगू नकोस.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-47.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">नित्ये नैमित्तिके काम्ये च केनचित् फलविशेषेण संबन्धितया श्रूयमाणे कर्मणि नित्यसत्त्वस्थस्य मुमुक्षोः ते कर्ममात्रे अधिकारः। तत्संबन्धितया अवगतेषु फलेषु न कदाचिद् अपि अधिकारः। सफलस्य बन्धरूपत्वात् फलरहितस्य केवलस्य मदाराधनरूपस्य मोक्षहेतुत्वाच्च।<br>मा च कर्मफलयोः हेतुः भूः। त्वया अनुष्ठीयमाने अपि कर्मणि नित्यसत्त्वस्थस्य मुमुक्षोः तवाकर्तृत्वम् अपि अनुसन्धेयम्। फलस्य अपि क्षुन्निवृत्त्यादेः न त्वं हेतुः इति अनुसन्धेयम्। तद् उभयं गुणेषु वा सर्वेश्वरे मयि वा अनुसन्धेयम् इति उत्तरत्र वक्ष्यते। एवम् अनुसन्धाय कर्म कुरु। अकर्मणि अननुष्ठाने न योत्स्यामि इति यत् त्वया अभिहितं न तत्र ते सङ्गः अस्तु। उक्तेन प्रकारेण युद्धादिकर्मणि एव सङ्गः अस्तु इत्यर्थः।<br>एतद् एव स्पष्टीकरोति</div>
+  <div class="bhashya-iast">nitye naimittike kāmye ca kenacit phalaviśeṣeṇa saṃbandhitayā śrūyamāṇe karmaṇi nityasattvasthasya mumukṣoḥ te karmamātre adhikāraḥ । tatsaṃbandhitayā avagateṣu phaleṣu na kadācid api adhikāraḥ । saphalasya bandharūpatvāt phalarahitasya kevalasya madārādhanarūpasya mokṣahetutvācca । mā ca karmaphalayoḥ hetuḥ bhūḥ । tvayā anuṣṭhīyamāne api karmaṇi nityasattvasthasya mumukṣoḥ tavākartṛtvam api anusandheyam । phalasya api kṣunnivṛttyādeḥ na tvaṃ hetuḥ iti anusandheyam । tad ubhayaṃ guṇeṣu vā sarveśvare mayi vā anusandheyam iti uttaratra vakṣyate । evam anusandhāya karma kuru । akarmaṇi ananuṣṭhāne na yotsyāmi iti yat tvayā abhihitaṃ na tatra te saṅgaḥ astu । uktena prakāreṇa yuddhādikarmaṇi eva saṅgaḥ astu ityarthaḥ । etad eva spaṣṭīkaroti</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>In the case of action - whether nitya, naimittika or kamya - heard of as connected with some particular fruit, you, the mumukshu ever established in sattva, have right only to the action itself. In the fruits known as connected with it, you have no right at any time whatever. For what is accompanied by fruit is of the nature of bondage, while what is without fruit - mere, of the nature of worship of Me (madaradhana-rupa) - is the cause of moksha. And do not be a cause with respect to the fruits of action: even in the action performed by you - you, the mumukshu ever established in sattva - your non-agency (akartritva) too must be contemplated; and with respect to the fruit too, such as the removal of hunger, I am not the cause must be contemplated. Both of these must be contemplated either in the gunas or in Me, the Lord of all - as will be said later. Contemplating thus, perform action. In inaction - in non-performance, I shall not fight, as stated by you - let there be no attachment of yours. The meaning: let there be attachment only to action such as battle, in the manner stated. This very thing he clarifies next:</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नित्य, नैमित्तिक किंवा काम्य - कोणत्याही विशिष्ट फळाशी संबंधित म्हणून ऐकल्या जाणाऱ्या कर्माविषयी, नित्य सत्त्वस्थ असलेल्या मुमुक्षू तुला केवळ कर्ममात्रावरच अधिकार आहे. त्याच्याशी संबंधित म्हणून ज्ञात झालेल्या फळांवर तुला कधीही अधिकार नाही. कारण फळासहित जे आहे ते बंधरूप आहे, तर फळरहित - केवळ, माझ्या आराधनारूप असलेले - ते मोक्षाचे कारण आहे. आणि कर्मफळांविषयी हेतू होऊ नकोस: तुझ्याकडून अनुष्ठिले जाणाऱ्या कर्मातही - नित्य सत्त्वस्थ मुमुक्षू तुझ्या - तुझ्या अकर्तृत्वाचेही अनुसंधान केले पाहिजे; आणि फळाविषयीही, उदाहरणार्थ क्षुधेच्या निवृत्तीविषयी, मी हेतू नाही असे अनुसंधान केले पाहिजे. या दोहोंचेही गुणांत किंवा सर्वेश्वर अशा माझ्यात अनुसंधान केले पाहिजे - असे पुढे सांगितले जाईल. अशा प्रकारे अनुसंधान करून कर्म कर. अकर्मात - अननुष्ठानात, मी युद्ध करणार नाही असे तू म्हणालास त्यात - तुझी आसक्ती नसावी. अर्थ असा: सांगितलेल्या प्रकारे युद्धादी कर्मातच आसक्ती असावी. हेच पुढे स्पष्ट करतात:</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मदाराधन</span>
+    <span class="word-iast">madārādhana</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, genitive singular (mad + ārādhana)</span></div>
+  <div class="word-form">In this verse: मदाराधनरूपस्य</div>
+  <p class="word-meaning lang-en">worship of Me, the Lord</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझी, भगवंताची आराधना</p>
+  <div class="word-usage">
+    <div class="deva">फलरहितस्य केवलस्य मदाराधनरूपस्य मोक्षहेतुत्वात्।</div>
+    <div class="usage-iast">phalarahitasya kevalasya madārādhanarūpasya mokṣahetutvāt.</div>
+    <div class="usage-meaning lang-en">Because what is without fruit - mere, of the nature of worship of Me - is the cause of moksha.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण फळरहित - केवळ, माझ्या आराधनारूप असलेले - ते मोक्षाचे कारण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अकर्तृत्व</span>
+    <span class="word-iast">akartṛtva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: तवाकर्तृत्वम्</div>
+  <p class="word-meaning lang-en">non-agency, the state of not being the doer</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अकर्तृत्व, कर्ता नसण्याची अवस्था</p>
+  <div class="word-usage">
+    <div class="deva">तवाकर्तृत्वम् अपि अनुसन्धेयम्।</div>
+    <div class="usage-iast">tavākartṛtvam api anusandheyam.</div>
+    <div class="usage-meaning lang-en">Your non-agency too must be contemplated.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझ्या अकर्तृत्वाचेही अनुसंधान केले पाहिजे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुसन्धान</span>
+    <span class="word-iast">anusandhāna</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter; gerundive anusandheya, to be contemplated</span></div>
+  <div class="word-form">In this verse: अनुसन्धेयम्</div>
+  <p class="word-meaning lang-en">sustained contemplative reflection, keeping in mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुसंधान, सतत चिंतन, मनात धारण करणे</p>
+  <div class="word-usage">
+    <div class="deva">तद् उभयं गुणेषु वा सर्वेश्वरे मयि वा अनुसन्धेयम्।</div>
+    <div class="usage-iast">tad ubhayaṃ guṇeṣu vā sarveśvare mayi vā anusandheyam.</div>
+    <div class="usage-meaning lang-en">Both of these must be contemplated either in the gunas or in Me, the Lord of all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या दोहोंचेही गुणांत किंवा सर्वेश्वर अशा माझ्यात अनुसंधान केले पाहिजे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुमुक्षु</span>
+    <span class="word-iast">mumukṣu</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, genitive singular (desiderative of √muc)</span></div>
+  <div class="word-form">In this verse: मुमुक्षोः</div>
+  <p class="word-meaning lang-en">one who desires liberation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोक्षाची इच्छा करणारा, मुमुक्षू</p>
+  <div class="word-usage">
+    <div class="deva">नित्यसत्त्वस्थस्य मुमुक्षोः ते कर्ममात्रे अधिकारः।</div>
+    <div class="usage-iast">nityasattvasthasya mumukṣoḥ te karmamātre adhikāraḥ.</div>
+    <div class="usage-meaning lang-en">For you, the mumukshu ever established in sattva, there is right only to the action itself.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य सत्त्वस्थ असलेल्या मुमुक्षू तुला केवळ कर्ममात्रावरच अधिकार आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>This is the Vishishtadvaitic heart of karma-yoga: fruitless action is not mere disinterested duty - it is madaradhana, worship of the Lord, and as such the cause of moksha. Ramanuja also builds in the metaphysics of agency: the aspirant must contemplate his akartritva, referring doership either to the gunas or to the Lord Himself - the servant-Lord relation quietly structuring the whole teaching.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे कर्मयोगाचे विशिष्टाद्वैती हृदय आहे: फळरहित कर्म केवळ निःस्वार्थ कर्तव्य नाही - ते मदाराधन, भगवंताची आराधना आहे, आणि म्हणूनच मोक्षाचे कारण आहे. रामानुज कर्तृत्वाचे तत्त्वज्ञानही यात गुंफतात: साधकाने आपल्या अकर्तृत्वाचे अनुसंधान केले पाहिजे, कर्तृत्व गुणांकडे किंवा स्वतः भगवंताकडे सोपवून - सेवक-स्वामी संबंध शांतपणे संपूर्ण उपदेशाची रचना करतो.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मणि</span>
+    <span class="word-iast">karmaṇi</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative singular (from कर्मन्)</span></div>
+  
+  <p class="word-meaning lang-en">in action; with respect to the act itself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मात; कर्म करण्याबाबत</p>
+  <div class="word-usage">
+    <div class="deva">शास्त्रं कर्मणि प्रवर्तयति मानवम्।</div>
+    <div class="usage-iast">śāstraṁ karmaṇi pravartayati mānavam.</div>
+    <div class="usage-meaning lang-en">Scripture impels man toward action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शास्त्र मानवाला कर्माकडे प्रवृत्त करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">only, alone, indeed (restricts what precedes)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ, च (मागील शब्दाला मर्यादित करते)</p>
+  <div class="word-usage">
+    <div class="deva">सत्यमेव जयते।</div>
+    <div class="usage-iast">satyameva jayate.</div>
+    <div class="usage-meaning lang-en">Truth alone triumphs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्याचाच विजय होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधिकारः</span>
+    <span class="word-iast">adhikāraḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">right, entitlement, jurisdiction, competence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधिकार, हक्क, पात्रता</p>
+  <div class="word-usage">
+    <div class="deva">यज्ञे द्विजानामधिकारः प्रोक्तः।</div>
+    <div class="usage-iast">yajñe dvijānāmadhikāraḥ proktaḥ.</div>
+    <div class="usage-meaning lang-en">The twice-born are declared entitled to the sacrifice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञ करण्याचा अधिकार द्विजांना सांगितला आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वम्</span>
+    <span class="word-iast">tvam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 2nd person, genitive/dative singular</span></div>
+  <div class="word-form">In this verse: ते</div>
+  <p class="word-meaning lang-en">of you, to you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझा, तुला</p>
+  <div class="word-usage">
+    <div class="deva">ते कर्मणि अधिकारः।</div>
+    <div class="usage-iast">te karmaṇi adhikāraḥ.</div>
+    <div class="usage-meaning lang-en">You have a right to action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुला कर्म करण्याचा अधिकार आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मा</span>
+    <span class="word-iast">mā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable prohibitive particle</span></div>
+  
+  <p class="word-meaning lang-en">do not, let not (prohibition)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नको, करू नकोस (निषेध)</p>
+  <div class="word-usage">
+    <div class="deva">मा शोकं कुरु, धैर्यं धर।</div>
+    <div class="usage-iast">mā śokaṁ kuru, dhairyaṁ dhara.</div>
+    <div class="usage-meaning lang-en">Do not grieve; hold your courage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शोक करू नकोस; धैर्य धर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">फल</span>
+    <span class="word-iast">phala</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative plural</span></div>
+  <div class="word-form">In this verse: फलेषु</div>
+  <p class="word-meaning lang-en">in the fruits, regarding results</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फळांमध्ये, परिणामांबाबत</p>
+  <div class="word-usage">
+    <div class="deva">फलेषु आसक्तिं त्यज।</div>
+    <div class="usage-iast">phaleṣu āsaktiṁ tyaja.</div>
+    <div class="usage-meaning lang-en">Abandon attachment to fruits.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फळांवरील आसक्ती सोड.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कदाचन</span>
+    <span class="word-iast">kadācana</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (कदा + चन)</span></div>
+  
+  <p class="word-meaning lang-en">never, at no time (with मा: prohibition)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कधीही नाही</p>
+  <div class="word-usage">
+    <div class="deva">साधुः कदाचनानृतं वदति।</div>
+    <div class="usage-iast">sādhuḥ kadācanānṛtaṁ vadati.</div>
+    <div class="usage-meaning lang-en">A good man never speaks untruth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जन कधीही असत्य बोलत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मफलहेतुः</span>
+    <span class="word-iast">karmaphalahetuḥ</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, nominative singular (कर्म-फल-हेतु)</span></div>
+  
+  <p class="word-meaning lang-en">one whose motive is the fruit of action</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मफळाची इच्छा हेच ज्याच्या कर्माचे कारण आहे असा</p>
+  <div class="word-usage">
+    <div class="deva">हेतुं विना कार्यं न जायते।</div>
+    <div class="usage-iast">hetuṁ vinā kāryaṁ na jāyate.</div>
+    <div class="usage-meaning lang-en">Without a cause, no effect is born.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारणाशिवाय कार्य उत्पन्न होत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भू</span>
+    <span class="word-iast">bhū</span>
+  </div>
+  <div><span class="word-grammar">verb, root √भू (to be/become), aorist 2nd person singular (prohibitive with मा)</span></div>
+  <div class="word-form">In this verse: भूः</div>
+  <p class="word-meaning lang-en">become (do not become)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हो (होऊ नकोस)</p>
+  <div class="word-usage">
+    <div class="deva">मा हेतुर्भूः फलस्य।</div>
+    <div class="usage-iast">mā heturbhūḥ phalasya.</div>
+    <div class="usage-meaning lang-en">Do not become the cause of the fruit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फळाचे कारण होऊ नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सङ्गः</span>
+    <span class="word-iast">saṅgaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">attachment, clinging</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आसक्ती</p>
+  <div class="word-usage">
+    <div class="deva">सङ्गः बन्धनाय कल्पते।</div>
+    <div class="usage-iast">saṅgaḥ bandhanāya kalpate.</div>
+    <div class="usage-meaning lang-en">Attachment leads to bondage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आसक्ती बंधनाला कारणीभूत ठरते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्तु</span>
+    <span class="word-iast">astu</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अस् (to be), imperative 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">let there be</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असो, होवो</p>
+  <div class="word-usage">
+    <div class="deva">सर्वेषां सुखमस्तु।</div>
+    <div class="usage-iast">sarveṣāṁ sukhamastu.</div>
+    <div class="usage-meaning lang-en">May there be happiness for all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांना सुख लाभो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अकर्मणि</span>
+    <span class="word-iast">akarmaṇi</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative singular (अ-कर्मन्)</span></div>
+  
+  <p class="word-meaning lang-en">in inaction, in refraining from action</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अकर्मात; कर्म न करण्यात</p>
+  <div class="word-usage">
+    <div class="deva">अकर्मणि नैष्कर्म्यं न लभ्यते।</div>
+    <div class="usage-iast">akarmaṇi naiṣkarmyaṁ na labhyate.</div>
+    <div class="usage-meaning lang-en">Freedom from action is not attained by inaction.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्म न केल्याने नैष्कर्म्य मिळत नाही.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The charter verse of karma-yoga. Kṛṣṇa draws a razor line: your jurisdiction covers the act, never its outcome. To act while clutching the fruit breeds anxiety, pride, and despair; to abandon action out of fear breeds tamas. The middle path is niṣkāma karma — pouring full excellence into the deed while surrendering the result. Such action purifies the mind and becomes worship.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कर्मयोगाचा मूलमंत्र. कृष्ण स्पष्ट रेषा आखतात: तुझा अधिकार केवळ कर्मावर आहे, फळावर कधीही नाही. फळाला चिकटून कर्म करणे चिंता, अहंकार आणि नैराश्य जन्माला घालते; फळाच्या भीतीने कर्म सोडणे तमोगुण वाढवते. मध्यम मार्ग म्हणजे निष्काम कर्म — फळ समर्पित करून कर्मात पूर्ण उत्कृष्टता ओतणे. असे कर्म चित्तशुद्धी करते आणि उपासना बनते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar pours his heart into this verse: अधिकार here is not a right to demand but a field of duty — तुझा अधिकार, &#x27;your jurisdiction,&#x27; ends where the fruit begins. He compares the karma-yogin to a farmer: plough and sow with all your might, but the rain is not yours to command.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर या श्लोकात हृदय ओततात: इथला अधिकार मागण्याचा हक्क नव्हे, तर कर्तव्याचे क्षेत्र आहे — तुझा अधिकार, &#x27;तुझे कार्यक्षेत्र,&#x27; फळ जिथे सुरू होते तिथे संपते. ते कर्मयोग्याची शेतकऱ्याशी तुलना करतात: पूर्ण शक्तीने नांगरणी कर आणि पेरणी कर, पण पाऊस तुझ्या आज्ञेचा नाही.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo sees the verse as the foundation of divine work: your right is to the act because the act is yours to offer — the fruit belongs to the Divine to dispose. To claim the fruit is to steal from God; to renounce action is to refuse Him. Between the two thefts lies the straight path.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद श्लोकाला दैवी कार्याचा पाया मानतात: कृतीवर तुझा अधिकार आहे कारण कृती तुझी अर्पण करण्याजोगी आहे — फळ विल्हेवाट लावण्यासाठी दैवी आहे. फळाचा दावा करणे म्हणजे देवाकडून चोरणे; कर्माचा त्याग म्हणजे त्याला नकार देणे. या दोन चोऱ्यांमध्ये सरळ मार्ग आहे.</p></div></div><div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara reads this as the definition of the adhikārin for karma-yoga: one acts because action purifies the mind, not because its fruits are desired. Desire for fruits binds; desireless action, done as duty, cleanses the antaḥkaraṇa and qualifies the seeker for jñāna.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्यांच्या मते हा कर्मयोगाच्या अधिकाऱ्याची व्याख्या आहे: मन शुद्ध होते म्हणून कर्म करावे, फळाच्या इच्छेने नव्हे. फळाची इच्छा बंधन घालते; निष्काम कर्म अंतःकरण शुद्ध करून ज्ञानाची पात्रता निर्माण करते.</p></div></div>
+
+<div class="pagenav"><a href="verse-46.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 46</div></a><a class="next" href="verse-48.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 48</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

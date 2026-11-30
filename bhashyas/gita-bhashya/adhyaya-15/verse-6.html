@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 15 — Puruṣottama Yoga 6 — Rāmānujācārya: “न तद्भासयते सूर्यो न शशाङ्को न पावकः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 15 — Puruṣottama Yoga 6 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 15 — Puruṣottama Yoga</a><span>&rsaquo;</span><span class="here">Verse 6</span>
+</div>
+<h1>Verse 6</h1>
+<p class="meta">Adhyāya 15 — Puruṣottama Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — पञ्चदशोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">न तद्भासयते सूर्यो न शशाङ्को न पावकः।<br>यद्गत्वा न निवर्तन्ते तद्धाम परमं मम॥६॥</div>
+  <div class="verse-iast">na tad bhāsayate sūryo na śaśāṅko na pāvakaḥ.<br>yad gatvā na nivartante tad dhāma paramaṁ mama..6..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">न तत् भासयते सूर्यः न शशाङ्कः न पावकः।<br>यत् गत्वा न निवर्तन्ते तत् धाम परमम् मम॥</div><div class="vig-iast">na tat bhāsayate sūryaḥ na śaśāṅkaḥ na pāvakaḥ.<br>yat gatvā na nivartante tat dhāma paramam mama..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">सूर्यः तत् न भासयते । शशाङ्कः न, पावकः न (भासयते) । यत् गत्वा न निवर्तन्ते, तत् मम परमं धाम ॥</div><div class="vig-iast">sūryaḥ tat na bhāsayate | śaśāṅkaḥ na, pāvakaḥ na (bhāsayate) | yat gatvā na nivartante, tat mama paramaṁ dhāma ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The sun does not illumine it, nor the moon, nor fire. Having gone to which they do not return — that is My supreme abode.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्याला सूर्य प्रकाशित करत नाही, ना चंद्र, ना अग्नी. जिथे जाऊन परत येत नाहीत — तेच माझे परम धाम.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-15/verse-6.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।15.6।।<br>तद्<br>आत्मज्योतिः<br>न सूर्यो भासयते न शशाङ्को न पावकः<br>च। ज्ञानम् एव हि सर्वस्य प्रकाशकम्। बाह्यानि तु ज्योतींषि विषयेन्द्रियसंबन्धविरोधितमोनिरसनद्वारेण उपकारकाणि।अस्य च प्रकाशको योगः तद्विरोधि च अनादिकर्म? तन्निवर्तनं च उक्तं भगवत्प्रपत्तिमूलम् असङ्गादि<br>यद् गत्वा<br>पुनः<br>न निवर्तन्ते तत् परमं धाम<br>परमं ज्योतिः<br>मम<br>मदीयं मद्विभूतिभूतो ममांश इत्यर्थः।आदित्यादीनाम् अपि प्रकाशकत्वेन तस्य परमत्वम्। आदित्यादीनि हि ज्योतींषि न ज्ञानज्योतिषः प्रकाशकानि? ज्ञानम् एव हि सर्वस्य प्रकाशकम्।</div>
+  <div class="bhashya-iast">। । 15.6 । । tad ātmajyotiḥ na sūryo bhāsayate na śaśāṅko na pāvakaḥ ca । jñānam eva hi sarvasya prakāśakam । bāhyāni tu jyotīṃṣi viṣayendriyasaṃbandhavirodhitamonirasanadvāreṇa upakārakāṇi । asya ca prakāśako yogaḥ tadvirodhi ca anādikarma? tannivartanaṃ ca uktaṃ bhagavatprapattimūlam asaṅgādi yad gatvā punaḥ na nivartante tat paramaṃ dhāma paramaṃ jyotiḥ mama madīyaṃ madvibhūtibhūto mamāṃśa ityarthaḥ । ādityādīnām api prakāśakatvena tasya paramatvam । ādityādīni hi jyotīṃṣi na jñānajyotiṣaḥ prakāśakāni? jñānam eva hi sarvasya prakāśakam ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>That self-luminosity is not illumined by the sun, nor by the moon, nor by fire. Knowledge alone is the illuminator of everything; the outer lights are helpful only by removing the darkness that obstructs the contact of sense and object. The revealer of this (self) is yoga, and what opposes it is beginningless karma; its removal, as stated, has its root in taking refuge in the Lord, with non-attachment and the rest. Having gone to which they do not return again — that supreme abode, that supreme light, is Mine: it belongs to Me, being My vibhūti, My portion. Its supremacy lies in its being the illuminator even of the sun and the rest, for the lights such as the sun do not illumine the light of knowledge; knowledge alone illumines all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ते आत्मज्योती सूर्याने प्रकाशित होत नाही, चंद्राने नाही, अग्नीनेही नाही. ज्ञान हेच सर्वांचे प्रकाशक आहे; बाह्य ज्योती केवळ इंद्रिय व विषय यांच्या संपर्काला अडवणारा अंधार दूर करून उपकार करतात. या (आत्म्याचे) प्रकाशक योग आहे, आणि त्याला विरोध करणारे अनादि कर्म आहे; त्याचे निवर्तन, जसे सांगितले, भगवत्प्रपत्ती हेच मूळ असलेले असंगादी साधन आहे. जिथे जाऊन पुन्हा परत येत नाहीत — ते परम धाम, ते परम ज्योती, माझे आहे: ते माझेच, माझी विभूती, माझा अंश असल्याने. त्याचे परमत्व यात आहे की ते सूर्यादिकांचेही प्रकाशक आहे; कारण सूर्यादि ज्योती ज्ञानज्योतीला प्रकाशित करत नाहीत; ज्ञान हेच सर्वांचे प्रकाशक आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्योतिस्</span>
+    <span class="word-iast">jyotiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: ज्योतिः</div>
+  <p class="word-meaning lang-en">light; luminosity — here, the self&#x27;s own light of knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्योती; प्रकाश — येथे आत्म्याची ज्ञानज्योती</p>
+  <div class="word-usage">
+    <div class="deva">आत्मज्योतिः सूर्यादिभिः न भास्यते।</div>
+    <div class="usage-iast">ātmajyotiḥ sūryādibhiḥ na bhāsyate.</div>
+    <div class="usage-meaning lang-en">The self&#x27;s light is not illumined by the sun and the rest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मज्योती सूर्यादिकांकडून प्रकाशित होत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञान</span>
+    <span class="word-iast">jñānam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: ज्ञानम्</div>
+  <p class="word-meaning lang-en">knowledge; the self&#x27;s own luminous nature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान; आत्म्याचे स्वतःचे प्रकाशस्वरूप</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानम् एव हि सर्वस्य प्रकाशकम्।</div>
+    <div class="usage-iast">jñānam eva hi sarvasya prakāśakam.</div>
+    <div class="usage-meaning lang-en">Knowledge alone is the illuminator of all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान हेच सर्वांचे प्रकाशक आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धामन्</span>
+    <span class="word-iast">dhāma</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: धाम</div>
+  <p class="word-meaning lang-en">abode; dwelling — here, the supreme light, the Lord&#x27;s own</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धाम; निवास — येथे परम ज्योती, भगवंताचे धाम</p>
+  <div class="word-usage">
+    <div class="deva">तत् परमं धाम मम एव।</div>
+    <div class="usage-iast">tat paramaṁ dhāma mama eva.</div>
+    <div class="usage-meaning lang-en">That supreme abode is Mine alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते परम धाम माझेच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रपत्ति</span>
+    <span class="word-iast">prapattimūlam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular (in compound: &#x27;having refuge as its root&#x27;)</span></div>
+  <div class="word-form">In this verse: प्रपत्तिमूलम्</div>
+  <p class="word-meaning lang-en">taking refuge in the Lord; surrender</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भगवंताला शरण जाणे; प्रपत्ती</p>
+  <div class="word-usage">
+    <div class="deva">असङ्गादि भगवत्प्रपत्तिमूलं भवति।</div>
+    <div class="usage-iast">asaṅgādi bhagavatprapattimūlaṁ bhavati.</div>
+    <div class="usage-meaning lang-en">Non-attachment and the rest are rooted in refuge in the Lord.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असंगादी भगवत्प्रपत्तीतच मूळ असलेले असते.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja glosses the Lord&#x27;s &#x27;supreme abode&#x27; as the self&#x27;s own luminosity (ātmajyotiḥ) — the liberated self, which is the Lord&#x27;s vibhūti and His aṃśa — rather than as attributeless Brahman itself. Knowledge alone illumines everything, while sun, moon, and fire merely clear the darkness that blocks sense-contact; and the beginningless karma that veils this light is removed by the means already stated, rooted in taking refuge in the Lord.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज भगवंताच्या &#x27;परम धाम&#x27;चा अर्थ आत्म्याची स्वतःची ज्योती (आत्मज्योतिः) असा करतात — मुक्त आत्मा, जो भगवंताची विभूती व त्याचा अंश आहे — निर्गुण ब्रह्म नव्हे. ज्ञान हेच सर्वांचे प्रकाशक आहे; सूर्य, चंद्र, अग्नी केवळ इंद्रियसंपर्काला अडवणारा अंधार दूर करतात; आणि या ज्योतीला झाकणारे अनादि कर्म आधीच सांगितलेल्या, भगवत्प्रपत्तीत मूळ असलेल्या साधनाने दूर होते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (negation)</span></div>
+  
+  <p class="word-meaning lang-en">not, no</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">साधुः कदाचन अनृतं न वदति।</div>
+    <div class="usage-iast">sādhuḥ kadācana anṛtaṁ na vadati.</div>
+    <div class="usage-meaning lang-en">A good man never speaks untruth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जन कधीही असत्य बोलत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: तद्- (before भासयते)</div>
+  <p class="word-meaning lang-en">it, that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते</p>
+  <div class="word-usage">
+    <div class="deva">तत् कार्यं मया कृतम्।</div>
+    <div class="usage-iast">tat kāryaṁ mayā kṛtam.</div>
+    <div class="usage-meaning lang-en">That task was done by me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते काम मी केले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भासयते</span>
+    <span class="word-iast">bhāsayate</span>
+  </div>
+  <div><span class="word-grammar">verb, root √भास् (causative), present 3rd singular</span></div>
+  
+  <p class="word-meaning lang-en">illumines, causes to shine</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकाशित करतो</p>
+  <div class="word-usage">
+    <div class="deva">दीपो गृहं भासयते।</div>
+    <div class="usage-iast">dīpo gṛhaṁ bhāsayate.</div>
+    <div class="usage-meaning lang-en">The lamp illumines the house.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिवा घर प्रकाशित करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सूर्यः</span>
+    <span class="word-iast">sūryaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the sun</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्य</p>
+  <div class="word-usage">
+    <div class="deva">सूर्य उदेति पूर्वस्यां दिशि।</div>
+    <div class="usage-iast">sūrya udeti pūrvasyāṁ diśi.</div>
+    <div class="usage-meaning lang-en">The sun rises in the east.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्य पूर्व दिशेला उगवतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शशाङ्कः</span>
+    <span class="word-iast">śaśāṅkaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the moon (the hare-marked one)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चंद्र (शशांक)</p>
+  <div class="word-usage">
+    <div class="deva">शशाङ्कः रात्रौ शोभते।</div>
+    <div class="usage-iast">śaśāṅkaḥ rātrau śobhate.</div>
+    <div class="usage-meaning lang-en">The moon shines at night.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चंद्र रात्री शोभतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पावकः</span>
+    <span class="word-iast">pāvakaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">fire, the purifier</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी, पावक</p>
+  <div class="word-usage">
+    <div class="deva">पावकः सर्वं दहति।</div>
+    <div class="usage-iast">pāvakaḥ sarvaṁ dahati.</div>
+    <div class="usage-meaning lang-en">Fire burns everything.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी सर्व जाळतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, neuter, accusative singular (from यत्)</span></div>
+  <div class="word-form">In this verse: यद्- (before गत्वा)</div>
+  <p class="word-meaning lang-en">which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जे</p>
+  <div class="word-usage">
+    <div class="deva">यत् त्वं वदसि तत् सत्यम्।</div>
+    <div class="usage-iast">yat tvaṁ vadasi tat satyam.</div>
+    <div class="usage-meaning lang-en">What you say is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू जे म्हणतोस ते सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गत्वा</span>
+    <span class="word-iast">gatvā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable, absolutive from √गम्</span></div>
+  
+  <p class="word-meaning lang-en">having gone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाऊन</p>
+  <div class="word-usage">
+    <div class="deva">गुरुकुलं गत्वा विद्यामधीतवान्।</div>
+    <div class="usage-iast">gurukulaṁ gatvā vidyām adhītavān.</div>
+    <div class="usage-meaning lang-en">Having gone to the teacher&#x27;s house, he studied.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरुकुलात जाऊन त्याने विद्या शिकली.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वृत्</span>
+    <span class="word-iast">vṛt</span>
+  </div>
+  <div><span class="word-grammar">verb, root √वृत् (with नि, &#x27;to turn back&#x27;), present 3rd person plural (ātmanepada)</span></div>
+  <div class="word-form">In this verse: निवर्तन्ते</div>
+  <p class="word-meaning lang-en">they return, they come back</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते परत येतात</p>
+  <div class="word-usage">
+    <div class="deva">पक्षिणः सायं नीडं निवर्तन्ते।</div>
+    <div class="usage-iast">pakṣiṇaḥ sāyaṁ nīḍaṁ nivartante.</div>
+    <div class="usage-meaning lang-en">The birds return to the nest in the evening.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पक्षी संध्याकाळी घरट्यात परत येतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धाम</span>
+    <span class="word-iast">dhāma</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">abode, dwelling, effulgence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धाम, निवास, तेज</p>
+  <div class="word-usage">
+    <div class="deva">तद्धाम परमं शान्तम्।</div>
+    <div class="usage-iast">tad dhāma paramaṁ śāntam.</div>
+    <div class="usage-meaning lang-en">That supreme abode is peaceful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते परम धाम शांत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमम्</span>
+    <span class="word-iast">paramam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">supreme, highest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम, सर्वोच्च</p>
+  <div class="word-usage">
+    <div class="deva">परमं पदं मोक्षः।</div>
+    <div class="usage-iast">paramaṁ padaṁ mokṣaḥ.</div>
+    <div class="usage-meaning lang-en">The supreme state is liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम पद म्हणजे मोक्ष.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, genitive singular</span></div>
+  <div class="word-form">In this verse: मम</div>
+  <p class="word-meaning lang-en">my, of me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझे</p>
+  <div class="word-usage">
+    <div class="deva">मम गृहं नदीतीरे अस्ति।</div>
+    <div class="usage-iast">mama gṛhaṁ nadītīre asti.</div>
+    <div class="usage-meaning lang-en">My house is on the riverbank.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझे घर नदीकाठी आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The supreme abode needs no lamp: sun, moon and fire — every borrowed light of the outer world and of the intellect — cannot illumine it, because it is the Light by which they shine. To reach it is to realize the self-luminous Reality within; and because it is one&#x27;s own nature finally recognized, there is no falling back from it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>परम धामाला दिव्याची गरज नाही: सूर्य, चंद्र, अग्नी — बाह्य जगाचे आणि बुद्धीचे प्रत्येक उसने प्रकाश — त्याला प्रकाशित करू शकत नाहीत, कारण तोच तो प्रकाश आहे ज्याने ते चमकतात. तिथे पोहोचणे म्हणजे आतील स्वयंप्रकाश सत्य साकारणे; आणि कारण ते शेवटी ओळखलेले आपलेच स्वरूप आहे, तिथून परत पडणे नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja explains that this abode is the Lord&#x27;s own nature — self-luminous, needing no sun or lamp. Sun, moon and fire shine only by borrowed light; the supreme dhāman shines by itself. To &#x27;go&#x27; there is to attain the Lord&#x27;s likeness in liberation, from which — because it is one&#x27;s own true nature realized — there is no falling back.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज स्पष्ट करतात की हे धाम म्हणजे भगवंतांचे स्वतःचे स्वरूप — स्वयंप्रकाश, ज्याला सूर्य-दिव्याची गरज नाही. सूर्य, चंद्र, अग्नी केवळ उसने प्रकाशाने चमकतात; परम धाम स्वतःच प्रकाशते. तिथे &#x27;जाणे&#x27; म्हणजे मोक्षात भगवंताचे सारूप्य पावणे, जिथून — कारण ते आपलेच खरे स्वरूप साकारलेले असते — परत पडणे नाही.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda teaches that the spiritual world (Vaikuṇṭha/Goloka) needs no sun, moon or electricity because everything there is self-effulgent — it is illuminated by the brahmajyoti, the Lord&#x27;s own radiance. The material sun is only a reflection. One reaches that abode by devotional service, and having reached it, never returns to material existence.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद शिकवतात की आध्यात्मिक जगाला (वैकुंठ/गोलोकाला) सूर्य, चंद्र किंवा विजेची गरज नाही, कारण तिथे सर्व स्वयंप्रकाश आहे — ते भगवंतांच्याच तेजाने, ब्रह्मज्योतीने प्रकाशित आहे. भौतिक सूर्य हे केवळ प्रतिबिंब आहे. भक्तीसेवेने तिथे पोहोचता येते, आणि तिथे पोहोचलेला भौतिक अस्तित्वात परत येत नाही.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta reads the unlit abode as pure consciousness itself: sun, moon and fire — the lights of the outer world and of the senses — cannot illumine it because it is the light by which they are seen. The &#x27;going&#x27; is the inward turn; the &#x27;no return&#x27; is consciousness resting in itself, no longer projecting outward.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त या अप्रकाशित धामाला शुद्ध चेतनाच मानतात: बाह्य जगाचे आणि इंद्रियांचे दिवे — सूर्य, चंद्र, अग्नी — त्याला प्रकाशित करू शकत नाहीत, कारण ते ज्या प्रकाशाने दिसतात तोच तो आहे. &#x27;जाणे&#x27; म्हणजे अंतर्मुख वळण; &#x27;न परतणे&#x27; म्हणजे चेतनेचे स्वतःत विश्रांती घेणे, बाहेर प्रक्षेपण न करणे.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekananda used this verse to point beyond all external aids: no sun of intellect, no moon of reflected learning, no fire of ritual can light the supreme goal — it is self-luminous. The seeker must stop begging light from outside and realize the effulgence within; that realization is the abode of no return.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंद हा श्लोक सर्व बाह्य साधनांच्या पलीकडे निर्देश करण्यासाठी वापरत: बुद्धीचा सूर्य नाही, उसन्या ज्ञानाचा चंद्र नाही, कर्मकांडाचा अग्नी नाही — परम ध्येय स्वयंप्रकाश आहे. साधकाने बाहेरून प्रकाश मागणे थांबवून आतील तेज साकारले पाहिजे; तेच साक्षात्कार म्हणजे न परतण्याचे धाम.</p></div></div>
+
+<div class="pagenav"><a href="verse-5.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 5</div></a><a class="next" href="verse-7.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 7</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

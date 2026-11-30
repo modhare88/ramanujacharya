@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 12 — Bhakti Yoga 18 — Rāmānujācārya: “समः शत्रौ च मित्रे च तथा मानापमानयोः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 12 — Bhakti Yoga 18 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 12 — Bhakti Yoga</a><span>&rsaquo;</span><span class="here">Verse 18</span>
+</div>
+<h1>Verse 18</h1>
+<p class="meta">Adhyāya 12 — Bhakti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वादशोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">समः शत्रौ च मित्रे च तथा मानापमानयोः।<br>शीतोष्णसुखदुःखेषु समः सङ्गविवर्जितः॥१८॥</div>
+  <div class="verse-iast">samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ.<br>śītoṣṇa-sukha-duḥkheṣu samaḥ saṅga-vivarjitaḥ..18..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">समः शत्रौ च मित्रे च तथा मानापमानयोः।<br>शीतोष्णसुखदुःखेषु समः सङ्गविवर्जितः॥</div><div class="vig-iast">samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ.<br>śītoṣṇasukhaduḥkheṣu samaḥ saṅgavivarjitaḥ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">शत्रौ च मित्रे च समः । तथा मानापमानयोः (समः) । शीतोष्णसुखदुःखेषु समः सङ्गविवर्जितः (भक्तिमान् नरः मे प्रियः) ॥</div><div class="vig-iast">śatrau ca mitre ca samaḥ | tathā mānāpamānayoḥ (samaḥ) | śītoṣṇasukhaduḥkheṣu samaḥ saṅgavivarjitaḥ (bhaktimān naraḥ me priyaḥ) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Equal toward foe and friend, and likewise in honor and dishonor, equal in cold and heat, pleasure and pain, free from all attachment —</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शत्रू आणि मित्र यांच्याशी सम, तसेच मानापमानात सम, शीतोष्ण सुखदुःखांत सम, सर्व संगापासून मुक्त —</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-12/verse-18.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।12.18।।अद्वेष्टा सर्वभूतानाम् (गीता 12।13) इत्यादिना शत्रुमित्रादिषु द्वेषादिरहितत्वम् उक्तम्। अत्र तेषु सन्निहितेषु अपि समचित्तत्वम्? ततः अपि अतिरिक्तो विशेष उच्यते।आत्मनि स्थिरमतित्वेन निकेतनादिषु असक्त इति<br>अनिकेतः?<br>तत एव मानापमानादिषु अपि समः? य एवंभूतो<br>भक्तिमान्<br>स<br>मे प्रियः।अस्माद् आत्मनिष्ठात् मद्भक्तियोगनिष्ठस्य श्रैष्ठ्यं प्रतिपादयन् यथोपक्रमम् उपसंहरति --</div>
+  <div class="bhashya-iast">। । 12.18 । । adveṣṭā sarvabhūtānām (gītā 12 । 13) ityādinā śatrumitrādiṣu dveṣādirahitatvam uktam । atra teṣu sannihiteṣu api samacittatvam? tataḥ api atirikto viśeṣa ucyate । ātmani sthiramatitvena niketanādiṣu asakta iti aniketaḥ? tata eva mānāpamānādiṣu api samaḥ? ya evaṃbhūto bhaktimān sa me priyaḥ । asmād ātmaniṣṭhāt madbhaktiyoganiṣṭhasya śraiṣṭhyaṃ pratipādayan yathopakramam upasaṃharati --</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>By ‘hating none of all beings’ (Gītā 12.13) and what follows, freedom from hatred and the like toward foe and friend was stated. Here, even when they are present, evenness of mind is stated; and a further distinction beyond that is stated. Because his mind is steady in the self, he is aniketaḥ, unattached to dwelling and the like; and for that very reason he is equal even in honour and dishonour. Such a devoted one is dear to Me. Establishing the superiority of one steadfast in My bhakti-yoga over this one steadfast in the self, He concludes as He began.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>‘सर्व भूतांचा द्वेष न करणारा’ (गीता 12.13) इत्यादीने शत्रू व मित्र यांविषयी द्वेषादिंचा अभाव सांगितला. येथे, ते समोर असतानाही मनाची समता सांगितली आहे; आणि त्यापेक्षाही अधिक एक विशेष सांगितला आहे. आत्म्यात त्याचे मन स्थिर असल्यामुळे तो अनिकेत आहे — निवास इत्यादींविषयी आसक्ती न बाळगणारा; आणि त्याचमुळेच तो मानापमानांतही सम आहे. असा भक्तिमान मला प्रिय आहे. आत्मनिष्ठ असलेल्यापेक्षा माझ्या भक्तियोगात स्थिर असलेल्याचे श्रैष्ठ्य प्रतिपादन करून, तो उपक्रमाप्रमाणेच उपसंहार करतो.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समचित्तत्व</span>
+    <span class="word-iast">samacittatva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: समचित्तत्वम्</div>
+  <p class="word-meaning lang-en">evenness of mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनाची समता</p>
+  <div class="word-usage">
+    <div class="deva">शत्रुमित्रादिषु समचित्तत्वं भक्तेर् लक्षणम्</div>
+    <div class="usage-iast">śatrumitrādiṣu samacittatvaṃ bhakter lakṣaṇam</div>
+    <div class="usage-meaning lang-en">evenness of mind toward foe and friend is a mark of devotion</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शत्रू-मित्रांविषयी मनाची समता हे भक्तीचे लक्षण आहे</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनिकेत</span>
+    <span class="word-iast">aniketa</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: अनिकेतः</div>
+  <p class="word-meaning lang-en">homeless, unattached to dwelling</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनिकेत, निवासाविषयी आसक्ती न बाळगणारा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मनि स्थिरमतित्वेन अनिकेतः</div>
+    <div class="usage-iast">ātmani sthiramatitvena aniketaḥ</div>
+    <div class="usage-meaning lang-en">because his mind is steady in the self, he is homeless</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यात मन स्थिर असल्यामुळे तो अनिकेत आहे</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सम</span>
+    <span class="word-iast">sama</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: समः</div>
+  <p class="word-meaning lang-en">equal, even-minded</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सम, मानापमानांत सम असणारा</p>
+  <div class="word-usage">
+    <div class="deva">मानापमानादिषु अपि समः</div>
+    <div class="usage-iast">mānāpamānādiṣu api samaḥ</div>
+    <div class="usage-meaning lang-en">equal even in honour and dishonour</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानापमानांतही सम असणारा</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भक्तिमान्</span>
+    <span class="word-iast">bhaktimān</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: भक्तिमान्</div>
+  <p class="word-meaning lang-en">devoted, possessing devotion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्तिमान, भक्ती बाळगणारा</p>
+  <div class="word-usage">
+    <div class="deva">य एवंभूतो भक्तिमान् स मे प्रियः</div>
+    <div class="usage-iast">ya evaṃbhūto bhaktimān sa me priyaḥ</div>
+    <div class="usage-meaning lang-en">such a devoted one is dear to Me</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असा भक्तिमान मला प्रिय आहे</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja marks a deliberate advance on verse 13: there only freedom from hatred toward foe and friend was taught, but here evenness of mind while they are actually present, and detachment from dwelling itself, are added — and the passage already turns toward the chapter’s close, ranking the bhakti-yogin above the one steadfast merely in the self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज येथे श्लोक 13 पेक्षा स्पष्ट पुढील पाऊल दाखवतात: तेथे केवळ शत्रू-मित्रांविषयी द्वेषाचा अभाव सांगितला होता, येथे ते समोर असतानाही मनाची समता आणि निवासापासूनही अनासक्ती सांगितली आहे. आणि हा परिच्छेद आधीच अध्यायाच्या उपसंहाराकडे वळतो — केवळ आत्मनिष्ठ असलेल्यापेक्षा भक्तियोगी श्रेष्ठ आहे.</p></div></div><div class="recnote"><b>Textual note.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja&#x27;s commentary on verses 12.18–19 is a single shared passage in this edition, printed in full under each verse; the text is kept as printed under each verse.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>या आवृत्तीत रामानुजांचे 12.18–19 श्लोकांवरील भाष्य एकच सामायिक परिच्छेद आहे; तो प्रत्येक श्लोकाखाली पूर्ण छापलेला आहे आणि मूळाप्रमाणेच ठेवला आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समः</span>
+    <span class="word-iast">samaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">equal, even-minded</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सम</p>
+  <div class="word-usage">
+    <div class="deva">समः सर्वेषु भूतेषु।</div>
+    <div class="usage-iast">samaḥ sarveṣu bhūteṣu.</div>
+    <div class="usage-meaning lang-en">Equal toward all beings. (Gītā 18.54)</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व भूतांशी सम. (गीता 18.54)</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शत्रौ</span>
+    <span class="word-iast">śatrau</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, locative singular</span></div>
+  
+  <p class="word-meaning lang-en">toward a foe</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शत्रूबद्दल</p>
+  <div class="word-usage">
+    <div class="deva">शत्रौ मित्रे च समो भव।</div>
+    <div class="usage-iast">śatrau mitre ca samo bhava.</div>
+    <div class="usage-meaning lang-en">Be equal toward foe and friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शत्रू-मित्रांशी सम रहा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">अहं पठामि त्वं च लिख।</div>
+    <div class="usage-iast">ahaṁ paṭhāmi tvaṁ ca likha.</div>
+    <div class="usage-meaning lang-en">I read, and you write.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी वाचतो आणि तू लिही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मित्रे</span>
+    <span class="word-iast">mitre</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, locative singular</span></div>
+  
+  <p class="word-meaning lang-en">toward a friend</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मित्राबद्दल</p>
+  <div class="word-usage">
+    <div class="deva">मित्रे विश्वासं कुरु।</div>
+    <div class="usage-iast">mitre viśvāsaṁ kuru.</div>
+    <div class="usage-meaning lang-en">Place trust in a friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मित्रावर विश्वास ठेव.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तथा</span>
+    <span class="word-iast">tathā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">so, thus, likewise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसे, त्याप्रमाणे</p>
+  <div class="word-usage">
+    <div class="deva">सः तथा एव अकरोत् यथा उक्तम्।</div>
+    <div class="usage-iast">saḥ tathā eva akarot yathā uktam.</div>
+    <div class="usage-meaning lang-en">He did just as was told.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगितल्याप्रमाणेच त्याने केले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मानापमानयोः</span>
+    <span class="word-iast">mānāpamānayoḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative dual</span></div>
+  
+  <p class="word-meaning lang-en">in honor and dishonor</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानापमानात</p>
+  <div class="word-usage">
+    <div class="deva">मानापमानयोः समः स्थिरः।</div>
+    <div class="usage-iast">mānāpamānayoḥ samaḥ sthiraḥ.</div>
+    <div class="usage-meaning lang-en">Equal in honor and dishonor, one is steady.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानापमानात सम असलेला स्थिर असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शीतोष्णसुखदुःखेषु</span>
+    <span class="word-iast">śītoṣṇasukhaduḥkheṣu</span>
+  </div>
+  <div><span class="word-grammar">compound noun, neuter, locative plural</span></div>
+  
+  <p class="word-meaning lang-en">in cold and heat, pleasure and pain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शीतोष्ण सुखदुःखांत</p>
+  <div class="word-usage">
+    <div class="deva">शीतोष्णसुखदुःखेषु तितिक्षस्व।</div>
+    <div class="usage-iast">śītoṣṇasukhaduḥkheṣu titikṣasva.</div>
+    <div class="usage-meaning lang-en">Endure cold and heat, pleasure and pain. (Gītā 2.14)</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शीतोष्ण सुखदुःख सहन कर. (गीता 2.14)</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सङ्गविवर्जितः</span>
+    <span class="word-iast">saṅgavivarjitaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">free from all attachment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व संगापासून मुक्त</p>
+  <div class="word-usage">
+    <div class="deva">सङ्गविवर्जितः मुच्यते।</div>
+    <div class="usage-iast">saṅgavivarjitaḥ mucyate.</div>
+    <div class="usage-meaning lang-en">Free from attachment, one is liberated.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संगापासून मुक्त मोक्ष मिळवतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Equality now descends through three levels: toward persons (foe and friend), toward reputation (honor and dishonor), toward the body&#x27;s sensations (heat-cold, pleasure-pain). Crowned by freedom from all clinging, this is the sthitaprajña&#x27;s poise expressed as devotion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>समता आता तीन पातळ्यांतून उतरते: व्यक्तींबद्दल (शत्रू-मित्र), कीर्तीबद्दल (मान-अपमान), देहाच्या संवेदनांबद्दल (शीतोष्ण, सुखदुःख). सर्व चिकटून राहण्यापासून मुक्तीने मुकुटित — हीच स्थितप्रज्ञाची स्थिरता भक्ती म्हणून व्यक्त झालेली आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja sees the catalogue of equals — friend and foe, honor and dishonor, heat and cold — as the lived proof of śaraṇāgati. The devotee accepts whatever the Lord sends as prasāda, hence he is &#x27;samaḥ&#x27; everywhere.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज समतेच्या या यादीला — मित्र-शत्रू, मान-अपमान, शीत-उष्ण — शरणागतीचा जगलेला पुरावा मानतात. भगवंत जे पाठवतात ते प्रसाद म्हणून भक्त स्वीकारतो, म्हणून तो सर्वत्र &#x27;समः&#x27; आहे.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo reads &#x27;saṅga-vivarjitaḥ&#x27; as the crown of the verse: equality is not indifference but freedom from clutching. The liberated soul touches all things yet is held by none.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद &#x27;सङ्गविवर्जितः&#x27;ला श्लोकाचा मुकुट मानतात: समता ही उदासीनता नव्हे, तर चिकटून राहण्यापासून मुक्ती आहे. मुक्त आत्मा सर्वांना स्पर्श करतो, पण कोणाकडूनही धरला जात नाही.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda notes the progression: equality toward persons, then toward reputation, then toward bodily sensations. The devotee&#x27;s equanimity descends from mind to body, leaving no level unmastered.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद प्रगती नोंदवतात: प्रथम व्यक्तींबद्दल समता, मग कीर्तीबद्दल, मग शारीरिक संवेदनांबद्दल. भक्ताची समता मनापासून देहापर्यंत उतरते, कोणतीही पातळी अजिंक्य उरत नाही.</p></div></div>
+
+<div class="pagenav"><a href="verse-17.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 17</div></a><a class="next" href="verse-19.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 19</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

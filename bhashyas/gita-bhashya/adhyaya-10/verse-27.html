@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 27 — Rāmānujācārya: “उच्चैःश्रवसमश्वानां विद्धि माममृतोद्भवम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 27 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 27</span>
+</div>
+<h1>Verse 27</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">उच्चैःश्रवसमश्वानां विद्धि माममृतोद्भवम्।<br>ऐरावतं गजेन्द्राणां नराणां च नराधिपम्॥२७॥</div>
+  <div class="verse-iast">uccaiḥśravasam aśvānāṁ viddhi mām amṛtodbhavam.<br>airāvataṁ gajendrāṇāṁ narāṇāṁ ca narādhipam..27..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">उच्चैःश्रवसम् अश्वानाम् विद्धि माम् अमृतोद्भवम्।<br>ऐरावतम् गजेन्द्राणाम् नराणाम् च नराधिपम्॥</div><div class="vig-iast">uccaiḥśravasam aśvānām viddhi mām amṛtodbhavam.<br>airāvatam gajendrāṇām narāṇām ca narādhipam..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">अश्वानाम् अमृतोद्भवम् उच्चैःश्रवसम् गजेन्द्राणाम् ऐरावतम् नराणाम् च नराधिपम् माम् विद्धि ॥</div><div class="vig-iast">aśvānām amṛtodbhavam uccaiḥśravasam gajendrāṇām airāvatam narāṇām ca narādhipam mām viddhi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of horses, know Me to be Uccaiḥśravas, born of nectar; of lordly elephants, Airāvata; and of men, the king.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अश्वांमध्ये अमृतोद्भव (अमृतातून उत्पन्न झालेला) उच्चैःश्रवा मी आहे असे जाण; गजेंद्रांमध्ये ऐरावत; आणि मानवांमध्ये नराधिप (राजा) आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-27.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.27।।सर्वेषाम्<br>अश्वानां<br>मध्ये<br>अमृतमथनोद्भवम् उच्चैःश्रवसं मां विद्धि। गजेन्द्राणां<br>सर्वेषां मध्येः अमृतमथनोद्भवम्<br>ऐरावतं<br>मां विद्धि।अमृतोद्भवम् इति ऐरावतस्य अपि विशेषणम्।<br>नराणां<br>मध्ये राजानं मां विद्धि।</div>
+  <div class="bhashya-iast">। । 10.27 । । sarveṣām aśvānāṃ madhye amṛtamathanodbhavam uccaiḥśravasaṃ māṃ viddhi । gajendrāṇāṃ sarveṣāṃ madhyeḥ amṛtamathanodbhavam airāvataṃ māṃ viddhi । amṛtodbhavam iti airāvatasya api viśeṣaṇam । narāṇāṃ madhye rājānaṃ māṃ viddhi ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Among all horses, know Me as Uccaiḥśravas, born from the churning of nectar. Among all lordly elephants, know Me as Airāvata, also born from the churning of nectar — &#x27;born of nectar&#x27; is an epithet of Airāvata too. Among men, know Me as the king.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सर्व अश्वांमध्ये अमृतमंथनातून उत्पन्न झालेला उच्चैःश्रवा मी आहे असे जाण. सर्व गजेंद्रांमध्ये अमृतमंथनातून उत्पन्न झालेला ऐरावत मी आहे असे जाण — &#x27;अमृतोद्भव&#x27; हे ऐरावताचेदेखील विशेषण आहे. मानवांमध्ये राजा मी आहे असे जाण.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतमथनोद्भव</span>
+    <span class="word-iast">amṛtamathanodbhavam</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine/neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: अमृतमथनोद्भवम्</div>
+  <p class="word-meaning lang-en">born from the churning of nectar (the ocean of milk)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृतमंथनातून उत्पन्न झालेला</p>
+  <div class="word-usage">
+    <div class="deva">उच्चैःश्रवाः अमृतमथनोद्भवः अस्ति।</div>
+    <div class="usage-iast">uccaiḥśravāḥ amṛtamathanodbhavaḥ asti.</div>
+    <div class="usage-meaning lang-en">Uccaiḥśravas is born from the churning of nectar.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उच्चैःश्रवा हा अमृतमंथनातून उत्पन्न झालेला आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उच्चैःश्रवस्</span>
+    <span class="word-iast">uccaiḥśravasam</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, accusative singular (stem uccaiḥśravas)</span></div>
+  <div class="word-form">In this verse: उच्चैःश्रवसं</div>
+  <p class="word-meaning lang-en">Uccaiḥśravas, the celestial horse born from the churning of the milk-ocean</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उच्चैःश्रवा, क्षीरसागरमंथनातून उत्पन्न झालेला दिव्य अश्व</p>
+  <div class="word-usage">
+    <div class="deva">उच्चैःश्रवसम् अश्वानां मध्ये विद्धि।</div>
+    <div class="usage-iast">uccaiḥśravasam aśvānāṁ madhye viddhi.</div>
+    <div class="usage-meaning lang-en">Know Uccaiḥśravas among horses.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अश्वांमध्ये उच्चैःश्रवा आहे असे जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ऐरावत</span>
+    <span class="word-iast">airāvataṁ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: ऐरावतं</div>
+  <p class="word-meaning lang-en">Airāvata, the celestial elephant of Indra</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐरावत, इंद्राचा दिव्य हत्ती</p>
+  <div class="word-usage">
+    <div class="deva">ऐरावतं गजेन्द्राणां मध्ये विद्धि।</div>
+    <div class="usage-iast">airāvataṁ gajendrāṇāṁ madhye viddhi.</div>
+    <div class="usage-meaning lang-en">Know Airāvata among lordly elephants.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गजेंद्रांमध्ये ऐरावत आहे असे जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विशेषण</span>
+    <span class="word-iast">viśeṣaṇam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular (vi-√śiṣ)</span></div>
+  <div class="word-form">In this verse: विशेषणम्</div>
+  <p class="word-meaning lang-en">an epithet, a qualifying adjective</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विशेषण, गुण सांगणारे विशेषण</p>
+  <div class="word-usage">
+    <div class="deva">अमृतोद्भवम् इति ऐरावतस्य अपि विशेषणम् अस्ति।</div>
+    <div class="usage-iast">amṛtodbhavam iti airāvatasya api viśeṣaṇam asti.</div>
+    <div class="usage-meaning lang-en">&#x27;Born of nectar&#x27; is an epithet of Airāvata too.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;अमृतोद्भव&#x27; हे ऐरावताचेदेखील विशेषण आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja&#x27;s close reading is grammatical: he notes that &#x27;born of nectar&#x27; (amṛtodbhavam) is an epithet of Airāvata as well as of Uccaiḥśravas, since both arose from the churning of the ocean of milk. The verse&#x27;s &#x27;know Me&#x27; (viddhi) is preserved in his gloss, keeping the catalogue as an instruction for meditation on the Lord&#x27;s glory.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथे रामानुजांचे सूक्ष्म वाचन व्याकरणात्मक आहे — &#x27;अमृतोद्भव&#x27; हे उच्चैःश्रवसाप्रमाणेच ऐरावताचेदेखील विशेषण आहे, असे ते नोंदवतात, कारण दोघेही क्षीरसागराच्या मंथनातून उत्पन्न झाले. श्लोकातील &#x27;जाण&#x27; (विद्धि) हे त्यांच्या स्पष्टीकरणात जपले आहे, त्यामुळे ही सूची भगवंताच्या ऐश्वर्याचे ध्यान करण्याची आज्ञा म्हणून राहते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उच्चैःश्रवसम्</span>
+    <span class="word-iast">uccaiḥśravasam</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine accusative singular</span></div>
+  <div class="word-form">In this verse: उच्चैःश्रवसमश्वानां (joined with अश्वानाम् by sandhi)</div>
+  <p class="word-meaning lang-en">Uccaiḥśravas (the celestial horse)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उच्चैःश्रवा</p>
+  <div class="word-usage">
+    <div class="deva">उच्चैःश्रवसमश्वानां विद्धि।</div>
+    <div class="usage-iast">uccaiḥśravasam aśvānāṁ viddhi.</div>
+    <div class="usage-meaning lang-en">Know Uccaiḥśravas among horses.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अश्वांमध्ये उच्चैःश्रव्याला जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अश्वानाम्</span>
+    <span class="word-iast">aśvānām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural (of अश्व)</span></div>
+  
+  <p class="word-meaning lang-en">of horses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अश्वांचा</p>
+  <div class="word-usage">
+    <div class="deva">अश्वानां श्रेष्ठ उच्चैःश्रवाः।</div>
+    <div class="usage-iast">aśvānāṁ śreṣṭha uccaiḥśravāḥ.</div>
+    <div class="usage-meaning lang-en">Of horses, Uccaiḥśravas is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अश्वांमध्ये उच्चैःश्रवा श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्धि</span>
+    <span class="word-iast">viddhi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √विद्, imperative 2nd person singular</span></div>
+  <div class="word-form">In this verse: विद्धि माम् (माममृतोद्भवम् in verse by sandhi chain)</div>
+  <p class="word-meaning lang-en">know!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाण!</p>
+  <div class="word-usage">
+    <div class="deva">मां विद्धि।</div>
+    <div class="usage-iast">māṁ viddhi.</div>
+    <div class="usage-meaning lang-en">Know Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माम्</span>
+    <span class="word-iast">mām</span>
+  </div>
+  <div><span class="word-grammar">pronoun, accusative singular</span></div>
+  <div class="word-form">In this verse: माममृतोद्भवम् (joined with अमृतोद्भवम् by sandhi)</div>
+  <p class="word-meaning lang-en">Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला</p>
+  <div class="word-usage">
+    <div class="deva">माममृतोद्भवं विद्धि।</div>
+    <div class="usage-iast">mām amṛtodbhavaṁ viddhi.</div>
+    <div class="usage-meaning lang-en">Know Me as born of nectar.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला अमृतोद्भव म्हणून जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतोद्भवम्</span>
+    <span class="word-iast">amṛtodbhavam</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine accusative singular (अमृत-उद्भव)</span></div>
+  
+  <p class="word-meaning lang-en">born of nectar, arisen from the nectar (of the churned ocean)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृतोद्भव</p>
+  <div class="word-usage">
+    <div class="deva">उच्चैःश्रवा अमृतोद्भवः।</div>
+    <div class="usage-iast">uccaiḥśravā amṛtodbhavaḥ.</div>
+    <div class="usage-meaning lang-en">Uccaiḥśravas is born of nectar.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उच्चैःश्रवा अमृतातून उत्पन्न झाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ऐरावतम्</span>
+    <span class="word-iast">airāvatam</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">Airāvata (Indra&#x27;s elephant)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐरावत</p>
+  <div class="word-usage">
+    <div class="deva">ऐरावतं गजेन्द्राणां विद्धि।</div>
+    <div class="usage-iast">airāvataṁ gajendrāṇāṁ viddhi.</div>
+    <div class="usage-meaning lang-en">Know Airāvata among lordly elephants.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गजेंद्रांमध्ये ऐरावताला जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गजेन्द्राणाम्</span>
+    <span class="word-iast">gajendrāṇām</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine genitive plural (गज-इन्द्र)</span></div>
+  
+  <p class="word-meaning lang-en">of lordly elephants, of elephant-kings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गजेंद्रांचा</p>
+  <div class="word-usage">
+    <div class="deva">गजेन्द्राणामैरावतः श्रेष्ठः।</div>
+    <div class="usage-iast">gajendrāṇām airāvataḥ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Of lordly elephants, Airāvata is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गजेंद्रांमध्ये ऐरावत श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नराणाम्</span>
+    <span class="word-iast">narāṇām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural (of नर)</span></div>
+  
+  <p class="word-meaning lang-en">of men</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानवांचा</p>
+  <div class="word-usage">
+    <div class="deva">नराणां नराधिपः श्रेष्ठः।</div>
+    <div class="usage-iast">narāṇāṁ narādhipaḥ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Of men, the king is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानवांमध्ये राजा श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (conjunction)</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">नराणां च नराधिपम्।</div>
+    <div class="usage-iast">narāṇāṁ ca narādhipam.</div>
+    <div class="usage-meaning lang-en">And of men, the king.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि मानवांमध्ये राजा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नराधिपम्</span>
+    <span class="word-iast">narādhipam</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine accusative singular (नर-अधिप)</span></div>
+  
+  <p class="word-meaning lang-en">king, ruler of men</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नराधिप, राजा</p>
+  <div class="word-usage">
+    <div class="deva">नराधिपं नमामि।</div>
+    <div class="usage-iast">narādhipaṁ namāmi.</div>
+    <div class="usage-meaning lang-en">I salute the king.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी राजाला नमस्कार करतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Mythic and royal excellence: among horses, Uccaiḥśravas — the celestial white horse churned from the ocean of nectar (amṛtodbhava); among lordly elephants, Airāvata, Indra&#x27;s mount; and among men, narādhipa, the king. Royalty itself is a vibhūti — legitimate, protective power reflects divine majesty. Viddhi — &#x27;know!&#x27; — the Lord again commands recognition.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पौराणिक आणि राजकीय उत्कृष्टता: अश्वांमध्ये उच्चैःश्रवा — अमृतमंथनातून निघालेला दिव्य श्वेत अश्व (अमृतोद्भव); गजेंद्रांमध्ये ऐरावत, इंद्राचे वाहन; आणि मानवांमध्ये नराधिप — राजा. राजपदच विभूती आहे — वैध, रक्षक सत्ता दिव्य महिमेचे प्रतिबिंब आहे. विद्धि — &#x27;जाण!&#x27; — भगवंत पुन्हा ओळखण्याची आज्ञा करतात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak reads narādhipam — &#x27;the king among men&#x27; — as the Gītā&#x27;s sanction of righteous power: royalty itself is a vibhūti when the king rules by dharma. The verse gathers the mythic (Uccaiḥśravas, Airāvata) and the human (the king) excellences together, showing the divine in ordered, protective power.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक &#x27;नराधिपम्&#x27; — &#x27;मानवांमध्ये राजा&#x27; — याला न्याय्य सत्तेची गीतेची मान्यता मानतात: राजा धर्माने राज्य करतो तेव्हा राजपदच विभूती आहे. हा श्लोक पौराणिक (उच्चैःश्रवा, ऐरावत) आणि मानवी (राजा) उत्कृष्टता एकत्र आणतो, सुव्यवस्थित, रक्षक शक्तीत दिव्यत्व दाखवतो.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi would read the king among men as the servant-king: the ruler is the Lord&#x27;s vibhūti only insofar as he serves and protects. Power is divine when it is trusteeship; the verse quietly sets the standard by which all rulers are judged.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधी मानवांमधील राजाला सेवक-राजा म्हणून वाचतील: राजा तेव्हाच भगवंतांची विभूती असतो जेव्हा तो सेवा आणि रक्षण करतो. सत्ता विश्वस्तता असते तेव्हाच दिव्य असते; हा श्लोक सर्व राज्यकर्त्यांची परीक्षा घेणारा निकष शांतपणे मांडतो.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda&#x27;s call to see the divine in strength: in the splendid horse Uccaiḥśravas, in the mighty Airāvata, in the king who protects his people — strength rightly directed is God manifest. Do not despise power; purify it and see the Lord in it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांची शक्तीत दिव्यत्व पाहण्याची हाक: तेजस्वी अश्व उच्चैःश्रव्यात, पराक्रमी ऐरावतात, प्रजेचे रक्षण करणाऱ्या राजात — योग्य दिशेने वळवलेली शक्ती म्हणजे प्रकट ईश्वर. शक्तीचा तिरस्कार करू नका; तिला शुद्ध करा आणि तिच्यात भगवंत पाहा.</p></div></div>
+
+<div class="pagenav"><a href="verse-26.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 26</div></a><a class="next" href="verse-28.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 28</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

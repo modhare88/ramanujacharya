@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Śrī Vaikuṇṭha Gadya 7 — Rāmānujācārya: “मणिमुक्ताप्रवालकृतसोपानैः दिव्यामलामृतरसोदकैः दिव्याण्डजवरैः अतिरमणीयदर्शनैः अतिमनोहरमधुरस्वरैः…” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Śrī Vaikuṇṭha Gadya 7 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="index.html">Śrī Vaikuṇṭha Gadya</a><span>&rsaquo;</span><span class="here">Section 7</span>
+</div>
+<h1>Section 7</h1>
+<p class="meta">Śrī Vaikuṇṭha Gadya &middot; <span class="deva">श्रीवैकुण्ठगद्यम्</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">मणिमुक्ताप्रवालकृतसोपानैः दिव्यामलामृतरसोदकैः दिव्याण्डजवरैः अतिरमणीयदर्शनैः अतिमनोहरमधुरस्वरैः आकुलैः अन्तस्थ मुक्तामय दिव्यक्रीडास्थानोपशोभितैः दिव्य सौगन्धिकवापीशतसहस्रैः 3 दिव्यराजहंसावलीविराजितैरावृते निरस्तातिशयानन्दैकरसतया च आनन्त्याच्च प्रविष्टान् उन्मादयद्भिः क्रीडोद्देशैर्विराजिते तत्र तत्र कृत दिव्यपुष्पपर्यङ्कोपशोभिते नानापुष्पासवास्वाद मत्तभृङ्गावलीभिरुद्गीयमान दिव्यगान्धर्वेणापूरिते चन्दनागरुकर्पूर दिव्यपुष्पावगाहि मन्दानिलासेव्यमाने मध्ये दिव्यपुष्पसञ्चयविचित्रिते महति दिव्ययोगपर्यङ्के अनन्तभोगिनि</div>
+  <div class="verse-iast">maṇimuktāpravālakṛtasōpānaiḥ divyāmalāmṛtarasōdakaiḥ divyāṇḍajavaraiḥ atiramaṇīyadarśanaiḥ atimanōharamadhurasvaraiḥ ākulaiḥ antastha muktāmaya divyakrīḍāsthānōpaśōbhitaiḥ divya saugandhikavāpīśatasahasraiḥ 3 divyarājahaṃsāvalīvirājitairāvṛtē nirastātiśayānandaikarasatayā ca ānantyācca praviṣṭān unmādayadbhiḥ krīḍōddēśairvirājitē tatra tatra kṛta divyapuṣpaparyaṅkōpaśōbhitē nānāpuṣpāsavāsvāda mattabhṛṅgāvalībhirudgīyamāna divyagāndharvēṇāpūritē candanāgarukarpūra divyapuṣpāvagāhi mandānilāsēvyamānē madhyē divyapuṣpasañcayavicitritē mahati divyayōgaparyaṅkē anantabhōgini</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">maṇi muktā pravāla kṛta sopānaiḥ divya amala amṛtarasa udakaiḥ divya aṇḍaja varaiḥ atiramaṇīya darśanaiḥ atimanohara madhurasvaraiḥ ākulaiḥ antaḥstha muktāmaya divyakrīḍāsthāna upaśobhitaiḥ divya saugandhika vāpī śatasahasraiḥ divya rājahaṃsa āvalī virājitaiḥ āvṛte nirasta atiśaya ānanda ekarasatayā ca ānantyāt ca praviṣṭān unmādayadbhiḥ krīḍā uddeśaiḥ virājite tatra tatra kṛta divyapuṣpa paryaṅka upaśobhite nānāpuṣpa āsava āsvāda matta bhṛṅga āvalībhiḥ udgīyamāna divyagāndharveṇa āpūrite candana aguru karpūra divyapuṣpa avagāhi manda anila āsevyamāne madhye divyapuṣpa sañcaya vicitrite mahati divya yogaparyaṅke anantabhogini</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>[The abode is further] encircled [by lakes] shining with rows of divine royal swans — with staircases fashioned of gems, pearls and coral; with waters of divine, pure, nectar-like savour; with excellent divine birds of most delightful aspect and most enchanting sweet voices, thronged; adorned with divine pleasure-grounds of pearl within; with hundreds of thousands of divine fragrant pools; resplendent with pleasure-grounds which intoxicate all who enter — being of the single essence of unsurpassed bliss, and by reason of their infinitude; here and there adorned with couches of divine flowers; filled with divine celestial music sung by rows of bees maddened by tasting the honey of manifold flowers; fanned by the gentle breeze that has bathed in sandal, aguru, camphor and divine flowers; and in the middle, on the great divine yoga-couch, variegated with heaps of divine flowers, whose coils are Ananta…</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>[तो प्रदेश] दिव्य राजहंसांच्या रांगांनी शोभणाऱ्या [सरोवरांनी] वेढलेला — मणी, मोती, पोवळे यांनी घडविलेल्या पायऱ्या असलेली; दिव्य, निर्मळ, अमृतरसासारखे पाणी असलेली; अत्यंत रमणीय दिसणाऱ्या, अत्यंत मनोहर मधुर स्वरांच्या श्रेष्ठ दिव्य पक्ष्यांनी गजबजलेली; आत मोत्यांच्या दिव्य क्रीडास्थानांनी सुशोभित; दिव्य सुगंधी वापींच्या शतसहस्रांनी [युक्त]; निरतिशय आनंदाच्या एकरस स्वभावाची असल्यामुळे आणि अनंत असल्यामुळे प्रवेश करणाऱ्यांना उन्मत्त करणाऱ्या क्रीडाभूमींनी शोभिवंत; जागोजागी दिव्य पुष्पांच्या पर्यंकांनी सुशोभित; नानाविध पुष्पांच्या मधाचे आस्वादन करून मत्त झालेल्या भ्रमरांच्या रांगांनी गायिलेल्या दिव्य गान्धर्व संगीताने भरलेला; चंदन, अगरू, कापूर आणि दिव्य पुष्पांमध्ये न्हालेल्या मंद वाऱ्याने सेविला जाणारा; आणि मध्ये, दिव्य पुष्पांच्या राशींनी विचित्र अशा महा दिव्य योगपर्यंकावर — ज्याच्या वेटोळ्या अनंताच्या आहेत…</p></div></div>
+</div>
+
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वापी</span>
+    <span class="word-iast">vāpī</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine (ī-stem)</span></div>
+  <div class="word-form">In this verse: vāpīśatasahasraiḥ (instr. pl. of vāpī-śatasahasra)</div>
+  <p class="word-meaning lang-en">tank, pool, stepwell</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वापी, पायऱ्यांची विहीर, तलाव</p>
+  <div class="word-usage">
+    <div class="deva">वाप्यां कमलानि विकसन्ति।</div>
+    <div class="usage-iast">vāpyāṃ kamalāni vikasanti.</div>
+    <div class="usage-meaning lang-en">Lotuses bloom in the tank.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वापीत कमळे फुलतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सौगन्धिक</span>
+    <span class="word-iast">saugandhika</span>
+  </div>
+  <div><span class="word-grammar">adjective (su-gandha + ṭhak)</span></div>
+  
+  <p class="word-meaning lang-en">fragrant; (as noun, neuter) the fragrant blue lotus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुगंधी; (नाम म्हणून) सुगंधी नीलकमळ</p>
+  <div class="word-usage">
+    <div class="deva">सौगन्धिकं पुष्पं देवेभ्यो रोचते।</div>
+    <div class="usage-iast">saugandhikaṃ puṣpaṃ devebhyo rocate.</div>
+    <div class="usage-meaning lang-en">The fragrant flower pleases the gods.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुगंधी फूल देवांना आवडते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सोपान</span>
+    <span class="word-iast">sopāna</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter</span></div>
+  
+  <p class="word-meaning lang-en">staircase, flight of steps</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पायऱ्या, सोपान</p>
+  <div class="word-usage">
+    <div class="deva">सोपानेन जनाः अवतरन्ति।</div>
+    <div class="usage-iast">sopānena janāḥ avataranti.</div>
+    <div class="usage-meaning lang-en">People descend by the staircase.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोक पायऱ्यांनी उतरतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राजहंस</span>
+    <span class="word-iast">rājahaṃsa</span>
+  </div>
+  <div><span class="word-grammar">compound noun (tatpuruṣa), masculine</span></div>
+  
+  <p class="word-meaning lang-en">royal swan</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजहंस</p>
+  <div class="word-usage">
+    <div class="deva">राजहंसाः मानसे वसन्ति।</div>
+    <div class="usage-iast">rājahaṃsāḥ mānase vasanti.</div>
+    <div class="usage-meaning lang-en">The royal swans dwell on Lake Mānasa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजहंस मानस सरोवरावर राहतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अण्डज</span>
+    <span class="word-iast">aṇḍaja</span>
+  </div>
+  <div><span class="word-grammar">noun/adjective (bahuvrīhi: aṇḍa + ja, &#x27;egg-born&#x27;), masculine</span></div>
+  
+  <p class="word-meaning lang-en">a bird (lit. egg-born)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पक्षी (अंड्यातून जन्मलेला)</p>
+  <div class="word-usage">
+    <div class="deva">अण्डजाः आकाशे डयन्ते।</div>
+    <div class="usage-iast">aṇḍajāḥ ākāśe ḍayante.</div>
+    <div class="usage-meaning lang-en">Birds fly in the sky.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पक्षी आकाशात उडतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पर्यङ्क</span>
+    <span class="word-iast">paryaṅka</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine</span></div>
+  <div class="word-form">In this verse: divyayogaparyaṅke (loc. sg.)</div>
+  <p class="word-meaning lang-en">couch, bed; royal seat, throne</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पर्यंक, पलंग, आसन</p>
+  <div class="word-usage">
+    <div class="deva">राजा पर्यङ्के उपविशति।</div>
+    <div class="usage-iast">rājā paryaṅke upaviśati.</div>
+    <div class="usage-meaning lang-en">The king sits on the couch.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा पर्यंकावर बसतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनन्तभोगिन्</span>
+    <span class="word-iast">anantabhogin</span>
+  </div>
+  <div><span class="word-grammar">adjective (bahuvrīhi: ananta + bhogin, &#x27;whose coils are Ananta&#x27;), masculine</span></div>
+  <div class="word-form">In this verse: anantabhōgini (loc. sg.)</div>
+  <p class="word-meaning lang-en">having Ananta (the serpent) as its coils</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनंताच्या वेटोळ्यांचा</p>
+  <div class="word-usage">
+    <div class="deva">अनन्तभोगिनि पर्यङ्के हरिः शेते।</div>
+    <div class="usage-iast">anantabhogini paryaṅke hariḥ śete.</div>
+    <div class="usage-meaning lang-en">Hari reclines on the couch coiled by Ananta.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनंताच्या वेटोळ्यांच्या पर्यंकावर हरी निजले आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मन्दानिल</span>
+    <span class="word-iast">mandānila</span>
+  </div>
+  <div><span class="word-grammar">compound noun (karmadhāraya: manda + anila), masculine</span></div>
+  
+  <p class="word-meaning lang-en">gentle breeze</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंद वारा</p>
+  <div class="word-usage">
+    <div class="deva">मन्दानिलः पुष्पगन्धं वहति।</div>
+    <div class="usage-iast">mandānilaḥ puṣpagandhaṃ vahati.</div>
+    <div class="usage-meaning lang-en">The gentle breeze carries the fragrance of flowers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंद वारा फुलांचा गंध वाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भृङ्ग</span>
+    <span class="word-iast">bhṛṅga</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine</span></div>
+  
+  <p class="word-meaning lang-en">bee, bumblebee</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भ्रमर, भुंगा</p>
+  <div class="word-usage">
+    <div class="deva">भृङ्गाः पुष्परसं पिबन्ति।</div>
+    <div class="usage-iast">bhṛṅgāḥ puṣparasaṃ pibanti.</div>
+    <div class="usage-meaning lang-en">The bees drink the nectar of flowers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भुंगे फुलांचा रस पितात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गान्धर्व</span>
+    <span class="word-iast">gāndharva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (gandharva + aṇ)</span></div>
+  
+  <p class="word-meaning lang-en">celestial music, the music of the gandharvas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गान्धर्व संगीत, दिव्य संगीत</p>
+  <div class="word-usage">
+    <div class="deva">गान्धर्वेण सभा मोदते।</div>
+    <div class="usage-iast">gāndharveṇa sabhā modate.</div>
+    <div class="usage-meaning lang-en">The assembly rejoices at the celestial music.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिव्य संगीताने सभा आनंदित होते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The lakes &#x27;of the single essence of unsurpassed bliss&#x27; (nirasta-atiśaya-ānanda-ekarasa) give the Gadya&#x27;s metaphysics in miniature: Vaikuṇṭha is not a place that contains bliss — it is bliss, substantial and unmixed. That the grounds &#x27;intoxicate those who enter&#x27; shows grace as environment: the prapanna does not manufacture joy; he walks into it. The yoga-paryaṅka coiled by Ananta is the still centre of this abundance — the Lord at rest yet sovereign, enthroned on the very serpent of eternity.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;निरतिशय आनंदाच्या एकरस&#x27; असलेली सरोवरे गद्याचे तत्त्वज्ञान छोट्या रूपात सांगतात — वैकुंठ हे आनंद धारण करणारे ठिकाण नाही, तर तेच आनंद आहे, घन आणि अमिश्र. क्रीडाभूमी &#x27;प्रवेश करणाऱ्यांना उन्मत्त करतात&#x27; — कृपा हीच वातावरण आहे; प्रपन्नाला आनंद निर्माण करावा लागत नाही, तो त्यात प्रवेश करतो. अनंताच्या वेटोळ्यांचा योगपर्यंक या समृद्धीचे स्थिर केंद्र आहे — विश्रांती घेत असलेलाही सार्वभौम भगवान, साक्षात अनंत नागावर विराजमान.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Periyavāccān Pillai</div><div class="lang-en"><div class="trans-label">English</div><p>Periyavāccān Pillai savours the phrase &#x27;intoxicate those who enter&#x27;: even before seeing the Lord, the mere atmosphere of Vaikuṇṭha overwhelms the newcomer. This, he says, is why the ācāryas call the abode itself an upāya — its bliss disarms the soul&#x27;s old habits of fear and calculation, preparing it for darśana.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पेरियवाच्चान् पिळ्ळै &#x27;प्रवेश करणाऱ्यांना उन्मत्त करणाऱ्या&#x27; या शब्दांचा आस्वाद घेतात — भगवंतांचे दर्शन होण्यापूर्वीच वैकुंठाचे केवळ वातावरण नवागताला व्यापून टाकते. म्हणूनच आचार्य धामालाच उपाय म्हणतात, असे ते सांगतात — त्याचा आनंद जीवाच्या भीतीच्या आणि हिशेबाच्या जुन्या सवयी निःशस्त्र करतो आणि त्याला दर्शनासाठी सिद्ध करतो.</p></div></div><div class="commentary"><div class="src">Manavāla Māmunigal</div><div class="lang-en"><div class="trans-label">English</div><p>Māmunigal points to the swans and bees as the model congregation: in Vaikuṇṭha even birds and insects are drawn into ceaseless kainkarya — the swans adorn the lakes, the bees sing the Lord&#x27;s glory. The prapanna should see in them a mirror: liberation is not idle rest but finding one&#x27;s own note in the eternal chorus of service.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मामुनिगळ् हंस आणि भ्रमर यांना आदर्श सभा म्हणून दाखवतात — वैकुंठात पक्षी आणि कीटकही अखंड कैङ्कर्यात ओढले जातात — हंस सरोवरे सजवतात, भ्रमर भगवंतांचा महिमा गातात. प्रपन्नाने त्यांत आरसा पाहावा — मोक्ष ही निष्क्रिय विश्रांती नसून सेवेच्या नित्य गायनात स्वतःचा सूर शोधणे आहे.</p></div></div><div class="commentary"><div class="src">John Carman</div><div class="lang-en"><div class="trans-label">English</div><p>Carman observes how the throne-scene balances transcendence and intimacy: the &#x27;great&#x27; couch is cosmic, yet it is a couch — a place of rest, strewn with flowers. Rāmānuja&#x27;s God is never a distant absolute; even at the still centre of infinity He reclines, approachable, awaiting the surrendered soul.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कारमन हे निरीक्षण नोंदवतात की पर्यंक-दृश्य परात्परता आणि जवळीक यांचा समतोल साधते — &#x27;महा&#x27; पर्यंक वैश्विक आहे, तरी तो पर्यंकच आहे — विश्रांतीचे ठिकाण, फुलांनी आच्छादलेले. रामानुजांचे भगवान कधीही दूरचे निरपेक्ष तत्त्व नाहीत; अनंताच्या स्थिर केंद्रस्थानीही ते पहुडलेले आहेत, सुलभ, शरणागत जीवाची वाट पाहत.</p></div></div>
+
+<div class="pagenav"><a href="verse-6.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Section 6</div></a><a class="next" href="verse-8.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Section 8</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

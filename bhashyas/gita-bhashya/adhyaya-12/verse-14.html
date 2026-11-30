@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 12 — Bhakti Yoga 14 — Rāmānujācārya: “सन्तुष्टः सततं योगी यतात्मा दृढनिश्चयः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 12 — Bhakti Yoga 14 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 12 — Bhakti Yoga</a><span>&rsaquo;</span><span class="here">Verse 14</span>
+</div>
+<h1>Verse 14</h1>
+<p class="meta">Adhyāya 12 — Bhakti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वादशोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">सन्तुष्टः सततं योगी यतात्मा दृढनिश्चयः।<br>मय्यर्पितमनोबुद्धिर्यो मद्भक्तः स मे प्रियः॥१४॥</div>
+  <div class="verse-iast">santuṣṭaḥ satataṁ yogī yatātmā dṛḍha-niścayaḥ.<br>mayy arpita-mano-buddhir yo mad-bhaktaḥ sa me priyaḥ..14..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सन्तुष्टः सततम् योगी यतात्मा दृढनिश्चयः।<br>मयि अर्पितमनोबुद्धिः यः मद्भक्तः सः मे प्रियः॥</div><div class="vig-iast">santuṣṭaḥ satatam yogī yatātmā dṛḍhaniścayaḥ.<br>mayi arpitamanobuddhiḥ yaḥ madbhaktaḥ saḥ me priyaḥ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">सततं सन्तुष्टः यतात्मा दृढनिश्चयः मयि अर्पितमनोबुद्धिः यः मद्भक्तः योगी सः मे प्रियः ॥</div><div class="vig-iast">satatam santuṣṭaḥ yatātmā dṛḍhaniścayaḥ mayi arpitamanobuddhiḥ yaḥ madbhaktaḥ yogī saḥ me priyaḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Ever content, the yogī self-controlled, of firm resolve, with mind and intellect dedicated to Me — such a devotee of Mine is dear to Me.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नेहमी संतुष्ट, आत्मसंयमी योगी, दृढनिश्चयी, मन-बुद्धी माझ्याकडे अर्पण केलेला — असा माझा भक्त मला प्रिय आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-12/verse-14.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।12.14।।<br>अद्वेष्टा सर्वभूतानां<br>विद्विषताम् अपकुर्वताम् अपि सर्वेषां भूतानाम् अद्वेष्टा मदपराधानुगुणम् ईश्वरप्रेरितानि एतानि भूतानि द्विषन्ति अपकुर्वन्ति च इति अनुसंदधानः? तेषु द्विषत्सु अपकुर्वत्सु च सर्वभूतेषु मैत्रीं मतिं कुर्वन्<br>मैत्रः?<br>तेषु एव दुःखितेषु करुणां कुर्वन् करुणः? निर्ममः -- देहेन्द्रियेषु तत्सम्बन्धिषु च निर्ममः?<br>निरहंकारः<br>-- देहात्माभिमानरहितः? तत एव<br>समदुःखसुखः<br>सुखदुःखागमयोः सांकल्पिकयोः हर्षोद्वेगरहितः?<br>क्षमी<br>स्पर्शप्रभवयोः अवर्जनीययोः अपि तयोः विकाररहितः?<br>संतुष्टः<br>यद्दच्छोपनतेन,येन केन अपि देहधारणद्रव्येन संतुष्टः?<br>सततं<br>योगी सततं प्रकृतिवियुक्तात्मानुसंधानपरः?<br>यतात्मा<br>नियमितमनोवृत्तिः?<br>दृढनिश्चयः<br>-- अध्यात्मशास्त्रोदितेषु अर्थेषु दृढनिश्चयः?<br>मय्यर्पितमनोबुद्धिः<br>भगवान् वासुदेव एव अनभिसंहितफलेन अनुष्ठितेन कर्मणाआराध्यते आराधितश्च मम आत्मापरोक्ष्यं साधयिष्यति इति मय्यर्पितमनोबुद्धिः? एवंभूतो<br>मद्भक्तः<br>एवंभूतेन कर्मयोगेन मां भजमानो<br>यः स मे प्रियः।</div>
+  <div class="bhashya-iast">। । 12.14 । । adveṣṭā sarvabhūtānāṃ vidviṣatām apakurvatām api sarveṣāṃ bhūtānām adveṣṭā madaparādhānuguṇam īśvarapreritāni etāni bhūtāni dviṣanti apakurvanti ca iti anusaṃdadhānaḥ? teṣu dviṣatsu apakurvatsu ca sarvabhūteṣu maitrīṃ matiṃ kurvan maitraḥ? teṣu eva duḥkhiteṣu karuṇāṃ kurvan karuṇaḥ? nirmamaḥ -- dehendriyeṣu tatsambandhiṣu ca nirmamaḥ? nirahaṃkāraḥ -- dehātmābhimānarahitaḥ? tata eva samaduḥkhasukhaḥ sukhaduḥkhāgamayoḥ sāṃkalpikayoḥ harṣodvegarahitaḥ? kṣamī sparśaprabhavayoḥ avarjanīyayoḥ api tayoḥ vikārarahitaḥ? saṃtuṣṭaḥ yaddacchopanatena,yena kena api dehadhāraṇadravyena saṃtuṣṭaḥ? satataṃ yogī satataṃ prakṛtiviyuktātmānusaṃdhānaparaḥ? yatātmā niyamitamanovṛttiḥ? dṛḍhaniścayaḥ -- adhyātmaśāstroditeṣu artheṣu dṛḍhaniścayaḥ? mayyarpitamanobuddhiḥ bhagavān vāsudeva eva anabhisaṃhitaphalena anuṣṭhitena karmaṇāārādhyate ārādhitaśca mama ātmāparokṣyaṃ sādhayiṣyati iti mayyarpitamanobuddhiḥ? evaṃbhūto madbhaktaḥ evaṃbhūtena karmayogena māṃ bhajamāno yaḥ sa me priyaḥ ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>One who hates no being, even those who hate and harm him, is adveṣṭā: reflecting that these beings hate and harm in accordance with my offences, impelled by the Lord. Maitraḥ is one who shows a friendly mind toward those very beings while they hate and harm; karuṇaḥ is one who shows compassion toward those same beings when they suffer. Nirmamaḥ is one without mine-ness toward the body and senses and what belongs to them; nirahaṅkāraḥ is one free of the conceit that the body is the self. From that very freedom he is samaduḥkhasukhaḥ, free of elation and agitation at the coming of pleasure and pain, which are merely imagined; kṣamī is one unperturbed even by the unavoidable pleasures and pains that arise from contact. Santuṣṭaḥ is one content with whatever comes by chance, any means of sustaining the body; satataṃ yogī is one ever intent on meditation on the self as separate from prakṛti; yatātmā is one whose movements of mind are restrained; dṛḍhaniścayaḥ is one firmly resolved in the truths taught by the scriptures on the self. Mayyarpitamanobuddhiḥ is one who thinks: the Lord Vāsudeva alone is to be worshipped by action performed without desire for fruit, and once worshipped He will bring about my direct realization of the self. Such a devotee of Mine, worshipping Me by such karma-yoga, is dear to Me.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>द्वेष करणाऱ्यांचाही आणि अपकार करणाऱ्यांचाही कोणाहीच द्वेष न करणारा तो अद्वेष्टा: ही भूते माझ्या अपराधांनुसार ईश्वराकडून प्रेरित होऊन द्वेष करतात व अपकार करतात, असे तो अनुसंधान करतो. द्वेष व अपकार करणाऱ्या भूतांविषयीही मैत्रीची बुद्धी बाळगणारा तो मैत्र; त्यांच भूतांविषयी ती दु:खी असताना करुणा दाखवणारा तो करुण. देह, इंद्रिये व त्यांच्याशी संबंधित जे काही आहे त्याविषयी ममत्व न बाळगणारा तो निर्मम; देहहाच आत्मा आहे असा अभिमान न बाळगणारा तो निरहंकार. त्याच मुक्तीमुळेच तो समदु:खसुख आहे — केवळ कल्पनेने येणाऱ्या सुखदु:खाच्या आगमनाने हर्ष वा उद्वेग न बाळगणारा; स्पर्शातून उत्पन्न होणार्या अपरिहार्य सुखदु:खांनीही विकार पावत नाही तो क्षमी. यदृच्छेने मिळालेल्या, देहधारणासाठी उपयुक्त असलेल्या कोणत्याही द्रव्यात संतुष्ट असणारा तो संतुष्ट; प्रकृतीपासून वियुक्त असलेल्या आत्म्याच्या अनुसंधानात निरंतर मग्न असणारा तो सततं योगी; मनाच्या वृत्ती नियमित असणारा तो यतात्मा; अध्यात्मशास्त्रात सांगितलेल्या अर्थांविषयी दृढनिश्चय असणारा तो दृढनिश्चय. भगवान वासुदेवाचीच फलाची इच्छा न बाळगता केलेल्या कर्माने आराधना करावयाची आहे, आणि आराधिला गेला तो माझे आत्मापरोक्ष साध्य करील, असे मन-बुद्धी माझ्याकडे अर्पिलेल्या असणारा तो मय्यर्पितमनोबुद्धि. असा माझा भक्त, अशा कर्मयोगाने माझी भक्ती करणारा, मला प्रिय आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संतुष्ट</span>
+    <span class="word-iast">saṃtuṣṭa</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: संतुष्टः</div>
+  <p class="word-meaning lang-en">content with whatever comes by chance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ये मिळेल त्यात संतुष्ट असणारा</p>
+  <div class="word-usage">
+    <div class="deva">यदृच्छोपनतेन संतुष्टः</div>
+    <div class="usage-iast">yaddacchopanatena saṃtuṣṭaḥ</div>
+    <div class="usage-meaning lang-en">content with what comes by chance</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यदृच्छेने मिळालेल्यात संतुष्ट</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">योगिन्</span>
+    <span class="word-iast">yogī</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: योगी</div>
+  <p class="word-meaning lang-en">a yogin, one ever intent on meditation on the self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी, आत्माच्या अनुसंधानात निरंतर मग्न असणारा</p>
+  <div class="word-usage">
+    <div class="deva">सततं योगी आत्मानुसंधानपरः</div>
+    <div class="usage-iast">satataṃ yogī ātmānusaṃdhānaparaḥ</div>
+    <div class="usage-meaning lang-en">ever a yogin, intent on meditation on the self</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निरंतर योगी आत्माच्या अनुसंधानात मग्न असतो</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृढनिश्चय</span>
+    <span class="word-iast">dṛḍhaniścaya</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: दृढनिश्चयः</div>
+  <p class="word-meaning lang-en">of firm resolve in the truths taught by scripture</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शास्त्रात सांगितलेल्या अर्थांविषयी दृढनिश्चय असणारा</p>
+  <div class="word-usage">
+    <div class="deva">अध्यात्मशास्त्रोदितेषु अर्थेषु दृढनिश्चयः</div>
+    <div class="usage-iast">adhyātmaśāstroditeṣu artheṣu dṛḍhaniścayaḥ</div>
+    <div class="usage-meaning lang-en">firmly resolved in the truths taught by the scriptures on the self</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्यात्मशास्त्रात सांगितलेल्या अर्थांविषयी दृढनिश्चय असणारा</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मय्यर्पितमनोबुद्धि</span>
+    <span class="word-iast">mayyarpitamanobuddhi</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: मय्यर्पितमनोबुद्धिः</div>
+  <p class="word-meaning lang-en">one whose mind and intellect are dedicated to Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन व बुद्धी माझ्याकडे अर्पिलेल्या असणारा</p>
+  <div class="word-usage">
+    <div class="deva">मय्यर्पितमनोबुद्धिर् भक्तो मे प्रियः</div>
+    <div class="usage-iast">mayyarpitamanobuddhir bhakto me priyaḥ</div>
+    <div class="usage-meaning lang-en">a devotee whose mind and intellect are dedicated to Me is dear to Me</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन-बुद्धी माझ्याकडे अर्पिलेला भक्त मला प्रिय आहे</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Here Rāmānuja completes the portrait begun in verse 13, and the emphasis falls on the second half of the list: contentment, unbroken meditation on the self as separate from prakṛti, firm scriptural resolve, and mind and intellect dedicated to Vāsudeva — the trust that worship offered without desire for fruit will itself bring about direct realization of the self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथे रामानुज श्लोक 13 मध्ये सुरू झालेले वर्णन पूर्ण करतात, आणि भार यादीच्या उत्तरार्धावर आहे: संतुष्टी, प्रकृतीपासून वियुक्त आत्म्याचे अखंड अनुसंधान, शास्त्रार्थांविषयी दृढनिश्चय, आणि वासुदेवाकडे अर्पिलेले मन-बुद्धी — फलाची इच्छा न बाळगता केलेली आराधनाच आत्मापरोक्ष साध्य करील, असा विश्वास.</p></div></div><div class="recnote"><b>Textual note.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja&#x27;s commentary on verses 12.13–14 is a single shared passage in this edition, printed in full under each verse; the text is kept as printed under each verse.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>या आवृत्तीत रामानुजांचे 12.13–14 श्लोकांवरील भाष्य एकच सामायिक परिच्छेद आहे; तो प्रत्येक श्लोकाखाली पूर्ण छापलेला आहे आणि मूळाप्रमाणेच ठेवला आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सन्तुष्टः</span>
+    <span class="word-iast">santuṣṭaḥ</span>
+  </div>
+  <div><span class="word-grammar">past participle, √तुष्, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">content, satisfied</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संतुष्ट</p>
+  <div class="word-usage">
+    <div class="deva">सन्तुष्टः कोऽपि दुःखी न।</div>
+    <div class="usage-iast">santuṣṭaḥ ko &#x27;pi duḥkhī na.</div>
+    <div class="usage-meaning lang-en">The contented is never unhappy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संतुष्ट कधीही दुःखी नसतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सततम्</span>
+    <span class="word-iast">satatam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">always, constantly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी, सतत</p>
+  <div class="word-usage">
+    <div class="deva">सततं स्मर देवम्।</div>
+    <div class="usage-iast">satataṁ smara devam.</div>
+    <div class="usage-meaning lang-en">Always remember God.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी देवाचे स्मरण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">योगिन्</span>
+    <span class="word-iast">yogin</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular (from योगिन्)</span></div>
+  <div class="word-form">In this verse: योगी</div>
+  <p class="word-meaning lang-en">the yogī</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी</p>
+  <div class="word-usage">
+    <div class="deva">योगी प्रातः ध्यायति।</div>
+    <div class="usage-iast">yogī prātaḥ dhyāyati.</div>
+    <div class="usage-meaning lang-en">The yogi meditates in the morning.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी सकाळी ध्यान करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यतात्मा</span>
+    <span class="word-iast">yatātmā</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">self-controlled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मसंयमी</p>
+  <div class="word-usage">
+    <div class="deva">यतात्मा योगमाप्नुयात्।</div>
+    <div class="usage-iast">yatātmā yogam āpnuyāt.</div>
+    <div class="usage-meaning lang-en">The self-controlled may attain yoga.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मसंयमी योग मिळवू शकेल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृढनिश्चयः</span>
+    <span class="word-iast">dṛḍhaniścayaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">of firm resolve</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दृढनिश्चयी</p>
+  <div class="word-usage">
+    <div class="deva">दृढनिश्चयः सिद्धिं लभते।</div>
+    <div class="usage-iast">dṛḍhaniścayaḥ siddhiṁ labhate.</div>
+    <div class="usage-meaning lang-en">One of firm resolve gains perfection.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दृढनिश्चयी सिद्धी मिळवतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, locative singular</span></div>
+  <div class="word-form">In this verse: मयि</div>
+  <p class="word-meaning lang-en">in Me, to Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्यात</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं मयि समर्पय।</div>
+    <div class="usage-iast">sarvaṁ mayi samarpaya.</div>
+    <div class="usage-meaning lang-en">Offer everything to me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वस्व मला समर्पित कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्पितमनोबुद्धिः</span>
+    <span class="word-iast">arpitamanobuddhiḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">with mind and intellect dedicated (to Me)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन-बुद्धी (माझ्याकडे) अर्पण केलेला</p>
+  <div class="word-usage">
+    <div class="deva">अर्पितमनोबुद्धिः शान्तः।</div>
+    <div class="usage-iast">arpitamanobuddhiḥ śāntaḥ.</div>
+    <div class="usage-meaning lang-en">With mind and intellect dedicated, one is at peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन-बुद्धी अर्पण केलेला शांत असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: यः</div>
+  <p class="word-meaning lang-en">who</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+  <div class="word-usage">
+    <div class="deva">यः पठति सः जानाति।</div>
+    <div class="usage-iast">yaḥ paṭhati saḥ jānāti.</div>
+    <div class="usage-meaning lang-en">He who reads knows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो वाचतो तो जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मद्भक्त</span>
+    <span class="word-iast">madbhakta</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: मद्भक्तः</div>
+  <p class="word-meaning lang-en">devoted to Me, My devotee</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझा भक्त</p>
+  <div class="word-usage">
+    <div class="deva">मद्भक्तः मां सदा स्मरति।</div>
+    <div class="usage-iast">madbhaktaḥ māṁ sadā smarati.</div>
+    <div class="usage-meaning lang-en">My devotee always remembers me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझा भक्त माझे सदैव स्मरण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: सः</div>
+  <p class="word-meaning lang-en">he, that one</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">सः मम मित्रम् अस्ति।</div>
+    <div class="usage-iast">saḥ mama mitram asti.</div>
+    <div class="usage-meaning lang-en">He is my friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो माझा मित्र आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, dative/genitive singular</span></div>
+  <div class="word-form">In this verse: मे</div>
+  <p class="word-meaning lang-en">to Me, for Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला</p>
+  <div class="word-usage">
+    <div class="deva">एतत् पुस्तकं मे रोचते।</div>
+    <div class="usage-iast">etat pustakaṁ me rocate.</div>
+    <div class="usage-meaning lang-en">I like this book.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला हे पुस्तक आवडते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रियः</span>
+    <span class="word-iast">priyaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">dear, beloved</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रिय</p>
+  <div class="word-usage">
+    <div class="deva">भक्तो हरेः प्रियः।</div>
+    <div class="usage-iast">bhakto hareḥ priyaḥ.</div>
+    <div class="usage-meaning lang-en">The devotee is dear to Hari.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त हरीला प्रिय आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The portrait continues: contentment always, self-mastery, unshakeable resolve, and the decisive act — mind and intellect deposited in God. Then comes the refrain that will ring through six more verses: &#x27;such a devotee of Mine is dear to Me.&#x27;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चित्रण पुढे चालू: नेहमी संतोष, आत्मसंयम, अढळ निश्चय, आणि निर्णायक कृती — मन-बुद्धी भगवंतांकडे जमा. मग तो घोष येतो जो पुढील सहा श्लोकांत घुमेल: &#x27;असा माझा भक्त मला प्रिय आहे.&#x27;</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva stresses that contentment (santuṣṭaḥ) and firm resolve (dṛḍha-niścayaḥ) mark the true devotee: satisfied with what comes unsought, his mind and intellect once offered to the Lord never wander back to the world.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य भर देतात की संतोष (सन्तुष्टः) आणि दृढ निश्चय ही खऱ्या भक्ताची लक्षणे आहेत: न मागता जे येते त्यात समाधानी, भगवंतांना एकदा अर्पण केलेले मन-बुद्धी पुन्हा जगाकडे वळत नाही.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi practiced &#x27;santuṣṭaḥ satatam&#x27; as his economic creed: ever content, wanting little, he found that voluntary simplicity was itself devotion — the offering of desire at God&#x27;s feet.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधी &#x27;सन्तुष्टः सततम्&#x27; हे त्यांचे आर्थिक तत्त्व म्हणून जगले: नेहमी समाधानी, कमी इच्छा बाळगून, त्यांना आढळले की ऐच्छिक साधेपण हीच भक्ती आहे — इच्छेचे भगवंतांच्या चरणी अर्पण.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda explains &#x27;mayy arpita-mano-buddhiḥ&#x27; as the inner transaction of bhakti: the devotee deposits both mind and intellect with the Lord as in a bank, and draws only on His will thereafter.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद &#x27;मय्यर्पितमनोबुद्धिः&#x27;ला भक्तीचा आंतरिक व्यवहार म्हणतात: भक्त मन आणि बुद्धी दोन्ही बँकेत ठेवीसारखी भगवंतांकडे ठेवतो, आणि नंतर फक्त त्यांच्या इच्छेवरच अवलंबून राहतो.</p></div></div>
+
+<div class="pagenav"><a href="verse-13.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 13</div></a><a class="next" href="verse-15.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 15</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

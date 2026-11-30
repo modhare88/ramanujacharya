@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Śrī Vaikuṇṭha Gadya 2 — Rāmānujācārya: “श्रीमान् वेङ्कटनाथार्यः कवितार्किककेसरी Á वेदान्ताचार्यवर्यो मे सन्निधत्तां सदा हृदि…” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Śrī Vaikuṇṭha Gadya 2 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="index.html">Śrī Vaikuṇṭha Gadya</a><span>&rsaquo;</span><span class="here">Section 2</span>
+</div>
+<h1>Section 2</h1>
+<p class="meta">Śrī Vaikuṇṭha Gadya &middot; <span class="deva">श्रीवैकुण्ठगद्यम्</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">श्रीमान् वेङ्कटनाथार्यः कवितार्किककेसरी Á वेदान्ताचार्यवर्यो मे सन्निधत्तां सदा हृदि ॥ यामुनार्यसुधाम्भोधिं अवगाह्य यथामति Á आदाय भक्तियोगाख्यं रत्नं सन्दर्शयाम्यहम्</div>
+  <div class="verse-iast">śrīmān vēṅkaṭanāthāryaḥ kavitārkikakēsarī Á vēdāntācāryavaryō mē sannidhattāṃ sadā hṛdi ॥ yāmunāryasudhāmbhōdhiṃ avagāhya yathāmati Á ādāya bhaktiyōgākhyaṃ ratnaṃ sandarśayāmyaham</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">श्रीमान् वेङ्कटनाथ आर्यः कवि तार्किक केसरी<br>वेदान्त आचार्य वर्यः मे सम् नि धत्ताम् सदा हृदि ॥<br>यामुन आर्य सुधा अम्भोधिम् अवगाह्य यथा मति<br>आदाय भक्ति योग आख्यम् रत्नम् सम् दर्शयामि अहम्</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>May the illustrious Veṅkaṭanātha — the noble teacher, a lion among poets and logicians, the foremost of Vedānta teachers — ever abide present in my heart. Having plunged into the ocean of nectar that is (the works of) the noble Yāmuna, taking, according to my understanding, the jewel called bhakti-yoga, I display it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्रीमान् वेंकटनाथ — श्रेष्ठ आचार्य, कवींमध्ये आणि तार्किकांमध्ये सिंहासमान, वेदान्ताचार्यांमध्ये अग्रगण्य — ते माझ्या हृदयात सदैव उपस्थित राहोत. यामुनाचार्यांच्या (ग्रंथरूपी) अमृतसागरात बुडी मारून, माझ्या समजुतीप्रमाणे भक्तियोग नावाचे रत्न घेऊन मी ते दाखवतो.</p></div></div>
+</div>
+
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रीमान्</span>
+    <span class="word-iast">śrīmān</span>
+  </div>
+  <div><span class="word-grammar">adjective (श्रीमत्), masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">illustrious, glorious</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रीमान्</p>
+  <div class="word-usage">
+    <div class="deva">श्रीमान् राजा प्रजाः पालयति।</div>
+    <div class="usage-iast">śrīmān rājā prajāḥ pālayati.</div>
+    <div class="usage-meaning lang-en">The illustrious king protects his subjects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रीमान् राजा प्रजांचे पालन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेङ्कटनाथार्यः</span>
+    <span class="word-iast">veṅkaṭanāthāryaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound (वेङ्कटनाथ + आर्य), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: वेङ्कटनाथार्यः (नाथ + आर्य sandhi)</div>
+  <p class="word-meaning lang-en">the noble Veṅkaṭanātha (Vedānta Deśika&#x27;s name)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रेष्ठ वेंकटनाथ</p>
+  <div class="word-usage">
+    <div class="deva">वेङ्कटनाथार्यः ग्रन्थं रचितवान्।</div>
+    <div class="usage-iast">veṅkaṭanāthāryaḥ granthaṃ racitavān.</div>
+    <div class="usage-meaning lang-en">The noble Veṅkaṭanātha composed the work.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेंकटनाथ आर्यांनी ग्रंथ रचला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कवितार्किककेसरी</span>
+    <span class="word-iast">kavitārkikakesarī</span>
+  </div>
+  <div><span class="word-grammar">compound (bahuvrīhi: कवि + तार्किक + केसरी), masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">a lion among poets and logicians</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कवी आणि तार्किक यांच्यातील सिंह</p>
+  <div class="word-usage">
+    <div class="deva">कवितार्किककेसरी वादे जयति।</div>
+    <div class="usage-iast">kavitārkikakesarī vāde jayati.</div>
+    <div class="usage-meaning lang-en">The lion among poets and logicians triumphs in debate.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कवी आणि तार्किक यांच्यातील सिंह वादात जिंकतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेदान्ताचार्यवर्यः</span>
+    <span class="word-iast">vedāntācāryavaryaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound (tatpuruṣa), masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the foremost teacher of Vedānta</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदान्ताचार्यांमध्ये श्रेष्ठ</p>
+  <div class="word-usage">
+    <div class="deva">वेदान्ताचार्यवर्यः शिष्यान् अध्यापयति।</div>
+    <div class="usage-iast">vedāntācāryavaryaḥ śiṣyān adhyāpayati.</div>
+    <div class="usage-meaning lang-en">The foremost Vedānta teacher instructs disciples.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदान्ताचार्यांमध्ये श्रेष्ठ शिष्यांना शिकवतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सन्निधत्ताम्</span>
+    <span class="word-iast">sannidhattām</span>
+  </div>
+  <div><span class="word-grammar">verb, सम्-नि-√धा (3rd class), present imperative (loṭ), 3rd person singular, ātmanepada</span></div>
+  
+  <p class="word-meaning lang-en">may he abide present, place himself near</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपस्थित राहो</p>
+  <div class="word-usage">
+    <div class="deva">देवः हृदि सन्निधत्ताम्।</div>
+    <div class="usage-iast">devaḥ hṛdi sannidhattām.</div>
+    <div class="usage-meaning lang-en">May the Lord be present in the heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव हृदयात उपस्थित राहो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हृदि</span>
+    <span class="word-iast">hṛdi</span>
+  </div>
+  <div><span class="word-grammar">noun (हृद्/हृदय), neuter, locative singular</span></div>
+  
+  <p class="word-meaning lang-en">in the heart</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदयात</p>
+  <div class="word-usage">
+    <div class="deva">हृदि भक्तिः तिष्ठति।</div>
+    <div class="usage-iast">hṛdi bhaktiḥ tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">Devotion dwells in the heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्ती हृदयात राहते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यामुनार्यसुधाम्भोधिम्</span>
+    <span class="word-iast">yāmunāryasudhāmbhodhim</span>
+  </div>
+  <div><span class="word-grammar">compound (metaphorical/rūpaka), masculine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">the ocean of nectar that is the noble Yāmuna(&#x27;s works)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यामुनाचार्यरूपी अमृतसागर</p>
+  <div class="word-usage">
+    <div class="deva">यामुनार्यसुधाम्भोधिं पिबन्ति बुधाः।</div>
+    <div class="usage-iast">yāmunāryasudhāmbhodhiṃ pibanti budhāḥ.</div>
+    <div class="usage-meaning lang-en">The wise drink from Yāmunācārya&#x27;s ocean of nectar.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी लोक यामुनाचार्यांच्या अमृतसागराचे प्राशन करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवगाह्य</span>
+    <span class="word-iast">avagāhya</span>
+  </div>
+  <div><span class="word-grammar">absolutive (lyap), अव√गाह् (1st class)</span></div>
+  
+  <p class="word-meaning lang-en">having plunged into, bathed in</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुडी मारून</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गामवगाह्य शुचिर्भवति।</div>
+    <div class="usage-iast">gaṅgām avagāhya śucir bhavati.</div>
+    <div class="usage-meaning lang-en">Having bathed in the Gaṅgā, one becomes pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगेत स्नान करून मनुष्य पवित्र होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भक्तियोगाख्यम्</span>
+    <span class="word-iast">bhaktiyogākhyam</span>
+  </div>
+  <div><span class="word-grammar">compound (bahuvrīhi), neuter, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">called/named bhakti-yoga</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्तियोग नावाचे</p>
+  <div class="word-usage">
+    <div class="deva">भक्तियोगाख्यं रत्नं दुर्लभम्।</div>
+    <div class="usage-iast">bhaktiyogākhyaṃ ratnaṃ durlabham.</div>
+    <div class="usage-meaning lang-en">The jewel called bhakti-yoga is rare.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्तियोग नावाचे रत्न दुर्लभ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सन्दर्शयामि</span>
+    <span class="word-iast">sandarśayāmi</span>
+  </div>
+  <div><span class="word-grammar">verb, सम्-√दृश् (causative), present, 1st person singular, parasmaipada (with अहम्)</span></div>
+  
+  <p class="word-meaning lang-en">I display, show forth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी दाखवतो</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वं सन्दर्शयामि ते।</div>
+    <div class="usage-iast">tattvaṃ sandarśayāmi te.</div>
+    <div class="usage-meaning lang-en">I show you the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी तुला तत्त्व दाखवतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The commentarial voice declares its method: nothing is invented — the teaching is a jewel drawn from Yāmunācārya&#x27;s ocean, offered yathāmati, according to the author&#x27;s limited understanding, in humility. The jewel displayed is bhakti-yoga, which in this Gadya flowers into prapatti, surrender as the direct means. And the invocation asks Veṅkaṭanātha to dwell ever in the heart, teaching that the ācārya&#x27;s inner presence is itself the beginning of meditation on the divine abode.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा भाष्यकारी आवाज आपली पद्धती जाहीर करतो: काहीही नव्याने शोधलेले नाही — उपदेश हा यामुनाचार्यांच्या सागरातून काढलेले रत्न आहे, लेखकाच्या मर्यादित समजुतीप्रमाणे (यथामति) नम्रतेने अर्पण केलेले. दाखवलेले रत्न भक्तियोग आहे, जो या गद्यात प्रपत्ती म्हणून फुलतो — शरणागती हेच साक्षात साधन. आणि वेंकटनाथांनी हृदयात सदैव राहावे ही प्रार्थना शिकवते की आचार्यांची अंतःस्थिती हीच दिव्य धामाच्या ध्यानाची सुरुवात आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Periyavāccān Pillai</div><div class="lang-en"><div class="trans-label">English</div><p>The poet calls Veṅkaṭanātha kavitārkikakesarī — a lion among poets and logicians — because true devotion needs both the heart&#x27;s poetry and reason&#x27;s rigor. Praying that he dwell sadā hṛdi, ever in the heart, teaches that the ācārya&#x27;s presence within is itself the first step of meditation on the divine abode.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कवी वेंकटनाथांना कवितार्किककेसरी म्हणतो — कवींमध्ये आणि तार्किकांमध्ये सिंह — कारण खऱ्या भक्तीला हृदयाची कविता आणि बुद्धीची कठोरता दोन्ही हवीत. ते सदा हृदि — हृदयात नित्य — राहोत ही प्रार्थना शिकवते की आचार्यांची अंतःस्थिती हीच दिव्य धामाच्या ध्यानाचे पहिले पाऊल आहे.</p></div></div><div class="commentary"><div class="src">Manavāla Māmunigal</div><div class="lang-en"><div class="trans-label">English</div><p>Avagāhya — plunging in — is no casual reading: Yāmunācārya&#x27;s works are an ocean of nectar in which one must immerse oneself completely. And yathāmati is the author&#x27;s humility — he offers only what his small understanding could carry up, like a diver bringing a single jewel from the deep.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अवगाह्य — बुडी मारणे — हे सहज वाचन नव्हे: यामुनाचार्यांचे ग्रंथ अमृतसागर आहेत, ज्यात पूर्णपणे बुडायलाच हवे. आणि यथामति ही लेखकाची नम्रता आहे — खोल समुद्रातून एकच रत्न घेऊन येणाऱ्या बुडणाऱ्यासारखा तो आपल्या लहान समजुतीला जे पेलवले तेवढेच अर्पण करतो.</p></div></div><div class="commentary"><div class="src">John Carman</div><div class="lang-en"><div class="trans-label">English</div><p>These verses reveal the traditional method: innovation through fidelity — the author presents himself as merely displaying a jewel taken from Yāmuna&#x27;s treasury. The bhaktiyogākhya ratna is significant: what the tradition calls bhakti-yoga here ripens into prapatti, surrender as the direct and sufficient means.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे श्लोक पारंपरिक पद्धती उघड करतात: निष्ठेतून नावीन्य — लेखक स्वतःला यामुनांच्या खजिन्यातून घेतलेले रत्न दाखवणारा म्हणूनच सादर करतो. भक्तियोगाख्य रत्न महत्त्वाचे आहे: परंपरा ज्याला भक्तियोग म्हणते ते इथे प्रपत्ती म्हणून पिकते — शरणागती हेच साक्षात आणि पुरेसे साधन.</p></div></div>
+
+<div class="pagenav"><a href="verse-1.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Section 1</div></a><a class="next" href="verse-3.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Section 3</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

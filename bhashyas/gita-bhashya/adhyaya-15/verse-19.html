@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 15 — Puruṣottama Yoga 19 — Rāmānujācārya: “यो मामेवमसम्मूढो जानाति पुरुषोत्तमम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 15 — Puruṣottama Yoga 19 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 15 — Puruṣottama Yoga</a><span>&rsaquo;</span><span class="here">Verse 19</span>
+</div>
+<h1>Verse 19</h1>
+<p class="meta">Adhyāya 15 — Puruṣottama Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — पञ्चदशोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">यो मामेवमसम्मूढो जानाति पुरुषोत्तमम्।<br>स सर्वविद्भजति मां सर्वभावेन भारत॥१९॥</div>
+  <div class="verse-iast">yo mām evam asammūḍho jānāti puruṣottamam.<br>sa sarvavid bhajati māṁ sarvabhāvena bhārata..19..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">यः माम् एवम् असम्मूढः जानाति पुरुषोत्तमम्।<br>सः सर्ववित् भजति माम् सर्वभावेण भारत॥</div><div class="vig-iast">yaḥ mām evam asammūḍhaḥ jānāti puruṣottamam.<br>saḥ sarvavit bhajati mām sarvabhāveṇa bhārata..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यः असम्मूढः एवं मां पुरुषोत्तमं जानाति, सः सर्ववित् सर्वभावेण मां भजति, भारत ॥</div><div class="vig-iast">yaḥ asammūḍhaḥ evaṁ māṁ puruṣottamaṁ jānāti, saḥ sarvavit sarvabhāveṇa māṁ bhajati, bhārata ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>He who, undeluded, thus knows Me as the Supreme Person — he, knowing all, worships Me with his whole being, O Bhārata.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो असम्मूढ होऊन मला असे पुरुषोत्तम म्हणून जाणतो — तो सर्व जाणणारा मला सर्वभावाने भजतो, हे भारता.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-15/verse-19.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।15.19।।<br>यः एवम्<br>उक्तेन प्रकारेण<br>पुरुषोत्तमं माम् असंमूढो जानाति?<br>क्षराक्षरपुरुषाभ्याम् अव्ययस्वभावतया व्यापनभरणैश्वर्यादियोगेन च विसजातीयं जानाति?<br>स सर्ववित्<br>मत्प्राप्त्युपायतया यद् वेदितव्यं तत् सर्वं वेद।<br>भजति मां सर्वभावेन<br>ये च मत्प्राप्त्युपायतया मद्भजनप्रकारा निर्दिष्टाः तैः च सर्वैः भजनप्रकारैः मां भजते।सर्वैः मद्विषयैः वेदनैः मम या प्रीतिः या च मम सर्वैः मद्विषयैः भजनैः उभयविधा सा प्रीतिः अनेन वेदनेन मम जायते।इति एतत् पुरुषोत्तमत्ववेदनं पूजयति।</div>
+  <div class="bhashya-iast">। । 15.19 । । yaḥ evam uktena prakāreṇa puruṣottamaṃ mām asaṃmūḍho jānāti? kṣarākṣarapuruṣābhyām avyayasvabhāvatayā vyāpanabharaṇaiśvaryādiyogena ca visajātīyaṃ jānāti? sa sarvavit matprāptyupāyatayā yad veditavyaṃ tat sarvaṃ veda । bhajati māṃ sarvabhāvena ye ca matprāptyupāyatayā madbhajanaprakārā nirdiṣṭāḥ taiḥ ca sarvaiḥ bhajanaprakāraiḥ māṃ bhajate । sarvaiḥ madviṣayaiḥ vedanaiḥ mama yā prītiḥ yā ca mama sarvaiḥ madviṣayaiḥ bhajanaiḥ ubhayavidhā sā prītiḥ anena vedanena mama jāyate । iti etat puruṣottamatvavedanaṃ pūjayati ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>He who, undeluded, knows Me as Puruṣottama in the manner stated — knowing Me as different in kind from the kṣara and akṣara persons, by My undecaying nature and by My pervading, sustaining, lordship and the rest — he is sarvavit: he knows all that is to be known as the means to attaining Me. He worships Me with his whole being: by all the modes of worship of Me that have been taught as means to attaining Me, he worships Me. Whatever delight I take in all knowings directed at Me, and whatever delight I take in all worships directed at Me — that twofold delight arises in Me through this knowing. Thus He praises this knowledge of His being Puruṣottama.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो सांगितलेल्या प्रकारे — क्षर आणि अक्षर पुरुषांहून अव्ययस्वभावामुळे आणि व्यापन, भरण, ऐश्वर्य आदींच्या योगामुळे विसजातीय म्हणून — मला पुरुषोत्तम म्हणून असंमूढ होऊन जाणतो, तो सर्ववित् आहे; माझ्या प्राप्तीचे उपाय म्हणून जे जाणावयाचे आहे, ते सर्व तो जाणतो. तो मला सर्वभावाने भजतो; माझ्या प्राप्तीचे उपाय म्हणून निर्दिष्ट केलेल्या सर्व भजनप्रकारांनी तो मला भजतो. माझ्याविषयीच्या सर्व वेदनांमुळे मला होणारी प्रीती आणि माझ्याविषयीच्या सर्व भजनांमुळे मला होणारी प्रीती — अशी ती उभयविध प्रीती या वेदनामुळे मला होते. अशा प्रकारे ते या पुरुषोत्तमत्वाच्या वेदनाची प्रशंसा करतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असंमूढ</span>
+    <span class="word-iast">asaṃmūḍho</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: असंमूढो</div>
+  <p class="word-meaning lang-en">undeluded; free from confusion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असंमूढ; मोहरहित</p>
+  <div class="word-usage">
+    <div class="deva">असंमूढः पुरुषोत्तमं जानाति।</div>
+    <div class="usage-iast">asaṃmūḍho puruṣottamam jānāti.</div>
+    <div class="usage-meaning lang-en">The undeluded one knows the Supreme Person.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असंमूढ (मनुष्य) पुरुषोत्तमाला जाणतो।</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्ववित्</span>
+    <span class="word-iast">sarvavit</span>
+  </div>
+  <div><span class="word-grammar">noun/adjective, masculine, nominative singular (√ vid)</span></div>
+  <div class="word-form">In this verse: सर्ववित्</div>
+  <p class="word-meaning lang-en">knower of all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्ववित्; सर्व जाणणारा</p>
+  <div class="word-usage">
+    <div class="deva">यः पुरुषोत्तमं जानाति स सर्ववित्।</div>
+    <div class="usage-iast">yaḥ puruṣottamam jānāti sa sarvavit.</div>
+    <div class="usage-meaning lang-en">He who knows the Supreme Person is the knower of all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो पुरुषोत्तमाला जाणतो तो सर्ववित् आहे।</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वभाव</span>
+    <span class="word-iast">sarvabhāvena</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental singular</span></div>
+  <div class="word-form">In this verse: सर्वभावेन</div>
+  <p class="word-meaning lang-en">with one’s whole being; with every disposition</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वभाव; संपूर्ण अंतःकरणाने</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः मां सर्वभावेन भजति।</div>
+    <div class="usage-iast">bhaktaḥ māṃ sarvabhāvena bhajati.</div>
+    <div class="usage-meaning lang-en">The devotee worships Me with his whole being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त मला सर्वभावाने भजतो।</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भजन</span>
+    <span class="word-iast">bhajanaprakāraiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, instrumental plural (in compound)</span></div>
+  <div class="word-form">In this verse: भजनप्रकारैः</div>
+  <p class="word-meaning lang-en">worship; adoration; loving service</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भजन; उपासना; सेवा</p>
+  <div class="word-usage">
+    <div class="deva">सर्वैः भजनप्रकारैः भक्तः मां भजते।</div>
+    <div class="usage-iast">sarvaiḥ bhajanaprakāraiḥ bhaktaḥ māṃ bhajate.</div>
+    <div class="usage-meaning lang-en">By all modes of worship the devotee worships Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व भजनप्रकारांनी भक्त मला भजतो।</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>For Rāmānuja, knowing the Lord as Puruṣottama means knowing Him as different in kind (visajātīya) from the kṣara and akṣara persons; such a knower is sarvavit because he knows all that serves as the means to attaining the Lord, and he worships Him by every mode of bhajana taught for that end. Distinctively, this knowing itself gives delight to the Lord: the twofold prīti He takes in knowings and worships directed at Him arises through it, so the verse ends by praising the knowledge of His Puruṣottamatva.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुजांच्या मते भगवंताला पुरुषोत्तम म्हणून जाणणे म्हणजे त्याला क्षर आणि अक्षर पुरुषांहून विसजातीय म्हणून जाणणे; असा ज्ञाता सर्ववित् आहे, कारण भगवंताच्या प्राप्तीचे उपाय म्हणून जे काही आहे ते सर्व तो जाणतो, आणि त्या हेतूसाठी सांगितलेल्या सर्व भजनप्रकारांनी तो त्याला भजतो. वैशिष्ट्यपूर्ण म्हणजे हे जाणणेच भगवंताला प्रीती देते: त्याच्याविषयीच्या वेदनांमुळे आणि भजनांमुळे त्याला होणारी उभयविध प्रीती यामुळे उत्पन्न होते, म्हणून श्लोकाच्या शेवटी त्याच्या पुरुषोत्तमत्वाच्या ज्ञानाची प्रशंसा केली आहे.</p></div></div><div class="recnote"><b>Textual note.</b> <div class="lang-en"><div class="trans-label">English</div><p>Textual note: the sentence on the Lord’s twofold prīti in knowings and worships directed at Him is compressed and syntactically tangled in the source as given; the translation follows the most natural construal and does not smooth it into a different claim.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पाठ-टीप: भगवंताला त्याच्याविषयीच्या वेदनांमुळे आणि भजनांमुळे होणार्या उभयविध प्रीतीविषयीचे वाक्य दिलेल्या मूळ पाठात संक्षिप्त आणि वाक्यरचनेने गुंतागुंतीचे आहे; अनुवाद सर्वात स्वाभाविक अन्वयानुसार केला आहे, त्याला वेगळा अर्थ देऊन सोपा केलेला नाही.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine, nominative singular (from यत्)</span></div>
+  <div class="word-form">In this verse: यः</div>
+  <p class="word-meaning lang-en">who</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+  <div class="word-usage">
+    <div class="deva">यः परिश्रमं करोति सः फलं लभते।</div>
+    <div class="usage-iast">yaḥ pariśramaṁ karoti saḥ phalaṁ labhate.</div>
+    <div class="usage-meaning lang-en">Whoever works hard reaps the fruit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो परिश्रम करतो त्याला फळ मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, accusative singular</span></div>
+  <div class="word-form">In this verse: माम्</div>
+  <p class="word-meaning lang-en">me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला</p>
+  <div class="word-usage">
+    <div class="deva">गुरुः माम् आशीर्वदति।</div>
+    <div class="usage-iast">guruḥ mām āśīrvadati.</div>
+    <div class="usage-meaning lang-en">The teacher blesses me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु मला आशीर्वाद देतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एवम्</span>
+    <span class="word-iast">evam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">thus, in this manner</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे, अशा प्रकारे</p>
+  <div class="word-usage">
+    <div class="deva">एवम् उक्त्वा सः तूष्णीम् अभवत्।</div>
+    <div class="usage-iast">evam uktvā saḥ tūṣṇīm abhavat.</div>
+    <div class="usage-meaning lang-en">Having spoken thus, he became silent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे बोलून तो गप्प झाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असम्मूढः</span>
+    <span class="word-iast">asammūḍhaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular (अ-सं-मूढ)</span></div>
+  
+  <p class="word-meaning lang-en">undeluded, free from confusion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असम्मूढ, मोह नसलेला</p>
+  <div class="word-usage">
+    <div class="deva">असम्मूढो जनो यथार्थं पश्यति।</div>
+    <div class="usage-iast">asammūḍho jano yathārthaṁ paśyati.</div>
+    <div class="usage-meaning lang-en">The undeluded person sees things as they are.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असम्मूढ माणूस गोष्टी जशा आहेत तशा पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जानाति</span>
+    <span class="word-iast">jānāti</span>
+  </div>
+  <div><span class="word-grammar">verb, root √ज्ञा, present 3rd singular</span></div>
+  
+  <p class="word-meaning lang-en">knows</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणतो</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वं जानाति पण्डितः।</div>
+    <div class="usage-iast">tattvaṁ jānāti paṇḍitaḥ.</div>
+    <div class="usage-meaning lang-en">The scholar knows the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पंडित तत्त्व जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरुषोत्तम</span>
+    <span class="word-iast">puruṣottama</span>
+  </div>
+  <div><span class="word-grammar">compound noun (tatpuruṣa), masculine, accusative singular (पुरुष-उत्तम)</span></div>
+  <div class="word-form">In this verse: पुरुषोत्तमम्</div>
+  <p class="word-meaning lang-en">the Supreme Person</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरुषोत्तम, सर्वोत्तम पुरुष</p>
+  <div class="word-usage">
+    <div class="deva">कृष्णः पुरुषोत्तमः इति गीयते।</div>
+    <div class="usage-iast">kṛṣṇaḥ puruṣottamaḥ iti gīyate.</div>
+    <div class="usage-meaning lang-en">Krishna is sung as the Supreme Person.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृष्णाला पुरुषोत्तम म्हणून गायले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine, nominative singular (from तत्)</span></div>
+  <div class="word-form">In this verse: सः</div>
+  <p class="word-meaning lang-en">he, that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">सः मम मित्रम् अस्ति।</div>
+    <div class="usage-iast">saḥ mama mitram asti.</div>
+    <div class="usage-meaning lang-en">He is my friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो माझा मित्र आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वभावेन</span>
+    <span class="word-iast">sarvabhāveṇa</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, instrumental singular (सर्व-भाव)</span></div>
+  
+  <p class="word-meaning lang-en">with one&#x27;s whole being, with all one&#x27;s faculties</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वभावाने, संपूर्ण अस्तित्वाने</p>
+  <div class="word-usage">
+    <div class="deva">सर्वभावेन गुरुं सेवते शिष्यः।</div>
+    <div class="usage-iast">sarvabhāvena guruṁ sevate śiṣyaḥ.</div>
+    <div class="usage-meaning lang-en">The pupil serves the teacher with his whole being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिष्य सर्वभावाने गुरूंची सेवा करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्ववित्</span>
+    <span class="word-iast">sarvavit</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular (सर्व-विद्)</span></div>
+  <div class="word-form">In this verse: सर्ववित् (सर्वविद्भजति = सर्ववित् भजति)</div>
+  <p class="word-meaning lang-en">knowing all, omniscient</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व जाणणारा</p>
+  <div class="word-usage">
+    <div class="deva">सर्वविद् ईश्वरो न किञ्चिन्न जानाति।</div>
+    <div class="usage-iast">sarvavid īśvaro na kiñcin na jānāti.</div>
+    <div class="usage-meaning lang-en">The omniscient Lord knows nothing not.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वज्ञ ईश्वराला काहीच अज्ञात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भजति</span>
+    <span class="word-iast">bhajati</span>
+  </div>
+  <div><span class="word-grammar">verb, root √भज्, present 3rd singular</span></div>
+  
+  <p class="word-meaning lang-en">worships, serves, loves devotedly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भजतो, भक्ती करतो</p>
+  <div class="word-usage">
+    <div class="deva">भक्तो देवं भजति नित्यम्।</div>
+    <div class="usage-iast">bhakto devaṁ bhajati nityam.</div>
+    <div class="usage-meaning lang-en">The devotee worships God daily.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त देवाची नित्य भक्ती करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वभाव</span>
+    <span class="word-iast">sarvabhāva</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, instrumental singular (सर्व-भाव)</span></div>
+  <div class="word-form">In this verse: सर्वभावेण</div>
+  <p class="word-meaning lang-en">with one&#x27;s whole being, with all one&#x27;s heart</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण भावनेने, मनापासून</p>
+  <div class="word-usage">
+    <div class="deva">भक्तः सर्वभावेण ईश्वरं भजति।</div>
+    <div class="usage-iast">bhaktaḥ sarvabhāvena īśvaraṁ bhajati.</div>
+    <div class="usage-meaning lang-en">The devotee worships God with his whole being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त संपूर्ण भावनेने ईश्वराची भक्ती करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भारत</span>
+    <span class="word-iast">bhārata</span>
+  </div>
+  <div><span class="word-grammar">vocative, masculine, singular (from भरत)</span></div>
+  
+  <p class="word-meaning lang-en">O descendant of Bharata (Arjuna)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे भारता (अर्जुना)</p>
+  <div class="word-usage">
+    <div class="deva">शृणु भारत वक्ष्यामि ते।</div>
+    <div class="usage-iast">śṛṇu bhārata vakṣyāmi te.</div>
+    <div class="usage-meaning lang-en">Listen, O Bhārata, I shall tell you.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐक भारता, मी तुला सांगेन.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The fruit of the teaching: he who knows Me thus — undeluded, as the Supreme Person — knows all (sarvavit), for the Lord is the self of all; and he worships Me with his whole being (sarvabhāvena). Knowledge completes itself in total devotion: nothing remains outside worship, because nothing is seen as apart from Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शिकवणुकीचे फळ: जो मला असे जाणतो — असम्मूढ, पुरुषोत्तम म्हणून — तो सर्व जाणतो (सर्ववित्), कारण भगवंत सर्वांचे आत्मा आहेत; आणि तो मला सर्वभावाने भजतो. ज्ञान संपूर्ण भक्तीत पूर्ण होते: उपासनेबाहेर काहीच उरत नाही, कारण त्यांच्याहून वेगळे काहीच दिसत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara explains the paradox of sarvavit: he who knows the Lord as Puruṣottama — undeluded (asammūḍha), free from the confusion between self and non-self — knows all, because the Lord is the self of all. Such a one worships with his whole being (sarvabhāvena): every act, thought and breath becomes bhakti, since nothing is seen as apart from Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य सर्ववित्चा विरोधाभास स्पष्ट करतात: जो भगवंतांना पुरुषोत्तम म्हणून जाणतो — असम्मूढ, आत्मा-अनात्म्याच्या गोंधळापासून मुक्त — तो सर्व जाणतो, कारण भगवंत सर्वांचे आत्मा आहेत. असा सर्वभावाने भजतो: प्रत्येक कर्म, विचार आणि श्वास भक्ती बनते, कारण त्यांच्याहून वेगळे काहीच दिसत नाही.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak reads sarvabhāvena as the Gītā&#x27;s call to total engagement: the knower of the Supreme Person does not retire from the world but worships through every faculty — body, mind, speech and action. Bhakti here is not sentiment but the consecration of the whole life, including the warrior&#x27;s duty on the battlefield.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक सर्वभावेन याला गीतेचे संपूर्ण समर्पणाचे आवाहन मानतात: पुरुषोत्तमाला जाणणारा जगातून निवृत्त होत नाही, तर प्रत्येक शक्तीने — शरीर, मन, वाणी आणि कर्माने — भक्ती करतो. इथली भक्ती भावना नव्हे, तर संपूर्ण जीवनाचे — युद्धभूमीवरील क्षत्रियधर्मासह — पावित्रीकरण आहे.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayananda explains that the undeluded knower becomes sarvavit — knower of all — not by studying every science but by knowing the one Source: as the clay-knower knows all clay pots. And he worships &#x27;with all being&#x27; because, having seen the Lord in all, every encounter becomes worship and every duty becomes offering.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद स्पष्ट करतात की असम्मूढ ज्ञानी सर्ववित् — सर्व जाणणारा — बनतो प्रत्येक शास्त्र शिकून नव्हे, तर एका मूळाला जाणून: माती जाणणारा सर्व मातीची भांडी जाणतो तसा. आणि तो &#x27;सर्वभावाने&#x27; भजतो, कारण सर्वांत भगवंत पाहिल्यावर प्रत्येक भेट उपासना बनते आणि प्रत्येक कर्तव्य अर्पण बनते.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda teaches that one who knows Kṛṣṇa as the Supreme Personality of Godhead, without doubt, is factually omniscient — sarvavit — and his devotional service is complete. He worships &#x27;with all being&#x27; (sarvabhāvena): with body, mind and words fully engaged in Kṛṣṇa&#x27;s service, there remains nothing outside devotion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद शिकवतात की जो कृष्णांना निःसंशय परम पुरुषोत्तम भगवान म्हणून जाणतो तो वस्तुतः सर्वज्ञ — सर्ववित् — असतो आणि त्याची भक्तीसेवा पूर्ण असते. तो &#x27;सर्वभावाने&#x27; भजतो: शरीर, मन आणि वाणी पूर्णपणे कृष्णसेवेत गुंतल्यावर भक्तीबाहेर काहीच उरत नाही.</p></div></div>
+
+<div class="pagenav"><a href="verse-18.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 18</div></a><a class="next" href="verse-20.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 20</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

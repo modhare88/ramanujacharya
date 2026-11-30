@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 4 — Rāmānujācārya: “कथं भीष्ममहं संख्ये द्रोणं च मधुसूदन।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 4 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 4</span>
+</div>
+<h1>Verse 4</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">अर्जुनः</span> &middot; Arjuna</div>
+<div class="verse-block">
+  <div class="deva verse-deva">कथं भीष्ममहं संख्ये द्रोणं च मधुसूदन।<br>इषुभिः प्रतियोत्स्यामि पूजार्हावरिसूदन॥४॥</div>
+  <div class="verse-iast">kathaṁ bhīṣmamahaṁ saṅkhye droṇaṁ ca madhusūdana.<br>iṣubhiḥ pratiyotsyāmi pūjārhāvarisūdana..4..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">कथम् भीष्मम् अहम् संख्ये द्रोणम् च मधुसूदन।<br>इषुभिः प्रतियोत्स्यामि पूजा अर्हौ अरिसूदन॥</div><div class="vig-iast">katham bhīṣmam aham saṅkhye droṇam ca madhusūdana.<br>iṣubhiḥ pratiyotsyāmi pūjā arhau arisūdana..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>How shall I strike Bhīṣma and Droṇa with arrows in battle, O Madhusūdana — they who are worthy of worship, O slayer of foes?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे मधुसूदना, मी भीष्मांवर आणि द्रोणांवर युद्धात बाणांनी कसा प्रहार करू? — ते तर पूजनीय आहेत, हे अरिसूदना (शत्रुसूदना).</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-4.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">अर्जुन उवाच पुनरपि पार्थः स्नेहकारुण्यधर्माधर्मभयाकुलो भगवदुक्तं हिततमम् अजानन् इदम् उवाच। भीष्मद्रोणादिकान् बहुमन्तव्यान् गुरून् कथम् अहं हनिष्यामि कथन्तरां भोगेष्वतिमात्रसक्तान् तान् हत्वा तैः भुज्यमानान् तान् एव भोगान् तद्रुधिरेण उपसिच्य तेषु आसनेषु उपविश्य भुञ्जीय।</div>
+  <div class="bhashya-iast">arjuna uvāca punarapi pārthaḥ snehakāruṇyadharmādharmabhayākulo bhagavaduktaṃ hitatamam ajānan idam uvāca । bhīṣmadroṇādikān bahumantavyān gurūn katham ahaṃ haniṣyāmi kathantarāṃ bhogeṣvatimātrasaktān tān hatvā taiḥ bhujyamānān tān eva bhogān tadrudhireṇa upasicya teṣu āsaneṣu upaviśya bhuñjīya ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Arjuna said: once more Partha - his heart agitated by affection, compassion, and fear concerning dharma and adharma, and not understanding the supremely beneficial teaching spoken by the Lord - spoke thus: How could I slay Bhishma, Drona and the other venerable teachers? And how much more unthinkable - having killed them, who are excessively attached to enjoyments, how could I enjoy those very enjoyments once enjoyed by them, now sprinkled with their blood, seated upon their very seats?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अर्जुन म्हणाला: पुन्हा पार्थ - स्नेह, कारुण्य आणि धर्माधर्माविषयीच्या भयाने ज्याचे चित्त व्याकूळ झाले आहे, आणि भगवंताने सांगितलेले अत्यंत हितकारक तत्त्व न जाणणारा - असे म्हणाला: भीष्म, द्रोण इत्यादी बहुमाननीय गुरुंना मी कसा मारू? आणि त्याहूनही अधिक अविचारणीय - भोगांत अत्यंत आसक्त असलेल्या त्यांना मारून, त्यांनीच भोगलेल्या त्याच भोगांचा, त्यांच्याच रक्ताने शिंपलेल्या अवस्थेत, त्यांच्याच आसनांवर बसून मी कसा उपभोग घेऊ?</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्नेहकारुण्य</span>
+    <span class="word-iast">snehakāruṇya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (dvandva compound: sneha + kāruṇya)</span></div>
+  <div class="word-form">In this verse: स्नेहकारुण्यधर्माधर्मभयाकुलः</div>
+  <p class="word-meaning lang-en">affection and compassion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्नेह आणि करुणा</p>
+  <div class="word-usage">
+    <div class="deva">स्नेहकारुण्यधर्माधर्मभयाकुलः पार्थः इदम् उवाच।</div>
+    <div class="usage-iast">snehakāruṇyadharmādharmabhayākulaḥ pārthaḥ idam uvāca.</div>
+    <div class="usage-meaning lang-en">Agitated by affection, compassion, and fear concerning dharma and adharma, Partha spoke thus.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्नेह, करुणा आणि धर्माधर्माविषयीच्या भयाने व्याकूळ झालेला पार्थ असे म्हणाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हिततम</span>
+    <span class="word-iast">hitatama</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative singular (superlative of hita)</span></div>
+  <div class="word-form">In this verse: हिततमम्</div>
+  <p class="word-meaning lang-en">the most beneficial, the supremely salutary</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत हितकारक, परम कल्याणकारक</p>
+  <div class="word-usage">
+    <div class="deva">भगवदुक्तं हिततमम् अजानन् पार्थः उवाच।</div>
+    <div class="usage-iast">bhagavaduktaṃ hitatamam ajānan pārthaḥ uvāca.</div>
+    <div class="usage-meaning lang-en">Not knowing the most beneficial teaching spoken by the Lord, Partha spoke.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भगवंताने सांगितलेले अत्यंत हितकारक तत्त्व न जाणता पार्थ म्हणाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बहुमन्तव्य</span>
+    <span class="word-iast">bahumantavya</span>
+  </div>
+  <div><span class="word-grammar">gerundive, masculine, accusative plural (bahu + √man + tavya)</span></div>
+  <div class="word-form">In this verse: बहुमन्तव्यान्</div>
+  <p class="word-meaning lang-en">to be highly honoured, venerable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अत्यंत सन्माननीय, पूजनीय</p>
+  <div class="word-usage">
+    <div class="deva">भीष्मद्रोणादिकान् बहुमन्तव्यान् गुरून् कथम् अहं हनिष्यामि।</div>
+    <div class="usage-iast">bhīṣmadroṇādikān bahumantavyān gurūn katham ahaṃ haniṣyāmi.</div>
+    <div class="usage-meaning lang-en">How shall I slay Bhishma, Drona and the other teachers, who are to be highly honoured?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भीष्म, द्रोण इत्यादी अत्यंत सन्माननीय गुरुंना मी कसा मारू?</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Ramanuja draws no doctrinal contrast here; instead he paints a psychological portrait of Arjuna&#x27;s delusion - affection (sneha), compassion (karunya) and fear about dharma and adharma agitate his heart, so he cannot grasp the Lord&#x27;s supremely beneficial teaching (hitatamam). The stress falls on the Lord as the compassionate teacher whose most salutary counsel is being missed.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज येथे कोणताही तात्त्विक विरोध मांडत नाहीत; त्याऐवजी ते अर्जुनाच्या मोहाचे मानसशास्त्रीय चित्रण करतात - स्नेह, करुणा आणि धर्माधर्माविषयीचे भय त्याचे चित्त व्याकूळ करते, त्यामुळे भगवंताचे अत्यंत हितकारक उपदेश (हिततमम्) तो जाणू शकत नाही. येथे भर आहे भगवंतावर - जो करुणामय गुरु असून ज्याचा परम हितकारक उपदेश हुकत आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कथम्</span>
+    <span class="word-iast">katham</span>
+  </div>
+  <div><span class="word-grammar">indeclinable interrogative</span></div>
+  
+  <p class="word-meaning lang-en">how, in what way (expressing impossibility)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कसे, कोणत्या प्रकारे (अशक्यता व्यक्त करणारे)</p>
+  <div class="word-usage">
+    <div class="deva">कथमेतत् कर्तुं शक्नोमि।</div>
+    <div class="usage-iast">kathametat kartuṁ śaknomi.</div>
+    <div class="usage-meaning lang-en">How can I do this?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी हे कसे करू शकेन?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भीष्म</span>
+    <span class="word-iast">bhīṣma</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: भीष्मम्</div>
+  <p class="word-meaning lang-en">Bhīṣma</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भीष्म</p>
+  <div class="word-usage">
+    <div class="deva">भीष्मं नमामि धर्मज्ञम्।</div>
+    <div class="usage-iast">bhīṣmaṁ namāmi dharmajñam.</div>
+    <div class="usage-meaning lang-en">I salute Bhīṣma, the knower of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्मज्ञ भीष्मांना मी नमस्कार करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं पाठशालां गच्छामि।</div>
+    <div class="usage-iast">ahaṁ pāṭhaśālāṁ gacchāmi.</div>
+    <div class="usage-meaning lang-en">I go to school.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी शाळेत जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संख्ये</span>
+    <span class="word-iast">saṅkhye</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative singular (from संख्य)</span></div>
+  
+  <p class="word-meaning lang-en">in battle, in combat</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धात, संग्रामात</p>
+  <div class="word-usage">
+    <div class="deva">संख्ये वीराः न भयं वहन्ति।</div>
+    <div class="usage-iast">saṅkhye vīrāḥ na bhayaṁ vahanti.</div>
+    <div class="usage-meaning lang-en">Heroes feel no fear in battle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धात वीरांना भय वाटत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द्रोण</span>
+    <span class="word-iast">droṇa</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: द्रोणम्</div>
+  <p class="word-meaning lang-en">Droṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>द्रोण</p>
+  <div class="word-usage">
+    <div class="deva">द्रोणं गुरुमुपास्महे।</div>
+    <div class="usage-iast">droṇaṁ gurum upāsmahe.</div>
+    <div class="usage-meaning lang-en">We revere Droṇa, the teacher.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु द्रोणांची आम्ही उपासना करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (conjunction)</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">रामः कृष्णः च गच्छतः।</div>
+    <div class="usage-iast">rāmaḥ kṛṣṇaḥ ca gacchataḥ.</div>
+    <div class="usage-meaning lang-en">Rama and Krishna go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम आणि कृष्ण जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मधुसूदन</span>
+    <span class="word-iast">madhusūdana</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O slayer of Madhu (Kṛṣṇa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे मधुसूदना (कृष्णा)</p>
+  <div class="word-usage">
+    <div class="deva">मधुसूदन, मां रक्ष।</div>
+    <div class="usage-iast">madhusūdana, māṁ rakṣa.</div>
+    <div class="usage-meaning lang-en">O Madhusūdana, protect me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे मधुसूदना, माझे रक्षण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इषुभिः</span>
+    <span class="word-iast">iṣubhiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental plural (from इषु)</span></div>
+  
+  <p class="word-meaning lang-en">with arrows</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाणांनी</p>
+  <div class="word-usage">
+    <div class="deva">धनुर्धरः इषुभिः लक्ष्यं भिनत्ति।</div>
+    <div class="usage-iast">dhanurdharaḥ iṣubhiḥ lakṣyaṁ bhinatti.</div>
+    <div class="usage-meaning lang-en">The archer pierces the target with arrows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनुर्धर बाणांनी लक्ष्य भेदतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रतियोत्स्यामि</span>
+    <span class="word-iast">pratiyotsyāmi</span>
+  </div>
+  <div><span class="word-grammar">verb, प्रति-√युध्, future 1st person singular</span></div>
+  
+  <p class="word-meaning lang-en">I shall fight against, I shall counter-fight</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी प्रतिकार करीन, मी लढेन</p>
+  <div class="word-usage">
+    <div class="deva">अहं धर्माय प्रतियोत्स्यामि।</div>
+    <div class="usage-iast">ahaṁ dharmāya pratiyotsyāmi.</div>
+    <div class="usage-meaning lang-en">I shall fight back for righteousness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी धर्मासाठी प्रतिकार करीन.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूजार्हौ</span>
+    <span class="word-iast">pūjārhau</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, accusative dual</span></div>
+  
+  <p class="word-meaning lang-en">the two worthy of worship</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूजेला योग्य असलेले दोघे</p>
+  <div class="word-usage">
+    <div class="deva">पूजार्हौ गुरू वन्दे।</div>
+    <div class="usage-iast">pūjārhau gurū vande.</div>
+    <div class="usage-meaning lang-en">I salute the two gurus, worthy of worship.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूजनीय अशा दोन्ही गुरूंना मी वंदन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूजा</span>
+    <span class="word-iast">pūjā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine</span></div>
+  
+  <p class="word-meaning lang-en">worship</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूजा</p>
+  <div class="word-usage">
+    <div class="deva">देवस्य पूजां करोति भक्तः।</div>
+    <div class="usage-iast">devasya pūjāṁ karoti bhaktaḥ.</div>
+    <div class="usage-meaning lang-en">The devotee performs worship of God.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त देवाची पूजा करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्ह</span>
+    <span class="word-iast">arha</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative dual</span></div>
+  <div class="word-form">In this verse: अर्हौ</div>
+  <p class="word-meaning lang-en">worthy (the two)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग्य (दोघे)</p>
+  <div class="word-usage">
+    <div class="deva">तौ गुरू पूजामर्हौ।</div>
+    <div class="usage-iast">tau gurū pūjām arhau.</div>
+    <div class="usage-meaning lang-en">Those two teachers are worthy of worship.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते दोन्ही गुरु पूजेस योग्य आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अरिसूदन</span>
+    <span class="word-iast">arisūdana</span>
+  </div>
+  <div><span class="word-grammar">proper noun (epithet), masculine, vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O slayer of enemies (Kṛṣṇa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे शत्रुसूदना (कृष्णा)</p>
+  <div class="word-usage">
+    <div class="deva">अरिसूदन, मां रक्ष।</div>
+    <div class="usage-iast">arisūdana, māṁ rakṣa.</div>
+    <div class="usage-meaning lang-en">O slayer of foes, protect me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे शत्रुसूदना, माझे रक्षण कर.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Arjuna&#x27;s objection is the voice of every conscience that shrinks from necessary severity: how to strike what one reveres? The question is sincere, and Kṛṣṇa will not dismiss it — He will answer it by dissolving the very premise, showing that what is worshipful in Bhīṣma and Droṇa is not the body that must fall but the dharma they embodied.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अर्जुनाची हरकत प्रत्येक विवेकाचा आवाज आहे, जो आवश्यक कठोरतेपासून माघार घेतो: ज्यांचा आदर करावा त्यांच्यावर कसा प्रहार करावा? प्रश्न प्रामाणिक आहे, आणि कृष्ण तो फेटाळणार नाहीत — ते त्याच्या मुळातील गृहीतकच विरघळवून उत्तर देतील, दाखवून की भीष्म-द्रोणांत जे पूजनीय आहे ते पडणारा देह नव्हे, तर त्यांनी मूर्त केलेला धर्म आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda points out that Arjuna&#x27;s argument is emotionally powerful but philosophically misplaced: he confuses the perishable body of Bhīṣma with the eternal dharma Bhīṣma himself served. Reverence is due to the principle, not to the physical form that obstructs it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद नोंदवतात की अर्जुनाचा युक्तिवाद भावनिकदृष्ट्या प्रभावी पण तात्त्विकदृष्ट्या चुकीच्या ठिकाणी आहे: तो भीष्मांच्या नश्वर देहाला भीष्मांनीच सेवा केलेल्या शाश्वत धर्माशी गल्लत करतो. आदर तत्त्वाला द्यावा, त्याला अडथळा आणणाऱ्या भौतिक रूपाला नव्हे.</p></div></div><div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja treats Arjuna&#x27;s plea sympathetically: the warrior&#x27;s dharma commands battle, yet the devotee&#x27;s heart recoils from striking its elders. This genuine conflict of dharmas is exactly why Arjuna needs the Lord&#x27;s teaching — reason alone cannot resolve it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज अर्जुनाच्या विनंतीकडे सहानुभूतीने पाहतात: योद्ध्याचा धर्म युद्धाची आज्ञा देतो, पण भक्ताचे हृदय वडीलधाऱ्यांवर प्रहार करण्यापासून माघार घेते. धर्मांचा हा खरा संघर्षच अर्जुनाला भगवंताच्या शिकवणीची गरज निर्माण करतो — केवळ तर्काने तो सुटू शकत नाही.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak uses this verse to frame the Gītā&#x27;s central problem: not a personal dilemma but the eternal conflict between rival duties. Arjuna&#x27;s question — how to fight the worshipful — is the question every man faces when duty to society collides with personal affection.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक या श्लोकातून गीतेची मध्यवर्ती समस्या मांडतात: ही वैयक्तिक पेचप्रसंग नसून परस्परविरोधी कर्तव्यांमधील शाश्वत संघर्ष आहे. अर्जुनाचा प्रश्न — पूजनीयांशी कसे लढावे — हा प्रत्येक माणसासमोर येणारा प्रश्न आहे, जेव्हा समाजाप्रती कर्तव्य आणि वैयक्तिक स्नेह यांची टक्कर होते.</p></div></div>
+
+<div class="pagenav"><a href="verse-3.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 3</div></a><a class="next" href="verse-5.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 5</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

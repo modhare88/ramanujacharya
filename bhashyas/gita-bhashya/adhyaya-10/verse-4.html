@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 4 — Rāmānujācārya: “बुद्धिर्ज्ञानमसम्मोहः क्षमा सत्यं दमः शमः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 4 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 4</span>
+</div>
+<h1>Verse 4</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">बुद्धिर्ज्ञानमसम्मोहः क्षमा सत्यं दमः शमः।<br>सुखं दुःखं भवोऽभावो भयं चाभयमेव च॥४॥</div>
+  <div class="verse-iast">buddhir jñānam asammohaḥ kṣamā satyaṁ damaḥ śamaḥ.<br>sukhaṁ duḥkhaṁ bhavo &#x27;bhāvo bhayaṁ cābhayam eva ca..4..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">बुद्धिः ज्ञानम् असम्मोहः क्षमा सत्यम् दमः शमः।<br>सुखम् दुःखम् भवः अभावः भयम् च अभयम् एव च॥</div><div class="vig-iast">buddhiḥ jñānam asammohaḥ kṣamā satyam damaḥ śamaḥ.<br>sukham duḥkham bhavaḥ abhāvaḥ bhayam ca abhayam eva ca..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">बुद्धिः ज्ञानम् असम्मोहः क्षमा सत्यम् दमः शमः । सुखम् दुःखम् भवः अभावः भयम् च । अभयम् एव च (भवन्ति) ॥</div><div class="vig-iast">buddhiḥ jñānam asammohaḥ kṣamā satyam damaḥ śamaḥ | sukham duḥkham bhavaḥ abhāvaḥ bhayam ca | abhayam eva ca (bhavanti) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Intellect, wisdom, non-delusion, forgiveness, truth, self-restraint, calmness; pleasure, pain, birth, non-existence, fear, and fearlessness too —</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बुद्धी, ज्ञान, असम्मोह (मोहाचा अभाव), क्षमा, सत्य, दम, शम; सुख, दुःख, भव (उत्पत्ती), अभाव, भय आणि अभयसुद्धा —</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-4.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.4।।<br>बुद्धिः<br>मनसो निरूपणसामर्थ्यम्?<br>ज्ञानं<br>चिदचिद्वस्तुविशेषविषयः निश्चयः।<br>असंमोहः<br>पूर्वगृहीताद् रजतादेः विसजातीये शुक्तिकादिवस्तुनि सजातीयताबुद्धिनिवृत्तिः।<br>क्षमा<br>मनोविकारहेतौ सति अपि अविकृतमनस्त्वम्।<br>सत्यं<br>यथादृष्टविषयं भूतहितरूपं वचनम्? तद्नुगणा मनोवृत्तिः इह अभिप्रेता? मनोवृत्तिप्रकरणात्।<br>दमः<br>बाह्यकरणानाम् अनर्थविषयेभ्यो नियमनम्।<br>शमः<br>अन्तःकरणस्य तथा नियमनम्।<br>सुखम्<br>आत्मानुकूलानुभवः।<br>दुःखं<br>प्रतिकूलानुभवः।<br>भवो<br>भवनम् अनुकूलानुभवहेतुकं मनसो भवनम्।<br>अभावः,प्रतिकूलानुभवहेतुको मनसः अवसादः।<br>भयम्<br>आगामिनो दुःखस्य हेतुदर्शनजं दुःखम्? तन्निवृत्तिः<br>अभयम्।<br>अहिंसा परदुःखाहेतुत्वम्।<br>समता<br>आत्मनि सुहृत्सु विपक्षेषु च अर्थानर्थयोः सममतित्वम्।<br>तुष्टिः<br>सर्वेषु आत्मसु दृष्टेषु तोषस्वभावत्वम्।<br>तपः<br>शीस्त्रीयो भोगसंकोचरूपः कायक्लेशः।<br>दानं<br>स्वकीयभोग्यानां परस्मै प्रतिपादनम्।<br>यशो<br>गुणवत्ताप्रथा?<br>अयशः<br>नैर्गुण्यप्रथा? कीर्त्यकीर्त्यनुगुणमनोवृत्तिविशेषौ तथा उक्तौ? मनोवृत्तिप्रकरणात्। तपोदाने च तथा। एवमाद्याः सर्वेषां<br>भूतानां भावाः<br>प्रवृत्तिनिवृत्तिहेतवो मनोवृत्तयो<br>मत्त एव<br>मत्संकल्पायत्ताः भवन्ति।सर्वस्य भूतजातस्य सृष्टिस्थित्योः प्रवर्तयितारः च मत्संकल्पायत्तप्रवृत्तय इत्याह --</div>
+  <div class="bhashya-iast">। । 10.4 । । buddhiḥ manaso nirūpaṇasāmarthyam? jñānaṃ cidacidvastuviśeṣaviṣayaḥ niścayaḥ । asaṃmohaḥ pūrvagṛhītād rajatādeḥ visajātīye śuktikādivastuni sajātīyatābuddhinivṛttiḥ । kṣamā manovikārahetau sati api avikṛtamanastvam । satyaṃ yathādṛṣṭaviṣayaṃ bhūtahitarūpaṃ vacanam? tadnugaṇā manovṛttiḥ iha abhipretā? manovṛttiprakaraṇāt । damaḥ bāhyakaraṇānām anarthaviṣayebhyo niyamanam । śamaḥ antaḥkaraṇasya tathā niyamanam । sukham ātmānukūlānubhavaḥ । duḥkhaṃ pratikūlānubhavaḥ । bhavo bhavanam anukūlānubhavahetukaṃ manaso bhavanam । abhāvaḥ,pratikūlānubhavahetuko manasaḥ avasādaḥ । bhayam āgāmino duḥkhasya hetudarśanajaṃ duḥkham? tannivṛttiḥ abhayam । ahiṃsā paraduḥkhāhetutvam । samatā ātmani suhṛtsu vipakṣeṣu ca arthānarthayoḥ samamatitvam । tuṣṭiḥ sarveṣu ātmasu dṛṣṭeṣu toṣasvabhāvatvam । tapaḥ śīstrīyo bhogasaṃkocarūpaḥ kāyakleśaḥ । dānaṃ svakīyabhogyānāṃ parasmai pratipādanam । yaśo guṇavattāprathā? ayaśaḥ nairguṇyaprathā? kīrtyakīrtyanuguṇamanovṛttiviśeṣau tathā uktau? manovṛttiprakaraṇāt । tapodāne ca tathā । evamādyāḥ sarveṣāṃ bhūtānāṃ bhāvāḥ pravṛttinivṛttihetavo manovṛttayo matta eva matsaṃkalpāyattāḥ bhavanti । sarvasya bhūtajātasya sṛṣṭisthityoḥ pravartayitāraḥ ca matsaṃkalpāyattapravṛttaya ityāha --</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Buddhi is the mind&#x27;s power of ascertainment. Jñāna is settled conviction concerning particulars of sentient and insentient things. Asaṃmoha is the cessation of the thought that a thing of a different kind, such as a shell, is of the same kind as something previously grasped, such as silver. Kṣamā is the mind remaining unagitated even when a cause of agitation is present. Satya is speech about what was seen, in the form of the welfare of beings; the mental disposition that follows it is what is meant here, since the context is mental states. Dama is the restraint of the outer senses from harmful objects. Śama is the like restraint of the inner organ. Sukha is experience favourable to the self. Duḥkha is unfavourable experience. Bhava is the arising of the mind brought about by favourable experience. Abhāva is the despondency of the mind brought about by unfavourable experience. Bhaya is the suffering born of seeing the cause of future suffering; its cessation is abhaya. Ahiṃsā is not being a cause of suffering to others. Samatā is being of the same mind towards oneself, friends, and foes alike in gain and loss. Tuṣṭi is a contented disposition towards all selves that are seen. Tapas is bodily hardship in the form of restricting enjoyment according to scripture. Dāna is giving one&#x27;s own enjoyables to another. Yaśas is the fame of possessing qualities; ayaśas is the fame of lacking qualities. These are called particular mental states corresponding to fame and infamy, since the context is mental states; and tapas and dāna are likewise so treated. All such dispositions of all beings, mental states that are the causes of engagement and withdrawal, arise from Me alone and depend on My resolve. And the Lord now says that the agents who set in motion the creation and sustenance of all beings also act with their activity dependent on My resolve.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बुद्धी म्हणजे मनाचे निरूपण करण्याचे सामर्थ्य. ज्ञान म्हणजे चित् व अचित् वस्तूंच्या विशेषांविषयीचा निश्चय. असंमोह म्हणजे पूर्वी ग्रहण केलेल्या रजत इत्यादींपेक्षा विसजातीय असलेल्या शुक्ती इत्यादी वस्तूविषयी सजातीयतेची बुद्धी नाहीशी होणे. क्षमा म्हणजे मनोविकाराचे कारण असतानाही मन अविकृत राहणे. सत्य म्हणजे जसे पाहिले त्या विषयाविषयीचे, भूतांच्या हिताच्या रूपाचे वचन; त्याला अनुसरणारी मनोवृत्ती येथे अभिप्रेत आहे, कारण प्रकरण मनोवृत्तींचे आहे. दम म्हणजे बाह्य इंद्रियांचे अनर्थविषयांपासून नियमन. शम म्हणजे अंतःकरणाचे तसेच नियमन. सुख म्हणजे आत्म्याला अनुकूल अनुभव. दुःख म्हणजे प्रतिकूल अनुभव. भव म्हणजे अनुकूल अनुभवामुळे होणारे मनाचे भवन. अभाव म्हणजे प्रतिकूल अनुभवामुळे होणारा मनाचा अवसाद. भय म्हणजे आगामी दुःखाच्या हेतूच्या दर्शनामुळे होणारे दुःख; त्याची निवृत्ती म्हणजे अभय. अहिंसा म्हणजे दुसऱ्याच्या दुःखाला कारण न होणे. समता म्हणजे स्वतःविषयी, सुहृदांविषयी व विपक्षांविषयी अर्थ व अनर्थ यांमध्ये सममतित्व. तुष्टी म्हणजे दिसणाऱ्या सर्व आत्म्यांविषयी तोषस्वभाव असणे. तप म्हणजे शास्त्रानुसार भोगाचा संकोच करण्याच्या रूपातील कायक्लेश. दान म्हणजे स्वतःच्या भोग्य वस्तू दुसऱ्याला देणे. यश म्हणजे गुणवत्तेची प्रथा; अयश म्हणजे नैर्गुण्याची प्रथा. कीर्ती व अकीर्ती यांना अनुसरून असलेल्या या मनोवृत्तिविशेषांना तसे म्हटले आहे, कारण प्रकरण मनोवृत्तींचे आहे; तप व दान यांनाही तसेच समजावे. अशा प्रकारचे सर्व जीवांचे सर्व भाव — प्रवृत्ती व निवृत्ती यांची कारणे असलेल्या मनोवृत्ती — माझ्यापासूनच, माझ्या संकल्पाला अधीन होऊन होतात. आणि सर्व भूतजाताच्या सृष्टी व स्थिती यांचे प्रवर्तकही माझ्या संकल्पाला अधीन प्रवृत्ती असलेले आहेत, असे आता भगवान सांगतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धि</span>
+    <span class="word-iast">buddhiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: बुद्धिः</div>
+  <p class="word-meaning lang-en">intellect; the mind&#x27;s power of ascertainment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी; मनाचे निरूपण करण्याचे सामर्थ्य</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धिः मनसः निरूपणसामर्थ्यम्।</div>
+    <div class="usage-iast">buddhiḥ manasaḥ nirūpaṇasāmarthyam.</div>
+    <div class="usage-meaning lang-en">Intellect is the mind&#x27;s power of ascertainment.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी म्हणजे मनाचे निरूपण करण्याचे सामर्थ्य.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञान</span>
+    <span class="word-iast">jñānam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: ज्ञानं</div>
+  <p class="word-meaning lang-en">settled conviction about particulars of things</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान; वस्तूंच्या विशेषांविषयीचा निश्चय</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानं चिदचिद्वस्तुविशेषविषयः निश्चयः।</div>
+    <div class="usage-iast">jñānaṃ cidacidvastuviśeṣaviṣayaḥ niścayaḥ.</div>
+    <div class="usage-meaning lang-en">Knowledge is settled conviction concerning particulars of sentient and insentient things.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान म्हणजे चित् व अचित् वस्तूंच्या विशेषांविषयीचा निश्चय.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्षमा</span>
+    <span class="word-iast">kṣamā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: क्षमा</div>
+  <p class="word-meaning lang-en">forbearance; the mind remaining unagitated despite provocation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्षमा; विकाराचे कारण असतानाही मन अविकृत राहणे</p>
+  <div class="word-usage">
+    <div class="deva">मनोविकारहेतौ सति अपि अविकृतमनस्त्वं क्षमा।</div>
+    <div class="usage-iast">manovikārahetau sati api avikṛtamanastvaṃ kṣamā.</div>
+    <div class="usage-meaning lang-en">Remaining unagitated in mind even when there is cause for agitation is forbearance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनोविकाराचे कारण असतानाही मन अविकृत राहणे ही क्षमा होय.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दम</span>
+    <span class="word-iast">damaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: दमः</div>
+  <p class="word-meaning lang-en">self-restraint of the outer senses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दम; बाह्य इंद्रियांचे नियमन</p>
+  <div class="word-usage">
+    <div class="deva">दमः बाह्यकरणानाम् अनर्थविषयेभ्यः नियमनम्।</div>
+    <div class="usage-iast">damaḥ bāhyakaraṇānām anarthaviṣayebhyo niyamanam.</div>
+    <div class="usage-meaning lang-en">Restraint is the restraining of the outer senses from harmful objects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दम म्हणजे बाह्य इंद्रियांचे अनर्थविषयांपासून नियमन.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>For verse 4 Rāmānuja defines the first group of dispositions — buddhi, jñāna, asaṃmoha, kṣamā, satya, dama, śama, sukha, duḥkha, bhava, abhāva and bhaya/abhaya — as mental states, even where the words ordinarily denote speech or outward conduct. His point is that these are not autonomous human achievements: every such disposition arises from the Lord alone and depends on His saṅkalpa, which prepares the claim that the Lord is the inner ruler of all beings.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चौथ्या श्लोकासाठी रामानुज पहिल्या गटातील भावांची — बुद्धी, ज्ञान, असंमोह, क्षमा, सत्य, दम, शम, सुख, दुःख, भव, अभाव आणि भय/अभय — मनोवृत्ती म्हणून व्याख्या करतात; सत्यासारखा शब्द सामान्यतः वचनाला लागू होत असला तरी येथे त्याला अनुसरणारी मनोवृत्ती अभिप्रेत आहे. त्यांचा मुद्दा असा की हे भाव स्वतंत्र मानवी सिद्धी नव्हेत: प्रत्येक भाव भगवंतापासूनच उत्पन्न होतो आणि त्यांच्या संकल्पाला अधीन असतो — यातून भगवान हेच सर्व जीवांचे अंतर्यामी नियंता आहेत, हा सिद्धांत तयार होतो.</p></div></div><div class="recnote"><b>Textual note.</b> <p>Rāmānuja&#x27;s commentary on verses 10.4–5 is a single shared passage in this edition, printed in full under each verse; the text is kept as printed under both.</p></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धिः</span>
+    <span class="word-iast">buddhiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine nominative singular</span></div>
+  <div class="word-form">In this verse: बुद्धिर् (before ज्, visarga becomes र्)</div>
+  <p class="word-meaning lang-en">intellect, discriminating understanding</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी, विवेकशक्ती</p>
+  <div class="word-usage">
+    <div class="deva">बुद्ध्या युक्तो भव।</div>
+    <div class="usage-iast">buddhyā yukto bhava.</div>
+    <div class="usage-meaning lang-en">Be endowed with intellect (be discerning).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धीने युक्त हो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानम्</span>
+    <span class="word-iast">jñānam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">wisdom, knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानं परमं बलम्।</div>
+    <div class="usage-iast">jñānaṁ paramaṁ balam.</div>
+    <div class="usage-meaning lang-en">Knowledge is the supreme strength.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान हेच परम बळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असम्मोहः</span>
+    <span class="word-iast">asammohaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular (अ-सं-मोह)</span></div>
+  
+  <p class="word-meaning lang-en">non-delusion, absence of confusion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असम्मोह, मोहाचा अभाव</p>
+  <div class="word-usage">
+    <div class="deva">असम्मोहो ज्ञानलक्षणम्।</div>
+    <div class="usage-iast">asammoho jñānalakṣaṇam.</div>
+    <div class="usage-meaning lang-en">Non-delusion is the mark of knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असम्मोह हेच ज्ञानाचे लक्षण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्षमा</span>
+    <span class="word-iast">kṣamā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">forgiveness, forbearance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्षमा</p>
+  <div class="word-usage">
+    <div class="deva">क्षमा वीरस्य भूषणम्।</div>
+    <div class="usage-iast">kṣamā vīrasya bhūṣaṇam.</div>
+    <div class="usage-meaning lang-en">Forgiveness is the ornament of the brave.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्षमा हे वीराचे भूषण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्यम्</span>
+    <span class="word-iast">satyam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">truth, truthfulness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं वद धर्मं चर।</div>
+    <div class="usage-iast">satyaṁ vada dharmaṁ cara.</div>
+    <div class="usage-meaning lang-en">Speak truth, practice dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य बोल, धर्म आचर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दमः</span>
+    <span class="word-iast">damaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">self-restraint (of the outer senses)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दम (बाह्य इंद्रियांचा निग्रह)</p>
+  <div class="word-usage">
+    <div class="deva">दमः सुखस्य मूलम्।</div>
+    <div class="usage-iast">damaḥ sukhasya mūlam.</div>
+    <div class="usage-meaning lang-en">Self-restraint is the root of happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दम हेच सुखाचे मूळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शमः</span>
+    <span class="word-iast">śamaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">calmness, tranquillity (of mind)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शम (मनाची शांती)</p>
+  <div class="word-usage">
+    <div class="deva">शमेन मनः शुध्यति।</div>
+    <div class="usage-iast">śamena manaḥ śudhyati.</div>
+    <div class="usage-meaning lang-en">The mind is purified by calmness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शमाने मन शुद्ध होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुखम्</span>
+    <span class="word-iast">sukham</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">pleasure, happiness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख</p>
+  <div class="word-usage">
+    <div class="deva">सुखं दुःखं च चक्रवत्।</div>
+    <div class="usage-iast">sukhaṁ duḥkhaṁ ca cakravat.</div>
+    <div class="usage-meaning lang-en">Pleasure and pain go round like a wheel.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख आणि दुःख चाकाप्रमाणे फिरतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुःखम्</span>
+    <span class="word-iast">duḥkham</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">pain, suffering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःख</p>
+  <div class="word-usage">
+    <div class="deva">दुःखे धैर्यं धारय।</div>
+    <div class="usage-iast">duḥkhe dhairyaṁ dhāraya.</div>
+    <div class="usage-meaning lang-en">Hold courage in suffering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःखात धैर्य धर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवः</span>
+    <span class="word-iast">bhavaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: भवो (before अभावो, visarga becomes ओ)</div>
+  <p class="word-meaning lang-en">birth, coming into being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भव, उत्पत्ती</p>
+  <div class="word-usage">
+    <div class="deva">भवोऽभावौ जगतो गतिः।</div>
+    <div class="usage-iast">bhavo &#x27;bhāvau jagato gatiḥ.</div>
+    <div class="usage-meaning lang-en">Birth and non-being are the world&#x27;s course.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्पत्ती आणि अभाव ही जगाची गती आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभावः</span>
+    <span class="word-iast">abhāvaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular (अ-भाव)</span></div>
+  <div class="word-form">In this verse: अभावो (before भयम्, visarga becomes ओ)</div>
+  <p class="word-meaning lang-en">non-existence, absence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभाव</p>
+  <div class="word-usage">
+    <div class="deva">अभावो भावस्य विरहः।</div>
+    <div class="usage-iast">abhāvo bhāvasya virahaḥ.</div>
+    <div class="usage-meaning lang-en">Absence is the non-presence of being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभाव म्हणजे भावाचा अभाव.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भयम्</span>
+    <span class="word-iast">bhayam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">fear</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भय</p>
+  <div class="word-usage">
+    <div class="deva">भयं त्यक्त्वा कर्म कुरु।</div>
+    <div class="usage-iast">bhayaṁ tyaktvā karma kuru.</div>
+    <div class="usage-meaning lang-en">Act, abandoning fear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भय सोडून कर्म कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">पिता च माता च आगतौ।</div>
+    <div class="usage-iast">pitā ca mātā ca āgatau.</div>
+    <div class="usage-meaning lang-en">Father and mother have come.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वडील आणि आई आले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभय</span>
+    <span class="word-iast">abhaya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular (अ + भय)</span></div>
+  <div class="word-form">In this verse: अभयम्</div>
+  <p class="word-meaning lang-en">fearlessness, absence of fear</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्भयता, अभय</p>
+  <div class="word-usage">
+    <div class="deva">अभयं सर्वेभ्यः ददाति राजा।</div>
+    <div class="usage-iast">abhayaṁ sarvebhyaḥ dadāti rājā.</div>
+    <div class="usage-meaning lang-en">The king grants fearlessness to all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा सर्वांना अभय देतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, precisely (&quot;fearlessness too&quot;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर, च (&quot;अभयसुद्धा&quot;)</p>
+  <div class="word-usage">
+    <div class="deva">सः एव मम मित्रम्।</div>
+    <div class="usage-iast">saḥ eva mama mitram.</div>
+    <div class="usage-meaning lang-en">He indeed is my friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तोच माझा मित्र आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Lord now turns inward: all states of mind and heart — buddhi (intellect), jñāna (wisdom), kṣamā (forgiveness), satya (truth), dama (self-restraint), śama (calmness), and equally sukha-duḥkha (pleasure-pain), bhaya-abhaya (fear-fearlessness) — are bhāvas arising from Him. Even opposites proceed from the One. The devotee who grasps this stops dividing the world into &#x27;divine&#x27; and &#x27;un-divine&#x27; experiences and learns to see the Lord&#x27;s hand in every mood.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आता भगवंत अंतर्मुख होतात: मनाची आणि हृदयाची सर्व अवस्था — बुद्धी, ज्ञान, क्षमा, सत्य, दम, शम, आणि तितकेच सुख-दुःख, भय-अभय — ही त्यांच्यापासून उद्भवणारी भावे आहेत. विरुद्धेही एकाकडूनच येतात. हे ज्याला कळते तो भक्त जगाचे &#x27;दैवी&#x27; आणि &#x27;अदैवी&#x27; अनुभव असे विभाजन थांबवतो आणि प्रत्येक मनोवृत्तीत भगवंताचा हात पाहायला शिकतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda treats the two verses as a catalogue of the mind&#x27;s entire furniture: intellect, wisdom, forgiveness, truth, self-restraint, calm — and equally pleasure, pain, fear, and their opposites. All are bhāvas, modes of prakṛti, and all proceed from the Lord. The seeker learns to watch them all as His play, neither clinging to the pleasant nor fleeing the painful.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद या दोन श्लोकांना मनाच्या संपूर्ण साहित्याची यादी मानतात: बुद्धी, ज्ञान, क्षमा, सत्य, दम, शम — आणि तितकेच सुख, दुःख, भय आणि त्यांचे विरुद्ध. सर्व भाव आहेत, प्रकृतीचे प्रकार, आणि सर्व भगवंतापासून येतात. साधकाने त्या सर्वांना त्यांची लीला म्हणून पाहायला शिकावे — सुखाला चिकटून न राहता, दुःखापासून पळून न जाता.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda emphasizes matta eva — &#x27;from Me alone&#x27;: every disposition of every living being, good or bad, is an energy of Kṛṣṇa. The devotee therefore cultivates the divine qualities — ahiṁsā, samatā, tuṣṭi, kṣamā, satya — and gives up their opposites, knowing both come from the Lord but only the divine ones lead back to Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद &#x27;मत्त एव&#x27; — &#x27;माझ्यापासूनच&#x27; — वर भर देतात: प्रत्येक जीवाची प्रत्येक वृत्ती, चांगली किंवा वाईट, ही कृष्णाचीच शक्ती आहे. म्हणून भक्त दैवी गुणांची — अहिंसा, समता, तुष्टी, क्षमा, सत्य — जोपासना करतो आणि त्यांच्या विरुद्धांचा त्याग करतो; दोन्ही भगवंतापासून येतात हे जाणून, पण केवळ दैवी गुणच त्यांच्याकडे परत नेतात.</p></div></div><div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara reads the list as proving that the jīva&#x27;s entire inner life — cognitive, ethical, and emotional — is not self-caused but proceeds from Īśvara. Buddhi, jñāna, kṣamā, satya are the Lord&#x27;s manifestations in the antaḥkaraṇa; even sukha-duḥkha and bhaya-abhaya, though experienced through karma, ultimately originate from Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य या यादीला जीवाचे संपूर्ण आंतरिक जीवन — बौद्धिक, नैतिक आणि भावनिक — हे स्वतःहून उत्पन्न न होता ईश्वरापासून येते याचा पुरावा मानतात. बुद्धी, ज्ञान, क्षमा, सत्य ही अंतःकरणातील भगवंतांचीच रूपे आहेत; सुख-दुःख आणि भय-अभय कर्मातून अनुभवली जात असली तरी अंतिमतः त्यांच्यापासूनच उत्पन्न होतात.</p></div></div>
+
+<div class="pagenav"><a href="verse-3.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 3</div></a><a class="next" href="verse-5.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 5</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

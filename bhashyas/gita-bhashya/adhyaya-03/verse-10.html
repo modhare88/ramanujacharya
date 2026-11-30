@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Karma Yoga 10 — Rāmānujācārya: “सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 3 — Karma Yoga 10 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Karma Yoga</a><span>&rsaquo;</span><span class="here">Verse 10</span>
+</div>
+<h1>Verse 10</h1>
+<p class="meta">Adhyāya 3 — Karma Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — तृतीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः।<br>अनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक्॥१०॥</div>
+  <div class="verse-iast">sahayajñāḥ prajāḥ sṛṣṭvā purovāca prajāpatiḥ.<br>anena prasaviṣyadhvam eṣa vo &#x27;stv iṣṭakāmadhuk..10..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सहयज्ञाः प्रजाः सृष्ट्वा पुरा उवाच प्रजापतिः।<br>अनेन प्रसविष्यध्वम् एषः वः अस्तु इष्टकामधुक्॥</div><div class="vig-iast">sahayajñāḥ prajāḥ sṛṣṭvā purā uvāca prajāpatiḥ.<br>anena prasaviṣyadhvam eṣaḥ vaḥ astu iṣṭakāmadhuk..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Having created mankind together with yajña, Prajāpati said of old: &#x27;By this shall you multiply; let this be your wish-yielding cow.&#x27;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>यज्ञासह प्रजांची सृष्टी करून प्रजापती पूर्वी म्हणाला: &#x27;याने तुम्ही वृद्धिंगत व्हा; हा तुमचा इच्छित कामधेनू होवो.&#x27;</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-03/verse-10.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">पतिं विश्वरस्य आत्मेश्वरम् (तै0 ना0 11।3) इत्यादिश्रुतेः निरुपाधिकः प्रजापतिशब्दः सर्वेश्वरं विश्वस्रष्टारं विश्वात्मानं परायणं नारायणम् आह पुरा सर्गकाले स भगवान् प्रजापतिः अनादिकालप्रवृत्ताचित्संसर्गविवशा उपसंहृतनामरूपविभागाः स्वस्मिन् प्रलीनाः सकलपुरुषार्थनर्हाः चेतनेतरकल्पाः प्रजाः समीक्ष्य परमकारुणिकः तदुज्जिजीवविषया स्वाराधनभूतयज्ञनिर्वृत्तये यज्ञैः सह ताः सृष्ट्वा एवम् उवाच अनेन यज्ञेन प्रसविष्यध्वम् आत्मनो वृद्धिं कुरुध्वम्। एष वो यज्ञः परमपुरुषार्थलक्षणमोक्षाख्यस्य कामस्य तदनुगुणानां च कामानां प्रपूरयिता भवतु।कथम्</div>
+  <div class="bhashya-iast">patiṃ viśvarasya ātmeśvaram (tai0 nā0 11 । 3) ityādiśruteḥ nirupādhikaḥ prajāpatiśabdaḥ sarveśvaraṃ viśvasraṣṭāraṃ viśvātmānaṃ parāyaṇaṃ nārāyaṇam āha purā sargakāle sa bhagavān prajāpatiḥ anādikālapravṛttācitsaṃsargavivaśā upasaṃhṛtanāmarūpavibhāgāḥ svasmin pralīnāḥ sakalapuruṣārthanarhāḥ cetanetarakalpāḥ prajāḥ samīkṣya paramakāruṇikaḥ tadujjijīvaviṣayā svārādhanabhūtayajñanirvṛttaye yajñaiḥ saha tāḥ sṛṣṭvā evam uvāca anena yajñena prasaviṣyadhvam ātmano vṛddhiṃ kurudhvam । eṣa vo yajñaḥ paramapuruṣārthalakṣaṇamokṣākhyasya kāmasya tadanuguṇānāṃ ca kāmānāṃ prapūrayitā bhavatu । katham</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>On the authority of śruti texts such as &#x27;the husband of the universe, the ruler of the self&#x27; (Taittirīya-Nārāyaṇa 11.3), the word &#x27;Prajāpati&#x27; without qualification denotes Nārāyaṇa — the Lord of all, the creator of the universe, the self of the universe, the supreme refuge. In ancient times, at the time of creation, that Lord Prajāpati — supremely compassionate — seeing the creatures who, helpless through beginningless contact with the unconscious (matter), had their distinctions of name and form withdrawn, were merged in Himself, were unfit for all human ends, and were as though unconscious — and desiring their revival — created them together with sacrifices, for the performance of sacrifice which is His worship, and spoke thus: &#x27;By this sacrifice you shall prosper; bring about the growth of the self. May this sacrifice of yours fulfill that desire called liberation, characterized as the supreme human end, as well as the desires conducive to it.&#x27; How (this comes about is explained next).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;विश्वाचा पती, आत्म्याचा ईश्वर&#x27; (तैत्तिरीय-नारायण 11.3) इत्यादि श्रुतींच्या आधारे &#x27;प्रजापति&#x27; हा शब्द निरुपाधिकपणे नारायणाचाच बोध करतो — सर्वेश्वर, विश्वस्रष्टा, विश्वात्मा, परायण. पुरातन काळी, सर्गकाळी, तो भगवान प्रजापति — परम कारुणिक — अनादि अचित्संसर्गामुळे विवश झालेल्या, नामरूपविभाग उपसंहृत झालेल्या, स्वतःमध्ये विलीन झालेल्या, सर्व पुरुषार्थांना अयोग्य अशा, अचेतनासारख्या प्रजांना पाहून आणि त्यांच्या पुनरुज्जीवनाची इच्छा बाळगून, त्यांची आराधना असलेल्या यज्ञाच्या निर्वाहासाठी त्यांना यज्ञांसह निर्माण करून असे म्हणाला: &#x27;या यज्ञाने तुम्ही समृद्ध व्हा; आत्म्याची वृद्धी करा. तुमचा हा यज्ञ परमपुरुषार्थलक्षण मोक्ष नावाच्या कामनेची आणि तिला अनुकूल कामनांची पूर्ती करो.&#x27; हे कसे (घडते ते पुढे सांगितले आहे).</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रजापति</span>
+    <span class="word-iast">prajāpati</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: प्रजापतिः</div>
+  <p class="word-meaning lang-en">Prajāpati, lord of creatures (here: Nārāyaṇa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रजापति (येथे: नारायण)</p>
+  <div class="word-usage">
+    <div class="deva">प्रजापतिः नारायण एव।</div>
+    <div class="usage-iast">prajāpatiḥ nārāyaṇa eva.</div>
+    <div class="usage-meaning lang-en">Prajāpati is Nārāyaṇa Himself.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रजापति हाच नारायण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निरुपाधिक</span>
+    <span class="word-iast">nirupādhika</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: निरुपाधिकः</div>
+  <p class="word-meaning lang-en">without qualification or limitation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निरुपाधिक, बिनशर्त</p>
+  <div class="word-usage">
+    <div class="deva">निरुपाधिकः प्रजापतिशब्दः नारायणम् आह।</div>
+    <div class="usage-iast">nirupādhikaḥ prajāpatiśabdaḥ nārāyaṇam āha.</div>
+    <div class="usage-meaning lang-en">The unqualified word &#x27;Prajāpati&#x27; denotes Nārāyaṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निरुपाधिक &#x27;प्रजापति&#x27; शब्द नारायणाचा बोध करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमकारुणिक</span>
+    <span class="word-iast">paramakāruṇika</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: परमकारुणिकः</div>
+  <p class="word-meaning lang-en">supremely compassionate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम कारुणिक, अत्यंत दयाळू</p>
+  <div class="word-usage">
+    <div class="deva">भगवान् परमकारुणिकः प्रजाः उज्जिजीवयिषति।</div>
+    <div class="usage-iast">bhagavān paramakāruṇikaḥ prajāḥ ujjijīvayiṣati.</div>
+    <div class="usage-meaning lang-en">The supremely compassionate Lord desires to revive creatures.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम कारुणिक भगवान प्रजांना पुनरुज्जीवित करू इच्छितो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उज्जिजीवयिषा</span>
+    <span class="word-iast">ujjijīvayiṣā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine (desiderative noun, √jīv)</span></div>
+  <div class="word-form">In this verse: तदुज्जिजीवविषया</div>
+  <p class="word-meaning lang-en">desire to revive, bring back to life</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुनरुज्जीवनाची इच्छा</p>
+  <div class="word-usage">
+    <div class="deva">परमकारुणिकस्य उज्जिजीवयिषा जगत्कारणम्।</div>
+    <div class="usage-iast">paramakāruṇikasya ujjijīvayiṣā jagatkāraṇam.</div>
+    <div class="usage-meaning lang-en">The supremely compassionate One&#x27;s desire to revive is the cause of the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम कारुणिकाची पुनरुज्जीवनाची इच्छा हेच जगाचे कारण आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Prajāpati is identified without qualification with Nārāyaṇa Himself on śruti authority — the creator is the Supreme Person, moved by supreme compassion to revive jīvas dissolved in pralaya. Sacrifice is defined from the outset as svārādhana, His worship, so that the entire karma-kāṇḍa becomes a theology of grace rather than mechanical ritualism. Creation itself is an act of divine compassion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रजापतीची श्रुतिप्रमाणाने निरुपाधिकपणे साक्षात नारायणाशी ओळख पटवली आहे — स्रष्टा हाच परमपुरुष आहे, जो प्रलयात विलीन झालेल्या जीवांना पुनरुज्जीवित करण्यासाठी परमकारुणेने प्रेरित झाला. यज्ञाची व्याख्याच स्वाराधना — त्यांची आराधना — म्हणून केली आहे, ज्यामुळे संपूर्ण कर्मकांड यांत्रिक विधिवाद न राहता कृपेचे तत्त्वज्ञान बनते. सृष्टीच ही दैवी करुणेची कृती आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सहयज्ञाः</span>
+    <span class="word-iast">sahayajñāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, accusative plural (सह-यज्ञ)</span></div>
+  
+  <p class="word-meaning lang-en">together with sacrifice</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञासह</p>
+  <div class="word-usage">
+    <div class="deva">सहयज्ञाः प्रजाः सृष्टाः।</div>
+    <div class="usage-iast">sahayajñāḥ prajāḥ sṛṣṭāḥ.</div>
+    <div class="usage-meaning lang-en">Creatures were created together with sacrifice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञासह प्रजा निर्माण झाल्या.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रजाः</span>
+    <span class="word-iast">prajāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, accusative plural</span></div>
+  
+  <p class="word-meaning lang-en">creatures, mankind, progeny</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रजा, सृष्टी</p>
+  <div class="word-usage">
+    <div class="deva">प्रजाः पालयति राजा।</div>
+    <div class="usage-iast">prajāḥ pālayati rājā.</div>
+    <div class="usage-meaning lang-en">The king protects the subjects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा प्रजांचे रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सृष्ट्वा</span>
+    <span class="word-iast">sṛṣṭvā</span>
+  </div>
+  <div><span class="word-grammar">absolutive of √सृज्</span></div>
+  
+  <p class="word-meaning lang-en">having created, having emitted</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्माण करून</p>
+  <div class="word-usage">
+    <div class="deva">जगत् सृष्ट्वा विरराम।</div>
+    <div class="usage-iast">jagat sṛṣṭvā virarāma.</div>
+    <div class="usage-meaning lang-en">Having created the world, he rested.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग निर्माण करून तो थांबला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरोवाच</span>
+    <span class="word-iast">purovāca</span>
+  </div>
+  <div><span class="word-grammar">compound of पुरा + उवाच (verb √वच्, perfect 3rd singular)</span></div>
+  
+  <p class="word-meaning lang-en">said of old</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्वी म्हणाला</p>
+  <div class="word-usage">
+    <div class="deva">पुरोवाच मुनिः।</div>
+    <div class="usage-iast">purovāca muniḥ.</div>
+    <div class="usage-meaning lang-en">The sage said of old.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनी पूर्वी म्हणाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरा</span>
+    <span class="word-iast">purā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (temporal adverb)</span></div>
+  
+  <p class="word-meaning lang-en">formerly, of old</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्वी</p>
+  <div class="word-usage">
+    <div class="deva">पुरा अत्र राजा अवसत्।</div>
+    <div class="usage-iast">purā atra rājā avasat.</div>
+    <div class="usage-meaning lang-en">Formerly a king lived here.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्वी येथे राजा राहत होता.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वच्</span>
+    <span class="word-iast">vac</span>
+  </div>
+  <div><span class="word-grammar">verb, root √वच् (to speak), perfect (lit), 3rd person singular</span></div>
+  <div class="word-form">In this verse: उवाच</div>
+  <p class="word-meaning lang-en">said, spoke</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणाला</p>
+  <div class="word-usage">
+    <div class="deva">गुरुः शिष्यम् उवाच।</div>
+    <div class="usage-iast">guruḥ śiṣyam uvāca.</div>
+    <div class="usage-meaning lang-en">The teacher spoke to the pupil.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरू शिष्याला म्हणाले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रजापतिः</span>
+    <span class="word-iast">prajāpatiḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">Prajāpati, the Lord of creatures (Brahmā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रजापती (ब्रह्मदेव)</p>
+  <div class="word-usage">
+    <div class="deva">प्रजापतिः सृष्टिकर्ता।</div>
+    <div class="usage-iast">prajāpatiḥ sṛṣṭikartā.</div>
+    <div class="usage-meaning lang-en">Prajāpati is the creator.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रजापती सृष्टीकर्ता आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun (demonstrative), instrumental singular</span></div>
+  <div class="word-form">In this verse: अनेन</div>
+  <p class="word-meaning lang-en">by this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याने</p>
+  <div class="word-usage">
+    <div class="deva">अनेन उपायेन कार्यं सिद्ध्यति।</div>
+    <div class="usage-iast">anena upāyena kāryaṁ siddhyati.</div>
+    <div class="usage-meaning lang-en">By this means the work succeeds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या उपायाने काम सिद्ध होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रसविष्यध्वम्</span>
+    <span class="word-iast">prasaviṣyadhvam</span>
+  </div>
+  <div><span class="word-grammar">verb, प्र-√सू, benedictive (āśir-liṅ) 2nd person plural</span></div>
+  
+  <p class="word-meaning lang-en">may you multiply, may you prosper and increase</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुम्ही वृद्धिंगत व्हा</p>
+  <div class="word-usage">
+    <div class="deva">प्रसविष्यध्वं प्रजाः।</div>
+    <div class="usage-iast">prasaviṣyadhvaṁ prajāḥ.</div>
+    <div class="usage-meaning lang-en">May you creatures multiply.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे प्रजांनो, तुम्ही वाढा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar">pronoun (demonstrative), masculine nominative singular</span></div>
+  <div class="word-form">In this verse: एषः</div>
+  <p class="word-meaning lang-en">this (one)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा</p>
+  <div class="word-usage">
+    <div class="deva">एषः मम भ्राता अस्ति।</div>
+    <div class="usage-iast">eṣaḥ mama bhrātā asti.</div>
+    <div class="usage-meaning lang-en">This is my brother.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा माझा भाऊ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युष्मद्</span>
+    <span class="word-iast">yuṣmad</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 2nd person, dative plural</span></div>
+  <div class="word-form">In this verse: वः</div>
+  <p class="word-meaning lang-en">for you (all)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुम्हाला</p>
+  <div class="word-usage">
+    <div class="deva">इदं धनं वः ददामि।</div>
+    <div class="usage-iast">idaṁ dhanaṁ vaḥ dadāmi.</div>
+    <div class="usage-meaning lang-en">I give this wealth to you.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी तुम्हाला हे धन देतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अस् (to be), imperative, 3rd person singular</span></div>
+  <div class="word-form">In this verse: अस्तु</div>
+  <p class="word-meaning lang-en">let it be</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असो</p>
+  <div class="word-usage">
+    <div class="deva">सर्वेषां कल्याणम् अस्तु।</div>
+    <div class="usage-iast">sarveṣāṁ kalyāṇam astu.</div>
+    <div class="usage-meaning lang-en">Let there be welfare for all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांचे कल्याण असो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इष्टकामधुक्</span>
+    <span class="word-iast">iṣṭakāmadhuk</span>
+  </div>
+  <div><span class="word-grammar">compound noun, feminine, nominative singular (इष्ट-काम-धुक्)</span></div>
+  <div class="word-form">In this verse: इष्टकामधुक् (final क् before vowel)</div>
+  <p class="word-meaning lang-en">the wish-yielding cow, milking desired objects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इष्टकामधेनू</p>
+  <div class="word-usage">
+    <div class="deva">इष्टकामधुग् गौः।</div>
+    <div class="usage-iast">iṣṭakāmadhug gauḥ.</div>
+    <div class="usage-meaning lang-en">The cow that yields desired objects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इच्छित देणारी गाय.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The cosmic charter: sacrifice and humanity were born together. Man was not made to exploit the world but to nourish it — and the world, nourished, nourishes him back. To live outside this reciprocity is to live against one&#x27;s own creation-story.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वैश्विक जाहीरनामा: यज्ञ आणि मानवता एकत्र जन्माला आले. मानव जगाचे शोषण करण्यासाठी नव्हे तर त्याचे पोषण करण्यासाठी निर्माण झाला — आणि पोषित झालेले जग त्याचेही पोषण करते. या परस्परते बाहेर जगणे म्हणजे स्वतःच्या उत्पत्तिकथेविरुद्ध जगणे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja sees the Lord as Prajāpati ordaining the reciprocal moral order: worship sustains the cosmos, and the cosmos sustains man. Yajña is not a bargain but the original constitution of the world.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुजांच्या मते प्रजापती रूपातील भगवंत परस्पर नैतिक व्यवस्था नेमतात: उपासना विश्वाचे धारण करते आणि विश्व मानवाचे धारण करते. यज्ञ हा सौदा नसून जगाची मूळ घटनाच आहे.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak reads this as the Vedic social contract: gods and men bound in mutual obligation through yajña. The Gītā, he argues, here grounds its ethics in the most ancient institution of Aryan life — sacrifice as the bond of society.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक याला वैदिक सामाजिक करार मानतात: यज्ञाद्वारे देव आणि मानव परस्पर बंधनात. गीता आपली नीतिमत्ता आर्य जीवनातील प्राचीनतम संस्थेत — समाजबंधन म्हणून यज्ञात — रुजवते, असे त्यांचे म्हणणे आहे.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvarī celebrates yajña as the kāmadhenu — the wish-yielding cow — given by Brahmā to mankind. Rightly performed sacrifice never impoverishes the giver; like the divine cow, it yields more than it is fed.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वरी यज्ञाचे कामधेनू — इच्छापूर्ती करणारी गाय — म्हणून कौतुक करते, जी ब्रह्मदेवाने मानवाला दिली. योग्य रीतीने केलेला यज्ञ देणाऱ्याला कधीही दीन करत नाही; दिव्य गायीप्रमाणे तो खाल्ल्यापेक्षा जास्त देतो.</p></div></div>
+
+<div class="pagenav"><a href="verse-9.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 9</div></a><a class="next" href="verse-11.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 11</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

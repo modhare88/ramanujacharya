@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 42 — Rāmānujācārya: “यामिमां पुष्पितां वाचं प्रवदन्त्यविपश्चितः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 42 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 42</span>
+</div>
+<h1>Verse 42</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">यामिमां पुष्पितां वाचं प्रवदन्त्यविपश्चितः।<br>वेदवादरताः पार्थ नान्यदस्तीति वादिनः॥४२॥</div>
+  <div class="verse-iast">yāmimāṁ puṣpitāṁ vācaṁ pravadantyavipaścitaḥ.<br>vedavādaratāḥ pārtha nānyadastīti vādinaḥ..42..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">याम् इमाम् पुष्पिताम् वाचम् प्रवदन्ति अविपश्चितः।<br>वेद वाद रताः पार्थ न अन्यत् अस्ति इति वादिनः॥</div><div class="vig-iast">yām imām puṣpitām vācam pravadanti avipaścitaḥ.<br>veda vāda ratāḥ pārtha na anyat asti iti vādinaḥ..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The undiscerning, who delight in the letter of the Veda, O Pārtha, utter this flowery speech, saying &#x27;there is nothing else.&#x27;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे पार्था, वेदवादात रमणारे अविवेकी ही पुष्पित वाणी बोलतात — &#x27;याशिवाय दुसरे काहीही नाही&#x27; असे म्हणणारे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-42.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">याम् इमां पुष्पितां पुष्पमात्रफलाम् आपातरमणीयां वाचम् अविपश्चितः अल्पज्ञा भोगैश्वर्यगतिं प्रति वर्तमानां प्रवदन्ति वेदवादरताः वेदेषु ये स्वर्गादिफलवादाः तेषु सक्ताः न अन्यद् अस्ति इति वादिनः तत्सङ्गातिरेकेण स्वर्गा देः अधिकं फलं न अन्यद् अस्ति इति वदन्तः। कामात्मानः कामप्रवणमनसः स्वर्गपराः स्वर्गपरायणाः स्वर्गादिफलावसाने पुन र्जन्मकर्मा ख्य फलप्रदां क्रियाविशेषबहुलां तत्त्वज्ञानरहिततया क्रियाविशेषप्रचुरां तेषां भोगैश्वर्यगतिं प्रति वर्तमानां याम् इमां वाचं ये प्रवदन्ति इति सम्बन्धः।</div>
+  <div class="bhashya-iast">yām imāṃ puṣpitāṃ puṣpamātraphalām āpātaramaṇīyāṃ vācam avipaścitaḥ alpajñā bhogaiśvaryagatiṃ prati vartamānāṃ pravadanti vedavādaratāḥ vedeṣu ye svargādiphalavādāḥ teṣu saktāḥ na anyad asti iti vādinaḥ tatsaṅgātirekeṇa svargā deḥ adhikaṃ phalaṃ na anyad asti iti vadantaḥ । kāmātmānaḥ kāmapravaṇamanasaḥ svargaparāḥ svargaparāyaṇāḥ svargādiphalāvasāne puna rjanmakarmā khya phalapradāṃ kriyāviśeṣabahulāṃ tattvajñānarahitatayā kriyāviśeṣapracurāṃ teṣāṃ bhogaiśvaryagatiṃ prati vartamānāṃ yām imāṃ vācaṃ ye pravadanti iti sambandhaḥ ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Which - this flowery speech - flowery means yielding only flowers as its fruit (pushpamatraphala), delightful at first sight (apataramaniya), current with respect to the attainment of enjoyment and lordship - the undiscerning, the ignorant (avipashchitah = alpajnah), utter. Delighting in talk about the Veda (vedavadaratah): attached to those statements in the Vedas about heaven and other fruits. Saying there is nothing else (nanyad astiti vadinah): saying that apart from attachment to that heaven, there is no greater fruit than heaven and the like. Kamatmanah: those whose minds are inclined to desire; svargaparah: devoted to heaven as the goal. The construction (anvaya) is: those who utter this speech of theirs, current with respect to the attainment of enjoyment and lordship, abounding in specific rites that yield as their fruit the well-known renewed birth and karma when the fruits of heaven and the like are exhausted, rich in specific rites because devoid of true knowledge.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जी - ही पुष्पित वाणी - पुष्पित म्हणजे जिचे फळ केवळ पुष्पच (पुष्पमात्रफला), प्रथमदर्शनी रमणीय (आपातरमणीया), भोग आणि ऐश्वर्य यांच्या प्राप्तीविषयी प्रवर्तणारी - अविवेकी, अल्पज्ञ (अविपश्चितः = अल्पज्ञाः), बोलतात. वेदवादरताः (वेदवादात रमणारे): वेदांत स्वर्गादी फळांविषयी जी वचने आहेत त्यांत आसक्त. नान्यदस्तीति वादिनः (दुसरे काही नाही असे म्हणणारे): त्या स्वर्गाच्या संगापलीकडे स्वर्गादींपेक्षा अधिक फळ दुसरे नाही असे म्हणणारे. कामात्मानः: कामाकडे झुकलेले मन ज्यांचे; स्वर्गपराः: स्वर्ग हेच परायण ज्यांचे. संबंध (अन्वय) असा: जे लोक भोगैश्वर्यप्राप्तीविषयी प्रवर्तणारी, स्वर्गादी फळे संपल्यावर पुनर्जन्म आणि कर्म या प्रसिद्ध फळांना देणाऱ्या क्रियाविशेषांनी भरलेली, तत्त्वज्ञानरहिततेमुळे क्रियाविशेषप्रचुर असलेली त्यांची ही वाणी बोलतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुष्पित</span>
+    <span class="word-iast">puṣpita</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine, accusative singular (puṣpa + ita)</span></div>
+  <div class="word-form">In this verse: पुष्पितां वाचम्</div>
+  <p class="word-meaning lang-en">flowery - showy but yielding only flowers, no fruit</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुष्पित - देखणी पण केवळ फुले देणारी, फळ न देणारी वाणी</p>
+  <div class="word-usage">
+    <div class="deva">पुष्पमात्रफलाम् आपातरमणीयां वाचम् अविपश्चितः प्रवदन्ति।</div>
+    <div class="usage-iast">puṣpamātraphalām āpātaramaṇīyāṃ vācam avipaścitaḥ pravadanti.</div>
+    <div class="usage-meaning lang-en">The undiscerning utter speech yielding only flowers as fruit, delightful at first sight.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविवेकी केवळ पुष्पेच फळ देणारी, प्रथमदर्शनी रमणीय अशी वाणी बोलतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अविपश्चित्</span>
+    <span class="word-iast">avipaścit</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative plural (a + vipaścit)</span></div>
+  <div class="word-form">In this verse: अविपश्चितः</div>
+  <p class="word-meaning lang-en">undiscerning, ignorant - glossed as alpajna, of little knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविवेकी, अज्ञानी - अल्पज्ञ अशी टीका</p>
+  <div class="word-usage">
+    <div class="deva">अविपश्चितः अल्पज्ञाः पुष्पितां वाचं प्रवदन्ति।</div>
+    <div class="usage-iast">avipaścitaḥ alpajñāḥ puṣpitāṃ vācaṃ pravadanti.</div>
+    <div class="usage-meaning lang-en">The undiscerning, the ignorant, utter the flowery speech.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविवेकी, अल्पज्ञ लोक पुष्पित वाणी बोलतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेदवादरत</span>
+    <span class="word-iast">vedavādarata</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative plural (tatpurusha)</span></div>
+  <div class="word-form">In this verse: वेदवादरताः</div>
+  <p class="word-meaning lang-en">delighting in talk about the Veda - its fruit-promising statements</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदवादात, त्यातील फळवचनांत रमणारे</p>
+  <div class="word-usage">
+    <div class="deva">वेदेषु ये स्वर्गादिफलवादाः तेषु सक्ताः वेदवादरताः।</div>
+    <div class="usage-iast">vedeṣu ye svargādiphalavādāḥ teṣu saktāḥ vedavādaratāḥ.</div>
+    <div class="usage-meaning lang-en">Those attached to the statements in the Vedas about heaven and other fruits delight in Veda-talk.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदांतील स्वर्गादी फळांच्या वचनांत आसक्त असलेले वेदवादात रमणारे होत.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Ramanuja&#x27;s target is precise: not the Veda itself but the ritualists who mistake its heaven-promising statements for the whole of its teaching - their flowery speech yields flowers, not fruit, because it is devoid of tattva-jnana. His gloss pushpamatraphala (fruiting only in flowers) turns the verse&#x27;s metaphor into a verdict on karma done for heaven: ornamental, transient, and productive of rebirth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुजांचे लक्ष्य अचूक आहे: वेद स्वतः नव्हे, तर त्यातील स्वर्गाचे आश्वासन देणारी वचने हेच संपूर्ण शिकवण मानणारे कर्मकांडी - त्यांची पुष्पित वाणी फुले देते, फळ नाही, कारण ती तत्त्वज्ञानरहित आहे. त्यांची पुष्पमात्रफला ही टीका श्लोकाच्या रूपकाला स्वर्गासाठी केलेल्या कर्मावरील निकालात बदलते: शोभिवंत, क्षणिक आणि पुनर्जन्म देणारे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun, feminine, accusative singular</span></div>
+  <div class="word-form">In this verse: याम्</div>
+  <p class="word-meaning lang-en">which (feminine object)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जी (स्त्रीलिंगी)</p>
+  <div class="word-usage">
+    <div class="deva">यां विद्यां पठसि तां स्मर।</div>
+    <div class="usage-iast">yāṁ vidyāṁ paṭhasi tāṁ smara.</div>
+    <div class="usage-meaning lang-en">Remember the knowledge which you study.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जी विद्या तू शिकतोस ती लक्षात ठेव.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, feminine, accusative singular</span></div>
+  <div class="word-form">In this verse: इमाम्</div>
+  <p class="word-meaning lang-en">this (feminine object)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही (स्त्रीलिंगी)</p>
+  <div class="word-usage">
+    <div class="deva">इमां विद्यां न त्यज।</div>
+    <div class="usage-iast">imāṁ vidyāṁ na tyaja.</div>
+    <div class="usage-meaning lang-en">Do not abandon this knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही विद्या सोडू नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुष्पिताम्</span>
+    <span class="word-iast">puṣpitām</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">flowery, blossoming (speech)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुष्पित, फुललेली (वाणी)</p>
+  <div class="word-usage">
+    <div class="deva">पुष्पितां वाचं त्यज।</div>
+    <div class="usage-iast">puṣpitāṁ vācaṁ tyaja.</div>
+    <div class="usage-meaning lang-en">Abandon flowery speech.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुष्पित वाणी सोड.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाचम्</span>
+    <span class="word-iast">vācam</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">speech, word</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणी, वचन</p>
+  <div class="word-usage">
+    <div class="deva">मधुरां वाचं वद।</div>
+    <div class="usage-iast">madhurāṁ vācaṁ vada.</div>
+    <div class="usage-meaning lang-en">Speak sweet speech.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोड वाणी बोल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रवदन्ति</span>
+    <span class="word-iast">pravadanti</span>
+  </div>
+  <div><span class="word-grammar">verb, प्र-√वद्, present 3rd person plural</span></div>
+  
+  <p class="word-meaning lang-en">they proclaim, declare</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सांगतात</p>
+  <div class="word-usage">
+    <div class="deva">ते पुष्पितां वाचं प्रवदन्ति।</div>
+    <div class="usage-iast">te puṣpitāṁ vācaṁ pravadanti.</div>
+    <div class="usage-meaning lang-en">They proclaim flowery speech.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते पुष्पित वाणी सांगतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अविपश्चितः</span>
+    <span class="word-iast">avipaścitaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">undiscerning, unwise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविवेकी</p>
+  <div class="word-usage">
+    <div class="deva">अविपश्चितः मोहं यान्ति।</div>
+    <div class="usage-iast">avipaścitaḥ mohaṁ yānti.</div>
+    <div class="usage-meaning lang-en">The undiscerning fall into delusion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविवेकी मोहात पडतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेदवादरताः</span>
+    <span class="word-iast">vedavādaratāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">delighting in Vedic letter-lore, engrossed in Vedic texts</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदवादात रमणारे</p>
+  <div class="word-usage">
+    <div class="deva">वेदवादरताः स्वर्गं कामयन्ते।</div>
+    <div class="usage-iast">vedavādaratāḥ svargaṁ kāmayante.</div>
+    <div class="usage-meaning lang-en">Those engrossed in Vedic texts desire heaven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदवादात रमणारे स्वर्गाची इच्छा करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेद</span>
+    <span class="word-iast">veda</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the Veda, sacred knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेद</p>
+  <div class="word-usage">
+    <div class="deva">वेदो धर्ममूलम् इति स्मृतिः।</div>
+    <div class="usage-iast">vedo dharmamūlam iti smṛtiḥ.</div>
+    <div class="usage-meaning lang-en">Tradition says the Veda is the root of dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेद हेच धर्माचे मूळ आहे असे स्मृती सांगते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाद</span>
+    <span class="word-iast">vāda</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">discourse, doctrine, contention</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाद, सिद्धान्त, चर्चा</p>
+  <div class="word-usage">
+    <div class="deva">शास्त्रे वादो ज्ञानवृद्धये।</div>
+    <div class="usage-iast">śāstre vādo jñānavṛddhaye.</div>
+    <div class="usage-meaning lang-en">Debate in scripture serves the growth of knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शास्त्रातील वाद ज्ञानवृद्धीसाठी असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रत</span>
+    <span class="word-iast">rata</span>
+  </div>
+  <div><span class="word-grammar">adjective, past participle of √रम् (to delight), masculine nominative plural</span></div>
+  <div class="word-form">In this verse: रताः</div>
+  <p class="word-meaning lang-en">delighting in, devoted to, engrossed in</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रमलेले, आसक्त, गुंग झालेले</p>
+  <div class="word-usage">
+    <div class="deva">वेदवादे रता मूढाः फलं न विन्दन्ति।</div>
+    <div class="usage-iast">vedavāde ratā mūḍhāḥ phalaṁ na vindanti.</div>
+    <div class="usage-meaning lang-en">Fools engrossed in Vedic verbiage do not find the fruit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेदवादात गुंग झालेले मूढ फळ मिळवत नाहीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पार्थ</span>
+    <span class="word-iast">pārtha</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, vocative singular (son of Pṛthā)</span></div>
+  
+  <p class="word-meaning lang-en">O Pārtha (Arjuna)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे पार्था (अर्जुना)</p>
+  <div class="word-usage">
+    <div class="deva">पार्थ, सत्यं वद सदा।</div>
+    <div class="usage-iast">pārtha, satyaṁ vada sadā.</div>
+    <div class="usage-meaning lang-en">O Pārtha, always speak the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे पार्था, नेहमी सत्य बोल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (negation)</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानी मिथ्या न भाषते।</div>
+    <div class="usage-iast">jñānī mithyā na bhāṣate.</div>
+    <div class="usage-meaning lang-en">The wise man does not speak falsely.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी असत्य बोलत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्य</span>
+    <span class="word-iast">anya</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: अन्यत्</div>
+  <p class="word-meaning lang-en">other, another, different</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर, दुसरे</p>
+  <div class="word-usage">
+    <div class="deva">धर्माद् अन्यत् सुखं नास्ति।</div>
+    <div class="usage-iast">dharmād anyat sukhaṁ nāsti.</div>
+    <div class="usage-meaning lang-en">There is no happiness other than dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माव्यतिरिक्त दुसरे सुख नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अस् (to be), present 3rd person singular</span></div>
+  <div class="word-form">In this verse: अस्ति</div>
+  <p class="word-meaning lang-en">is, exists</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानम् एव मोक्षहेतुः अस्ति।</div>
+    <div class="usage-iast">jñānam eva mokṣahetuḥ asti.</div>
+    <div class="usage-meaning lang-en">Knowledge alone is the cause of liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान हेच मोक्षाचे कारण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">thus, so (marks quotation or conclusion)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे, म्हणून (उद्धरण दर्शवते)</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं वद इति गुरुरुवाच।</div>
+    <div class="usage-iast">satyaṁ vada iti gururuvāca.</div>
+    <div class="usage-meaning lang-en">The teacher said: &#x27;Speak the truth.&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु म्हणाले: &#x27;सत्य बोल.&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वादिनः</span>
+    <span class="word-iast">vādinaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun (agent), masculine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">asserters, those who declare</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणणारे, प्रतिपादणारे</p>
+  <div class="word-usage">
+    <div class="deva">वादिनः वदन्ति।</div>
+    <div class="usage-iast">vādinaḥ vadanti.</div>
+    <div class="usage-meaning lang-en">The asserters declare.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रतिपादक सांगतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>पुष्पितां वाचम् — &#x27;flowery speech&#x27;: the Veda&#x27;s promises of heaven, beautiful and sweet-smelling, but bearing no fruit of liberation. The अविपश्चितः — the undiscerning — mistake the flower for the fruit and declare नान्यदस्ति, &#x27;there is nothing else.&#x27; The verse is the Gītā&#x27;s warning against religious consumerism: scripture used as a catalogue of rewards becomes a cage of rewards.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पुष्पितां वाचम् — &#x27;पुष्पित वाणी&#x27;: स्वर्गाची वेदाची आश्वासने, सुंदर आणि सुगंधी, पण मोक्षाचे फळ न देणारी. अविपश्चितः — अविवेकी — फुलालाच फळ समजतात आणि नान्यदस्ति, &#x27;दुसरे काहीही नाही&#x27; असे घोषित करतात. श्लोक धार्मिक उपभोक्तावादाविरुद्ध गीतेचा इशारा आहे: बक्षिसांची सूची म्हणून वापरलेले शास्त्र बक्षिसांचाच पिंजरा बनते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja is unsparing toward the वेदवादरताः — those &#x27;delighting in the letter of the Veda&#x27; who mistake heaven for the goal. The Veda&#x27;s flowery promises, he says, are like a mother&#x27;s lullaby: true, but meant to lead the child onward, not to be mistaken for the destination.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज वेदवादरताः बद्दल निर्दय आहेत — जे &#x27;वेदाच्या अक्षरात रमणारे&#x27; स्वर्गालाच ध्येय समजतात. वेदाची पुष्पित आश्वासने, ते म्हणतात, आईच्या अंगाईसारखी आहेत: खरी, पण बाळाला पुढे नेण्यासाठी, मुक्काम समजण्यासाठी नव्हे.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar mocks the पुष्पितां वाचम् — &#x27;flowery speech&#x27; — with a gardener&#x27;s eye: flowers are beautiful but bear no fruit. Those intoxicated by Vedic promises of heaven are like men who eat the menu instead of the meal; the words are sweet, the hunger remains.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर पुष्पितां वाचम् — &#x27;पुष्पित वाणी&#x27; — ची माळ्याच्या दृष्टीने थट्टा करतात: फुले सुंदर असतात पण फळ देत नाहीत. स्वर्गाच्या वैदिक आश्वासनांनी धुंद झालेले हे मेनू खाणाऱ्या माणसांसारखे आहेत; शब्द गोड आहेत, भूक कायम आहे.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda wielded this verse against mercenary religion: those who use scripture as a bargain-counter — so much ritual for so much heaven — are अविपश्चितः, &#x27;undiscerning.&#x27; True religion begins where bargaining ends; the Gītā&#x27;s God is not a shopkeeper.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांनी हा श्लोक भाडोत्री धर्माविरुद्ध वापरला: जे शास्त्राचा सौदेबाजीचा कट्टा म्हणून वापर करतात — इतक्या विधीसाठी इतका स्वर्ग — ते अविपश्चितः, &#x27;अविवेकी&#x27; आहेत. खरी धर्मभावना सौदेबाजी जिथे संपते तिथे सुरू होते; गीतेचा देव दुकानदार नाही.</p></div></div>
+
+<div class="pagenav"><a href="verse-41.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 41</div></a><a class="next" href="verse-43.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 43</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 17 — Rāmānujācārya: “अविनाशि तु तद्विद्धि येन सर्वमिदं ततम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 17 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 17</span>
+</div>
+<h1>Verse 17</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">अविनाशि तु तद्विद्धि येन सर्वमिदं ततम्।<br>विनाशमव्ययस्यास्य न कश्चित्कर्तुमर्हति॥१७॥</div>
+  <div class="verse-iast">avināśi tu tadviddhi yena sarvamidaṁ tatam.<br>vināśamavyayasyāsya na kaścitkartumarhati..17..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अविनाशि तु तत् विद्धि येन सर्वम् इदम् ततम्।<br>विनाशम् अव्ययस्य अस्य न कश्चित् कर्तुम् अर्हति॥</div><div class="vig-iast">avināśi tu tat viddhi yena sarvam idam tatam.<br>vināśam avyayasya asya na kaścit kartum arhati..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Know that to be indestructible by which all this is pervaded. No one can bring about the destruction of this imperishable.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्याने हे सर्व (जग) व्यापले आहे ते अविनाशी आहे असे जाण. या अव्ययाचा (अविनाशाचा) विनाश कोणीही करू शकत नाही.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-17.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">तद् आत्मतत्त्वम् अविनाशि इति विद्धि येन आत्मतत्त्वेन चेतनेन तद्व्यतिरिक्तम् इदम् अचेतनतत्त्वं सर्वं ततं व्याप्तम्। व्यापकत्वेन निरतिशयसूक्ष्मत्वाद् आत्मनो विनाशानर्हस्य तद्व्यतिरिक्तो न कश्चित् पदार्थो विनाशं कर्तुम् अर्हति तद्व्याप्यतया तस्मात् स्थूलत्वात्। नाशकं हि शस्त्रं जलाग्निवाय्वादिकं नाश्यं व्याप्य शिथिलीकरोति। मुद्गरादयः अपि हि वेगवत्संयोगेन वायुम् उत्पाद्य तद्द्वारेण नाशयन्ति अत आत्मतत्त्वम् अविनाशि। देहानां तु विनाशित्वम् एव स्वभाव इत्याह</div>
+  <div class="bhashya-iast">tad ātmatattvam avināśi iti viddhi yena ātmatattvena cetanena tadvyatiriktam idam acetanatattvaṃ sarvaṃ tataṃ vyāptam । vyāpakatvena niratiśayasūkṣmatvād ātmano vināśānarhasya tadvyatirikto na kaścit padārtho vināśaṃ kartum arhati tadvyāpyatayā tasmāt sthūlatvāt । nāśakaṃ hi śastraṃ jalāgnivāyvādikaṃ nāśyaṃ vyāpya śithilīkaroti । mudgarādayaḥ api hi vegavatsaṃyogena vāyum utpādya taddvāreṇa nāśayanti ata ātmatattvam avināśi । dehānāṃ tu vināśitvam eva svabhāva ityāha</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Know that principle of the self (ātmatattva) to be indestructible — that conscious principle of the self by which all this unconscious principle, distinct from it, is pervaded and spread through. Because of its all-pervadingness, the self is of unsurpassed subtlety and hence incapable of destruction; no substance other than it can effect its destruction, since whatever is pervaded by it is grosser than it. For a destroying agent — sword, water, fire, wind and the like — destroys by pervading the object to be destroyed and loosening it. Even hammers and the like destroy only by producing wind through forceful impact and thereby (destroying). Therefore the principle of the self is indestructible. But destructibility is just the nature of bodies — as He says (in the next verse).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ते आत्मतत्त्व अविनाशी आहे असे जाण — ज्या चेतन आत्मतत्त्वाने त्याहून भिन्न असलेले हे सर्व अचेतन तत्त्व व्यापलेले आणि पसरलेले आहे. सर्वव्यापक असल्यामुळे आत्मा अतुलनीय सूक्ष्म आहे आणि म्हणून विनाशास पात्र नाही; त्याहून भिन्न असा कोणताही पदार्थ त्याचा विनाश करू शकत नाही, कारण त्याने व्यापलेले (सर्व) त्याहून स्थूल असते. कारण नाश करणारे साधन — शस्त्र, जल, अग्नी, वायू इत्यादी — नाश्य वस्तूत प्रवेश करून तिला शिथिल करूनच नाश करते. मुद्गरादीही वेगवान संयोगाने वायू उत्पन्न करून त्याद्वारेच नाश करतात. म्हणून आत्मतत्त्व अविनाशी आहे. पण देहांचे विनाशित्व हाच स्वभाव आहे — असे ते (पुढील श्लोकात) म्हणतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मतत्त्व</span>
+    <span class="word-iast">ātmatattva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: आत्मतत्त्वम्</div>
+  <p class="word-meaning lang-en">the principle of the self, the self as a real principle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मतत्त्व, आत्मा हे एक सत्य तत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">तद् आत्मतत्त्वम् अविनाशि इति विद्धि</div>
+    <div class="usage-iast">tad ātmatattvam avināśi iti viddhi</div>
+    <div class="usage-meaning lang-en">Know that principle of the self to be indestructible.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते आत्मतत्त्व अविनाशी आहे असे जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निरतिशयसूक्ष्मत्व</span>
+    <span class="word-iast">niratiśayasūkṣmatva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, ablative singular</span></div>
+  <div class="word-form">In this verse: निरतिशयसूक्ष्मत्वाद्</div>
+  <p class="word-meaning lang-en">unsurpassed subtlety</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अतुलनीय सूक्ष्मता</p>
+  <div class="word-usage">
+    <div class="deva">व्यापकत्वेन निरतिशयसूक्ष्मत्वाद् आत्मनो विनाशानर्हस्य</div>
+    <div class="usage-iast">vyāpakatvena niratiśayasūkṣmatvād ātmano vināśānarhasya</div>
+    <div class="usage-meaning lang-en">The self, being unsurpassably subtle by virtue of its all-pervasiveness, is not liable to destruction.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वव्यापकत्वामुळे अतुलनीय सूक्ष्म असलेला आत्मा विनाशास पात्र नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यापक</span>
+    <span class="word-iast">vyāpaka</span>
+  </div>
+  <div><span class="word-grammar">adjective/noun, neuter, instrumental singular</span></div>
+  <div class="word-form">In this verse: व्यापकत्वेन</div>
+  <p class="word-meaning lang-en">pervader, all-pervading</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापक, सर्वत्र पसरणारा</p>
+  <div class="word-usage">
+    <div class="deva">येन आत्मतत्त्वेन चेतनेन सर्वं ततं व्याप्तम्</div>
+    <div class="usage-iast">yena ātmatattvena cetanena sarvaṁ tataṁ vyāptam</div>
+    <div class="usage-meaning lang-en">By which conscious principle of the self all is spread through and pervaded.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्या चेतन आत्मतत्त्वाने हे सर्व पसरलेले आणि व्यापलेले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नाशक</span>
+    <span class="word-iast">nāśaka</span>
+  </div>
+  <div><span class="word-grammar">noun (agent, √naś + aka), neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: नाशकं</div>
+  <p class="word-meaning lang-en">a destroying agent</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाश करणारे (साधन)</p>
+  <div class="word-usage">
+    <div class="deva">नाशकं हि शस्त्रं जलाग्निवाय्वादिकं नाश्यं व्याप्य शिथिलीकरोति</div>
+    <div class="usage-iast">nāśakaṁ hi śastraṁ jalāgnivāyvādikaṁ nāśyaṁ vyāpya śithilīkaroti</div>
+    <div class="usage-meaning lang-en">A destroying agent — sword, water, fire, wind and the like — destroys by pervading its object and loosening it.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाश करणारे साधन — शस्त्र, जल, अग्नी, वायू इत्यादी — नाश्य वस्तूत प्रवेश करून तिला शिथिल करूनच नाश करते.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>A signature Viśiṣṭādvaita argument: Rāmānuja proves the self&#x27;s imperishability almost physically — destruction requires the destroyer to pervade and disintegrate its object, but the self, being subtler than everything it pervades, cannot itself be pervaded by any grosser agent and therefore cannot be destroyed. The reasoning rests on two really distinct principles, the conscious and the unconscious (cetana and acetana tattvas) — the self is not an appearance but a real, eternal substance.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा वैशिष्ट्यपूर्ण विशिष्टाद्वैती युक्तिवाद आहे: रामानुज आत्म्याच्या अविनाशित्वाचे जवळजवळ भौतिक शास्त्रशुद्ध प्रतिपादन करतात — नाशासाठी नाशकाने नाश्य वस्तूत प्रवेश करून तिला विघटित करावे लागते; पण आत्मा ज्यांना व्यापतो त्यांहून सूक्ष्म असल्याने कोणत्याही स्थूल साधनाकडून तो व्यापलाच जाऊ शकत नाही, म्हणून त्याचा नाश होऊ शकत नाही. हा युक्तिवाद चेतन आणि अचेतन या दोन खऱ्या अर्थाने भिन्न तत्त्वांवर उभा आहे — आत्मा हा आभास नसून एक सत्य, नित्य द्रव्य आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अविनाशि</span>
+    <span class="word-iast">avināśi</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">indestructible, imperishable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविनाशी</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा अविनाशि।</div>
+    <div class="usage-iast">ātmā avināśi.</div>
+    <div class="usage-meaning lang-en">The Self is indestructible.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा अविनाशी आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (adversative)</span></div>
+  
+  <p class="word-meaning lang-en">but, on the other hand</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण, तर</p>
+  <div class="word-usage">
+    <div class="deva">अहं पठामि स तु खेलति।</div>
+    <div class="usage-iast">ahaṁ paṭhāmi sa tu khelati.</div>
+    <div class="usage-meaning lang-en">I study, but he plays.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी अभ्यास करतो, पण तो खेळतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, neuter nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते</p>
+  <div class="word-usage">
+    <div class="deva">तत् गृहं पुरातनम्।</div>
+    <div class="usage-iast">tat gṛhaṁ purātanam.</div>
+    <div class="usage-meaning lang-en">That house is old.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते घर जुने आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्धि</span>
+    <span class="word-iast">viddhi</span>
+  </div>
+  <div><span class="word-grammar">verb, √विद्, imperative 2nd person singular</span></div>
+  
+  <p class="word-meaning lang-en">know (thou)!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाण!</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं विद्धि।</div>
+    <div class="usage-iast">satyaṁ viddhi.</div>
+    <div class="usage-meaning lang-en">Know the truth!</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य जाण!</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">येन</span>
+    <span class="word-iast">yena</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun, neuter, instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">by which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याने</p>
+  <div class="word-usage">
+    <div class="deva">येन जगत् ततम्।</div>
+    <div class="usage-iast">yena jagat tatam.</div>
+    <div class="usage-meaning lang-en">By which the world is pervaded.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याने जग व्यापले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">adjective/pronoun, neuter accusative singular</span></div>
+  <div class="word-form">In this verse: सर्वम्</div>
+  <p class="word-meaning lang-en">all, everything</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं जगत् ईश्वरेण व्याप्तम्।</div>
+    <div class="usage-iast">sarvaṁ jagat īśvareṇa vyāptam.</div>
+    <div class="usage-meaning lang-en">All the world is pervaded by God.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व जग ईश्वराने व्यापलेले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, neuter, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">इदं क्षेत्रं विस्तीर्णम्।</div>
+    <div class="usage-iast">idaṁ kṣetraṁ vistīrṇam.</div>
+    <div class="usage-meaning lang-en">This field is vast.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे शेत विस्तीर्ण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ततम्</span>
+    <span class="word-iast">tatam</span>
+  </div>
+  <div><span class="word-grammar">past passive participle, √तन्, nominative singular neuter</span></div>
+  
+  <p class="word-meaning lang-en">pervaded, spread, extended</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापलेले</p>
+  <div class="word-usage">
+    <div class="deva">आकाशं सर्वत्र ततम्।</div>
+    <div class="usage-iast">ākāśaṁ sarvatra tatam.</div>
+    <div class="usage-meaning lang-en">Space is spread everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाश सर्वत्र व्यापलेले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विनाश</span>
+    <span class="word-iast">vināśa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: विनाशम्</div>
+  <p class="word-meaning lang-en">destruction</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विनाश</p>
+  <div class="word-usage">
+    <div class="deva">विनाशं कस्यापि न कुर्यात्।</div>
+    <div class="usage-iast">vināśaṁ kasyāpi na kuryāt.</div>
+    <div class="usage-meaning lang-en">One should cause no one&#x27;s destruction.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणाचाही विनाश करू नये.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अव्ययस्य</span>
+    <span class="word-iast">avyayasya</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of the imperishable, of the inexhaustible</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्ययाचा</p>
+  <div class="word-usage">
+    <div class="deva">अव्ययस्य नाशो नास्ति।</div>
+    <div class="usage-iast">avyayasya nāśo nāsti.</div>
+    <div class="usage-meaning lang-en">The imperishable has no destruction.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्ययाचा नाश नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine/neuter genitive singular</span></div>
+  <div class="word-form">In this verse: अस्य</div>
+  <p class="word-meaning lang-en">of this, its</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याचे</p>
+  <div class="word-usage">
+    <div class="deva">अस्य ग्रन्थस्य अर्थः गम्भीरः।</div>
+    <div class="usage-iast">asya granthasya arthaḥ gambhīraḥ.</div>
+    <div class="usage-meaning lang-en">The meaning of this book is profound.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या ग्रंथाचा अर्थ गंभीर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">negative particle</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">न चिन्तां कुरु।</div>
+    <div class="usage-iast">na cintāṁ kuru.</div>
+    <div class="usage-meaning lang-en">Do not worry.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चिंता करू नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar">pronoun किम् with indefinite particle चित्, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: कश्चित्</div>
+  <p class="word-meaning lang-en">someone, anyone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणीतरी</p>
+  <div class="word-usage">
+    <div class="deva">कश्चिद् आगच्छति द्वारम्।</div>
+    <div class="usage-iast">kaścid āgacchati dvāram.</div>
+    <div class="usage-meaning lang-en">Someone comes to the door.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणीतरी दारात येते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृ</span>
+    <span class="word-iast">kṛ</span>
+  </div>
+  <div><span class="word-grammar">infinitive of √कृ (to do)</span></div>
+  <div class="word-form">In this verse: कर्तुम्</div>
+  <p class="word-meaning lang-en">to do</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करण्यासाठी</p>
+  <div class="word-usage">
+    <div class="deva">कर्तुं शक्यं चेत् कुरु।</div>
+    <div class="usage-iast">kartuṁ śakyaṁ cet kuru.</div>
+    <div class="usage-meaning lang-en">If it can be done, do it.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करता येत असेल तर कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्हति</span>
+    <span class="word-iast">arhati</span>
+  </div>
+  <div><span class="word-grammar">verb, √अर्ह्, present 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">is able, can, ought (&#x27;no one can&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शकतो (कोणीही करू शकत नाही)</p>
+  <div class="word-usage">
+    <div class="deva">न कश्चित् कर्तुमर्हति।</div>
+    <div class="usage-iast">na kaścit kartumarhati.</div>
+    <div class="usage-meaning lang-en">No one is able to do it.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते कोणीही करू शकत नाही.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Know that to be indestructible by which all this is pervaded. The argument is simple and devastating: destruction requires something to be destroyed — but the pervading Reality has no outside, no second thing against which it could perish. You cannot kill space with a sword; you cannot kill the Self that holds the swordsman.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्याने हे सर्व व्यापले आहे ते अविनाशी आहे असे जाण. युक्तिवाद सोपा आणि निर्णायक आहे: नाशासाठी नष्ट होणारी गोष्ट हवी — पण व्यापणाऱ्या सत्तेला बाहेर नाही, दुसरी वस्तू नाही जिच्याविरुद्ध ती नष्ट होईल. तलवारीने आकाश मारता येत नाही; तलवारबाजाला धारण करणाऱ्या आत्म्याला मारता येत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda drew from this verse the logic of fearlessness: that which pervades all cannot be destroyed by any, for destruction needs a second thing to act upon the first. To know oneself as the pervading Reality, he taught, is to become fearless — what can the all-pervading fear?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांनी या श्लोकातून निर्भयतेचा तर्क काढला: जे सर्वांना व्यापते त्याचा कोणीही नाश करू शकत नाही, कारण नाशासाठी पहिल्यावर क्रिया करणारी दुसरी गोष्ट हवी. स्वतःला व्यापणारी सत्ता म्हणून जाणणे, ते शिकवत, म्हणजे निर्भय होणे — सर्वव्यापी कशाला घाबरेल?</p></div></div><div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara identifies तत् with Brahman, the Self of all: that by which the unreal world is pervaded as a rope is pervaded by the imagined snake. No one can destroy the Self because destruction presupposes a second thing to be destroyed — and the Self is one without a second.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य तत् ला ब्रह्म, सर्वांचा आत्मा म्हणून ओळखतात: ज्याने असत् जग व्यापले आहे, जसे दोरी कल्पिलेल्या सापाने व्यापलेली असते. आत्म्याचा कोणीही नाश करू शकत नाही, कारण नाशासाठी नष्ट होणारी दुसरी वस्तू गृहीत धरावी लागते — आणि आत्मा अद्वितीय आहे.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar sings the verse as the all-pervading Lord&#x27;s own self-declaration: that by which this whole world is pervaded can no more be destroyed than space can be cut by a sword. He invites the seeker to feel, not merely think, this indestructibility as his own nature.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर श्लोक सर्वव्यापी भगवंताची स्वघोषणाच गातात: ज्याने हे संपूर्ण जग व्यापले आहे त्याचा नाश तलवारीने आकाश कापण्याइतकाच अशक्य आहे. साधकाने ही अविनाशिता केवळ विचाराने नव्हे, तर अनुभूतीने आपला स्वभाव म्हणून जाणावी, असे ते निमंत्रण देतात.</p></div></div>
+
+<div class="pagenav"><a href="verse-16.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 16</div></a><a class="next" href="verse-18.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 18</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Karma Yoga 1 — Rāmānujācārya: “ज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 3 — Karma Yoga 1 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Karma Yoga</a><span>&rsaquo;</span><span class="here">Verse 1</span>
+</div>
+<h1>Verse 1</h1>
+<p class="meta">Adhyāya 3 — Karma Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — तृतीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">अर्जुनः</span> &middot; Arjuna</div>
+<div class="verse-block">
+  <div class="deva verse-deva">ज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन।<br>तत्किं कर्मणि घोरे मां नियोजयसि केशव॥१॥</div>
+  <div class="verse-iast">jyāyasī cet karmaṇas te matā buddhir janārdana.<br>tat kiṁ karmaṇi ghore māṁ niyojayasi keśava..1..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">ज्यायसी चेत् कर्मणः ते मता बुद्धिः जनार्दन।<br>तत् किम् कर्मणि घोरे माम् नियोजयसि केशव॥</div><div class="vig-iast">jyāyasī cet karmaṇaḥ te matā buddhiḥ janārdana.<br>tat kim karmaṇi ghore mām niyojayasi keśava..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>If it is Your settled view, O Janārdana, that wisdom (buddhi) is superior to action, then why, O Keśava, do You enjoin me to this terrible deed?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे जनार्दना, जर बुद्धी (ज्ञान) कर्मापेक्षा श्रेष्ठ असे तुझे ठाम मत असेल, तर हे केशवा, मला या घोर कर्मात का नियुक्त करतोस?</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-03/verse-1.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">अर्जुन उवाच यदि कर्मणः बुद्धिः एव ज्यायसी इति ते मता किमर्थं तर्हि घोरे कर्मणि मां नियोजयसि एतदुक्तं भवतिज्ञाननिष्ठा एव आत्मावलोकनसाधनम् कर्मनिष्ठा तु तस्याः निष्पादिका आत्मावलोकनसाधनभूता च ज्ञाननिष्ठा सकलेन्द्रियमनसां शब्दादिविषयव्यापारोपरतिनिष्पाद्या इत्यभिहिता। इन्द्रियव्यापारोपरतिनिष्पाद्यम् आत्मावलोकनं चेद् सिषाधयिषितम् सकलकर्मनिवृत्तिपूर्वकज्ञाननिष्ठायाम् एव अहं नियोजयितव्यः किमर्थं घोरे कर्मणि सर्वेन्द्रियव्यापाररूपे आत्मावलोकनविरोधिनि कर्मणि मां नियोजयसि इति।</div>
+  <div class="bhashya-iast">arjuna uvāca yadi karmaṇaḥ buddhiḥ eva jyāyasī iti te matā kimarthaṃ tarhi ghore karmaṇi māṃ niyojayasi etaduktaṃ bhavatijñānaniṣṭhā eva ātmāvalokanasādhanam karmaniṣṭhā tu tasyāḥ niṣpādikā ātmāvalokanasādhanabhūtā ca jñānaniṣṭhā sakalendriyamanasāṃ śabdādiviṣayavyāpāroparatiniṣpādyā ityabhihitā । indriyavyāpāroparatiniṣpādyam ātmāvalokanaṃ ced siṣādhayiṣitam sakalakarmanivṛttipūrvakajñānaniṣṭhāyām eva ahaṃ niyojayitavyaḥ kimarthaṃ ghore karmaṇi sarvendriyavyāpārarūpe ātmāvalokanavirodhini karmaṇi māṃ niyojayasi iti ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Arjuna said: &#x27;If, in Your view, buddhi (knowledge) alone is superior to karma, then why do You enjoin me to terrible action?&#x27; This is what is meant: steadfastness in knowledge alone is the means to the vision of the self; steadfastness in action is but the producer of that steadfastness. And it was said that steadfastness in knowledge — which serves as the means to the vision of the self — is produced by the cessation of the activity of all the senses and the mind in objects such as sound. If the vision of the self, which is produced by the cessation of sense-activity, is what is sought to be accomplished, then I should be enjoined to steadfastness in knowledge preceded by the renunciation of all action. Why do You enjoin me to terrible action — action consisting of the activity of all the senses, opposed to the vision of the self?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अर्जुन म्हणाला: &#x27;जर तुझ्या मते कर्मापेक्षा बुद्धी (ज्ञान) च श्रेष्ठ असेल, तर मग तू मला घोर कर्मात का नियुक्त करतोस?&#x27; याचा अर्थ असा: ज्ञाननिष्ठाच आत्मदर्शनाचे साधन आहे; कर्मनिष्ठा ही तिची उत्पादक मात्र आहे. आणि असे सांगितले होते की आत्मदर्शनाचे साधन असलेली ज्ञाननिष्ठा ही शब्दादि विषयांतील सर्व इंद्रिये आणि मन यांच्या व्यापाराच्या उपरतीने उत्पन्न होते. जर इंद्रियव्यापाराच्या उपरतीने उत्पन्न होणारे आत्मदर्शन हेच साध्य करायचे असेल, तर मला सर्व कर्मांच्या निवृत्तीपूर्वक ज्ञाननिष्ठेतच नियुक्त करायला हवे. सर्व इंद्रियांच्या व्यापाररूप, आत्मदर्शनाला विरोधी अशा घोर कर्मात तू मला का नियुक्त करतोस?</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञाननिष्ठा</span>
+    <span class="word-iast">jñānaniṣṭhā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: ज्ञाननिष्ठा</div>
+  <p class="word-meaning lang-en">steadfastness in knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानातील दृढता, ज्ञाननिष्ठा</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञाननिष्ठा आत्मावलोकनस्य साधनम्।</div>
+    <div class="usage-iast">jñānaniṣṭhā ātmāvalokanasya sādhanam.</div>
+    <div class="usage-meaning lang-en">Steadfastness in knowledge is the means to the vision of the self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञाननिष्ठा हे आत्मदर्शनाचे साधन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मनिष्ठा</span>
+    <span class="word-iast">karmaniṣṭhā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: कर्मनिष्ठा</div>
+  <p class="word-meaning lang-en">steadfastness in (selfless) action</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मातील निष्ठा, कर्मनिष्ठा</p>
+  <div class="word-usage">
+    <div class="deva">कर्मनिष्ठा ज्ञाननिष्ठां निष्पादयति।</div>
+    <div class="usage-iast">karmaniṣṭhā jñānaniṣṭhāṃ niṣpādayati.</div>
+    <div class="usage-meaning lang-en">Steadfastness in action produces steadfastness in knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मनिष्ठा ज्ञाननिष्ठेला उत्पन्न करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मावलोकन</span>
+    <span class="word-iast">ātmāvalokana</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (in compound)</span></div>
+  <div class="word-form">In this verse: आत्मावलोकनसाधनम्</div>
+  <p class="word-meaning lang-en">vision/perception of the self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मदर्शन, आत्म्याचे अवलोकन</p>
+  <div class="word-usage">
+    <div class="deva">आत्मावलोकनं ज्ञाननिष्ठया सिध्यति।</div>
+    <div class="usage-iast">ātmāvalokanaṃ jñānaniṣṭhayā sidhyati.</div>
+    <div class="usage-meaning lang-en">The vision of the self is accomplished through steadfastness in knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञाननिष्ठेने आत्मदर्शन सिद्ध होते.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads Arjuna&#x27;s question as a genuine philosophical puzzle, not mere confusion: if jñāna-niṣṭhā alone directly yields self-vision, why enjoin karma at all? His answer, developed across this chapter, is that the two niṣṭhās are stages for a single aspirant — karma-niṣṭhā purifies the senses and steadies the mind, while jñāna-niṣṭhā completes the vision. Action is never discarded, only rightly ordered as worship.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज अर्जुनाच्या प्रश्नाला केवळ संभ्रम न मानता खरा तात्त्विक प्रश्न मानतात: ज्ञाननिष्ठेनेच आत्मदर्शन होत असेल तर कर्माचा उपदेशच का? त्यांचे उत्तर — जे या अध्यायात विकसित होते — असे की दोन्ही निष्ठा एकाच साधकाच्या पायऱ्या आहेत — कर्मनिष्ठा इंद्रिये शुद्ध करते आणि मन स्थिर करते, तर ज्ञाननिष्ठा दर्शन पूर्ण करते. कर्म कधीही टाकले जात नाही, फक्त आराधना म्हणून योग्य क्रमाने ठेवले जाते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्यायसी</span>
+    <span class="word-iast">jyāyasī</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine, nominative singular (comparative of प्रशस्य)</span></div>
+  
+  <p class="word-meaning lang-en">superior, more excellent, preferable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रेष्ठ, अधिक उत्कृष्ट</p>
+  <div class="word-usage">
+    <div class="deva">ज्यायसी विद्या धनात्।</div>
+    <div class="usage-iast">jyāyasī vidyā dhanāt.</div>
+    <div class="usage-meaning lang-en">Knowledge is superior to wealth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्या धनापेक्षा श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चेत्</span>
+    <span class="word-iast">cet</span>
+  </div>
+  <div><span class="word-grammar">indeclinable conditional particle</span></div>
+  
+  <p class="word-meaning lang-en">if</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जर</p>
+  <div class="word-usage">
+    <div class="deva">वर्षति चेत् कृषकः हृष्यति।</div>
+    <div class="usage-iast">varṣati cet kṛṣakaḥ hṛṣyati.</div>
+    <div class="usage-meaning lang-en">If it rains, the farmer rejoices.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाऊस पडला तर शेतकरी आनंदित होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मणः</span>
+    <span class="word-iast">karmaṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, ablative singular (from कर्मन्)</span></div>
+  
+  <p class="word-meaning lang-en">than action (ablative of comparison)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मापेक्षा</p>
+  <div class="word-usage">
+    <div class="deva">कर्मणः ज्ञानं विशिष्यते।</div>
+    <div class="usage-iast">karmaṇaḥ jñānaṁ viśiṣyate.</div>
+    <div class="usage-meaning lang-en">Knowledge excels action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान कर्मापेक्षा श्रेष्ठ ठरते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ते</span>
+    <span class="word-iast">te</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 2nd person, dative/genitive enclitic singular</span></div>
+  
+  <p class="word-meaning lang-en">by you, of you (here: in your view)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुला, तुझ्या मते</p>
+  <div class="word-usage">
+    <div class="deva">ते नमः।</div>
+    <div class="usage-iast">te namaḥ.</div>
+    <div class="usage-meaning lang-en">Salutation to you.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुला नमस्कार.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मता</span>
+    <span class="word-iast">matā</span>
+  </div>
+  <div><span class="word-grammar">past passive participle, feminine, nominative singular (√मन्, to think)</span></div>
+  <div class="word-form">In this verse: मता (√मन् + क्त, feminine)</div>
+  <p class="word-meaning lang-en">considered, held, thought</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानलेली, समजलेली</p>
+  <div class="word-usage">
+    <div class="deva">मता बुद्धिः श्रेष्ठा।</div>
+    <div class="usage-iast">matā buddhiḥ śreṣṭhā.</div>
+    <div class="usage-meaning lang-en">Wisdom is considered the best.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी श्रेष्ठ मानली जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धिः</span>
+    <span class="word-iast">buddhiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">wisdom, intellect, discerning understanding</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी, विवेकज्ञान</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धिर्यस्य बलं तस्य।</div>
+    <div class="usage-iast">buddhir yasya balaṁ tasya.</div>
+    <div class="usage-meaning lang-en">He whose strength is intellect (is truly strong).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे बळ बुद्धी त तोच खरा बलवान.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जनार्दन</span>
+    <span class="word-iast">janārdana</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O Janārdana — mover/stirrer of men (Kṛṣṇa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे जनार्दना — जनांना हलवणारा (कृष्ण)</p>
+  <div class="word-usage">
+    <div class="deva">जनार्दनं प्रणमामि।</div>
+    <div class="usage-iast">janārdanaṁ praṇamāmi.</div>
+    <div class="usage-meaning lang-en">I bow to Janārdana.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जनार्दनाला नमन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun (demonstrative), neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">that; therefore, then</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते; म्हणून, मग</p>
+  <div class="word-usage">
+    <div class="deva">तत् सत्यं यत् त्वं वदसि।</div>
+    <div class="usage-iast">tat satyaṁ yat tvaṁ vadasi.</div>
+    <div class="usage-meaning lang-en">That is true which you say.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू जे बोलतोस ते खरे आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar">pronoun (interrogative), neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">what? why?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय? का?</p>
+  <div class="word-usage">
+    <div class="deva">किम् इच्छसि त्वम्?</div>
+    <div class="usage-iast">kim icchasi tvam?</div>
+    <div class="usage-meaning lang-en">What do you want?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुला काय हवे आहे?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मन्</span>
+    <span class="word-iast">karman</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative singular (from कर्मन्)</span></div>
+  <div class="word-form">In this verse: कर्मणि</div>
+  <p class="word-meaning lang-en">in the (terrible) action</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या (घोर) कर्मात</p>
+  <div class="word-usage">
+    <div class="deva">सैनिकः कर्मणि धैर्यं दर्शयति।</div>
+    <div class="usage-iast">sainikaḥ karmaṇi dhairyaṁ darśayati.</div>
+    <div class="usage-meaning lang-en">The soldier shows courage in action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सैनिक कर्मात धैर्य दाखवतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">घोरे</span>
+    <span class="word-iast">ghore</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, locative singular</span></div>
+  
+  <p class="word-meaning lang-en">in the terrible, dreadful, awful</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घोर, भयंकर (कर्मात)</p>
+  <div class="word-usage">
+    <div class="deva">घोरे वने सिंहो वसति।</div>
+    <div class="usage-iast">ghore vane siṁho vasati.</div>
+    <div class="usage-meaning lang-en">A lion dwells in the dreadful forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयंकर वनात सिंह राहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, accusative singular</span></div>
+  <div class="word-form">In this verse: माम्</div>
+  <p class="word-meaning lang-en">me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला</p>
+  <div class="word-usage">
+    <div class="deva">आचार्यः माम् उपदिशति।</div>
+    <div class="usage-iast">ācāryaḥ mām upadiśati.</div>
+    <div class="usage-meaning lang-en">The teacher instructs me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आचार्य मला शिकवतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नियोजयसि</span>
+    <span class="word-iast">niyojayasi</span>
+  </div>
+  <div><span class="word-grammar">verb, √युज् causative (नियोजय्), present 2nd person singular</span></div>
+  
+  <p class="word-meaning lang-en">you enjoin, appoint, engage (someone in)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू नियुक्त करतोस, लावतोस</p>
+  <div class="word-usage">
+    <div class="deva">राजा दूतं कार्ये नियोजयति।</div>
+    <div class="usage-iast">rājā dūtaṁ kārye niyojayati.</div>
+    <div class="usage-meaning lang-en">The king appoints the messenger to the task.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजा दूताला कामावर नेमतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">केशव</span>
+    <span class="word-iast">keśava</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O Keśava — slayer of the demon Keśin (Kṛṣṇa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे केशवा — केशी दैत्याचा वध करणारा (कृष्ण)</p>
+  <div class="word-usage">
+    <div class="deva">केशवं भजामि।</div>
+    <div class="usage-iast">keśavaṁ bhajāmi.</div>
+    <div class="usage-meaning lang-en">I worship Keśava.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी केशवाचे भजन करतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Every sincere seeker meets this fork: having glimpsed that wisdom is supreme, he concludes that action is futile. Arjuna&#x27;s honest confusion opens the chapter — and Kṛṣṇa will show that jñāna and karma are not rivals but two disciplines (niṣṭhās) suited to different temperaments, both leading to the same liberation.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रत्येक प्रामाणिक साधकाला हा दुभंग भेटतो: ज्ञान सर्वोच्च आहे हे कळल्यावर तो कर्म व्यर्थ असे समजतो. अर्जुनाचा प्रामाणिक संभ्रम अध्याय उघडतो — आणि कृष्ण दाखवतील की ज्ञान आणि कर्म हे प्रतिस्पर्धी नसून भिन्न प्रकृतींना योग्य अशा दोन निष्ठा आहेत, दोन्ही एकाच मोक्षाकडे नेणाऱ्या.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara sees Arjuna&#x27;s confusion as the fruit of hearing (2.49) that buddhi is superior: he mistakes jñāna and karma for rival alternatives. The question is legitimate — it opens the teaching of the two niṣṭhās in verse 3, where the apparent contradiction is resolved by assigning each path its proper adhikārin.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्यांच्या मते अर्जुनाचा संभ्रम (2.49) मधील बुद्धी श्रेष्ठ या वचनातून आला आहे: तो ज्ञान आणि कर्म यांना परस्परविरोधी समजतो. हा प्रश्न योग्यच आहे — यातूनच तिसऱ्या श्लोकातील दोन निष्ठांचे शिक्षण उघडते, जिथे प्रत्येक मार्गाला त्याचा योग्य अधिकारी देऊन हा विसंगत दूर होतो.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar cherishes this question as the loving disciple&#x27;s honest bewilderment. Arjuna speaks as one caught between reverence for wisdom and the call to battle; the question itself is the seed from which the whole Karma-yoga teaching grows, and the guru answers only because the disciple dared to ask.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर या प्रश्नाला प्रेमळ शिष्याच्या प्रामाणिक संभ्रमाचे कौतुक करतात. अर्जुन ज्ञानाबद्दलचा आदर आणि युद्धाची हाक यामध्ये अडकलेला बोलतो; हा प्रश्नच कर्मयोगाच्या संपूर्ण शिक्षणाचे बीज आहे, आणि शिष्याने विचारण्याचे धाडस केले म्हणूनच गुरु उत्तर देतात.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak treats the question as proof that the Gītā&#x27;s live problem was action versus renunciation. Arjuna is not philosophizing idly — he wants one decisive path. Tilak reads the whole chapter as Kṛṣṇa&#x27;s answer: not flight from action, but energetic, desireless action in the world.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळकांच्या मते हा प्रश्न हेच सिद्ध करतो की गीतेची जिवंत समस्या कर्म विरुद्ध संन्यास ही होती. अर्जुन नुसती तत्त्वचर्चा करत नाही — त्याला एक निर्णायक मार्ग हवा आहे. टिळक संपूर्ण अध्यायाला कृष्णाचे उत्तर मानतात: कर्मापासून पलायन नव्हे, तर जगात उत्साही, निष्काम कर्म.</p></div></div>
+
+<div class="pagenav"><a href="../../../bhashya/gita-bhashya/adhyaya-02/verse-72.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 2 — Sāṅkhya Yoga 72</div></a><a class="next" href="verse-2.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 2</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

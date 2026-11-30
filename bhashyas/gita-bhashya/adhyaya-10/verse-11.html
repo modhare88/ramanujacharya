@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 11 — Rāmānujācārya: “तेषामेवानुकम्पार्थमहमज्ञानजं तमः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 11 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 11</span>
+</div>
+<h1>Verse 11</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">तेषामेवानुकम्पार्थमहमज्ञानजं तमः।<br>नाशयाम्यात्मभावस्थो ज्ञानदीपेन भास्वता॥११॥</div>
+  <div class="verse-iast">teṣām evānukampārtham aham ajñānajaṁ tamaḥ.<br>nāśayāmy ātma-bhāvastho jñāna-dīpena bhāsvatā..11..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">तेषाम् एव अनुकम्पार्थम् अहम् अज्ञानजम् तमः।<br>नाशयामि आत्मभावस्थः ज्ञानदीपेन भास्वता॥</div><div class="vig-iast">teṣām eva anukampārtham aham ajñānajam tamaḥ.<br>nāśayāmi ātmabhāvasthaḥ jñānadīpena bhāsvatā..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">तेषाम् एव अनुकम्पार्थम् आत्मभावस्थः अहम् भास्वता ज्ञानदीपेन अज्ञानजम् तमः नाशयामि ॥</div><div class="vig-iast">teṣām eva anukampārtham ātmabhāvasthaḥ aham bhāsvatā jñānadīpena ajñānajam tamaḥ nāśayāmi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Out of compassion for them, I, dwelling in their inner being, destroy the darkness born of ignorance with the shining lamp of knowledge.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्यांच्यावर अनुकंपा करण्यासाठी मी, त्यांच्या आत्मभावात (अंतःकरणात) स्थित असलेला, भास्वत (तेजस्वी) ज्ञानदीपाने अज्ञानातून जन्मलेल्या तमाचा (अंधाराचा) नाश करतो.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-11.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.11।।<br>तेषाम्<br>एव अनुग्रहार्थम् अहम्<br>आत्मभावस्थः<br>तेषां मनोवृत्तौ विषयतया अवस्थितो मदीयान् कल्याणगुणगणान् च आविष्कुर्वन् मद्विषयज्ञानाख्येन<br>भास्वता दीपेन<br>ज्ञानविरोधिप्राचीनकर्मरूपाज्ञानजं मद्व्यतिरिक्तविषयप्रावण्यरूपं पूर्वाभ्यस्तं<br>तमः नाशयामि।एवं सकलेतरविसजातीयं भगवदसाधारणं श्रृण्वतां निरतिशयानन्दजनकं कल्याणगुणगणयोगं तदैश्वर्यविततिं च श्रुत्वा तद्विस्तारं श्रोतुकामः अर्जुन उवाच --</div>
+  <div class="bhashya-iast">। । 10.11 । । teṣām eva anugrahārtham aham ātmabhāvasthaḥ teṣāṃ manovṛttau viṣayatayā avasthito madīyān kalyāṇaguṇagaṇān ca āviṣkurvan madviṣayajñānākhyena bhāsvatā dīpena jñānavirodhiprācīnakarmarūpājñānajaṃ madvyatiriktaviṣayaprāvaṇyarūpaṃ pūrvābhyastaṃ tamaḥ nāśayāmi । evaṃ sakaletaravisajātīyaṃ bhagavadasādhāraṇaṃ śrṛṇvatāṃ niratiśayānandajanakaṃ kalyāṇaguṇagaṇayogaṃ tadaiśvaryavitatiṃ ca śrutvā tadvistāraṃ śrotukāmaḥ arjuna uvāca --</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Out of grace for them alone, I — abiding in their inner being, present in the activity of their minds as its object, and revealing My own hosts of auspicious qualities — destroy, with the shining lamp that is knowledge of Me, the darkness born of ignorance: the darkness that is the form of ancient karma opposed to knowledge, that consists in the mind&#x27;s long-practised inclination toward objects other than Me. Having heard in this way of the Lord&#x27;s possession of hosts of auspicious qualities — unlike anything else, peculiar to the Lord, and giving unsurpassed bliss to those who hear — and of the expanse of His lordship, Arjuna, desiring to hear it in greater detail, said —</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्यांच्यावरच अनुग्रह करण्यासाठी मी — त्यांच्या आत्मभावात स्थित असलेला, त्यांच्या मनोवृत्तीत विषय या रूपाने उपस्थित असलेला, आणि माझ्या स्वतःच्या कल्याणगुणगणांना प्रकट करणारा — माझ्याविषयीच्या ज्ञान नावाच्या भास्वत दीपाने अज्ञानातून जन्मलेल्या तमाचा नाश करतो; तो तम म्हणजे ज्ञानाला विरोध करणाऱ्या प्राचीन कर्माचे रूप असलेला, माझ्याहून भिन्न विषयांकडे मनाची असलेली आणि दीर्घकाळ अभ्यासलेली प्रवणता होय. अशा प्रकारे सकल इतरांहून विसजातीय, भगवंताचे असाधारण, श्रवण करणाऱ्यांना निरतिशय आनंद देणारे असे कल्याणगुणगणांचे योग आणि त्याच्या ऐश्वर्याचा विस्तार ऐकून, त्याचा विस्तार ऐकण्याची इच्छा असलेला अर्जुन म्हणाला —</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुग्रह</span>
+    <span class="word-iast">anugrahārtham</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular (in the compound anugraha-artha)</span></div>
+  <div class="word-form">In this verse: अनुग्रहार्थम्</div>
+  <p class="word-meaning lang-en">grace, favour, kindness shown to another</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुग्रह, दुसऱ्यावर केली जाणारी कृपा</p>
+  <div class="word-usage">
+    <div class="deva">तेषाम् एव अनुग्रहार्थम् अहम् आत्मभावस्थः।</div>
+    <div class="usage-iast">teṣām eva anugrahārtham aham ātmabhāvasthaḥ।</div>
+    <div class="usage-meaning lang-en">For their sake alone, out of grace, I abide in their inner being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांच्यावर अनुग्रह करण्यासाठीच मी त्यांच्या आत्मभावात स्थित असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मभाव</span>
+    <span class="word-iast">ātmabhāvasthaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective (bahuvrīhi compound), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: आत्मभावस्थः</div>
+  <p class="word-meaning lang-en">abiding in the inner being; dwelling in the self, in one&#x27;s inner nature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मभावात स्थित असणे; अंतःकरणात, स्वतःच्या आंतरिक स्वरूपात निवास करणे</p>
+  <div class="word-usage">
+    <div class="deva">अहम् आत्मभावस्थः तमः नाशयामि।</div>
+    <div class="usage-iast">aham ātmabhāvasthaḥ tamaḥ nāśayāmi।</div>
+    <div class="usage-meaning lang-en">Abiding in their inner being, I destroy the darkness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांच्या आत्मभावात स्थित असलेला मी तमाचा नाश करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कल्याणगुणगण</span>
+    <span class="word-iast">kalyāṇaguṇagaṇān</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative plural</span></div>
+  <div class="word-form">In this verse: कल्याणगुणगणान्</div>
+  <p class="word-meaning lang-en">a host, a multitude, of auspicious qualities</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कल्याणगुणांचा समूह, कल्याणगुणगण</p>
+  <div class="word-usage">
+    <div class="deva">मदीयान् कल्याणगुणगणान् आविष्कुर्वन् तमः नाशयामि।</div>
+    <div class="usage-iast">madīyān kalyāṇaguṇagaṇān āviṣkurvan tamaḥ nāśayāmi।</div>
+    <div class="usage-meaning lang-en">Revealing My hosts of auspicious qualities, I destroy the darkness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्या कल्याणगुणगणांना प्रकट करीत मी तमाचा नाश करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तमस्</span>
+    <span class="word-iast">tamaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  <div class="word-form">In this verse: तमः</div>
+  <p class="word-meaning lang-en">darkness; here, the darkness of ignorance and of the mind&#x27;s inclination to objects other than the Lord</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तम, अंधार; येथे अज्ञानाचा आणि भगवंताहून भिन्न विषयांकडे मनाच्या प्रवणतेचा अंधार</p>
+  <div class="word-usage">
+    <div class="deva">अज्ञानजं तमः नाशयामि।</div>
+    <div class="usage-iast">ajñānajaṁ tamaḥ nāśayāmi।</div>
+    <div class="usage-meaning lang-en">I destroy the darkness born of ignorance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज्ञानापासून जन्मलेल्या तमाचा मी नाश करतो.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads the verse as the Lord&#x27;s own gracious initiative: He dwells within the devotee&#x27;s mind as its object and reveals His own auspicious qualities, so that knowledge of Him — not an impersonal knowledge — dispels the darkness. That darkness is not merely a metaphysical veil; it is the long-habituated inclination of the mind toward objects other than the Lord, rooted in ancient karma. Where Śaṅkara reads the darkness as avidyā concealing the non-dual Self, Rāmānuja reads it as the turning away from the personal Lord, removed by His indwelling grace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज या श्लोकाला भगवंताच्या स्वतःच्या अनुग्रहाची कृती म्हणून वाचतात: तो भक्ताच्या मनात त्याचा विषय म्हणून निवास करतो आणि स्वतःचे कल्याणगुण प्रकट करतो, त्यामुळे त्याच्याविषयीचे ज्ञान — निर्विशेष ज्ञान नव्हे — तमाचा नाश करते. तो तम केवळ आध्यात्मिक आवरण नव्हे; ती भगवंताहून भिन्न विषयांकडे मनाची दीर्घकाळ अभ्यासलेली प्रवणता आहे, जी प्राचीन कर्मात मूळ धरते. जेथे शंकर तमाला अद्वैत आत्म्याला झाकणारी अविद्या म्हणून वाचतात, तेथे रामानुज त्याला व्यक्तिमान भगवंतापासून दूर जाणे म्हणून वाचतात, जे त्याच्या अंतर्निवासी अनुग्रहाने दूर होते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तेषाम्</span>
+    <span class="word-iast">teṣām</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, genitive plural</span></div>
+  
+  <p class="word-meaning lang-en">of them, for them</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांचा, त्यांच्यासाठी</p>
+  <div class="word-usage">
+    <div class="deva">तेषामर्थं करोमि।</div>
+    <div class="usage-iast">teṣām arthaṁ karomi.</div>
+    <div class="usage-meaning lang-en">I act for their sake.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी त्यांच्यासाठी कार्य करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">only, indeed, just</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, केवळ</p>
+  <div class="word-usage">
+    <div class="deva">सत्यमेव जयते।</div>
+    <div class="usage-iast">satyam eva jayate.</div>
+    <div class="usage-meaning lang-en">Truth alone triumphs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्याचाच विजय होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुकम्पार्थम्</span>
+    <span class="word-iast">anukampārtham</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine accusative singular (अनुकम्पा-अर्थ)</span></div>
+  
+  <p class="word-meaning lang-en">for the sake of compassion, out of pity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुकंपेसाठी, करुणेने</p>
+  <div class="word-usage">
+    <div class="deva">अनुकम्पार्थं दीनं रक्ष।</div>
+    <div class="usage-iast">anukampārthaṁ dīnaṁ rakṣa.</div>
+    <div class="usage-meaning lang-en">Out of compassion, protect the wretched.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करुणेने दिनाचे रक्षण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं तमो नाशयामि।</div>
+    <div class="usage-iast">ahaṁ tamo nāśayāmi.</div>
+    <div class="usage-meaning lang-en">I destroy the darkness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी अंधाराचा नाश करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अज्ञानजम्</span>
+    <span class="word-iast">ajñānajam</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, neuter accusative singular (अज्ञान-ज)</span></div>
+  
+  <p class="word-meaning lang-en">born of ignorance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज्ञानातून जन्मलेला</p>
+  <div class="word-usage">
+    <div class="deva">अज्ञानजं तमो घोरम्।</div>
+    <div class="usage-iast">ajñānajaṁ tamo ghoram.</div>
+    <div class="usage-meaning lang-en">The darkness born of ignorance is terrible.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज्ञानजात अंधार भयंकर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तमः</span>
+    <span class="word-iast">tamaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">darkness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तम, अंधार</p>
+  <div class="word-usage">
+    <div class="deva">तमो ज्योतिषा नश्यति।</div>
+    <div class="usage-iast">tamo jyotiṣā naśyati.</div>
+    <div class="usage-meaning lang-en">Darkness is destroyed by light.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकाशाने अंधार नष्ट होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नाशयामि</span>
+    <span class="word-iast">nāśayāmi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √नश् (causative, to destroy), present 1st person singular</span></div>
+  <div class="word-form">In this verse: नाशयाम्य् (before आत्मभावस्थो, final अ dropped by sandhi)</div>
+  <p class="word-meaning lang-en">I destroy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी नाश करतो</p>
+  <div class="word-usage">
+    <div class="deva">अहं भयं नाशयामि।</div>
+    <div class="usage-iast">ahaṁ bhayaṁ nāśayāmi.</div>
+    <div class="usage-meaning lang-en">I destroy fear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी भयाचा नाश करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मभावस्थः</span>
+    <span class="word-iast">ātmabhāvasthaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine nominative singular (आत्मन्-भाव-स्थ)</span></div>
+  <div class="word-form">In this verse: आत्मभावस्थो (before ज्ञानदीपेन, visarga becomes ओ)</div>
+  <p class="word-meaning lang-en">dwelling in the inner being/self, abiding in the heart</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मभावस्थ, अंतःकरणात स्थित</p>
+  <div class="word-usage">
+    <div class="deva">आत्मभावस्थो हरिः।</div>
+    <div class="usage-iast">ātmabhāvastho hariḥ.</div>
+    <div class="usage-meaning lang-en">Hari dwells in the inner being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरी अंतःकरणात वास करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानदीपेन</span>
+    <span class="word-iast">jñānadīpena</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine instrumental singular (ज्ञान-दीप)</span></div>
+  
+  <p class="word-meaning lang-en">by the lamp of knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानदीपाने</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानदीपेन तमो नश्यति।</div>
+    <div class="usage-iast">jñānadīpena tamo naśyati.</div>
+    <div class="usage-meaning lang-en">By the lamp of knowledge darkness is destroyed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानदीपाने अंधार नष्ट होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भास्वता</span>
+    <span class="word-iast">bhāsvatā</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">by the shining, radiant (lamp)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भास्वत, तेजस्वी (दिव्याने)</p>
+  <div class="word-usage">
+    <div class="deva">भास्वता सूर्येण जगत् प्रकाशते।</div>
+    <div class="usage-iast">bhāsvatā sūryeṇa jagat prakāśate.</div>
+    <div class="usage-meaning lang-en">The world is illumined by the shining sun.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेजस्वी सूर्याने जग प्रकाशते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The climax of the catur-ślokī: out of pure compassion (anukampārtham), the Lord — dwelling in the devotee&#x27;s own inner being (ātma-bhāvasthaḥ) — destroys the darkness born of ignorance with the shining lamp of knowledge. Liberation is not merely our achievement; it is His gift. He is the antaryāmī, the indweller, and He kindles the lamp from within. No darkness is too deep for this lamp.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चतुःश्लोकीचा कळस: शुद्ध अनुकंपेने (अनुकम्पार्थम्) भगवंत — भक्ताच्याच अंतःसत्तेत वास करणारे (आत्मभावस्थः) — अज्ञानजात अंधाराचा भास्वत ज्ञानदीपाने नाश करतात. मुक्ती हे केवळ आपले कर्तृत्व नाही; ते त्यांचे दान आहे. तेच अंतर्यामी आहेत, आणि आतूनच दीप प्रज्वलित करतात. कोणताही अंधार या दिव्यासाठी खोल नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda loved this verse&#x27;s promise: the Lord Himself destroys the darkness of ignorance in the devotee&#x27;s heart. No one need despair — however deep the ajñāna, the shining lamp of knowledge, kindled by divine compassion, dispels it. This is the gospel of hope: God comes to meet the struggling soul.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांना या श्लोकाचे वचन फार आवडायचे: भगवंत स्वतः भक्ताच्या हृदयातील अज्ञानाचा अंधार नष्ट करतात. कोणीही निराश होण्याचे कारण नाही — अज्ञान कितीही खोल असो, दैवी करुणेने प्रज्वलित ज्ञानदीप तो दूर करतो. हेच आशेचे सुवार्ता आहे: धडपडणाऱ्या जीवाला भेटायला देव येतो.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda explains ātma-bhāvasthaḥ — the Lord dwelling in the very being of the self, as the innermost Self. The lamp of knowledge is lit not from outside but from within: self-knowledge dawns in the heart, and like sunrise it needs no second lamp to dispel darkness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद &#x27;आत्मभावस्थः&#x27; स्पष्ट करतात — स्वतःच्या सत्तेतच, अंतर्यामी आत्मा म्हणून वास करणारे भगवंत. ज्ञानदीप बाहेरून नव्हे, आतूनच प्रज्वलित होतो: हृदयात आत्मज्ञान उगवते, आणि सूर्योदयाप्रमाणे अंधार दूर करायला त्याला दुसऱ्या दिव्याची गरज नसते.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda teaches that the Lord, as Paramātmā in the heart, personally reciprocates with the devotee: out of compassion (anukampā) He destroys ignorance from within. The devotee&#x27;s part is sincere loving service; the Lord&#x27;s part is to light the lamp that reveals Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद शिकवतात की हृदयातील परमात्मा म्हणून भगवंत भक्ताशी स्वतः आदानप्रदान करतात: अनुकंपेने ते आतूनच अज्ञान नष्ट करतात. भक्ताचे कार्य प्रामाणिक प्रेमसेवा; भगवंतांचे कार्य त्यांना प्रकट करणारा दीप प्रज्वलित करणे.</p></div></div>
+
+<div class="pagenav"><a href="verse-10.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 10</div></a><a class="next" href="verse-12.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 12</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 71 — Rāmānujācārya: “विहाय कामान् यः सर्वान् पुमांश्चरति निःस्पृहः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 71 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 71</span>
+</div>
+<h1>Verse 71</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">विहाय कामान् यः सर्वान् पुमांश्चरति निःस्पृहः।<br>निर्ममो निरहङ्कारः स शान्तिमधिगच्छति॥७१॥</div>
+  <div class="verse-iast">vihāya kāmān yaḥ sarvān pumāṁścarati niḥspṛhaḥ.<br>nirmamo nirahaṅkāraḥ sa śāntimadhigacchati..71..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">विहाय कामान् यः सर्वान् पुमान् चरति निःस्पृहः।<br>निर्ममः निरहङ्कारः सः शान्तिम् अधिगच्छति॥</div><div class="vig-iast">vihāya kāmān yaḥ sarvān pumān carati niḥspṛhaḥ.<br>nirmamaḥ nirahaṅkāraḥ saḥ śāntim adhigacchati..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Whoever, abandoning all desires, moves about free from longing, without the sense of &#x27;mine,&#x27; without ego — he attains peace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो सर्व कामना टाकून निःस्पृह होऊन विचरतो, ममत्वरहित, अहंकाररहित — तो शांती प्राप्त करतो.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-71.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">काम्यन्ते इति कामाः शब्दादयो विषयाः। यः पुमान् शब्दादीन् सर्वान् विषयान् विहाय तत्र निःस्पृहः ममतारहितश्च अनात्मनि देहे आत्माभिमानरहितः चरति स आत्मानं दृष्ट्वा शान्तिम् अधिगच्छति।</div>
+  <div class="bhashya-iast">kāmyante iti kāmāḥ śabdādayo viṣayāḥ । yaḥ pumān śabdādīn sarvān viṣayān vihāya tatra niḥspṛhaḥ mamatārahitaśca anātmani dehe ātmābhimānarahitaḥ carati sa ātmānaṃ dṛṣṭvā śāntim adhigacchati ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Kamah are objects such as sound, because they are desired - kamyante iti kamah, this is the etymology. The person who, abandoning all objects such as sound, is free from longing for them, devoid of the sense of mine, and devoid of self-conceit toward the body which is not the self, moves about - he, having seen the self, attains peace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कामाः म्हणजे शब्दादी विषय, कारण ते कामिले जातात - काम्यन्ते इति कामाः, अशी व्युत्पत्ती. जो पुरुष शब्दादी सर्व विषय टाकून त्यांविषयी निःस्पृह, ममतारहित आणि अनात्मा अशा देहाविषयी आत्माभिमानरहित होऊन विचरतो - तो आत्म्याला पाहून शांती प्राप्त करतो.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">काम</span>
+    <span class="word-iast">kāma</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural (etymologized from √kam, to desire)</span></div>
+  <div class="word-form">In this verse: कामाः</div>
+  <p class="word-meaning lang-en">objects of desire - here, sense-objects like sound</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामना केले जाणारे - येथे शब्दादी विषय</p>
+  <div class="word-usage">
+    <div class="deva">काम्यन्ते इति कामाः शब्दादयो विषयाः।</div>
+    <div class="usage-iast">kāmyante iti kāmāḥ śabdādayo viṣayāḥ.</div>
+    <div class="usage-meaning lang-en">Kamah are objects such as sound, because they are desired.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामाः म्हणजे शब्दादी विषय, कारण ते कामिले जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निःस्पृह</span>
+    <span class="word-iast">niḥspṛha</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular (nis + spṛhā)</span></div>
+  <div class="word-form">In this verse: निःस्पृहः</div>
+  <p class="word-meaning lang-en">free from longing, without craving</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निःस्पृह, तृष्णारहित</p>
+  <div class="word-usage">
+    <div class="deva">सर्वान् विषयान् विहाय तत्र निःस्पृहः चरति।</div>
+    <div class="usage-iast">sarvān viṣayān vihāya tatra niḥspṛhaḥ carati.</div>
+    <div class="usage-meaning lang-en">Abandoning all objects, free from longing for them, he moves about.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व विषय टाकून त्यांविषयी निःस्पृह होऊन तो विचरतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्माभिमान</span>
+    <span class="word-iast">ātmābhimāna</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular (with rahita, devoid of)</span></div>
+  <div class="word-form">In this verse: आत्माभिमानरहितः</div>
+  <p class="word-meaning lang-en">the conceit of regarding the body as the self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देहाला आत्मा मानण्याचा अभिमान</p>
+  <div class="word-usage">
+    <div class="deva">अनात्मनि देहे आत्माभिमानरहितः चरति।</div>
+    <div class="usage-iast">anātmani dehe ātmābhimānarahitaḥ carati.</div>
+    <div class="usage-meaning lang-en">Devoid of self-conceit toward the body, which is not the self, he moves about.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनात्मा अशा देहाविषयी आत्माभिमानरहित होऊन तो विचरतो.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Ramanuja anchors the verse in an etymology - kamah are things desired - and in a precise negation: nirahankara means specifically freedom from atmabhimana toward the body. Peace (shanti) is then the fruit not of mere renunciation but of atma-darshana, seeing the self - his characteristic insistence that the positive vision crowns the negative discipline.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज श्लोकाला व्युत्पत्तीत रोवतात - कामाः म्हणजे कामिल्या जाणाऱ्या गोष्टी - आणि अचूक निषेधात: निरहंकार म्हणजे विशेषतः देहाविषयीच्या आत्माभिमानापासून मुक्ती. शांती मग केवळ त्यागाचे फळ नसून आत्मदर्शनाचे फळ आहे - नकारात्मक शिस्तीवर सकारात्मक दृष्टीचा मुकुट असतो हा त्यांचा वैशिष्ट्यपूर्ण आग्रह.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हा</span>
+    <span class="word-iast">hā</span>
+  </div>
+  <div><span class="word-grammar">absolutive (gerund) of वि-√हा (to abandon)</span></div>
+  <div class="word-form">In this verse: विहाय</div>
+  <p class="word-meaning lang-en">having abandoned</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सोडून</p>
+  <div class="word-usage">
+    <div class="deva">कामान् विहाय चरति मुनिः।</div>
+    <div class="usage-iast">kāmān vihāya carati muniḥ.</div>
+    <div class="usage-meaning lang-en">The sage moves about, having abandoned desires.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनी काम सोडून वावरतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">काम</span>
+    <span class="word-iast">kāma</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative plural</span></div>
+  <div class="word-form">In this verse: कामान्</div>
+  <p class="word-meaning lang-en">desires</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काम</p>
+  <div class="word-usage">
+    <div class="deva">कामान् विहाय सुखी भव।</div>
+    <div class="usage-iast">kāmān vihāya sukhī bhava.</div>
+    <div class="usage-meaning lang-en">Abandoning desires, be happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काम सोडून सुखी राहा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यत्</span>
+    <span class="word-iast">yat</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: यः</div>
+  <p class="word-meaning lang-en">who</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+  <div class="word-usage">
+    <div class="deva">यः निःस्पृहः स शान्तः।</div>
+    <div class="usage-iast">yaḥ niḥspṛhaḥ sa śāntaḥ.</div>
+    <div class="usage-meaning lang-en">He who is free of craving is peaceful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो निःस्पृह तो शांत असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">adjective/pronoun, masculine accusative plural</span></div>
+  <div class="word-form">In this verse: सर्वान्</div>
+  <p class="word-meaning lang-en">all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+  <div class="word-usage">
+    <div class="deva">सर्वान् कामान् विहाय।</div>
+    <div class="usage-iast">sarvān kāmān vihāya.</div>
+    <div class="usage-meaning lang-en">Having abandoned all desires.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व काम सोडून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुमान्</span>
+    <span class="word-iast">pumān</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">a man, person</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरुष, माणूस</p>
+  <div class="word-usage">
+    <div class="deva">पुमान् चरति।</div>
+    <div class="usage-iast">pumān carati.</div>
+    <div class="usage-meaning lang-en">The man moves about.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माणूस विचरतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चरति</span>
+    <span class="word-iast">carati</span>
+  </div>
+  <div><span class="word-grammar">verb, √चर्, present 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">moves, walks, lives</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचरतो, जगतो</p>
+  <div class="word-usage">
+    <div class="deva">स लोके चरति।</div>
+    <div class="usage-iast">sa loke carati.</div>
+    <div class="usage-meaning lang-en">He moves in the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जगात विचरतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निःस्पृहः</span>
+    <span class="word-iast">niḥspṛhaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">free from longing, without craving</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निःस्पृह</p>
+  <div class="word-usage">
+    <div class="deva">निःस्पृहः सुखी।</div>
+    <div class="usage-iast">niḥspṛhaḥ sukhī.</div>
+    <div class="usage-meaning lang-en">The desire-free are happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निःस्पृह सुखी असतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निर्ममः</span>
+    <span class="word-iast">nirmamaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">without the sense of &#x27;mine,&#x27; unpossessive</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्मम, ममत्वरहित</p>
+  <div class="word-usage">
+    <div class="deva">निर्ममो योगी।</div>
+    <div class="usage-iast">nirmamo yogī.</div>
+    <div class="usage-meaning lang-en">The yogī is unpossessive.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी निर्मम असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निरहङ्कारः</span>
+    <span class="word-iast">nirahaṅkāraḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">without ego, egoless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निरहंकारी</p>
+  <div class="word-usage">
+    <div class="deva">निरहङ्कारः शान्तः।</div>
+    <div class="usage-iast">nirahaṅkāraḥ śāntaḥ.</div>
+    <div class="usage-meaning lang-en">The egoless are at peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निरहंकारी शांत असतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: सः</div>
+  <p class="word-meaning lang-en">he</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">स शान्तिम् अधिगच्छति।</div>
+    <div class="usage-iast">sa śāntim adhigacchati.</div>
+    <div class="usage-meaning lang-en">He attains peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो शांती प्राप्त करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शान्तिम्</span>
+    <span class="word-iast">śāntim</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">peace</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांती</p>
+  <div class="word-usage">
+    <div class="deva">शान्तिमधिगच्छति।</div>
+    <div class="usage-iast">śāntimadhigacchati.</div>
+    <div class="usage-meaning lang-en">He attains peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो शांती प्राप्त करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गम्</span>
+    <span class="word-iast">gam</span>
+  </div>
+  <div><span class="word-grammar">verb, root √गम् (to go) with अधि, present 3rd person singular</span></div>
+  <div class="word-form">In this verse: अधिगच्छति</div>
+  <p class="word-meaning lang-en">attains, reaches</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त करतो</p>
+  <div class="word-usage">
+    <div class="deva">निर्ममः शान्तिम् अधिगच्छति।</div>
+    <div class="usage-iast">nirmamaḥ śāntim adhigacchati.</div>
+    <div class="usage-meaning lang-en">The selfless one attains peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्मम व्यक्ती शांती प्राप्त करते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>विहाय कामान् यः सर्वान् — &#x27;who, abandoning all desires&#x27;; पुमांश्चरति निःस्पृहः — &#x27;moves about free from longing&#x27;: note चरति — he moves, he lives in the world; renunciation here is not escape. निर्ममः — without &#x27;mine&#x27;; निरहङ्कारः — without &#x27;I&#x27;: the two deepest knots of the ego, possessiveness and selfhood, untied. स शान्तिमधिगच्छति — &#x27;he attains peace&#x27;: peace is what remains when craving, owning, and selfing cease.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विहाय कामान् यः सर्वान् — &#x27;जो सर्व कामना टाकून&#x27;; पुमांश्चरति निःस्पृहः — &#x27;निःस्पृह होऊन विचरतो&#x27;: चरति लक्षात घ्या — तो हलतो, जगात जगतो; इथला त्याग पलायन नव्हे. निर्ममः — &#x27;माझे&#x27;पणाशिवाय; निरहङ्कारः — &#x27;मी&#x27;पणाशिवाय: अहंकाराच्या दोन खोल गाठी, मालकीभाव आणि आत्मभाव, सोडवलेल्या. स शान्तिमधिगच्छति — &#x27;तो शांती प्राप्त करतो&#x27;: तृष्णा, मालकी आणि मीपणा थांबले की जे उरते ती शांती.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta reads the three negations — निःस्पृहः, निर्ममः, निरहङ्कारः — as the progressive stripping of the ego: first craving goes (निःस्पृहः), then possessiveness (निर्ममः), then the &#x27;I&#x27; itself (निरहङ्कारः). What remains is not a void but चरति — &#x27;he moves, he lives&#x27;: life continues, purified of ownership.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त तीन निषेध — निःस्पृहः, निर्ममः, निरहङ्कारः — अहंकाराचे क्रमिक उतरवणे मानतात: आधी तृष्णा जाते (निःस्पृहः), मग मालकीभाव (निर्ममः), मग &#x27;मी&#x27;च (निरहङ्कारः). जे उरते ते पोकळी नव्हे, तर चरति — &#x27;तो विचरतो, जगतो&#x27;: जीवन चालू राहते, मालकीपासून शुद्ध झालेले.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi took विहाय कामान् as the vow of his life: abandonment of desires — not their suppression but their conscious laying down. निःस्पृहः निर्ममो निरहङ्कारः was, for Gandhi, the threefold formula of trusteeship: want nothing, own nothing, be nothing — and serve all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधींनी विहाय कामान् ला आपल्या आयुष्याचे व्रत मानले: कामनांचा त्याग — त्यांचे दमन नव्हे, तर जाणीवपूर्वक खाली ठेवणे. निःस्पृहः निर्ममो निरहङ्कारः हे, गांधींसाठी, विश्वस्ततेचे त्रिविध सूत्र होते: काहीही मागू नकोस, कशाचेही मालक होऊ नकोस, काहीही होऊ नकोस — आणि सर्वांची सेवा कर.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda explains निर्ममः — &#x27;without the sense of mine&#x27; — as the essence of Kṛṣṇa consciousness: everything belongs to Kṛṣṇa, so the devotee claims nothing. निरहङ्कारः follows naturally — without &#x27;mine&#x27; there is no &#x27;I&#x27; to defend. Such a person, he says, lives in the spiritual world even while walking this earth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद निर्ममः — &#x27;माझेपणाशिवाय&#x27; — याला कृष्णभावनेचे सार मानतात: सर्व काही कृष्णांचे आहे, म्हणून भक्त कशाचाही दावा करत नाही. निरहङ्कारः नैसर्गिकपणे येतो — &#x27;माझे&#x27; नसताना रक्षण करायला &#x27;मी&#x27;च नसतो. अशी व्यक्ती, ते म्हणतात, या पृथ्वीवर चालत असतानाही आध्यात्मिक जगात जगते.</p></div></div>
+
+<div class="pagenav"><a href="verse-70.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 70</div></a><a class="next" href="verse-72.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 72</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

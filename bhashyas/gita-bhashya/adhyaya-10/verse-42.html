@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 42 — Rāmānujācārya: “अथवा बहुनैतेन किं ज्ञातेन तवार्जुन।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 42 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 42</span>
+</div>
+<h1>Verse 42</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">अथवा बहुनैतेन किं ज्ञातेन तवार्जुन।<br>विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्॥४२॥</div>
+  <div class="verse-iast">athavā bahunaitena kiṁ jñātena tavārjuna.<br>viṣṭabhyāham idaṁ kṛtsnam ekāṁśena sthito jagat..42..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अथवा बहुना एतेन किम् ज्ञातेन तव अर्जुन।<br>विष्टभ्य अहम् इदम् कृत्स्नम् एकांशेन स्थितः जगत्॥</div><div class="vig-iast">athavā bahunā etena kim jñātena tava arjuna.<br>viṣṭabhya aham idam kṛtsnam ekāṁśena sthitaḥ jagat..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">अथवा अर्जुन बहुना एतेन ज्ञातेन तव किम् । अहम् इदम् कृत्स्नम् एकांशेन विष्टभ्य जगत् स्थितः ॥</div><div class="vig-iast">athavā arjuna bahunā etena jñātena tava kim | aham idam kṛtsnam ekāṁśena viṣṭabhya jagat sthitaḥ ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>But what need is there, O Arjuna, for all this detailed knowledge? I support this entire universe with a single fragment of Myself, and remain.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अथवा, हे अर्जुना, या बहुत (विस्तृत) जाणण्याने तुझे काय प्रयोजन? मी हे संपूर्ण जग एका अंशाने धारण करून स्थित आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-42.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.42।।<br>बहुना ऐतेन<br>उच्यमानेन<br>ज्ञानेन किं<br>प्रयोजनम्<br>इदं<br>चिदचिदात्मकं<br>कृत्स्नं जगत्<br>कार्यावस्थं कारणावस्थं स्थूलं सूक्ष्मं च स्वरूपसद्भावे स्थितौ प्रवृत्तिभेदे च यथा मत्संकल्पं न अतिवर्तेत तथा मम महिम्नः अयुतायुतांशेन<br>विष्टभ्य अहम् अवस्थितः।<br>यथा उक्तं भगवता पराशरेण -- यस्यायुतायुतांशांशे विश्वशक्तिरियं स्थिता। (वि0 पु0 1।9।53) इति।</div>
+  <div class="bhashya-iast">। । 10.42 । । bahunā aitena ucyamānena jñānena kiṃ prayojanam idaṃ cidacidātmakaṃ kṛtsnaṃ jagat kāryāvasthaṃ kāraṇāvasthaṃ sthūlaṃ sūkṣmaṃ ca svarūpasadbhāve sthitau pravṛttibhede ca yathā matsaṃkalpaṃ na ativarteta tathā mama mahimnaḥ ayutāyutāṃśena viṣṭabhya aham avasthitaḥ । yathā uktaṃ bhagavatā parāśareṇa -- yasyāyutāyutāṃśāṃśe viśvaśaktiriyaṃ sthitā । (vi0 pu0 1 । 9 । 53) iti ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>What is the use of this extensive knowledge that is being expounded? I uphold this entire world, consisting of the sentient and the insentient, in its states as effect and as cause, gross and subtle, so that in the very existence of its nature, in its continuance, and in its manifold activities it does not transgress My will — and I do so by a ten-thousandth part of a ten-thousandth part of My glory. As the blessed Parāśara said: “In a fragment of a fragment of a ten-thousandth part of a ten-thousandth part of Him, this power of the universe stands” (Viṣṇu Purāṇa 1.9.53).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>या विस्तृत, सांगितल्या जाणार्या ज्ञानाने काय प्रयोजन? हे चिदचिदात्मक संपूर्ण जग — कार्यावस्थेत आणि कारणावस्थेत असलेले, स्थूल आणि सूक्ष्म — त्याच्या स्वरूपाच्या अस्तित्वात, त्याच्या स्थितीत आणि त्याच्या विविध प्रवृत्तींमध्ये माझ्या संकल्पाचे उल्लंघन करू नये, अशा प्रकारे मी माझ्या महिम्याच्या अयुतायुतांशाने — दहा हजाराच्या दहा हजारावा भाग एवढ्या अंशाने — त्याला धारण करून स्थित आहे. जसे भगवान् पराशर म्हणाले आहेत — ‘त्याच्या अयुतायुतांशाच्या अंशांशात ही विश्वशक्ती स्थित आहे’ (विष्णु पुराण 1.9.53).</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चिदचिदात्मक</span>
+    <span class="word-iast">cidacidātmakaṁ</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: चिदचिदात्मकं</div>
+  <p class="word-meaning lang-en">consisting of the sentient (cit) and the insentient (acit)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चेतन (चित्) आणि अचेतन (अचित्) यांनी बनलेले</p>
+  <div class="word-usage">
+    <div class="deva">इदं चिदचिदात्मकं कृत्स्नं जगत्।</div>
+    <div class="usage-iast">idaṁ cidacidātmakaṁ kṛtsnaṁ jagat.</div>
+    <div class="usage-meaning lang-en">This entire world, consisting of the sentient and the insentient.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे चेतन आणि अचेतन यांनी बनलेले संपूर्ण जग.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संकल्प</span>
+    <span class="word-iast">matsaṅkalpaṁ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular (with mat-, &#x27;my&#x27;)</span></div>
+  <div class="word-form">In this verse: मत्संकल्पं</div>
+  <p class="word-meaning lang-en">(the Lord&#x27;s) will, resolve, divine intention</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(भगवंताचा) संकल्प, इच्छा, निश्चय</p>
+  <div class="word-usage">
+    <div class="deva">जगत् यथा मत्संकल्पं न अतिवर्तेत तथा भगवान् अवस्थितः।</div>
+    <div class="usage-iast">jagat yathā matsaṅkalpaṁ na ativarteta tathā bhagavān avasthitaḥ.</div>
+    <div class="usage-meaning lang-en">The Lord remains so that the world does not transgress His will.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग त्याच्या संकल्पाचे उल्लंघन करू नये, अशा प्रकारे भगवान् स्थित आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महिमन्</span>
+    <span class="word-iast">mahimnaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, genitive singular</span></div>
+  <div class="word-form">In this verse: महिम्नः</div>
+  <p class="word-meaning lang-en">greatness, glory, majesty</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महिमा, महत्त्व, वैभव</p>
+  <div class="word-usage">
+    <div class="deva">मम महिम्नः अयुतायुतांशेन जगत् विष्टब्धम्।</div>
+    <div class="usage-iast">mama mahimnaḥ ayutāyutāṃśena jagat viṣṭabdham.</div>
+    <div class="usage-meaning lang-en">The world is upheld by a hundred-millionth part of My glory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्या महिम्याच्या अयुतायुतांशाने जग धारण केलेले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अयुतायुतांश</span>
+    <span class="word-iast">ayutāyutāṃśena</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental singular</span></div>
+  <div class="word-form">In this verse: अयुतायुतांशेन</div>
+  <p class="word-meaning lang-en">a part of ten thousand times ten thousand; a hundred-millionth part</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अयुताच्या अयुतावा भाग; दहा हजार गुणिले दहा हजार यांचा एक भाग</p>
+  <div class="word-usage">
+    <div class="deva">मम महिम्नः अयुतायुतांशेन अहम् अवस्थितः।</div>
+    <div class="usage-iast">mama mahimnaḥ ayutāyutāṃśena aham avasthitaḥ.</div>
+    <div class="usage-meaning lang-en">I remain, upholding all by a hundred-millionth part of My glory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्या महिम्याच्या अयुतायुतांशाने मी सर्व धारण करून स्थित आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja&#x27;s gloss turns the verse into a compact statement of Viśiṣṭādvaita cosmology: the world is cid-acid-ātmaka, made of real sentient souls and real insentient matter, and in every state — cause and effect, gross and subtle — it abides within the Lord&#x27;s will and is upheld by a minuscule fraction of His glory. This is the śarīra-śarīri-bhāva in action: the world as the Lord&#x27;s body, sustained from within by His saṅkalpa, never transgressing it. The closing citation of Viṣṇu Purāṇa 1.9.53 anchors the ‘single fragment’ in scripture, while Śaṅkara, by contrast, uses the verse to set aside the enumeration as a whole, since the manifold ultimately resolves into the one Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुजांचे भाष्य या श्लोकाला विशिष्टाद्वैताच्या विश्वरचनेचे संक्षिप्त विधान बनवते: जग चिदचिदात्मक आहे — खरे चेतन जीव आणि खरे अचेतन द्रव्य यांनी बनलेले — आणि प्रत्येक अवस्थेत — कार्य आणि कारण, स्थूल आणि सूक्ष्म — ते भगवंताच्या संकल्पाच्या आत राहून त्यांच्या महिम्याच्या अत्यल्प अंशाने धारण केलेले असते. हा शरीर-शरीरी-भाव प्रत्यक्ष कार्यरत आहे: जग हे भगवंताचे शरीर, त्यांच्या संकल्पाने आतून धारण केलेले, त्याचे कधीही उल्लंघन न करणारे. शेवटी दिलेले विष्णु पुराण 1.9.53 चे उद्धरण ‘एका अंशा’ची गोष्ट शास्त्राधाराने दृढ करते; तर शंकराचार्य या श्लोकाने संपूर्ण गणना बाजूला सारतात, कारण त्यांच्या मते हे अनेकत्व शेवटी एका आत्म्यात विलीन होते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अथवा</span>
+    <span class="word-iast">athavā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">or, but, however (introducing an alternative)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अथवा</p>
+  <div class="word-usage">
+    <div class="deva">अथवा किं प्रयोजनम्।</div>
+    <div class="usage-iast">athavā kiṁ prayojanam.</div>
+    <div class="usage-meaning lang-en">Or, what is the use?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अथवा, काय प्रयोजन?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बहुना</span>
+    <span class="word-iast">bahunā</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter instrumental singular</span></div>
+  <div class="word-form">In this verse: बहुनैतेन (बहुना + एतेन by sandhi)</div>
+  <p class="word-meaning lang-en">by much, with much</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बहुताने</p>
+  <div class="word-usage">
+    <div class="deva">बहुनैतेन किं।</div>
+    <div class="usage-iast">bahunaitena kim.</div>
+    <div class="usage-meaning lang-en">What (use) with all this much?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या बहुताचे काय?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, demonstrative, masculine/neuter instrumental singular</span></div>
+  <div class="word-form">In this verse: एतेन</div>
+  <p class="word-meaning lang-en">by/with this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याने</p>
+  <div class="word-usage">
+    <div class="deva">एतेन मार्गेण गच्छ।</div>
+    <div class="usage-iast">etena mārgeṇa gaccha.</div>
+    <div class="usage-meaning lang-en">Go by this road.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या रस्त्याने जा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar">interrogative pronoun, neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">what?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय?</p>
+  <div class="word-usage">
+    <div class="deva">किं प्रयोजनम्।</div>
+    <div class="usage-iast">kiṁ prayojanam.</div>
+    <div class="usage-meaning lang-en">What is the use?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय प्रयोजन?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञातेन</span>
+    <span class="word-iast">jñātena</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of √ज्ञा, neuter instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">by the known, by knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञाताने, ज्ञानाने</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञातेन किं।</div>
+    <div class="usage-iast">jñātena kim.</div>
+    <div class="usage-meaning lang-en">What (use) with knowledge?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानाने काय?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वम्</span>
+    <span class="word-iast">tvam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 2nd person, genitive singular</span></div>
+  <div class="word-form">In this verse: तव</div>
+  <p class="word-meaning lang-en">your; of you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझे</p>
+  <div class="word-usage">
+    <div class="deva">तव गृहं कुत्र अस्ति?</div>
+    <div class="usage-iast">tava gṛhaṁ kutra asti?</div>
+    <div class="usage-meaning lang-en">Where is your house?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझे घर कुठे आहे?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्जुन</span>
+    <span class="word-iast">arjuna</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O Arjuna</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे अर्जुना</p>
+  <div class="word-usage">
+    <div class="deva">अर्जुन शृणु।</div>
+    <div class="usage-iast">arjuna śṛṇu.</div>
+    <div class="usage-meaning lang-en">O Arjuna, hear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे अर्जुना, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विष्टभ्य</span>
+    <span class="word-iast">viṣṭabhya</span>
+  </div>
+  <div><span class="word-grammar">absolutive (gerund) of √स्तम्भ् (with वि)</span></div>
+  <div class="word-form">In this verse: विष्टभ्याहम् (विष्टभ्य + अहम् by sandhi)</div>
+  <p class="word-meaning lang-en">having supported, having propped up</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धारण करून, विष्टंभून</p>
+  <div class="word-usage">
+    <div class="deva">विष्टभ्याहं जगत्।</div>
+    <div class="usage-iast">viṣṭabhyāhaṁ jagat.</div>
+    <div class="usage-meaning lang-en">Having supported the world, I...</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग धारण करून मी...</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular</span></div>
+  <div class="word-form">In this verse: अहमिदं (joined with इदम् by sandhi)</div>
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहमिदं जगत्।</div>
+    <div class="usage-iast">aham idaṁ jagat.</div>
+    <div class="usage-meaning lang-en">I (support) this world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी हे जग (धारण करतो).</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, neuter accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+  <div class="word-usage">
+    <div class="deva">इदं कृत्स्नं जगत्।</div>
+    <div class="usage-iast">idaṁ kṛtsnaṁ jagat.</div>
+    <div class="usage-meaning lang-en">This entire world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे संपूर्ण जग.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृत्स्नम्</span>
+    <span class="word-iast">kṛtsnam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter accusative singular</span></div>
+  <div class="word-form">In this verse: कृत्स्नमेकांशेन (joined with एकांशेन by sandhi)</div>
+  <p class="word-meaning lang-en">entire, whole, complete</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृत्स्न, संपूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">कृत्स्नं जगत्।</div>
+    <div class="usage-iast">kṛtsnaṁ jagat.</div>
+    <div class="usage-meaning lang-en">The entire world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण जग.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकांशेन</span>
+    <span class="word-iast">ekāṁśena</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine instrumental singular (एक-अंश)</span></div>
+  
+  <p class="word-meaning lang-en">with a single fragment, with one part</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकांशेन</p>
+  <div class="word-usage">
+    <div class="deva">एकांशेन स्थितः।</div>
+    <div class="usage-iast">ekāṁśena sthitaḥ.</div>
+    <div class="usage-meaning lang-en">Abiding with a single fragment.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एका अंशाने स्थित.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थितः</span>
+    <span class="word-iast">sthitaḥ</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of √स्था, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: स्थितो (before जगत्, visarga becomes ओ)</div>
+  <p class="word-meaning lang-en">standing, abiding, remaining</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थित</p>
+  <div class="word-usage">
+    <div class="deva">स्थितोऽस्मि।</div>
+    <div class="usage-iast">sthito &#x27;smi.</div>
+    <div class="usage-meaning lang-en">I remain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी राहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जगत्</span>
+    <span class="word-iast">jagat</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">world, universe</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जगत्</p>
+  <div class="word-usage">
+    <div class="deva">जगत् सर्वम्।</div>
+    <div class="usage-iast">jagat sarvam.</div>
+    <div class="usage-meaning lang-en">The whole world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण जग.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The thunderclap ending: after twenty verses of catalog, the Lord sweeps it all aside — athavā, &#x27;but what need...?&#x27; kiṁ jñātena — &#x27;what use is all this detailed knowing?&#x27; Viṣṭabhya — having supported — aham idaṁ kṛtsnam jagat — &#x27;I uphold this entire universe&#x27; — ekāṁśena — &#x27;with a single fragment of Myself&#x27; — sthitaḥ — &#x27;and remain.&#x27; The Infinite is not exhausted by its manifestations; He transcends them even while pervading them. Immanence bows to transcendence — and chapter 11 is about to begin.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गडगडाटी शेवट: वीस श्लोकांच्या यादीनंतर भगवंत सर्व बाजूला सारतात — अथवा, &#x27;पण काय प्रयोजन...?&#x27; किं ज्ञातेन — &#x27;या सविस्तर जाणण्याचा काय उपयोग?&#x27; विष्टभ्य — धारण करून — अहमिदं कृत्स्नं जगत् — &#x27;मी हे संपूर्ण जग धारण करतो&#x27; — एकांशेन — &#x27;स्वतःच्या एका अंशाने&#x27; — स्थितः — &#x27;आणि राहतो.&#x27; अनंत आपल्या प्रकटीकरणांनी संपत नाही; ती त्यांना व्यापूनही ते त्यांच्यापलीकडे आहेत. सर्वव्यापकता पारलौकिकतेपुढे नमतात — आणि अकरावा अध्याय सुरू होणार आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva takes the final verse as the crown of the chapter&#x27;s theism: the entire universe — idaṁ kṛtsnaṁ jagat — is upheld (viṣṭabhya) by the Lord with a mere fraction (ekāṁśena) of Himself, and He remains (sthitaḥ) infinitely beyond it. This is Viṣṇu&#x27;s supreme independence: all depends on Him; He depends on none.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य शेवटच्या श्लोकाला अध्यायाच्या ईश्वरवादाचा मुकुट मानतात: संपूर्ण विश्व — इदं कृत्स्नं जगत् — भगवंत स्वतःच्या केवळ अंशाने (एकांशेन) धारण करतात (विष्टभ्य), आणि ते त्यापलीकडे अनंतपणे स्थित (स्थितः) राहतात. हेच विष्णूंचे परम स्वातंत्र्य आहे: सर्व त्यांच्यावर अवलंबून; ते कोणावरही अवलंबून नाहीत.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta&#x27;s closing wonder: ekāṁśena sthitaḥ — with a single fragment He upholds all, and abides in His own fullness. The many never diminish the One; manifestation never exhausts consciousness. This is the supreme secret of vibhūti-yoga: the Infinite playing in the finite, yet ever whole.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्तांचा शेवटचा विस्मय: एकांशेन स्थितः — एका अंशाने ते सर्व धारण करतात, आणि आपल्या पूर्णतेत स्थित राहतात. अनेक एकाला कधी कमी करत नाहीत; प्रकटीकरण चैतन्याला कधी संपवत नाही. हेच विभूतियोगाचे परम रहस्य आहे: मर्यादितात खेळणारे अनंत, तरीही सदैव पूर्ण.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar&#x27;s beloved closing image: as the ocean is not diminished though it fills countless waves, the Lord upholds the whole universe with a fragment of Himself and remains entire. &#x27;What need of much knowing?&#x27; — athavā — all the catalog was but to lead the mind to this: He is all, and He is more than all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वरांची लाडकी शेवटची उपमा: जसा समुद्र असंख्य लाटा भरूनही कमी होत नाही, तसे भगवंत स्वतःच्या अंशाने संपूर्ण विश्व धारण करतात आणि पूर्णच राहतात. &#x27;बहुत जाणण्याचे काय प्रयोजन?&#x27; — अथवा — संपूर्ण यादी ही मनाला येथे नेण्यासाठीच होती: ते सर्व आहेत, आणि सर्वांपेक्षा अधिक आहेत.</p></div></div>
+
+<div class="pagenav"><a href="verse-41.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 41</div></a><a class="next" href="../../../bhashya/gita-bhashya/adhyaya-11/verse-1.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 11 — Viśvarūpa Darśana Yoga 1</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

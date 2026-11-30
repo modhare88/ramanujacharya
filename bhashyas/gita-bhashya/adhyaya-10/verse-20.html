@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 20 — Rāmānujācārya: “अहमात्मा गुडाकेश सर्वभूताशयस्थितः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 20 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 20</span>
+</div>
+<h1>Verse 20</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">अहमात्मा गुडाकेश सर्वभूताशयस्थितः।<br>अहमादिश्च मध्यं च भूतानामन्त एव च॥२०॥</div>
+  <div class="verse-iast">aham ātmā guḍākeśa sarva-bhūtāśaya-sthitaḥ.<br>aham ādiś ca madhyaṁ ca bhūtānām anta eva ca..20..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अहम् आत्मा गुडाकेश सर्वभूताशयस्थितः।<br>अहम् आदिः च मध्यम् च भूतानाम् अन्तः एव च॥</div><div class="vig-iast">aham ātmā guḍākeśa sarvabhūtāśayasthitaḥ.<br>aham ādiḥ ca madhyam ca bhūtānām antaḥ eva ca..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">गुडाकेश अहम् सर्वभूताशयस्थितः आत्मा । अहम् भूतानाम् आदिः च मध्यम् च अन्तः एव च ॥</div><div class="vig-iast">guḍākeśa aham sarvabhūtāśayasthitaḥ ātmā | aham bhūtānām ādiḥ ca madhyam ca antaḥ eva ca ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>I am the Self, O Guḍākeśa, seated in the hearts of all beings. I am the beginning, the middle, and the end of beings.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे गुडाकेशा, मी सर्व भूतांच्या आशयात (हृदयात) स्थित आत्मा आहे. मीच भूतांचा आदि, मध्य आणि अंत आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-20.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.20।।सर्वेषां भूतानाम् मम शरीरभूतानाम् आशये हृदये<br>अहम्<br>आत्मतया अव<br>स्थितः। आत्मा<br>हि नाम शरीरस्य सर्वात्मना आधारो नियन्ता शेषी च। तथा वक्ष्यते -- सर्वस्य चाहं हृदि सन्निविष्टो मत्तः स्मृतिर्ज्ञानमपोहनं च (गीता 15।15)ईश्वरः सर्वभूतानां हृद्देशोऽर्जुन तिष्ठति। भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया।। (गीता 18।61) इति। श्रूयते च -- यः सर्वेषु भूतेषु तिष्ठन्सर्वेभ्यो भूतेभ्योऽन्तरो यं सर्वाणि भूतानि न विदुः। यस्य सर्वाणि भूतानि शरीरं यः सर्वाणि भूतायन्तरो यमयति। एष त आत्मान्तर्याम्यमृतः (बृ0 उ<br>0<br>3।7।15) इतिय आत्मनि तिष्ठन् आत्मनोऽन्तरो यमात्मा न वेद यस्य आत्मा शरीरं य आत्मानमन्तरो यमयति स त आत्मान्तर्याम्यमृतः (श0 प0 14।5।30) इति च।एवं सर्व<br>भूतानाम्<br>आत्मतया अवस्थितः<br>अहं<br>तेषाम्<br>आदिः मध्यं च अन्तः च?<br>तेषाम् उत्पत्तिस्थितिप्रलयहेतुः इत्यर्थः।एवं भगवतः स्वविभूतिभूतेषु सर्वेषु आत्मतया अवस्थानं तत्तच्छब्दसामानाधिकरण्यनिर्देशहेतुं प्रतिपाद्य विभूतिविशेषाम् सामानाधिकरण्येन व्यपदिशति भगवति आत्मतया अवस्थिते हि सर्वे शब्दाः तस्मिन् एव पर्यवस्यन्ति। यथा देवो मनुष्यः पक्षी वृक्ष इत्यादयः शब्दाः शरीराणि प्रतिपादयन्तः तत्तदात्मनि पर्यवस्यन्ति।<br>भगवतः तत्तदात्मतया अवस्थानम् एव तत्तच्छब्दसामानाधिकरण्यनिबन्धनम्? इति विभूत्युपसंहारे वक्ष्यति -- न तदस्ति विना यत्स्यान्मया भूतं चराचरम्। (गीता 10।39) इति सर्वेषां स्वेन अविनाभाववचनात्। अविनाभावश्चनियाम्यतया इतिमत्तः सर्वं प्रवर्तते (गीता 10।8) इति उपक्रमोदितम्।</div>
+  <div class="bhashya-iast">। । 10.20 । । sarveṣāṃ bhūtānām mama śarīrabhūtānām āśaye hṛdaye aham ātmatayā ava sthitaḥ । ātmā hi nāma śarīrasya sarvātmanā ādhāro niyantā śeṣī ca । tathā vakṣyate -- sarvasya cāhaṃ hṛdi sanniviṣṭo mattaḥ smṛtirjñānamapohanaṃ ca (gītā 15 । 15)īśvaraḥ sarvabhūtānāṃ hṛddeśo&#x27;rjuna tiṣṭhati । bhrāmayan sarvabhūtāni yantrārūḍhāni māyayā । । (gītā 18 । 61) iti । śrūyate ca -- yaḥ sarveṣu bhūteṣu tiṣṭhansarvebhyo bhūtebhyo&#x27;ntaro yaṃ sarvāṇi bhūtāni na viduḥ । yasya sarvāṇi bhūtāni śarīraṃ yaḥ sarvāṇi bhūtāyantaro yamayati । eṣa ta ātmāntaryāmyamṛtaḥ (bṛ0 u 0 3 । 7 । 15) itiya ātmani tiṣṭhan ātmano&#x27;ntaro yamātmā na veda yasya ātmā śarīraṃ ya ātmānamantaro yamayati sa ta ātmāntaryāmyamṛtaḥ (śa0 pa0 14 । 5 । 30) iti ca । evaṃ sarva bhūtānām ātmatayā avasthitaḥ ahaṃ teṣām ādiḥ madhyaṃ ca antaḥ ca? teṣām utpattisthitipralayahetuḥ ityarthaḥ । evaṃ bhagavataḥ svavibhūtibhūteṣu sarveṣu ātmatayā avasthānaṃ tattacchabdasāmānādhikaraṇyanirdeśahetuṃ pratipādya vibhūtiviśeṣām sāmānādhikaraṇyena vyapadiśati bhagavati ātmatayā avasthite hi sarve śabdāḥ tasmin eva paryavasyanti । yathā devo manuṣyaḥ pakṣī vṛkṣa ityādayaḥ śabdāḥ śarīrāṇi pratipādayantaḥ tattadātmani paryavasyanti । bhagavataḥ tattadātmatayā avasthānam eva tattacchabdasāmānādhikaraṇyanibandhanam? iti vibhūtyupasaṃhāre vakṣyati -- na tadasti vinā yatsyānmayā bhūtaṃ carācaram । (gītā 10 । 39) iti sarveṣāṃ svena avinābhāvavacanāt । avinābhāvaścaniyāmyatayā itimattaḥ sarvaṃ pravartate (gītā 10 । 8) iti upakramoditam ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>I abide as the Self in the heart — the inner seat — of all beings, who are My body. For &#x27;self&#x27; (ātmā) means that which in every way supports the body, rules it, and is its master (śeṣin). So too it will be said: &#x27;And I am seated in the heart of all; from Me come memory, knowledge and their loss&#x27; (15.15), and &#x27;The Lord stands in the heart of all beings, O Arjuna, turning all beings as if mounted on a machine, by His māyā&#x27; (18.61). And the śruti says: &#x27;He who stands in all beings, distinct from all beings, whom all beings do not know, whose body all beings are, who rules all beings from within — He is your Self, the inner ruler, the immortal&#x27; (Bṛhadāraṇyaka 3.7.15), and likewise in the Śatapatha: &#x27;He who stands in the self, distinct from the self, whom the self does not know, whose body the self is, who rules the self from within — He is your Self, the inner ruler, the immortal&#x27; (Śatapatha Brāhmaṇa 14.5.30). Thus, abiding as the Self of all beings, I am their beginning, middle and end — that is, the cause of their origination, sustenance and dissolution. Having thus established that the Lord&#x27;s abiding as the Self in all beings, who are His own vibhūtis, is the reason why words are predicated of Him in apposition (sāmānādhikaraṇya), He now designates particular vibhūtis in apposition with Himself: for when the Lord abides as their Self, all words terminate in Him — just as words like &#x27;god&#x27;, &#x27;man&#x27;, &#x27;bird&#x27;, &#x27;tree&#x27;, though denoting bodies, terminate in the respective self. It is the Lord&#x27;s abiding as the Self of each thing that is the ground of the appositional predication of each word; so in the conclusion of the vibhūtis He will say, &#x27;There is no being, moving or unmoving, that could exist without Me&#x27; (10.39) — declaring that all things are inseparably connected with Him. And that inseparable connection is by way of being ruled by Him, as was stated at the outset, &#x27;From Me all proceeds&#x27; (10.8).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सर्व भूतांच्या — जे माझे शरीरभूत आहेत त्यांच्या — आशयात, हृदयात मी आत्मरूपाने स्थित आहे. कारण &#x27;आत्मा&#x27; म्हणजे शरीराचा सर्व प्रकारे आधार, नियंता आणि शेषी होय. तसेच पुढे सांगितले जाईल — &#x27;आणि मी सर्वांच्या हृदयात सन्निविष्ट आहे; माझ्यापासून स्मृती, ज्ञान आणि अपोहन होते&#x27; (15.15), आणि &#x27;हे अर्जुना, ईश्वर सर्व भूतांच्या हृद्देशी स्थित आहे; यंत्रावर आरूढ झालेल्यांप्रमाणे सर्व भूतांना तो मायेने भ्रामित करतो&#x27; (18.61). आणि श्रुतीही म्हणते — &#x27;जो सर्व भूतांत स्थित आहे, सर्व भूतांहून भिन्न आहे, ज्याला सर्व भूते जाणत नाहीत, ज्याचे शरीर सर्व भूते आहेत, जो सर्व भूतांना आतून नियमन करतो — तो तुझा आत्मा, अंतर्यामी, अमृत होय&#x27; (बृहदारण्यक 3.7.15), आणि शतपथातही — &#x27;जो आत्म्यात स्थित आहे, आत्म्याहून भिन्न आहे, ज्याला आत्मा जाणत नाही, ज्याचे शरीर आत्मा आहे, जो आत्म्याला आतून नियमन करतो — तो तुझा आत्मा, अंतर्यामी, अमृत होय&#x27; (शतपथ ब्राह्मण 14.5.30). अशा प्रकारे सर्व भूतांचा आत्मरूपाने स्थित असलेला मी त्यांचा आदि, मध्य आणि अंत आहे — म्हणजे त्यांच्या उत्पत्ती, स्थिती आणि प्रलयाचा हेतू आहे. अशा प्रकारे भगवंताचे स्वतःच्या विभूतिभूत असलेल्या सर्वांमध्ये आत्मरूपाने अवस्थान हे तत्तच्छब्दांच्या सामानाधिकरण्य-निर्देशाचे हेतू आहे, हे प्रतिपादन करून तो विभूतिविशेषांचा सामानाधिकरण्याने व्यपदेश करतो: कारण भगवंत आत्मरूपाने स्थित असताना सर्व शब्द त्याच्यातच पर्यवसित होतात — ज्याप्रमाणे देव, मनुष्य, पक्षी, वृक्ष इत्यादी शब्द शरीरांचे प्रतिपादन करीत असले तरी तत्तदात्म्यात पर्यवसित होतात. भगवंताचे तत्तदात्मरूपाने अवस्थान हेच तत्तच्छब्दांच्या सामानाधिकरण्याचे निबंधन आहे; म्हणून विभूतींच्या उपसंहारात तो म्हणेल — &#x27;माझ्याविना असणारे, चर किंवा अचर, असे कोणतेही भूत नाही&#x27; (10.39) — असे म्हणून सर्वांचे स्वतःशी असलेले अविनाभाव सांगतो. आणि तो अविनाभाव नियम्य या रूपाने आहे, जसे उपक्रमात &#x27;माझ्यापासून सर्व प्रवृत्त होते&#x27; (10.8) असे सांगितले होते.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मन्</span>
+    <span class="word-iast">ātmatayā</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental singular (with -tayā, &#x27;as, in the capacity of&#x27;)</span></div>
+  <div class="word-form">In this verse: आत्मतया</div>
+  <p class="word-meaning lang-en">as the Self; in the capacity of the indwelling Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मरूपाने; अंतर्निवासी आत्मा या रूपाने</p>
+  <div class="word-usage">
+    <div class="deva">अहम् आत्मतया अवस्थितः।</div>
+    <div class="usage-iast">aham ātmatayā avasthitaḥ।</div>
+    <div class="usage-meaning lang-en">I abide as the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आत्मरूपाने स्थित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नियन्तृ</span>
+    <span class="word-iast">niyantā</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: नियन्ता</div>
+  <p class="word-meaning lang-en">ruler, inner controller</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नियंता, अंतर्नियामक, शासक</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा हि नाम शरीरस्य आधारो नियन्ता शेषी च।</div>
+    <div class="usage-iast">ātmā hi nāma śarīrasya ādhāro niyantā śeṣī ca।</div>
+    <div class="usage-meaning lang-en">For &#x27;self&#x27; means the support of the body, its ruler, and its master.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा म्हणजे शरीराचा आधार, नियंता आणि शेषी होय.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शेषिन्</span>
+    <span class="word-iast">śeṣī</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: शेषी</div>
+  <p class="word-meaning lang-en">master, owner; one to whom something belongs as a subordinate (śeṣa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शेषी, स्वामी; ज्याचे काहीतरी शेष (अधीन) असते असा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा हि नाम शरीरस्य आधारो नियन्ता शेषी च।</div>
+    <div class="usage-iast">ātmā hi nāma śarīrasya ādhāro niyantā śeṣī ca।</div>
+    <div class="usage-meaning lang-en">For &#x27;self&#x27; means the support of the body, its ruler, and its master.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा म्हणजे शरीराचा आधार, नियंता आणि शेषी होय.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सामानाधिकरण्य</span>
+    <span class="word-iast">sāmānādhikaraṇyena</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, instrumental singular</span></div>
+  <div class="word-form">In this verse: सामानाधिकरण्येन</div>
+  <p class="word-meaning lang-en">apposition, co-reference; the predication of two words in the same case of the same subject</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सामानाधिकरण्य, एकाच विषयाबद्दल दोन शब्दांचा एकाच विभक्तीत प्रयोग; अपोझिशन</p>
+  <div class="word-usage">
+    <div class="deva">विभूतिविशेषान् सामानाधिकरण्येन व्यपदिशति।</div>
+    <div class="usage-iast">vibhūtiviśeṣān sāmānādhikaraṇyena vyapadiśati।</div>
+    <div class="usage-meaning lang-en">He designates particular vibhūtis in apposition with Himself.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो विभूतिविशेषांचा सामानाधिकरण्याने निर्देश करतो.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>This is the doctrinal centre of the chapter and of Viśiṣṭādvaita: all beings are the Lord&#x27;s body (śarīra), and He abides in their hearts as their Self (ātmā) — where &#x27;self&#x27; means, in every way, their support (ādhāra), ruler (niyantā) and master (śeṣin). The appositional predication of the vibhūti list (&#x27;I am X&#x27;) is explained by this body–self relation, just as the word &#x27;man&#x27; denotes a body yet terminates in the self; it is not an identity of essence, as in Śaṅkara&#x27;s reading. The inseparable connection (avinābhāva) of all things with the Lord is precisely their being ruled by Him (niyāmyatayā).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा श्लोक संपूर्ण अध्यायाचे आणि विशिष्टाद्वैताचे सैद्धान्तिक केंद्र आहे: सर्व भूते ही भगवंताचे शरीर आहेत, आणि तो त्यांच्या हृदयात त्यांचा आत्मा म्हणून निवास करतो — जेथे &#x27;आत्मा&#x27; म्हणजे सर्व प्रकारे त्यांचा आधार, नियंता आणि शेषी होय. विभूतीसूचीतील सामानाधिकरण्य-निर्देश (&#x27;मी अमुक आहे&#x27;) हा या शरीर-आत्मा संबंधाने स्पष्ट केला जातो, ज्याप्रमाणे &#x27;मनुष्य&#x27; हा शब्द शरीर दर्शवितो, तरी आत्म्यात पर्यवसित होतो; हा सारतत्त्वाचा ऐक्य नव्हे, जसे शंकरांच्या वाचनात आहे. सर्व वस्तूंचा भगवंताशी असलेला अविनाभाव हा नेमका त्यांच्याकडून नियम्य असणे हाच होय.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular</span></div>
+  <div class="word-form">In this verse: अहमात्मा (joined with आत्मा by sandhi)</div>
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहमात्मा।</div>
+    <div class="usage-iast">aham ātmā.</div>
+    <div class="usage-meaning lang-en">I am the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आत्मा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मा</span>
+    <span class="word-iast">ātmā</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular (of आत्मन्)</span></div>
+  
+  <p class="word-meaning lang-en">the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा सर्वभूताशयस्थितः।</div>
+    <div class="usage-iast">ātmā sarvabhūtāśayasthitaḥ.</div>
+    <div class="usage-meaning lang-en">The Self is seated in the hearts of all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा सर्व भूतांच्या हृदयात स्थित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुडाकेश</span>
+    <span class="word-iast">guḍākeśa</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine vocative singular (of गुडाकेश)</span></div>
+  
+  <p class="word-meaning lang-en">O Guḍākeśa (conqueror of sleep; epithet of Arjuna)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे गुडाकेशा (अर्जुनाचे विशेषण)</p>
+  <div class="word-usage">
+    <div class="deva">गुडाकेश शृणु।</div>
+    <div class="usage-iast">guḍākeśa śṛṇu.</div>
+    <div class="usage-meaning lang-en">O conqueror of sleep, hear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे निद्राजयी, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वभूताशयस्थितः</span>
+    <span class="word-iast">sarvabhūtāśayasthitaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine nominative singular (सर्व-भूत-आशय-स्थित)</span></div>
+  
+  <p class="word-meaning lang-en">seated in the hearts (inner abode) of all beings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व भूतांच्या आशयात स्थित</p>
+  <div class="word-usage">
+    <div class="deva">सर्वभूताशयस्थितो हरिः।</div>
+    <div class="usage-iast">sarvabhūtāśayasthito hariḥ.</div>
+    <div class="usage-meaning lang-en">Hari is seated in the hearts of all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरी सर्व भूतांच्या हृदयात स्थित आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदिः</span>
+    <span class="word-iast">ādiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: अहमादिश् (joined: अहम् + आदिः + च by sandhi)</div>
+  <p class="word-meaning lang-en">beginning, source</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदि</p>
+  <div class="word-usage">
+    <div class="deva">आदिरहम्।</div>
+    <div class="usage-iast">ādir aham.</div>
+    <div class="usage-meaning lang-en">I am the beginning.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आदि आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (conjunction)</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">आदिश्च मध्यं च।</div>
+    <div class="usage-iast">ādiś ca madhyaṁ ca.</div>
+    <div class="usage-meaning lang-en">Both the beginning and the middle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदि आणि मध्य दोन्ही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मध्यम्</span>
+    <span class="word-iast">madhyam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">middle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मध्य</p>
+  <div class="word-usage">
+    <div class="deva">मध्यमहं।</div>
+    <div class="usage-iast">madhyam aham.</div>
+    <div class="usage-meaning lang-en">I am the middle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी मध्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूतानाम्</span>
+    <span class="word-iast">bhūtānām</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter genitive plural</span></div>
+  <div class="word-form">In this verse: भूतानामन्त (joined with अन्तः by sandhi)</div>
+  <p class="word-meaning lang-en">of beings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूतांचा</p>
+  <div class="word-usage">
+    <div class="deva">भूतानामन्तोऽहम्।</div>
+    <div class="usage-iast">bhūtānām anto &#x27;ham.</div>
+    <div class="usage-meaning lang-en">I am the end of beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी भूतांचा अंत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तः</span>
+    <span class="word-iast">antaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">end</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंत</p>
+  <div class="word-usage">
+    <div class="deva">अन्तोऽहमेव।</div>
+    <div class="usage-iast">anto &#x27;ham eva.</div>
+    <div class="usage-meaning lang-en">I am indeed the end.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मीच अंत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: एव (after अन्तः by sandhi)</div>
+  <p class="word-meaning lang-en">indeed, only</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">अहमेवान्तः।</div>
+    <div class="usage-iast">aham evāntaḥ.</div>
+    <div class="usage-meaning lang-en">I am indeed the end.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मीच अंत आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The master key to the whole catalog: before listing the &#x27;best of each class,&#x27; Kṛṣṇa states the universal truth — aham ātmā, &#x27;I am the Self,&#x27; seated in the hearts of all beings (sarva-bhūtāśaya-sthitaḥ); and aham ādiḥ ca madhyam ca... antaḥ — &#x27;I am the beginning, the middle, and the end of beings.&#x27; Every vibhūti is a wave; this verse names the ocean. The One who is all is first declared, then His glories are sampled.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>संपूर्ण यादीची गुरुकिल्ली: &#x27;प्रत्येक वर्गातील सर्वोत्तम&#x27; सांगण्यापूर्वी कृष्ण वैश्विक सत्य सांगतात — अहमात्मा, &#x27;मी आत्मा आहे,&#x27; सर्व भूतांच्या आशयात (हृदयात) स्थित (सर्वभूताशयस्थितः); आणि अहमादिश्च मध्यं च... अन्तः — &#x27;मीच भूतांचा आदि, मध्य आणि अंत आहे.&#x27; प्रत्येक विभूती ही लाट आहे; हा श्लोक समुद्राचे नाव सांगतो. जो सर्व आहे तो एक प्रथम घोषित होतो, मग त्यांची माहात्म्ये नमुन्यादाखल सांगितली जातात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva takes aham ātmā as the declaration of Viṣṇu&#x27;s all-pervading selfhood: He is the ātman seated in the heart of every being (sarva-bhūtāśaya-sthitaḥ), and simultaneously the ādi, madhya, and anta — the creator, sustainer, and destroyer — of all. This is the supreme Lord&#x27;s threefold causality, held by none other.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य &#x27;अहमात्मा&#x27; याला विष्णूच्या सर्वव्यापी आत्मत्वाची घोषणा मानतात: तेच प्रत्येक जीवाच्या हृदयात स्थित आत्मा (सर्वभूताशयस्थितः) आहेत, आणि त्याच वेळी सर्वांचे आदि, मध्य आणि अंत — स्रष्टा, पालक आणि संहारक — आहेत. हे परम भगवंतांचे त्रिविध कारणत्व आहे, जे इतर कोणाकडेही नाही.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta reads the verse as the supreme secret of the chapter: before the many vibhūtis, the One is declared. Aham ātmā — &#x27;I am the Self&#x27; — seated in the heart of all; ādi-madhya-anta — the beginning, middle, and end. Every vibhūti to follow is a wave; this verse names the ocean.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त या श्लोकाला अध्यायाचे परम रहस्य मानतात: अनेक विभूतींपूर्वी एकाची घोषणा होते. अहमात्मा — &#x27;मी आत्मा आहे&#x27; — सर्वांच्या हृदयात स्थित; आदिमध्यान्त — आदि, मध्य आणि अंत. पुढे येणारी प्रत्येक विभूती ही लाट आहे; हा श्लोक समुद्राचे नाव सांगतो.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar sings of Guḍākeśa — &#x27;O conqueror of sleep&#x27; — as the Lord&#x27;s loving tease: Arjuna has conquered sleep, yet he sleeps in ignorance of the Self! Wake up, says the Lord: I am the ātman in your heart and in every heart, the beginning, middle, and end of all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर &#x27;गुडाकेशा&#x27; — &#x27;हे निद्राजयी&#x27; — याचे भगवंतांची प्रेमळ थट्टा म्हणून गायन करतात: अर्जुनाने निद्रा जिंकली, पण तो आत्म्याच्या अज्ञानात झोपला आहे! जागा हो, म्हणतात भगवंत: मी तुझ्या हृदयातील आणि प्रत्येक हृदयातील आत्मा आहे, सर्वांचा आदि, मध्य आणि अंत.</p></div></div>
+
+<div class="pagenav"><a href="verse-19.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 19</div></a><a class="next" href="verse-21.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 21</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

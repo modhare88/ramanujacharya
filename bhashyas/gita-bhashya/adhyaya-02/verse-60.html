@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 60 — Rāmānujācārya: “यततो ह्यपि कौन्तेय पुरुषस्य विपश्चितः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 60 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 60</span>
+</div>
+<h1>Verse 60</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">यततो ह्यपि कौन्तेय पुरुषस्य विपश्चितः।<br>इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः॥६०॥</div>
+  <div class="verse-iast">yatato hyapi kaunteya puruṣasya vipaścitaḥ.<br>indriyāṇi pramāthīni haranti prasabhaṁ manaḥ..60..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">यततः हि अपि कौन्तेय पुरुषस्य विपश्चितः।<br>इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभम् मनः॥</div><div class="vig-iast">yatataḥ hi api kaunteya puruṣasya vipaścitaḥ.<br>indriyāṇi pramāthīni haranti prasabham manaḥ..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Even of the striving, discerning person, O Kaunteya, the turbulent senses forcibly carry away the mind.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे कौंतेया, प्रयत्न करणाऱ्या विवेकी पुरुषाचेदेखील प्रमाथी (क्षुब्ध करणारी) इंद्रिये मनाला बळजबरीने हरून नेतात.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-60.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">आत्मदर्शनेन विना विषयरागो न निवर्तते अनिवृत्ते विषयरागे विपश्चितो यतमानस्य अपि पुरुषस्य इन्द्रियाणि प्रमाथीनि बलवन्ति मनः प्रसह्य हरन्ति। एवम् इन्द्रियजय आत्मदर्शनाधीन आत्मदर्शनम् इन्द्रियजयाधीनम् इति ज्ञाननिष्ठा दुष्प्राप्या।</div>
+  <div class="bhashya-iast">ātmadarśanena vinā viṣayarāgo na nivartate anivṛtte viṣayarāge vipaścito yatamānasya api puruṣasya indriyāṇi pramāthīni balavanti manaḥ prasahya haranti । evam indriyajaya ātmadarśanādhīna ātmadarśanam indriyajayādhīnam iti jñānaniṣṭhā duṣprāpyā ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Without vision of the self, attachment to sense-objects does not cease. While attachment to sense-objects remains unceased, the turbulent, powerful senses forcibly carry away the mind even of a striving, discerning person. Thus sense-control depends on self-vision, and self-vision depends on sense-control — so steadfastness in knowledge is hard to attain.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आत्मदर्शनाविना विषयांवरील राग निवृत्त होत नाही. विषयांचा राग अनिवृत्त असताना प्रयत्नशील विवेकी पुरुषाचेदेखील प्रमाथी, बलवान् इंद्रिये मनाला बळजबरीने हरून नेतात. अशा प्रकारे इंद्रियजय आत्मदर्शनाच्या अधीन आहे आणि आत्मदर्शन इंद्रियजयाच्या अधीन आहे — म्हणून ज्ञाननिष्ठा दुष्प्राप्य आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मदर्शन</span>
+    <span class="word-iast">ātmadarśana</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, instrumental singular</span></div>
+  <div class="word-form">In this verse: आत्मदर्शनेन</div>
+  <p class="word-meaning lang-en">vision/realization of the self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मदर्शन, आत्मसाक्षात्कार</p>
+  <div class="word-usage">
+    <div class="deva">आत्मदर्शनेन विना विषयरागो न निवर्तते।</div>
+    <div class="usage-iast">ātmadarśanena vinā viṣayarāgo na nivartate.</div>
+    <div class="usage-meaning lang-en">Without vision of the self, attachment to sense-objects does not cease.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मदर्शनाविना विषयांवरील राग निवृत्त होत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विषयराग</span>
+    <span class="word-iast">viṣayarāga</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: विषयरागः</div>
+  <p class="word-meaning lang-en">attachment to sense-objects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयांवरील राग, विषयासक्ती</p>
+  <div class="word-usage">
+    <div class="deva">अनिवृत्ते विषयरागे इन्द्रियाणि मनः हरन्ति।</div>
+    <div class="usage-iast">anivṛtte viṣayarāge indriyāṇi manaḥ haranti.</div>
+    <div class="usage-meaning lang-en">While attachment to sense-objects remains, the senses carry away the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयराग अनिवृत्त असताना इंद्रिये मनाला हरून नेतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रमाथिन्</span>
+    <span class="word-iast">pramāthin</span>
+  </div>
+  <div><span class="word-grammar">adjective (in-stem), neuter, nominative/accusative plural</span></div>
+  <div class="word-form">In this verse: प्रमाथीनि</div>
+  <p class="word-meaning lang-en">turbulent, churning, agitating</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमाथी, क्षुब्ध करणारी</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणि प्रमाथीनि बलवन्ति मनः प्रसह्य हरन्ति।</div>
+    <div class="usage-iast">indriyāṇi pramāthīni balavanti manaḥ prasahya haranti.</div>
+    <div class="usage-meaning lang-en">The turbulent, powerful senses forcibly carry away the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमाथी, बलवान् इंद्रिये मनाला बळजबरीने हरून नेतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञाननिष्ठा</span>
+    <span class="word-iast">jñānaniṣṭhā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: ज्ञाननिष्ठा</div>
+  <p class="word-meaning lang-en">steadfastness in knowledge, firm establishment in wisdom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञाननिष्ठा, ज्ञानातील स्थिरता</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियजय आत्मदर्शनाधीनम् इति ज्ञाननिष्ठा दुष्प्राप्या।</div>
+    <div class="usage-iast">indriyajaya ātmadarśanādhīnam iti jñānaniṣṭhā duṣprāpyā.</div>
+    <div class="usage-meaning lang-en">Sense-control depends on self-vision — so steadfastness in knowledge is hard to attain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियजय आत्मदर्शनाच्या अधीन — म्हणून ज्ञाननिष्ठा दुष्प्राप्य आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja candidly exposes a circle: sense-control needs self-vision, self-vision needs sense-control, making jñāna-niṣṭhā ‘hard to attain’ (duṣprāpyā). This admission is programmatic — it prepares his distinctively theistic solution in the very next verses: the circle is broken by fixing the mind on the Lord as the śubhāśraya (auspicious refuge). Where Śaṅkara presents steadfastness in knowledge as the direct, self-sufficient path, Rāmānuja presents it as difficult and leads the seeker toward bhakti as the accessible means.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज एक चक्र स्पष्टपणे उघड करतात: इंद्रियजयासाठी आत्मदर्शन हवे, आत्मदर्शनासाठी इंद्रियजय हवा — त्यामुळे ज्ञाननिष्ठा ‘दुष्प्राप्य’ आहे. ही कबुली कार्यक्रमात्मक आहे — ती त्यांच्या वैशिष्ट्यपूर्ण ईश्वरवादी समाधानाची तयारी करते: शुभाश्रय (मंगल आश्रय) म्हणून भगवंतांवर मन स्थिर केल्याने हे चक्र तुटते. शंकर ज्ञाननिष्ठेला प्रत्यक्ष, स्वयंपूर्ण मार्ग मानतात; रामानुज ती कठीण मानतात आणि साधकाला सुलभ उपाय म्हणून भक्तीकडे नेतात.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यततः</span>
+    <span class="word-iast">yatataḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle, √यत्, masculine, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of one who strives, endeavours</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रयत्न करणाऱ्याचा</p>
+  <div class="word-usage">
+    <div class="deva">यततः सिद्धिर्भवति।</div>
+    <div class="usage-iast">yatataḥ siddhirbhavati.</div>
+    <div class="usage-meaning lang-en">The striver attains success.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रयत्न करणाऱ्याला सिद्धी मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणि हि प्रमाथीनि।</div>
+    <div class="usage-iast">indriyāṇi hi pramāthīni.</div>
+    <div class="usage-meaning lang-en">The senses are indeed turbulent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिये खरोखरच प्रमाथी आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">even</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जरी, सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">यततोऽपि मनो हरन्ति।</div>
+    <div class="usage-iast">yatato&#x27;pi mano haranti.</div>
+    <div class="usage-meaning lang-en">Even of the striving one they carry off the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रयत्न करणाऱ्याचेही मन ते हिरावून घेतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कौन्तेय</span>
+    <span class="word-iast">kaunteya</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, vocative singular (son of Kuntī)</span></div>
+  
+  <p class="word-meaning lang-en">O son of Kuntī</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे कौन्तेया</p>
+  <div class="word-usage">
+    <div class="deva">कौन्तेय, इन्द्रियाणि जय।</div>
+    <div class="usage-iast">kaunteya, indriyāṇi jaya.</div>
+    <div class="usage-meaning lang-en">O son of Kuntī, conquer the senses.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे कौन्तेया, इंद्रिये जिंक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरुष</span>
+    <span class="word-iast">puruṣa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, genitive singular</span></div>
+  <div class="word-form">In this verse: पुरुषस्य</div>
+  <p class="word-meaning lang-en">of the person, of man</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरुषाचा, माणसाचा</p>
+  <div class="word-usage">
+    <div class="deva">पुरुषस्य मनः प्रमाथि।</div>
+    <div class="usage-iast">puruṣasya manaḥ pramāthi.</div>
+    <div class="usage-meaning lang-en">A person&#x27;s mind is turbulent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माणसाचे मन प्रमाथी असते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विपश्चितः</span>
+    <span class="word-iast">vipaścitaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of the discerning, wise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विवेकीचा</p>
+  <div class="word-usage">
+    <div class="deva">विपश्चितः पुरुषस्य।</div>
+    <div class="usage-iast">vipaścitaḥ puruṣasya.</div>
+    <div class="usage-meaning lang-en">Of the discerning person.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विवेकी पुरुषाचा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रिय</span>
+    <span class="word-iast">indriya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative plural</span></div>
+  <div class="word-form">In this verse: इन्द्रियाणि</div>
+  <p class="word-meaning lang-en">the senses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिये</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणि विषयान् धावन्ति।</div>
+    <div class="usage-iast">indriyāṇi viṣayān dhāvanti.</div>
+    <div class="usage-meaning lang-en">The senses run after objects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिये विषयांकडे धावतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रमाथीनि</span>
+    <span class="word-iast">pramāthīni</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative/accusative plural</span></div>
+  
+  <p class="word-meaning lang-en">turbulent, violently agitating</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमाथी, क्षुब्ध करणारी</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणि प्रमाथीनि।</div>
+    <div class="usage-iast">indriyāṇi pramāthīni.</div>
+    <div class="usage-meaning lang-en">The senses are turbulent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिये प्रमाथी आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हरन्ति</span>
+    <span class="word-iast">haranti</span>
+  </div>
+  <div><span class="word-grammar">verb, √हृ, present 3rd person plural</span></div>
+  
+  <p class="word-meaning lang-en">they carry away, steal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ती हरून नेतात</p>
+  <div class="word-usage">
+    <div class="deva">तृष्णा मनो हरति।</div>
+    <div class="usage-iast">tṛṣṇā mano harati.</div>
+    <div class="usage-meaning lang-en">Craving carries away the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तृष्णा मन हरून नेते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रसभम्</span>
+    <span class="word-iast">prasabham</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">forcibly, violently</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बळजबरीने</p>
+  <div class="word-usage">
+    <div class="deva">प्रसभं हरन्ति।</div>
+    <div class="usage-iast">prasabhaṁ haranti.</div>
+    <div class="usage-meaning lang-en">They carry away forcibly.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ती बळजबरीने हरून नेतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनः</span>
+    <span class="word-iast">manaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मनो निगृह्णाति योगी।</div>
+    <div class="usage-iast">mano nigṛhṇāti yogī.</div>
+    <div class="usage-meaning lang-en">The yogī restrains the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी मनाचा निग्रह करतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>यततो ह्यपि — &#x27;even of one who strives&#x27;; विपश्चितः — &#x27;of the discerning&#x27;: striving plus discernment, and still not safe. इन्द्रियाणि प्रमाथीनि — &#x27;the senses are violently turbulent&#x27;; हरन्ति प्रसभं मनः — &#x27;they forcibly carry away the mind.&#x27; The verse is brutally honest: willpower and wisdom are not enough, because the senses do not argue — they seize. This is why the next verse prescribes not more effort but a higher refuge: मत्परः, devoted to Me.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>यततो ह्यपि — &#x27;प्रयत्न करणाऱ्याचादेखील&#x27;; विपश्चितः — &#x27;विवेकीचा&#x27;: प्रयत्न अधिक विवेक, आणि तरीही सुरक्षित नाही. इन्द्रियाणि प्रमाथीनि — &#x27;इंद्रिये प्रचंड क्षुब्ध आहेत&#x27;; हरन्ति प्रसभं मनः — &#x27;ती मनाला बळजबरीने हरून नेतात.&#x27; श्लोक निर्दयपणे प्रामाणिक आहे: इच्छाशक्ती आणि ज्ञान पुरेसे नाहीत, कारण इंद्रिये वाद घालत नाहीत — ती पकडतात. म्हणूनच पुढील श्लोक अधिक प्रयत्न नव्हे, तर उच्चतर आश्रय सांगतो: मत्परः, माझ्यावर अवलंबून.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta reads the verse as a warning even to the advanced: यततो ह्यपि — &#x27;even of one who strives&#x27; — and विपश्चितः — &#x27;of the discerning.&#x27; If striving and discernment together cannot guarantee safety, what hope for the careless? The senses are प्रमाथीनि, &#x27;violently churning&#x27; — they do not merely tempt, they assault.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त श्लोकाला प्रगतांनाही इशारा मानतात: यततो ह्यपि — &#x27;प्रयत्न करणाऱ्याचादेखील&#x27; — आणि विपश्चितः — &#x27;विवेकीचा.&#x27; जर प्रयत्न आणि विवेक मिळूनही सुरक्षिततेची हमी देऊ शकत नाहीत, तर बेफिकीराला कोणती आशा? इंद्रिये प्रमाथीनि, &#x27;प्रचंड ढवळणारी&#x27; आहेत — ती केवळ मोहवत नाहीत, तर हल्ला करतात.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi took the verse as the charter of eternal vigilance: यततो ह्यपि — even the striver, even the wise — is not safe. &#x27;Eternal vigilance,&#x27; he said, &#x27;is the price of self-control.&#x27; The verse demolished his complacency whenever it arose and sent him back to prayer.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधींनी श्लोकाला शाश्वत दक्षतेचा जाहीरनामा मानले: यततो ह्यपि — प्रयत्न करणारादेखील, ज्ञानीदेखील — सुरक्षित नाही. &#x27;शाश्वत दक्षता,&#x27; ते म्हणत, &#x27;ही आत्मसंयमाची किंमत आहे.&#x27; श्लोकाने जेव्हा जेव्हा त्यांच्यात आत्मसंतुष्टी आली तेव्हा तेव्हा तिचा नाश केला आणि त्यांना प्रार्थनेकडे परत पाठवले.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda cites the classic examples: even great sages like Viśvāmitra were carried away. Therefore, he says, the verse proves that artificial renunciation fails — only engagement of the senses in Kṛṣṇa&#x27;s service (matparaḥ, verse 61) makes them safe. The senses must be employed, not merely restrained.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद अभिजात उदाहरणे देतात: विश्वामित्रांसारखे महान ऋषीही वाहून गेले. म्हणून, ते म्हणतात, श्लोक सिद्ध करतो की कृत्रिम त्याग अयशस्वी होतो — कृष्णसेवेत इंद्रियांची योजना (मत्परः, श्लोक 61) च त्यांना सुरक्षित करते. इंद्रिये योजली पाहिजेत, केवळ रोखली नव्हे.</p></div></div>
+
+<div class="pagenav"><a href="verse-59.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 59</div></a><a class="next" href="verse-61.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 61</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

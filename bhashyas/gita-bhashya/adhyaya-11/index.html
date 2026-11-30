@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 11 — Viśvarūpa Darśana Yoga — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 11 — Viśvarūpa Darśana Yoga</a><span>&rsaquo;</span><span class="here">Adhyāya 11 — Viśvarūpa Darśana Yoga</span>
+</div>
+<h1>Adhyāya 11 — Viśvarūpa Darśana Yoga</h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">श्रीमद्भगवद्गीताभाष्यम् — एकादशोऽध्यायः</div>
+<p class="meta">Rāmānuja&#x27;s commentary on Viśvarūpa Darśana Yoga (55 verses) &middot; 55 verses</p>
+<p>Rāmānuja&#x27;s Gītā Bhāṣya on the eleventh adhyāya — Viśvarūpa Darśana Yoga. Arjuna asks to behold the Lord&#x27;s imperishable form (11.1–4), and the Lord grants him divine sight (11.5–8). Sañjaya describes the vision — a thousand suns, all the gods, all beings within one body (11.9–14) — and Arjuna answers with a hymn of praise and terror (11.15–31). The Lord reveals Himself as Time, the devourer of worlds (11.32–34); Arjuna pleads for forgiveness (11.41–44) and the gentle human form returns (11.50–51). The chapter closes with the teaching that only exclusive devotion can see Him (11.53–55).</p>
+<div class="recnote"><b>Textual note.</b> Bhāṣya text follows the Gita Supersite (IIT Kanpur) edition of Rāmānuja&#x27;s Sanskrit commentary, as preserved in its GitHub mirror. Five shared passages (11.10–11, 11.26–27, 11.28–29, 11.41–42 and 11.53–54) are printed in full under each verse in this edition and are kept as printed, with notes on-page. Minor digitization artifacts — stray &#x27;?&#x27; marks where sentence punctuation would be expected, garbled citations, run-together compounds, a dropped त in &#x27;apratimaprabhāva&#x27; (11.43) and &#x27;viśma&#x27; for &#x27;viśvam&#x27; (11.40) — are left unaltered and translated per the intended reading. Two Gita-source issues are flagged on-page: verse 51&#x27;s speaker is corrected from Śrī Bhagavān to Arjuna (the verse addresses Janārdana; the bhāṣya opens &#x27;Arjuna uvāca&#x27;), and verse 42&#x27;s printed &#x27;prameyam&#x27; stands against the bhāṣya&#x27;s &#x27;aprameyam&#x27;.</div>
+<ul class="themes"><li>Arjuna&#x27;s request and the gift of the divine eye (verses 1–8)</li><li>Sañjaya beholds and describes the cosmic splendour (verses 9–14)</li><li>The terrible vision: Time devouring all beings; Arjuna&#x27;s great hymn of praise (verses 15–46)</li><li>&#x27;I am Time, the destroyer of worlds&#x27;: be My instrument; bhakti alone grants the vision (verses 32–34, 47–55)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="55"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="55" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2 ><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">Verse 1</span>
+  <span><span class="deva verse-first">मदनुग्रहाय परमं गुह्यमध्यात्मसंज्ञितम्।</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">Verse 2</span>
+  <span><span class="deva verse-first">भवाप्ययौ हि भूतानां श्रुतौ विस्तरशो मया।</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">Verse 3</span>
+  <span><span class="deva verse-first">एवमेतद्यथात्थ त्वमात्मानं परमेश्वर।</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">Verse 4</span>
+  <span><span class="deva verse-first">मन्यसे यदि तच्छक्यं मया द्रष्टुमिति प्रभो।</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">Verse 5</span>
+  <span><span class="deva verse-first">पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः।</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">Verse 6</span>
+  <span><span class="deva verse-first">पश्यादित्यान्वसून्रुद्रानश्विनौ मरुतस्तथा।</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">Verse 7</span>
+  <span><span class="deva verse-first">इहैकस्थं जगत्कृत्स्नं पश्याद्य सचराचरम्।</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">Verse 8</span>
+  <span><span class="deva verse-first">न तु मां शक्यसे द्रष्टुमनेनैव स्वचक्षुषा।</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">Verse 9</span>
+  <span><span class="deva verse-first">एवमुक्त्वा ततो राजन्महायोगेश्वरो हरिः।</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num">Verse 10</span>
+  <span><span class="deva verse-first">अनेकवक्त्रनयनमनेकाद्भुतदर्शनम्।</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num">Verse 11</span>
+  <span><span class="deva verse-first">दिव्यमाल्याम्बरधरं दिव्यगन्धानुलेपनम्।</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num">Verse 12</span>
+  <span><span class="deva verse-first">दिवि सूर्यसहस्रस्य भवेद्युगपदुत्थिता।</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num">Verse 13</span>
+  <span><span class="deva verse-first">तत्रैकस्थं जगत्कृत्स्नं प्रविभक्तमनेकधा।</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num">Verse 14</span>
+  <span><span class="deva verse-first">ततः स विस्मयाविष्टो हृष्टरोमा धनञ्जयः।</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num">Verse 15</span>
+  <span><span class="deva verse-first">पश्यामि देवांस्तव देव देहे सर्वांस्तथा भूतविशेषसङ्घान्।</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num">Verse 16</span>
+  <span><span class="deva verse-first">अनेकबाहूदरवक्त्रनेत्रं पश्यामि त्वां सर्वतोऽनन्तरूपम्।</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num">Verse 17</span>
+  <span><span class="deva verse-first">किरीटिनं गदिनं चक्रिणं च तेजोराशिं सर्वतो दीप्तिमन्तम्।</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num">Verse 18</span>
+  <span><span class="deva verse-first">त्वमक्षरं परमं वेदितव्यं त्वमस्य विश्वस्य परं निधानम्।</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num">Verse 19</span>
+  <span><span class="deva verse-first">अनादिमध्यान्तमनन्तवीर्यमनन्तबाहुं शशिसूर्यनेत्रम्।</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num">Verse 20</span>
+  <span><span class="deva verse-first">द्यावापृथिव्योरिदमन्तरं हि व्याप्तं त्वयैकेन दिशश्च सर्वाः।</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num">Verse 21</span>
+  <span><span class="deva verse-first">अमी हि त्वां सुरसङ्घा विशन्ति केचिद्भीताः प्राञ्जलयो गृणन्ति।</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num">Verse 22</span>
+  <span><span class="deva verse-first">रुद्रादित्या वसवो ये च साध्या विश्वेऽश्विनौ मरुतश्चोष्मपाश्च।</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num">Verse 23</span>
+  <span><span class="deva verse-first">रूपं महत्ते बहुवक्त्रनेत्रं महाबाहो बहुबाहूरुपादम्।</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num">Verse 24</span>
+  <span><span class="deva verse-first">नभःस्पृशं दीप्तमनेकवर्णं व्यात्ताननं दीप्तविशालनेत्रम्।</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num">Verse 25</span>
+  <span><span class="deva verse-first">दंष्ट्राकरालानि च ते मुखानि दृष्ट्वैव कालानलसन्निभानि।</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num">Verse 26</span>
+  <span><span class="deva verse-first">अमी च त्वां धृतराष्ट्रस्य पुत्राः सर्वे सहैवावनिपालसङ्घैः।</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num">Verse 27</span>
+  <span><span class="deva verse-first">वक्त्राणि ते त्वरमाणा विशन्ति दंष्ट्राकरालानि भयानकानि।</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num">Verse 28</span>
+  <span><span class="deva verse-first">यथा नदीनां बहवोऽम्बुवेगाः समुद्रमेवाभिमुखा द्रवन्ति।</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num">Verse 29</span>
+  <span><span class="deva verse-first">यथा प्रदीप्तं ज्वलनं पतङ्गा विशन्ति नाशाय समृद्धवेगाः।</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num">Verse 30</span>
+  <span><span class="deva verse-first">लेलिह्यसे ग्रसमानः समन्ताल्लोकान्समग्रान्वदनैर्ज्वलद्भिः।</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num">Verse 31</span>
+  <span><span class="deva verse-first">आख्याहि मे को भवानुग्ररूपो नमोऽस्तु ते देववर प्रसीद।</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num">Verse 32</span>
+  <span><span class="deva verse-first">कालोऽस्मि लोकक्षयकृत्प्रवृद्धो लोकान्समाहर्तुमिह प्रवृत्तः।</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num">Verse 33</span>
+  <span><span class="deva verse-first">तस्मात्त्वमुत्तिष्ठ यशो लभस्व जित्वा शत्रून्भुङ्क्ष्व राज्यं समृद्धम्।</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num">Verse 34</span>
+  <span><span class="deva verse-first">द्रोणं च भीष्मं च जयद्रथं च कर्णं तथान्यानपि योधवीरान्।</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num">Verse 35</span>
+  <span><span class="deva verse-first">एतच्छ्रुत्वा वचनं केशवस्य कृताञ्जलिर्वेपमानः किरीटी।</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num">Verse 36</span>
+  <span><span class="deva verse-first">स्थाने हृषीकेश तव प्रकीर्त्या जगत्प्रहृष्यत्यनुरज्यते च।</span></span>
+</a>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num">Verse 37</span>
+  <span><span class="deva verse-first">कस्माच्च ते न नमेरन्महात्मन् गरीयसे ब्रह्मणोऽप्यादिकर्त्रे।</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num">Verse 38</span>
+  <span><span class="deva verse-first">त्वमादिदेवः पुरुषः पुराणस्त्वमस्य विश्वस्य परं निधानम्।</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num">Verse 39</span>
+  <span><span class="deva verse-first">त्वं वायुर्यमोऽग्निर्वरुणः शशाङ्कः प्रजापतिस्त्वं प्रपितामहश्च।</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num">Verse 40</span>
+  <span><span class="deva verse-first">नमः पुरस्तादथ पृष्ठतस्ते नमोऽस्तु ते सर्वत एव सर्व।</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num">Verse 41</span>
+  <span><span class="deva verse-first">सखेति मत्वा प्रसभं यदुक्तं हे कृष्ण हे यादव हे सखेति।</span></span>
+</a>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num">Verse 42</span>
+  <span><span class="deva verse-first">यच्चावहासार्थमसत्कृतोऽसि विहारशय्यासनभोजनेषु।</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num">Verse 43</span>
+  <span><span class="deva verse-first">पितासि लोकस्य चराचरस्य त्वमस्य पूज्यश्च गुरुर्गरीयान्।</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num">Verse 44</span>
+  <span><span class="deva verse-first">तस्मात्प्रणम्य प्रणिधाय कायं प्रसादये त्वामहमीशमीड्यम्।</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num">Verse 45</span>
+  <span><span class="deva verse-first">अदृष्टपूर्वं हृषितोऽस्मि दृष्ट्वा भयेन च प्रव्यथितं मनो मे।</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num">Verse 46</span>
+  <span><span class="deva verse-first">किरीटिनं गदिनं चक्रहस्तमिच्छामि त्वां द्रष्टुमहं तथैव।</span></span>
+</a>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num">Verse 47</span>
+  <span><span class="deva verse-first">मया प्रसन्नेन तवार्जुनेंद रूपं परं दर्शितमात्मयोगात्।</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num">Verse 48</span>
+  <span><span class="deva verse-first">न वेदयज्ञाध्ययनैर्न दानैर्न च क्रियाभिर्न तपोभिरुग्रैः।</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num">Verse 49</span>
+  <span><span class="deva verse-first">मा ते व्यथा मा च विमूढभावो दृष्ट्वा रूपं घोरमीदृङ्ममेदम्।</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num">Verse 50</span>
+  <span><span class="deva verse-first">इत्यर्जुनं वासुदेवस्तथोक्त्वा स्वकं रूपं दर्शयामास भूयः।</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num">Verse 51</span>
+  <span><span class="deva verse-first">दृष्ट्वेदं मानुषं रूपं तव सौम्यं जनार्दन।</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num">Verse 52</span>
+  <span><span class="deva verse-first">सुदुर्दर्शमिदं रूपं दृष्टवानसि यन्मम।</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num">Verse 53</span>
+  <span><span class="deva verse-first">नाहं वेदैर्न तपसा न दानेन न चेज्यया।</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num">Verse 54</span>
+  <span><span class="deva verse-first">भक्त्या त्वनन्यया शक्य अहमेवंविधोऽर्जुन।</span></span>
+</a>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num">Verse 55</span>
+  <span><span class="deva verse-first">मत्कर्मकृन्मत्परमो मद्भक्तः सङ्गवर्जितः।</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-10/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Adhyāya 10 — Vibhūti Yoga</div></a><a class="next" href="../adhyaya-12/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Adhyāya 12 — Bhakti Yoga</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

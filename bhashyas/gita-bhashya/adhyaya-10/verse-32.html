@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 32 — Rāmānujācārya: “सर्गाणामादिरन्तश्च मध्यं चैवाहमर्जुन।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 32 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 32</span>
+</div>
+<h1>Verse 32</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">सर्गाणामादिरन्तश्च मध्यं चैवाहमर्जुन।<br>अध्यात्मविद्या विद्यानां वादः प्रवदतामहम्॥३२॥</div>
+  <div class="verse-iast">sargāṇām ādir antaś ca madhyaṁ caivāham arjuna.<br>adhyātma-vidyā vidyānāṁ vādaḥ pravadatām aham..32..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सर्गाणाम् आदिः अन्तः च मध्यम् च एव अहम् अर्जुन।<br>अध्यात्मविद्या विद्यानाम् वादः प्रवदताम् अहम्॥</div><div class="vig-iast">sargāṇām ādiḥ antaḥ ca madhyam ca eva aham arjuna.<br>adhyātmavidyā vidyānām vādaḥ pravadatām aham..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">अर्जुन सर्गाणाम् आदिः अन्तः च मध्यम् च एव अहम् । विद्यानाम् अध्यात्मविद्या । प्रवदताम् वादः अहम् ॥</div><div class="vig-iast">arjuna sargāṇām ādiḥ antaḥ ca madhyam ca eva aham | vidyānām adhyātmavidyā | pravadatām vādaḥ aham ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of creations I am the beginning, the end, and the middle, O Arjuna; of knowledges I am the knowledge of the Self; of disputants I am vāda (fair reasoning).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे अर्जुना, सर्गांचा (सृष्टींचा) मी आदि, अंत आणि मध्य आहे; विद्यांमध्ये मी अध्यात्मविद्या आहे; प्रवदतांमध्ये (वाद करणाऱ्यांमध्ये) मी वाद आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-32.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.32।।सृज्यन्ते इति सर्गाः? तेषाम्<br>आदिः<br>कारणम् सर्वदा सृज्यमानानां सर्वेषां प्राणिनां तत्र तत्र स्रष्टारः अहम्<br>एव<br>इत्यर्थः। तथा<br>अन्तः<br>सर्वदा संह्रियमाणानां तत्र तत्र संहर्तारः अपि अहम् एव। तथा<br>च मध्यं<br>पालनं सर्वदा पाल्यमानानां पालयितारश्च<br>अहम् एव<br>इत्यर्थः। श्रेयःसाधनभूतानां<br>विद्यानां<br>मध्ये परमनिःश्रेयससाधनभूता<br>अध्यात्मविद्या<br>अहम् अस्मि। जल्पवितण्डादि कुर्वतां तत्त्वनिर्णयाय प्रवृत्तो<br>वादः<br>यः सः<br>अहम्।</div>
+  <div class="bhashya-iast">। । 10.32 । । sṛjyante iti sargāḥ? teṣām ādiḥ kāraṇam sarvadā sṛjyamānānāṃ sarveṣāṃ prāṇināṃ tatra tatra sraṣṭāraḥ aham eva ityarthaḥ । tathā antaḥ sarvadā saṃhriyamāṇānāṃ tatra tatra saṃhartāraḥ api aham eva । tathā ca madhyaṃ pālanaṃ sarvadā pālyamānānāṃ pālayitāraśca aham eva ityarthaḥ । śreyaḥsādhanabhūtānāṃ vidyānāṃ madhye paramaniḥśreyasasādhanabhūtā adhyātmavidyā aham asmi । jalpavitaṇḍādi kurvatāṃ tattvanirṇayāya pravṛtto vādaḥ yaḥ saḥ aham ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Things that are created&#x27; — that is what sargas are. Of them, I am the beginning, the cause: that is, I alone am the creators, here and there, of all living beings who are being created at all times. Likewise I am the end: I alone am also the destroyers, here and there, of those who are being withdrawn at all times. And likewise the middle is protection: I alone am the protectors of those who are being protected at all times. Among the knowledges that are means to welfare, I am the knowledge of the Self, which is the means to the supreme final good. Among those who engage in jalpa, vitaṇḍā and the like, the vāda undertaken for the ascertainment of truth — that is I.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;सृज्यन्ते इति सर्गाः&#x27; — जे सृजले जातात ते सर्ग. त्यांचा मी आदि, म्हणजे कारण आहे: अर्थात सर्वकाळी सृज्यमान असलेल्या सर्व प्राण्यांचे तेथे तेथे स्रष्टे मीच आहे. त्याचप्रमाणे मी अंत आहे: सर्वकाळी संह्रियमाण असलेल्यांचे तेथे तेथे संहर्तेही मीच आहे. त्याचप्रमाणे मध्य म्हणजे पालन: सर्वकाळी पाल्यमान असलेल्यांचे पालयितेही मीच आहे, असा अर्थ. श्रेयाचे साधन असलेल्या विद्यांमध्ये परम निःश्रेयसाचे साधन असलेली अध्यात्मविद्या मी आहे. जल्प, वितंडा आदी करणाऱ्यांमध्ये तत्त्वनिर्णयासाठी प्रवृत्त झालेला जो वाद तो मी आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदि</span>
+    <span class="word-iast">ādiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: आदिः</div>
+  <p class="word-meaning lang-en">beginning; cause, origin</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदि; कारण, मूळ</p>
+  <div class="word-usage">
+    <div class="deva">भगवान् सर्गाणाम् आदिः कारणम् अस्ति।</div>
+    <div class="usage-iast">bhagavān sargāṇām ādiḥ kāraṇam asti.</div>
+    <div class="usage-meaning lang-en">The Lord is the beginning, the cause, of creations.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भगवान हा सर्गांचा आदि, कारण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अध्यात्मविद्या</span>
+    <span class="word-iast">adhyātmavidyā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: अध्यात्मविद्या</div>
+  <p class="word-meaning lang-en">knowledge of the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्यात्मविद्या; आत्म्याचे ज्ञान</p>
+  <div class="word-usage">
+    <div class="deva">अध्यात्मविद्या परमनिःश्रेयसस्य साधनम्।</div>
+    <div class="usage-iast">adhyātmavidyā paramaniḥśreyasasya sādhanam.</div>
+    <div class="usage-meaning lang-en">Knowledge of the Self is the means to the supreme final good.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्यात्मविद्या हे परम निःश्रेयसाचे साधन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वाद</span>
+    <span class="word-iast">vādaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: वादः</div>
+  <p class="word-meaning lang-en">fair debate undertaken to ascertain the truth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाद; तत्त्वनिर्णयासाठी केलेला न्याय्य वाद</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वनिर्णयाय प्रवृत्तः वादः श्रेष्ठः।</div>
+    <div class="usage-iast">tattvanirṇayāya pravṛttaḥ vādaḥ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Debate undertaken for ascertaining the truth is excellent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्वनिर्णयासाठी प्रवृत्त झालेला वाद श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्ग</span>
+    <span class="word-iast">sargāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: सर्गाः</div>
+  <p class="word-meaning lang-en">creations; things that are created</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्ग; सृजलेली सृष्टी</p>
+  <div class="word-usage">
+    <div class="deva">सृज्यन्ते इति सर्गाः कथ्यन्ते।</div>
+    <div class="usage-iast">sṛjyante iti sargāḥ kathyante.</div>
+    <div class="usage-meaning lang-en">&#x27;Things that are created&#x27; are called creations.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;जे सृजले जातात&#x27; ते सर्ग म्हणवतात.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja glosses beginning, middle and end not as mere points in time but as the Lord&#x27;s own unceasing acts: He Himself is, at every time and place, the creator, the protector and the destroyer of all beings. He likewise ranks adhyātmavidyā above all other knowledges as the means to the supreme final good, and he distinguishes vāda — debate undertaken to ascertain truth — from jalpa and vitaṇḍā, mere wrangling and cavilling.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज आदि, मध्य आणि अंत यांचा अर्थ केवळ काळातील बिंदू असा न करता भगवंताची अखंड कृती असा करतात: सर्वकाळी, सर्वत्र सर्व प्राण्यांचा स्रष्टा, पालक आणि संहर्ता तो स्वतःच आहे. त्याचप्रमाणे अध्यात्मविद्येला ते सर्व विद्यांहून श्रेष्ठ ठरवतात, कारण ती परम निःश्रेयसाचे साधन आहे; आणि तत्त्वनिर्णयासाठी प्रवृत्त झालेला वाद याला जल्प आणि वितंडा या केवळ वादविवादापासून ते वेगळे करतात.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्गाणाम्</span>
+    <span class="word-iast">sargāṇām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural (of सर्ग)</span></div>
+  <div class="word-form">In this verse: सर्गाणामादिर् (joined with आदिः by sandhi)</div>
+  <p class="word-meaning lang-en">of creations, of emanations</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्गांचा</p>
+  <div class="word-usage">
+    <div class="deva">सर्गाणामादिरहम्।</div>
+    <div class="usage-iast">sargāṇām ādir aham.</div>
+    <div class="usage-meaning lang-en">Of creations I am the beginning.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सृष्टींचा मी आदि आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदिः</span>
+    <span class="word-iast">ādiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: आदिर् (before अन्तश्, visarga becomes र्)</div>
+  <p class="word-meaning lang-en">beginning</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदि</p>
+  <div class="word-usage">
+    <div class="deva">आदिरन्तश्च स एव।</div>
+    <div class="usage-iast">ādir antaś ca sa eva.</div>
+    <div class="usage-meaning lang-en">He alone is the beginning and the end.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तोच आदि आणि अंत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तः</span>
+    <span class="word-iast">antaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: अन्तश् (before च, visarga becomes श्)</div>
+  <p class="word-meaning lang-en">end</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंत</p>
+  <div class="word-usage">
+    <div class="deva">अन्तोऽहम्।</div>
+    <div class="usage-iast">anto &#x27;ham.</div>
+    <div class="usage-meaning lang-en">I am the end.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी अंत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (conjunction)</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">आदिश्चान्तश्च।</div>
+    <div class="usage-iast">ādiś cāntaś ca.</div>
+    <div class="usage-meaning lang-en">Both beginning and end.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदि आणि अंत दोन्ही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मध्यम्</span>
+    <span class="word-iast">madhyam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter nominative singular</span></div>
+  <div class="word-form">In this verse: मध्यं चैवाहम् (sandhi chain: मध्यम् + च + एव + अहम्)</div>
+  <p class="word-meaning lang-en">middle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मध्य</p>
+  <div class="word-usage">
+    <div class="deva">मध्यं चैवाहम्।</div>
+    <div class="usage-iast">madhyaṁ caivāham.</div>
+    <div class="usage-meaning lang-en">And I am the middle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि मीच मध्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, only</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">अहमेव।</div>
+    <div class="usage-iast">aham eva.</div>
+    <div class="usage-meaning lang-en">I indeed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मीच.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular</span></div>
+  <div class="word-form">In this verse: अहमर्जुन (joined with अर्जुन by sandhi)</div>
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहमर्जुन।</div>
+    <div class="usage-iast">aham arjuna.</div>
+    <div class="usage-meaning lang-en">I, O Arjuna.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी, हे अर्जुना.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्जुन</span>
+    <span class="word-iast">arjuna</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">O Arjuna</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे अर्जुना</p>
+  <div class="word-usage">
+    <div class="deva">अर्जुन शृणु।</div>
+    <div class="usage-iast">arjuna śṛṇu.</div>
+    <div class="usage-meaning lang-en">O Arjuna, hear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे अर्जुना, ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अध्यात्मविद्या</span>
+    <span class="word-iast">adhyātmavidyā</span>
+  </div>
+  <div><span class="word-grammar">compound noun, feminine nominative singular (अध्यात्म-विद्या)</span></div>
+  
+  <p class="word-meaning lang-en">the science/knowledge of the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्यात्मविद्या</p>
+  <div class="word-usage">
+    <div class="deva">अध्यात्मविद्या परा विद्या।</div>
+    <div class="usage-iast">adhyātmavidyā parā vidyā.</div>
+    <div class="usage-meaning lang-en">The science of the Self is the supreme knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्यात्मविद्या ही परा विद्या आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्यानाम्</span>
+    <span class="word-iast">vidyānām</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine genitive plural (of विद्या)</span></div>
+  
+  <p class="word-meaning lang-en">of knowledges, of branches of learning</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्यांचा</p>
+  <div class="word-usage">
+    <div class="deva">विद्यानामध्यात्मविद्या श्रेष्ठा।</div>
+    <div class="usage-iast">vidyānām adhyātmavidyā śreṣṭhā.</div>
+    <div class="usage-meaning lang-en">Of knowledges, the science of the Self is the chief.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्यांमध्ये अध्यात्मविद्या श्रेष्ठ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वादः</span>
+    <span class="word-iast">vādaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">fair reasoning, honest debate aimed at truth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाद</p>
+  <div class="word-usage">
+    <div class="deva">वादः सत्यं प्रकाशयति।</div>
+    <div class="usage-iast">vādaḥ satyaṁ prakāśayati.</div>
+    <div class="usage-meaning lang-en">Fair debate reveals truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाद सत्य प्रकट करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रवदताम्</span>
+    <span class="word-iast">pravadatām</span>
+  </div>
+  <div><span class="word-grammar">present participle of √वद् (with प्र), masculine genitive plural</span></div>
+  <div class="word-form">In this verse: प्रवदतामहम् (joined with अहम् by sandhi)</div>
+  <p class="word-meaning lang-en">of disputants, of those who debate</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रवदतांचा</p>
+  <div class="word-usage">
+    <div class="deva">प्रवदतामहं वादः।</div>
+    <div class="usage-iast">pravadatām ahaṁ vādaḥ.</div>
+    <div class="usage-meaning lang-en">Of disputants I am vāda.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाद करणाऱ्यांमध्ये मी वाद आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The refrain returns (cf. verse 20): of sargas — creations, emanations — I am the beginning, the end, and the middle. Then the inward turn: among vidyās (branches of knowledge), adhyātma-vidyā — the science of the Self — is supreme; among pravadatām (disputants), vāda — fair, truth-seeking reasoning — is His glory. The Lord loves honest debate aimed at truth, not sophistry; and He crowns self-knowledge as the queen of sciences.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सूत्र परतते (श्लोक 20 पहा): सर्गांचा — सृष्टींचा, उद्गारांचा — मी आदि, अंत आणि मध्य आहे. मग अंतर्मुख वळण: विद्यांमध्ये (ज्ञानशाखांमध्ये) अध्यात्मविद्या — आत्म्याचे शास्त्र — सर्वोच्च आहे; प्रवदतांमध्ये (वादविवाद करणाऱ्यांमध्ये) वाद — प्रामाणिक, सत्यशोधक तर्क — त्यांचे माहात्म्य आहे. भगवंतांना सत्याकडे नेणारी प्रामाणिक चर्चा आवडते, कुतर्क नव्हे; आणि ते आत्मज्ञानाला सर्व विद्यांची राणी म्हणून मुकुट घालतात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak takes the returning refrain — ādi, madhya, anta — as the Gītā&#x27;s master formula of divine causality, then notes the two jewels: adhyātma-vidyā among knowledges, and vāda among debates. The Gītā honors the science of the Self above all learning, and honest truth-seeking debate above wrangling — intellect in service of dharma.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक परतणारे सूत्र — आदि, मध्य, अंत — याला दैवी कारणत्वाचे गीतेचे मुख्य सूत्र मानतात, मग दोन रत्ने लक्षात घेतात: विद्यांमध्ये अध्यात्मविद्या, आणि वादांमध्ये वाद. गीता सर्व ज्ञानापेक्षा आत्म्याच्या शास्त्राचा, आणि भांडणापेक्षा प्रामाणिक सत्यशोधक चर्चेचा गौरव करते — धर्माच्या सेवेत बुद्धी.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi cherished vādaḥ pravadatām — fair, truth-seeking discussion as the Lord&#x27;s vibhūti. Not jalpa (wrangling) nor vitaṇḍā (carping), but the honest exchange by which truth is found. Gandhi&#x27;s own method of satyagraha was vāda in action: holding firmly to truth while honoring the opponent.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधींना &#x27;वादः प्रवदताम्&#x27; फार प्रिय होते — प्रामाणिक, सत्यशोधक चर्चा ही भगवंतांची विभूती. जल्प (भांडण) नव्हे, वितण्डा (चिकित्सा) नव्हे, तर सत्य सापडणारी प्रामाणिक देवाणघेवाण. गांधींची सत्याग्रहाची पद्धतच कृतीतील वाद होती: विरोधकाचा सन्मान राखून सत्याला घट्ट धरणे.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo reads adhyātma-vidyā — the science of the Self — as the crown of all knowledge, the vidyā by which all other vidyās are fulfilled. And vāda among disputants: the Divine loves the clash of minds that seeks truth, for out of honest debate the larger synthesis is born.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद &#x27;अध्यात्मविद्या&#x27; — आत्म्याचे शास्त्र — याला सर्व ज्ञानांचा मुकुट मानतात, ती विद्या जिच्याद्वारे इतर सर्व विद्या पूर्ण होतात. आणि वादकांमध्ये वाद: सत्य शोधणाऱ्या मनांच्या संघर्षावर दिव्य प्रेम करते, कारण प्रामाणिक चर्चेतूनच मोठा समन्वय जन्मतो.</p></div></div>
+
+<div class="pagenav"><a href="verse-31.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 31</div></a><a class="next" href="verse-33.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 33</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

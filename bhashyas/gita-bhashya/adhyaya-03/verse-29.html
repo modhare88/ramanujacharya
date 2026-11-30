@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Karma Yoga 29 — Rāmānujācārya: “प्रकृतेर्गुणसम्मूढाः सज्जन्ते गुणकर्मसु।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 3 — Karma Yoga 29 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Karma Yoga</a><span>&rsaquo;</span><span class="here">Verse 29</span>
+</div>
+<h1>Verse 29</h1>
+<p class="meta">Adhyāya 3 — Karma Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — तृतीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">प्रकृतेर्गुणसम्मूढाः सज्जन्ते गुणकर्मसु।<br>तानकृत्स्नविदो मन्दानकृत्स्नविन्न विचालयेत्॥२९॥</div>
+  <div class="verse-iast">prakṛter guṇasammūḍhāḥ sajjante guṇakarmasu.<br>tān akṛtsnavido mandān akṛtsnavin na vicālayet..29..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">प्रकृतेः गुणसम्मूढाः सज्जन्ते गुणकर्मसु।<br>तान् अकृत्स्नविदः मन्दान् अकृत्स्नवित् न विचालयेत्॥</div><div class="vig-iast">prakṛteḥ guṇasammūḍhāḥ sajjante guṇakarmasu.<br>tān akṛtsnavidaḥ mandān akṛtsnavit na vicālayet..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Those deluded by the guṇas of prakṛti are attached to the actions of the guṇas; the man of imperfect knowledge should not unsettle the dull-witted.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रकृतीच्या गुणांनी मोहित झालेले लोक गुणांच्या कर्मांत आसक्त होतात; अकृत्स्नज्ञानी (अपूर्ण ज्ञानी) ने त्या मंदबुद्धींना विचलित करू नये.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-03/verse-29.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">अकृत्स्नविदः तु आत्मदर्शनाय प्रवृत्ताः प्रकृतिसंसृष्टतया प्रकृतेः गुणैः यथावस्थितात्मनि संमूढाः गुणकर्मसु क्रियासु एव सज्जन्ते न तद्विविक्तात्मस्वरूपे अतः ते ज्ञानयोगाय न प्रभवन्ति इति कर्मयोगे एव तेषाम् अधिकारः। एवंभूतान् तान् मन्दान् अकृत्स्नविदः कृत्स्नवित् स्वयं ज्ञानयोगावस्थानेन न विचालयेत्। ते किल मन्दाः श्रेष्ठजनाचारानुवर्तिनः कर्मयोगाद् उत्थितम् एनं दृष्ट्वा कर्मयोगात् प्रचलितमनसो भवेयुः। अतः श्रेष्ठः स्वयम् अपि कर्मयोगे तिष्ठन् आत्मयाथात्म्यज्ञानेन आत्मनः अकर्तृत्वम् अनसन्दधानःकर्मयोग एव आत्मावलोकने निरपेक्षसाधनम् इति दर्शयित्वा तान् अकृत्स्नविदो मन्दान् जोषयेद् इत्यर्थः।ज्ञानयोगाधिकारिणः अपि ज्ञानयोगाद् अस्य एव कर्मयोगस्य ज्यायस्त्वं पूर्वम् एव उक्तम्। अतो व्यपदेश्यो लोकसंग्रहाय कर्म एव कुर्यात्। प्रकृतिविविक्तात्मस्वभावनिरूपणेन गुणेषु कर्तृत्वम् आरोप्य कर्मानुष्ठानप्रकार उक्तः। गुणेषु कर्तृत्वानुसन्धानं च इदम् एवआत्मनो न स्वरूपप्रयुक्तम् इदम् कर्तृत्वम् अपि तु गुणसम्बन्धकृतम् इति प्राप्ताप्राप्तविवेकेन गुणकृतम् इति अनुसन्धानम्।इदानीम् आत्मनां परमपुरुषशरीरतया तन्नियाम्यत्वस्वरूपनिरूपणेन भगवति पुरुषोत्तमे सर्वात्मभूते गुणकृतं च कर्तृत्वम् आरोप्य कर्मकर्तव्यतया उच्यते</div>
+  <div class="bhashya-iast">akṛtsnavidaḥ tu ātmadarśanāya pravṛttāḥ prakṛtisaṃsṛṣṭatayā prakṛteḥ guṇaiḥ yathāvasthitātmani saṃmūḍhāḥ guṇakarmasu kriyāsu eva sajjante na tadviviktātmasvarūpe ataḥ te jñānayogāya na prabhavanti iti karmayoge eva teṣām adhikāraḥ । evaṃbhūtān tān mandān akṛtsnavidaḥ kṛtsnavit svayaṃ jñānayogāvasthānena na vicālayet । te kila mandāḥ śreṣṭhajanācārānuvartinaḥ karmayogād utthitam enaṃ dṛṣṭvā karmayogāt pracalitamanaso bhaveyuḥ । ataḥ śreṣṭhaḥ svayam api karmayoge tiṣṭhan ātmayāthātmyajñānena ātmanaḥ akartṛtvam anasandadhānaḥkarmayoga eva ātmāvalokane nirapekṣasādhanam iti darśayitvā tān akṛtsnavido mandān joṣayed ityarthaḥ । jñānayogādhikāriṇaḥ api jñānayogād asya eva karmayogasya jyāyastvaṃ pūrvam eva uktam । ato vyapadeśyo lokasaṃgrahāya karma eva kuryāt । prakṛtiviviktātmasvabhāvanirūpaṇena guṇeṣu kartṛtvam āropya karmānuṣṭhānaprakāra uktaḥ । guṇeṣu kartṛtvānusandhānaṃ ca idam evaātmano na svarūpaprayuktam idam kartṛtvam api tu guṇasambandhakṛtam iti prāptāprāptavivekena guṇakṛtam iti anusandhānam । idānīm ātmanāṃ paramapuruṣaśarīratayā tanniyāmyatvasvarūpanirūpaṇena bhagavati puruṣottame sarvātmabhūte guṇakṛtaṃ ca kartṛtvam āropya karmakartavyatayā ucyate</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>The imperfectly learned (akṛtsnavids), though striving for self-vision, being in contact with prakṛti are deluded by the guṇas of prakṛti about the self as it really is; they cling to the actions of the guṇas — to rites alone — and not to the self&#x27;s nature apart from them. Hence they are incapable of jñāna-yoga; their qualification lies in karma-yoga alone. Such dull ones, imperfectly learned, the completely learned one should not unsettle by his own stationing in jñāna-yoga. For those dull ones follow the conduct of the excellent; seeing this (excellent) one risen above karma-yoga, their minds would waver from karma-yoga. Therefore the excellent one, himself standing in karma-yoga and contemplating the self&#x27;s non-agency through knowledge of the self&#x27;s true nature — showing that karma-yoga alone is the independent means to self-vision — should engage those dull, imperfectly learned ones; this is the meaning. It was already said earlier that even for one qualified for jñāna-yoga, this same karma-yoga is superior to jñāna-yoga. Hence the exemplary one should do karma alone, for the welfare of the world. The method of performing karma has been stated by attributing agency to the guṇas, after distinguishing the self&#x27;s nature as separate from prakṛti. And the contemplation of agency in the guṇas is just this: the reflection, discriminating the obtained from the unobtained — &#x27;this agency is not produced by the self&#x27;s own nature, but is made by connection with the guṇas&#x27; — the reflection &#x27;it is done by the guṇas.&#x27; Now, by describing the nature of the selves as being the body of the Supreme Person and as ruled by Him, agency — including even that done by the guṇas — will be attributed, as to be offered in action, to Bhagavān Puruṣottama, who is the self of all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अकृत्स्नविद् (अपूर्ण ज्ञानी) आत्मदर्शनासाठी प्रवृत्त असले, तरी प्रकृतीशी संसृष्ट असल्याने प्रकृतीच्या गुणांकडून यथावस्थित आत्म्याविषयी संमूढ होतात; गुणांच्या कर्मांत — क्रियांतच — आसक्त होतात, त्यांहून विविक्त आत्मस्वरूपात नव्हे. म्हणून ते ज्ञानयोगाला समर्थ नाहीत; त्यांचा अधिकार कर्मयोगातच आहे. अशा त्या मंद, अकृत्स्नविदांना कृत्स्नविदाने स्वतःच्या ज्ञानयोगावस्थानाने विचलित करू नये. कारण ते मंद श्रेष्ठजनांच्या आचाराचे अनुकरण करणारे असतात; कर्मयोगाहून उठलेल्या याला पाहून त्यांची मने कर्मयोगापासून विचलित होतील. म्हणून श्रेष्ठाने स्वतःही कर्मयोगात राहून, आत्मयाथात्म्यज्ञानाने आत्म्याच्या अकर्तृत्वाचे अनुसंधान करत — कर्मयोगच आत्मावलोकनात निरपेक्ष साधन आहे हे दाखवून — त्या मंद अकृत्स्नविदांना जोषवावे (प्रवृत्त करावे); हा अर्थ. ज्ञानयोगाधिकार्यासाठीही याच कर्मयोगाचे ज्ञानयोगापेक्षा श्रेयस्त्व आधीच सांगितले आहे. म्हणून व्यपदेश्याने (आदर्शाने) लोकसंग्रहार्थ कर्मच करावे. प्रकृतीहून विविक्त आत्मस्वभावाचे निरूपण करून गुणांत कर्तृत्वाचा आरोप करून कर्मानुष्ठानाचा प्रकार सांगितला. आणि गुणांत कर्तृत्वानुसंधान हेच — &#x27;हे कर्तृत्व आत्म्याच्या स्वरूपाने उत्पन्न झालेले नाही, तर गुणसंबंधाने केलेले आहे&#x27; असा प्राप्ताप्राप्तविवेकाने &#x27;गुणांनी केलेले&#x27; असा अनुसंधान. आता परमपुरुषाचे शरीर या रूपाने आत्म्यांचे स्वरूप आणि त्यांच्या नियाम्यत्वाचे निरूपण करून, गुणांनी केलेले कर्तृत्वही सर्वात्मभूत भगवान पुरुषोत्तमाला — कर्म कर्तव्य या नात्याने — अर्पण केले जाईल असे सांगितले जाते.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुणसम्मूढ</span>
+    <span class="word-iast">guṇasammūḍha</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: गुणसम्मूढाः</div>
+  <p class="word-meaning lang-en">deluded by the guṇas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणसम्मूढ</p>
+  <div class="word-usage">
+    <div class="deva">प्रकृतेर्गुणसम्मूढाः गुणकर्मसु सज्जन्ते।</div>
+    <div class="usage-iast">prakṛterguṇasammūḍhāḥ guṇakarmasu sajjante.</div>
+    <div class="usage-meaning lang-en">Deluded by prakṛti&#x27;s guṇas, they cling to the guṇas&#x27; actions.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृतीच्या गुणांनी संमूढ झालेले गुणकर्मांत आसक्त होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राप्ताप्राप्तविवेक</span>
+    <span class="word-iast">prāptāprāptaviveka</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental singular</span></div>
+  <div class="word-form">In this verse: प्राप्ताप्राप्तविवेकेन</div>
+  <p class="word-meaning lang-en">discrimination of the obtained (real) from the unobtained (superimposed)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्ताप्राप्तविवेक</p>
+  <div class="word-usage">
+    <div class="deva">प्राप्ताप्राप्तविवेकेन गुणकृतम् इति अनुसंदधीत।</div>
+    <div class="usage-iast">prāptāprāptavivekena guṇakṛtam iti anusaṁdadhīta.</div>
+    <div class="usage-meaning lang-en">With discrimination of obtained from unobtained, one should reflect &#x27;it is done by the guṇas.&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्ताप्राप्तविवेकाने &#x27;गुणांनी केलेले&#x27; असे अनुसंधान करावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमपुरुषशरीर</span>
+    <span class="word-iast">paramapuruṣaśarīra</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, instrumental singular</span></div>
+  <div class="word-form">In this verse: परमपुरुषशरीरतया</div>
+  <p class="word-meaning lang-en">(the selves&#x27;) being the body of the Supreme Person</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमपुरुषशरीरत्व</p>
+  <div class="word-usage">
+    <div class="deva">आत्मनां परमपुरुषशरीरतया तन्नियाम्यत्वम्।</div>
+    <div class="usage-iast">ātmanāṁ paramapuruṣaśarīratayā tanniyāmyatvam.</div>
+    <div class="usage-meaning lang-en">The selves, as the Supreme Person&#x27;s body, are ruled by Him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मे परमपुरुषाचे शरीर असल्याने त्यांच्याकडून नियाम्य आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नियाम्य</span>
+    <span class="word-iast">niyāmya</span>
+  </div>
+  <div><span class="word-grammar">gerundive, neuter</span></div>
+  <div class="word-form">In this verse: नियाम्यत्व</div>
+  <p class="word-meaning lang-en">to be ruled, to be controlled (by the Lord)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नियाम्य</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं जगत् भगवता नियाम्यम्।</div>
+    <div class="usage-iast">sarvaṁ jagat bhagavatā niyāmyam.</div>
+    <div class="usage-meaning lang-en">The whole world is to be ruled by the Lord.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व जग भगवंताकडून नियाम्य आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>The summit of Rāmānuja&#x27;s guṇa-kartṛtva analysis: agency is first shifted from self to guṇas (prāptāprāptaviveka), then the guṇas&#x27; agency itself is offered up to Puruṣottama — because selves are His śarīra and niyāmya. This double move is pure Viśiṣṭādvaita: the world is real, agency is real, but all agency finally belongs to the Lord who ensouls it. Karma-yoga becomes theistic surrender in action.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुजांच्या गुणकर्तृत्वमीमांसेचे शिखर: प्रथम कर्तृत्व आत्म्याकडून गुणांकडे सरकवले जाते (प्राप्ताप्राप्तविवेक), मग गुणांचे कर्तृत्वही पुरुषोत्तमाला अर्पण केले जाते — कारण आत्मे त्यांचे शरीर आणि नियाम्य आहेत. ही दुहेरी चाल शुद्ध वैशिष्ट्याद्वैत आहे: जग खरे, कर्तृत्व खरे, पण अंतिमतः सर्व कर्तृत्व त्या त्याला आत्मा असलेल्या भगवंताचेच. कर्मयोग हा कृतीतील ईश्वरशरणागती ठरतो.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकृति</span>
+    <span class="word-iast">prakṛti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, genitive singular</span></div>
+  <div class="word-form">In this verse: प्रकृतेः</div>
+  <p class="word-meaning lang-en">of prakṛti (nature)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृतीचे</p>
+  <div class="word-usage">
+    <div class="deva">प्रकृतेः गुणाः त्रयः सन्ति।</div>
+    <div class="usage-iast">prakṛteḥ guṇāḥ trayaḥ santi.</div>
+    <div class="usage-meaning lang-en">Prakṛti has three guṇas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृतीला तीन गुण आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुणसम्मूढाः</span>
+    <span class="word-iast">guṇasammūḍhāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative plural (गुण-सम्-मूढ)</span></div>
+  <div class="word-form">In this verse: प्रकृतेर्गुणसम्मूढाः (प्रकृतेः + गुणसम्मूढाः)</div>
+  <p class="word-meaning lang-en">deluded/bewildered by the guṇas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणांनी मोहित झालेले</p>
+  <div class="word-usage">
+    <div class="deva">गुणसम्मूढा जनाः।</div>
+    <div class="usage-iast">guṇasammūḍhā janāḥ.</div>
+    <div class="usage-meaning lang-en">People deluded by the guṇas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणांनी मोहित झालेले लोक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सज्जन्ते</span>
+    <span class="word-iast">sajjante</span>
+  </div>
+  <div><span class="word-grammar">verb, √सञ्ज् passive, present 3rd person plural</span></div>
+  
+  <p class="word-meaning lang-en">they are attached, they cling</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते आसक्त होतात</p>
+  <div class="word-usage">
+    <div class="deva">मूढाः सज्जन्ते।</div>
+    <div class="usage-iast">mūḍhāḥ sajjante.</div>
+    <div class="usage-meaning lang-en">The deluded are attached.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूढ आसक्त होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुणकर्मसु</span>
+    <span class="word-iast">guṇakarmasu</span>
+  </div>
+  <div><span class="word-grammar">compound noun, neuter, locative plural</span></div>
+  
+  <p class="word-meaning lang-en">in the actions of the guṇas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणांच्या कर्मांत</p>
+  <div class="word-usage">
+    <div class="deva">गुणकर्मसु सक्तः।</div>
+    <div class="usage-iast">guṇakarmasu saktaḥ.</div>
+    <div class="usage-meaning lang-en">Attached to the actions of the guṇas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणांच्या कर्मांत आसक्त.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तान्</span>
+    <span class="word-iast">tān</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine, accusative plural</span></div>
+  <div class="word-form">In this verse: तानकृत्स्नविदो (तान् + अकृत्स्नविदः)</div>
+  <p class="word-meaning lang-en">them</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांना</p>
+  <div class="word-usage">
+    <div class="deva">तान् पश्य।</div>
+    <div class="usage-iast">tān paśya.</div>
+    <div class="usage-meaning lang-en">See them.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांना पाहा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अकृत्स्नविदः</span>
+    <span class="word-iast">akṛtsnavidaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, accusative plural (अ-कृत्स्न-विद्)</span></div>
+  
+  <p class="word-meaning lang-en">those of imperfect/incomplete knowledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपूर्ण ज्ञानी</p>
+  <div class="word-usage">
+    <div class="deva">अकृत्स्नविदो मन्दाः।</div>
+    <div class="usage-iast">akṛtsnavido mandāḥ.</div>
+    <div class="usage-meaning lang-en">Those of imperfect knowledge are dull.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपूर्ण ज्ञानी मंद असतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मन्दान्</span>
+    <span class="word-iast">mandān</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, accusative plural</span></div>
+  <div class="word-form">In this verse: मन्दानकृत्स्नविन्न (मन्दान् + अकृत्स्नवित् + न)</div>
+  <p class="word-meaning lang-en">the dull, slow-witted</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंदबुद्धींना</p>
+  <div class="word-usage">
+    <div class="deva">मन्दान् मा निन्द।</div>
+    <div class="usage-iast">mandān mā ninda.</div>
+    <div class="usage-meaning lang-en">Do not blame the dull.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंदांची निंदा करू नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अकृत्स्नवित्</span>
+    <span class="word-iast">akṛtsnavit</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">one of imperfect knowledge (the half-wise)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपूर्ण ज्ञानी</p>
+  <div class="word-usage">
+    <div class="deva">अकृत्स्नविन्न बोधयेत्।</div>
+    <div class="usage-iast">akṛtsnavin na bodhayet.</div>
+    <div class="usage-meaning lang-en">The half-wise should not preach.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्धज्ञानीने उपदेश करू नये.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही</p>
+  <div class="word-usage">
+    <div class="deva">मन्दः न बुध्यते।</div>
+    <div class="usage-iast">mandaḥ na budhyate.</div>
+    <div class="usage-meaning lang-en">The dull man does not understand.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंदबुद्धीला कळत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विचालयेत्</span>
+    <span class="word-iast">vicālayet</span>
+  </div>
+  <div><span class="word-grammar">verb, वि-√चल् causative, optative 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">should unsettle, should shake/disturb</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचलित करू नये</p>
+  <div class="word-usage">
+    <div class="deva">चित्तं न विचालयेत्।</div>
+    <div class="usage-iast">cittaṁ na vicālayet.</div>
+    <div class="usage-meaning lang-en">One should not unsettle the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चित्त विचलित करू नये.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>A warning to half-wise teachers everywhere: do not philosophize the simple out of their honest work. The doctrine of non-doership is medicine for the ripe, poison for the unripe. True wisdom knows not only what is true, but when it may be spoken.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सर्वत्र अर्धज्ञानी शिक्षकांना चेतावणी: साध्यांना त्यांच्या प्रामाणिक कर्मातून तत्त्वज्ञानाने बाहेर काढू नका. अकर्तृत्वाचे तत्त्व परिपक्वासाठी औषध आहे, अपरिपक्वासाठी विष. खरे ज्ञान केवळ काय सत्य आहे हेच नव्हे तर ते केव्हा बोलावे हेही जाणते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara warns the akṛtsnavit — the learned but not liberated — against preaching you are not the doer to those who live by doing. Half-digested Vedānta in unripe mouths becomes poison; the teacher must match the teaching to the taught.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य अकृत्स्नविताला — शिकलेल्याला पण मुक्त नसलेल्याला — सावध करतात की कर्माने जगणाऱ्यांना तू कर्ता नाहीस असे शिकवू नये. अपरिपक्व तोंडातील अर्धवट पचलेले वेदान्त विष बनते; शिक्षकाने शिक्षण शिकणाऱ्याला जुळवले पाहिजे.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvarī is blunt: the half-ripe teacher is more dangerous than ignorance itself. Do not uproot the sapling to show it the sun — let it grow through its own seasons of work.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वरी स्पष्ट आहे: अर्धवट पिकलेला शिक्षक अज्ञानापेक्षाही धोकादायक. रोपाला सूर्य दाखवण्यासाठी उपटून काढू नका — त्याला आपल्या कर्माच्या ऋतूंतून वाढू द्या.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak praises the Gītā&#x27;s realism: the masses must be led through karma, not confused by metaphysics. Philosophy for the few, duty for all — this graded teaching is the Gītā&#x27;s social genius.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक गीतेच्या वास्तववादाचे कौतुक करतात: जनतेला कर्माने पुढे नेले पाहिजे, तत्त्वज्ञानाने गोंधळवले नाही. थोड्यांसाठी तत्त्वज्ञान, सर्वांसाठी कर्तव्य — हे श्रेणीबद्ध शिक्षण हेच गीतेचे सामाजिक प्रतिभा आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-28.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 28</div></a><a class="next" href="verse-30.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 30</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

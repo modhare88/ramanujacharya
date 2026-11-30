@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 22 — Rāmānujācārya: “वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 22 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 22</span>
+</div>
+<h1>Verse 22</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि।<br>तथा शरीराणि विहाय जीर्णान्यन्यानि संयाति नवानि देही॥२२॥</div>
+  <div class="verse-iast">vāsāṁsi jīrṇāni yathā vihāya navāni gṛhṇāti naro&#x27;parāṇi.<br>tathā śarīrāṇi vihāya jīrṇānyanyāni saṁyāti navāni dehī..22..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरः अपराणि।<br>तथा शरीराणि विहाय जीर्णानि अन्यानि संयाति नवानि देही॥</div><div class="vig-iast">vāsāṁsi jīrṇāni yathā vihāya navāni gṛhṇāti naraḥ aparāṇi.<br>tathā śarīrāṇi vihāya jīrṇāni anyāni saṁyāti navāni dehī..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>As a person casts off worn-out garments and takes on new ones, so the embodied self casts off worn-out bodies and takes on new ones.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्याप्रमाणे माणूस जीर्ण वस्त्रे टाकून देऊन दुसरी नवी (वस्त्रे) घेतो, त्याप्रमाणे देही जीर्ण शरीरे टाकून देऊन दुसरी नवी (शरीरे) प्राप्त करतो.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-22.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">धर्मयुद्धे शरीरं त्यजतां त्यक्तशरीराद् अधिकतरकल्याणशरीरग्रहणं शास्त्राद् अवगम्यते इति। जीर्णानि वासांसि विहाय नवानि कल्याणानि वासांसि गृह्णताम् इव हर्षनिमित्तिम् एव अत्र उपलभ्यते।<br>पुनरपिअविनाशि तु तद्विद्धि येन सर्वमिदं ततम्। (गीता 2।17) इति पूर्वोक्तम् अविनाशित्वं सुखग्रहणाय<br>व्यञ्जयन् द्रढयति</div>
+  <div class="bhashya-iast">dharmayuddhe śarīraṃ tyajatāṃ tyaktaśarīrād adhikatarakalyāṇaśarīragrahaṇaṃ śāstrād avagamyate iti । jīrṇāni vāsāṃsi vihāya navāni kalyāṇāni vāsāṃsi gṛhṇatām iva harṣanimittim eva atra upalabhyate । punarapiavināśi tu tadviddhi yena sarvamidaṃ tatam । (gītā 2 । 17) iti pūrvoktam avināśitvaṃ sukhagrahaṇāya vyañjayan draḍhayati</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>It is understood from scripture that those who give up the body in a righteous war take on a body more blessed than the body they abandoned. Here, just as with those who cast off worn garments and take on new, auspicious ones, only a cause for joy is to be found. And he now reinforces, making it easily grasped, the indestructibility stated before in ‘know that to be indestructible by which all this is pervaded’ (Gītā 2.17).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>धर्मयुद्धात शरीर टाकणाऱ्यांना टाकलेल्या शरीरापेक्षा अधिक कल्याणकारक शरीर मिळते, हे शास्त्रावरून समजते. येथे, जीर्ण वस्त्रे टाकून नवी कल्याणकारक वस्त्रे घेणाऱ्यांप्रमाणेच, केवळ हर्षाचे निमित्तच आढळते. आणि ‘ज्याने हे सर्व व्यापले आहे ते अविनाशी आहे असे जाण’ (गीता 2.17) यात पूर्वी सांगितलेल्या अविनाशित्वाचे ते आता सुलभ ग्रहणासाठी स्पष्ट करून दृढीकरण करतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कल्याण</span>
+    <span class="word-iast">kalyāṇa</span>
+  </div>
+  <div><span class="word-grammar">adjective/noun, neuter, in compound</span></div>
+  <div class="word-form">In this verse: कल्याणशरीरग्रहणम्</div>
+  <p class="word-meaning lang-en">auspicious, blessed, conferring welfare</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कल्याणकारक, मंगलमय</p>
+  <div class="word-usage">
+    <div class="deva">त्यक्तशरीराद् अधिकतरकल्याणशरीरग्रहणं शास्त्राद् अवगम्यते।</div>
+    <div class="usage-iast">tyaktaśarīrād adhikatarakalyāṇaśarīragrahaṇaṃ śāstrād avagamyate.</div>
+    <div class="usage-meaning lang-en">Taking on a more blessed body than the abandoned one is understood from scripture.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>टाकलेल्या शरीरापेक्षा अधिक कल्याणकारक शरीर धारण करणे हे शास्त्रावरून समजते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हर्षनिमित्त</span>
+    <span class="word-iast">harṣanimitta</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: हर्षनिमित्तम्</div>
+  <p class="word-meaning lang-en">a cause of joy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हर्षाचे कारण, आनंदाचे निमित्त</p>
+  <div class="word-usage">
+    <div class="deva">हर्षनिमित्तम् एव अत्र उपलभ्यते।</div>
+    <div class="usage-iast">harṣanimittam eva atra upalabhyate.</div>
+    <div class="usage-meaning lang-en">Only a cause for joy is found here.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे केवळ हर्षाचेच निमित्त आढळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अविनाशिन्</span>
+    <span class="word-iast">avināśin</span>
+  </div>
+  <div><span class="word-grammar">adjective (na + vināśin), accusative singular of abstract noun</span></div>
+  <div class="word-form">In this verse: अविनाशित्वम्</div>
+  <p class="word-meaning lang-en">indestructible, imperishable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविनाशी, नाश न पावणारा</p>
+  <div class="word-usage">
+    <div class="deva">पूर्वोक्तम् अविनाशित्वं व्यञ्जयन् द्रढयति।</div>
+    <div class="usage-iast">pūrvoktam avināśitvaṃ vyañjayan draḍhayati.</div>
+    <div class="usage-meaning lang-en">He reinforces the previously stated indestructibility, making it clear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्वी सांगितलेल्या अविनाशित्वाचे स्पष्ट करून ते दृढीकरण करतात.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja turns the garment simile into a scriptural promise: death in dharmayuddha is not mere change but ascent to a ‘more blessed body’ (adhikatarakalyāṇaśarīra) — hence ‘only a cause for joy.’ Where Śaṅkara uses the simile to show the self’s indifference to bodily change, Rāmānuja makes it consoling and eschatological, and links the verse back to 2.17’s ‘avināśi tu tadviddhi,’ keeping the self’s indestructibility tethered to the all-pervading Brahman.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज वस्त्रांच्या उपमेचे शास्त्रीय आश्वासनात रूपांतर करतात: धर्मयुद्धातील मृत्यू हा केवळ बदल नसून ‘अधिक कल्याणकारक शरीरा’कडे (अधिकतरकल्याणशरीर) आरोहण आहे — म्हणून ‘केवळ हर्षाचे निमित्त’. शंकर ही उपमा दैहिक बदलांबद्दल आत्म्याची उदासीनता दाखवण्यासाठी वापरतात; रामानुज ती सांत्वनपर आणि पारलौकिक बनवतात, आणि श्लोकाला 2.17 च्या ‘अविनाशि तु तद्विद्धि’शी जोडतात — आत्म्याची अविनाशिता सर्वव्यापी ब्रह्माशी निगडित ठेवतात.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वासांसि</span>
+    <span class="word-iast">vāsāṁsi</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative plural</span></div>
+  
+  <p class="word-meaning lang-en">garments, clothes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वस्त्रे</p>
+  <div class="word-usage">
+    <div class="deva">वासांसि धावकः क्षालयति।</div>
+    <div class="usage-iast">vāsāṁsi dhāvakaḥ kṣālayati.</div>
+    <div class="usage-meaning lang-en">The washerman washes the garments.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धोबी वस्त्रे धुतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जीर्णानि</span>
+    <span class="word-iast">jīrṇāni</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative plural</span></div>
+  
+  <p class="word-meaning lang-en">worn out, old, decayed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीर्ण, जुने</p>
+  <div class="word-usage">
+    <div class="deva">जीर्णानि वासांसि त्यज।</div>
+    <div class="usage-iast">jīrṇāni vāsāṁsi tyaja.</div>
+    <div class="usage-meaning lang-en">Discard worn-out clothes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीर्ण वस्त्रे टाकून दे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथा</span>
+    <span class="word-iast">yathā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb (correlative of तथा)</span></div>
+  
+  <p class="word-meaning lang-en">as, just as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसे</p>
+  <div class="word-usage">
+    <div class="deva">यथा बीजं तथा फलम्।</div>
+    <div class="usage-iast">yathā bījaṁ tathā phalam.</div>
+    <div class="usage-meaning lang-en">As the seed, so the fruit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसे बी तसे फळ.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विहाय</span>
+    <span class="word-iast">vihāya</span>
+  </div>
+  <div><span class="word-grammar">gerund, वि-√हा</span></div>
+  
+  <p class="word-meaning lang-en">having cast off, having abandoned</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>टाकून देऊन</p>
+  <div class="word-usage">
+    <div class="deva">विहाय आलस्यं कार्यं कुरु।</div>
+    <div class="usage-iast">vihāya ālasyaṁ kāryaṁ kuru.</div>
+    <div class="usage-meaning lang-en">Casting off laziness, do your work.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आळस टाकून कार्य कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नव</span>
+    <span class="word-iast">nava</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter accusative plural</span></div>
+  <div class="word-form">In this verse: नवानि</div>
+  <p class="word-meaning lang-en">new</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नवीन</p>
+  <div class="word-usage">
+    <div class="deva">नवानि वस्त्राणि धारय।</div>
+    <div class="usage-iast">navāni vastrāṇi dhāraya.</div>
+    <div class="usage-meaning lang-en">Wear new clothes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नवीन वस्त्रे घाल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गृह्णाति</span>
+    <span class="word-iast">gṛhṇāti</span>
+  </div>
+  <div><span class="word-grammar">verb, √ग्रह्, present 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">takes, seizes, accepts</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घेतो</p>
+  <div class="word-usage">
+    <div class="deva">स नवानि वासांसि गृह्णाति।</div>
+    <div class="usage-iast">sa navāni vāsāṁsi gṛhṇāti.</div>
+    <div class="usage-meaning lang-en">He takes new garments.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो नवी वस्त्रे घेतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नर</span>
+    <span class="word-iast">nara</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: नरः</div>
+  <p class="word-meaning lang-en">man</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनुष्य</p>
+  <div class="word-usage">
+    <div class="deva">नरः कर्मणा जीवति।</div>
+    <div class="usage-iast">naraḥ karmaṇā jīvati.</div>
+    <div class="usage-meaning lang-en">Man lives by work.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनुष्य कर्माने जगतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपर</span>
+    <span class="word-iast">apara</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter accusative plural</span></div>
+  <div class="word-form">In this verse: अपराणि</div>
+  <p class="word-meaning lang-en">other</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर</p>
+  <div class="word-usage">
+    <div class="deva">अपराणि कार्याणि कुरु।</div>
+    <div class="usage-iast">aparāṇi kāryāṇi kuru.</div>
+    <div class="usage-meaning lang-en">Do the other tasks.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर कामे कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तथा</span>
+    <span class="word-iast">tathā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb (correlative of यथा)</span></div>
+  
+  <p class="word-meaning lang-en">so, thus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तसे</p>
+  <div class="word-usage">
+    <div class="deva">यथा पिता तथा पुत्रः।</div>
+    <div class="usage-iast">yathā pitā tathā putraḥ.</div>
+    <div class="usage-meaning lang-en">As the father, so the son.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा बाप तसा मुलगा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शरीर</span>
+    <span class="word-iast">śarīra</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative plural</span></div>
+  <div class="word-form">In this verse: शरीराणि</div>
+  <p class="word-meaning lang-en">bodies</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरीरे</p>
+  <div class="word-usage">
+    <div class="deva">शरीराणि अनित्यानि।</div>
+    <div class="usage-iast">śarīrāṇi anityāni.</div>
+    <div class="usage-meaning lang-en">Bodies are transient.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरीरे अनित्य आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्य</span>
+    <span class="word-iast">anya</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter accusative plural</span></div>
+  <div class="word-form">In this verse: अन्यानि</div>
+  <p class="word-meaning lang-en">other</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर</p>
+  <div class="word-usage">
+    <div class="deva">अन्यानि पुस्तकानि आनय।</div>
+    <div class="usage-iast">anyāni pustakāni ānaya.</div>
+    <div class="usage-meaning lang-en">Bring the other books.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर पुस्तके आण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संयाति</span>
+    <span class="word-iast">saṁyāti</span>
+  </div>
+  <div><span class="word-grammar">verb, सम्-√या, present 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">attains, goes to, proceeds to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त करतो, जातो</p>
+  <div class="word-usage">
+    <div class="deva">योगी मोक्षं संयाति।</div>
+    <div class="usage-iast">yogī mokṣaṁ saṁyāti.</div>
+    <div class="usage-meaning lang-en">The yogī attains liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी मोक्ष प्राप्त करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देही</span>
+    <span class="word-iast">dehī</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular (from देहिन्)</span></div>
+  
+  <p class="word-meaning lang-en">the embodied one, the Self in the body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देही, देहधारी आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">देही नित्यः।</div>
+    <div class="usage-iast">dehī nityaḥ.</div>
+    <div class="usage-meaning lang-en">The embodied Self is eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देही नित्य आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The most beloved simile in all the Gītā: bodies are clothes. You do not weep for yesterday&#x27;s shirt; you do not call the man naked when he changes. The simile does double work — it makes death ordinary (a change of garments) and it makes the Self intimate (the wearer you have always been). Grief over the body is grief over a costume.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गीतेतील सर्वांत प्रिय उपमा: देह म्हणजे वस्त्रे. तू कालच्या सदऱ्यासाठी रडत नाहीस; माणूस कपडे बदलतो तेव्हा त्याला नग्न म्हणत नाहीस. उपमा दुहेरी काम करते — ती मृत्यूला सामान्य बनवते (वस्त्रबदल) आणि आत्म्याला जिव्हाळ्याचा बनवते (तू नेहमीच असलेला परिधानकर्ता). देहासाठीचा शोक म्हणजे वेशासाठीचा शोक आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara loves this simile above all: as a man casts off worn-out clothes and takes new ones, the Self casts off worn-out bodies. The body is a garment — to grieve for a discarded garment is the very definition of delusion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्यांना ही उपमा सर्वांत प्रिय आहे: ज्याप्रमाणे माणूस जीर्ण वस्त्रे टाकून नवी घेतो, त्याप्रमाणे आत्मा जीर्ण देह टाकतो. देह हे वस्त्र आहे — टाकलेल्या वस्त्रासाठी शोक करणे हीच मोहाची व्याख्या आहे.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta savours the word संयाति — &#x27;goes together with,&#x27; attains: the Self does not merely discard but proceeds, continuity unbroken. Death is not an end but a changing of rooms in the same house of consciousness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त संयाति या शब्दाचा आस्वाद घेतात — &#x27;बरोबर जाते,&#x27; प्राप्त होते: आत्मा केवळ टाकत नाही तर पुढे जातो, सातत्य अखंड. मृत्यू हा अंत नव्हे, तर चैतन्याच्याच घरात खोल्या बदलणे आहे.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo extends the simile: the Self changes bodies as the soul of a nation changes generations — the work continues, the vesture is renewed. Rebirth, for Aurobindo, is the machinery by which the evolving spirit completes its unfinished labour.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद उपमा विस्तारतात: आत्मा देह बदलतो तसे राष्ट्राचा आत्मा पिढ्या बदलतो — कार्य चालू राहते, वेश नूतनीकरण पावतो. अरविंदांसाठी पुनर्जन्म ही ती यंत्रणा आहे, जिच्याद्वारे विकसनशील चैतन्य आपले अपूर्ण कार्य पूर्ण करते.</p></div></div>
+
+<div class="pagenav"><a href="verse-21.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 21</div></a><a class="next" href="verse-23.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 23</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 6 — Rāmānujācārya: “महर्षयः सप्त पूर्वे चत्वारो मनवस्तथा।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 6 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 6</span>
+</div>
+<h1>Verse 6</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">महर्षयः सप्त पूर्वे चत्वारो मनवस्तथा।<br>मद्भावा मानसा जाता येषां लोक इमाः प्रजाः॥६॥</div>
+  <div class="verse-iast">maharṣayaḥ sapta pūrve catvāro manavas tathā.<br>mad-bhāvā mānasā jātā yeṣāṁ loke imāḥ prajāḥ..6..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">महर्षयः सप्त पूर्वे चत्वारः मनवः तथा।<br>मद्भावाः मानसाः जाताः येषाम् लोके इमाः प्रजाः॥</div><div class="vig-iast">maharṣayaḥ sapta pūrve catvāraḥ manavaḥ tathā.<br>madbhāvāḥ mānasāḥ jātāḥ yeṣām loke imāḥ prajāḥ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">पूर्वे सप्त महर्षयः तथा चत्वारः मनवः मद्भावाः मानसाः जाताः । येषाम् लोके इमाः प्रजाः (सन्ति) ॥</div><div class="vig-iast">pūrve sapta maharṣayaḥ tathā catvāraḥ manavaḥ madbhāvāḥ mānasāḥ jātāḥ | yeṣām loke imāḥ prajāḥ (santi) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The seven great seers of old, and likewise the four Manus — born of My will, mind-born — of whom are these creatures in the world.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्राचीन काळातील सप्त महर्षी आणि त्याचप्रमाणे चार मनू — माझ्या भावनेतून (इच्छेतून) जन्मलेले, मनापासून उत्पन्न झालेले — ज्यांच्यापासून जगातील या प्रजा झाल्या आहेत.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-6.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.6।।<br>पूर्वे सप्त महर्षयः<br>अतीतमन्वन्तरे ये भृग्वादयः सप्त महर्षयो नित्यसृष्टिप्रवर्तनाय ब्रह्मणो मनसः संभवाः नित्यस्थितिप्रवर्तनाय ये च सावर्णिका नाम<br>चत्वारो मनवः<br>स्थिताः<br>येषां<br>संतानमये<br>लोके जाता इमाः<br>सर्वाः<br>प्रजाः?<br>प्रतिक्षणम् आप्रलयाद् अपत्यानाम् उत्पादकाः पालकाश्च भवन्ति? ते भृग्वादयो मनवः च<br>मद्भावाः?<br>मम यो भावः स एव येषां भावः ते मद्भावाः? मन्मते स्थिताः मत्संकल्पानुवर्तिन इत्यर्थः।</div>
+  <div class="bhashya-iast">। । 10.6 । । pūrve sapta maharṣayaḥ atītamanvantare ye bhṛgvādayaḥ sapta maharṣayo nityasṛṣṭipravartanāya brahmaṇo manasaḥ saṃbhavāḥ nityasthitipravartanāya ye ca sāvarṇikā nāma catvāro manavaḥ sthitāḥ yeṣāṃ saṃtānamaye loke jātā imāḥ sarvāḥ prajāḥ? pratikṣaṇam āpralayād apatyānām utpādakāḥ pālakāśca bhavanti? te bhṛgvādayo manavaḥ ca madbhāvāḥ? mama yo bhāvaḥ sa eva yeṣāṃ bhāvaḥ te madbhāvāḥ? manmate sthitāḥ matsaṃkalpānuvartina ityarthaḥ ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>The seven great seers of old — Bhṛgu and the rest in a past manvantara, born from Brahmā&#x27;s mind for the purpose of ever carrying on creation — and the four Manus called Sāvarṇika, established for the purpose of ever carrying on sustenance, from whose progeny-filled world all these creatures are born, who at every moment until dissolution produce and protect offspring: those Bhṛgu and the rest, and the Manus, are madbhāvāḥ. Madbhāvāḥ means those whose bhāva is My bhāva — that is, those who are established in My will and follow My resolve.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्राचीन काळातील सप्त महर्षी — मागील मन्वंतरातील भृगु इत्यादी सप्त महर्षी, जे नित्य सृष्टीचे प्रवर्तन करण्यासाठी ब्रह्मदेवाच्या मनापासून उत्पन्न झाले — आणि नित्य स्थितीचे प्रवर्तन करण्यासाठी असलेले सावर्णिक नावाचे चार मनू, ज्यांच्या संततीमय लोकात या सर्व प्रजा जन्माला आल्या, जे प्रतिक्षणी प्रलयापर्यंत अपत्यांना उत्पन्न करतात व त्यांचे पालन करतात: ते भृगु इत्यादी आणि मनू हे मद्भाव आहेत. मद्भाव म्हणजे ज्यांचा भाव माझा भाव आहे असे — म्हणजे माझ्या मतात स्थित असलेले, माझ्या संकल्पाला अनुसरणारे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मद्भाव</span>
+    <span class="word-iast">madbhāvāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective (bahuvrīhi), masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: मद्भावाः</div>
+  <p class="word-meaning lang-en">those whose disposition is the Lord&#x27;s disposition; those established in His will</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मद्भाव; ज्यांचा भाव भगवंताचा भाव आहे असे; त्यांच्या मतात स्थित असलेले</p>
+  <div class="word-usage">
+    <div class="deva">भृग्वादयः मनवः च मद्भावाः मत्संकल्पानुवर्तिनः।</div>
+    <div class="usage-iast">bhṛgvādayaḥ manavaḥ ca madbhāvāḥ matsaṃkalpānuvartinaḥ.</div>
+    <div class="usage-meaning lang-en">Bhṛgu and the rest, and the Manus, are madbhāvāḥ, followers of My resolve.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भृगु इत्यादी आणि मनू हे मद्भाव आहेत, माझ्या संकल्पाला अनुसरणारे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महर्षि</span>
+    <span class="word-iast">maharṣayaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: महर्षयः</div>
+  <p class="word-meaning lang-en">great seers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महर्षी; महान ऋषी</p>
+  <div class="word-usage">
+    <div class="deva">सप्त महर्षयः ब्रह्मणः मनसः संभवाः।</div>
+    <div class="usage-iast">sapta maharṣayaḥ brahmaṇaḥ manasaḥ saṃbhavāḥ.</div>
+    <div class="usage-meaning lang-en">The seven great seers were born from Brahmā&#x27;s mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सप्त महर्षी ब्रह्मदेवाच्या मनापासून उत्पन्न झाले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनु</span>
+    <span class="word-iast">manavaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: मनवः</div>
+  <p class="word-meaning lang-en">Manus; the progenitors and lawgivers of mankind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनू; मानवजातीचे प्रजापती व धर्मप्रवर्तक</p>
+  <div class="word-usage">
+    <div class="deva">चत्वारो मनवः स्थितिं प्रवर्तयन्ति।</div>
+    <div class="usage-iast">catvāro manavaḥ sthitiṃ pravartayanti.</div>
+    <div class="usage-meaning lang-en">The four Manus carry on sustenance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चार मनू स्थितीचे प्रवर्तन करतात.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads madbhāvāḥ not as &#x27;born from Me&#x27; in a merely causal sense, but as &#x27;those whose disposition is My disposition&#x27; — the seers and Manus are established in the Lord&#x27;s will and follow His saṅkalpa. Even the cosmic progenitors are thus presented as dependent agents carrying out the Lord&#x27;s resolve, reinforcing His niyantṛtva over creation and sustenance.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज &#x27;मद्भावाः&#x27; याचा अर्थ केवळ कार्यकारणाच्या अर्थाने &#x27;माझ्यापासून जन्मलेले&#x27; असा न करता &#x27;ज्यांचा भाव माझा भाव आहे असे&#x27; असा करतात — ऋषी व मनू भगवंताच्या मतात स्थित असून त्यांच्या संकल्पाला अनुसरतात. अशा प्रकारे सृष्टीचे प्रजापतीही भगवंताचा संकल्प पार पाडणारे पराधीन कर्ते म्हणून मांडले जातात; यातून सृष्टी व स्थिती यांवरील भगवंताचे नियंतृत्व दृढ होते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महर्षयः</span>
+    <span class="word-iast">maharṣayaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">great seers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महर्षी</p>
+  <div class="word-usage">
+    <div class="deva">महर्षयः सप्त पूर्वे।</div>
+    <div class="usage-iast">maharṣayaḥ sapta pūrve.</div>
+    <div class="usage-meaning lang-en">The seven great seers of old.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राचीन सप्त महर्षी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सप्त</span>
+    <span class="word-iast">sapta</span>
+  </div>
+  <div><span class="word-grammar">numeral adjective</span></div>
+  
+  <p class="word-meaning lang-en">seven</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सात</p>
+  <div class="word-usage">
+    <div class="deva">सप्त ऋषयः सप्त सिन्धवः।</div>
+    <div class="usage-iast">sapta ṛṣayaḥ sapta sindhavaḥ.</div>
+    <div class="usage-meaning lang-en">Seven seers, seven rivers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सात ऋषी, सात नद्या.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूर्वे</span>
+    <span class="word-iast">pūrve</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">ancient, of old, former</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राचीन, पूर्वीचे</p>
+  <div class="word-usage">
+    <div class="deva">पूर्वे राजानो धर्मिष्ठाः।</div>
+    <div class="usage-iast">pūrve rājāno dharmiṣṭhāḥ.</div>
+    <div class="usage-meaning lang-en">The kings of old were righteous.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्वीचे राजे धर्मनिष्ठ होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चत्वारः</span>
+    <span class="word-iast">catvāraḥ</span>
+  </div>
+  <div><span class="word-grammar">numeral adjective</span></div>
+  <div class="word-form">In this verse: चत्वारो (before मनवस्, visarga becomes ओ)</div>
+  <p class="word-meaning lang-en">four</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चार</p>
+  <div class="word-usage">
+    <div class="deva">चत्वारो वेदाः सन्ति।</div>
+    <div class="usage-iast">catvāro vedāḥ santi.</div>
+    <div class="usage-meaning lang-en">There are four Vedas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चार वेद आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनवः</span>
+    <span class="word-iast">manavaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative plural (of मनु)</span></div>
+  <div class="word-form">In this verse: मनवस् (before तथा, visarga becomes स्)</div>
+  <p class="word-meaning lang-en">Manus (progenitors and lawgivers of mankind)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनू (मानवजातीचे उत्पत्तिकर्ते व धर्मशास्त्रकार)</p>
+  <div class="word-usage">
+    <div class="deva">मनवो धर्मं प्रावर्तयन्।</div>
+    <div class="usage-iast">manavo dharmaṁ prāvartayan.</div>
+    <div class="usage-meaning lang-en">The Manus promulgated dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनूंनी धर्म प्रवर्तित केला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तथा</span>
+    <span class="word-iast">tathā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">likewise, so, thus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचप्रमाणे</p>
+  <div class="word-usage">
+    <div class="deva">तथा कुरु यथा वदामि।</div>
+    <div class="usage-iast">tathā kuru yathā vadāmi.</div>
+    <div class="usage-meaning lang-en">Do just as I say.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी सांगतो तसे कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मद्भावाः</span>
+    <span class="word-iast">madbhāvāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine nominative plural (मत्-भाव)</span></div>
+  
+  <p class="word-meaning lang-en">born of My being/will, originating from Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्या सत्तेतून/इच्छेतून जन्मलेले</p>
+  <div class="word-usage">
+    <div class="deva">मद्भावाः सर्वे देवाः।</div>
+    <div class="usage-iast">madbhāvāḥ sarve devāḥ.</div>
+    <div class="usage-meaning lang-en">All the gods originate from Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व देव माझ्यापासून उत्पन्न झालेले आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मानसाः</span>
+    <span class="word-iast">mānasāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">mind-born, born of the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानस, मनापासून जन्मलेले</p>
+  <div class="word-usage">
+    <div class="deva">मानसाः पुत्रा ब्रह्मणः।</div>
+    <div class="usage-iast">mānasāḥ putrā brahmaṇaḥ.</div>
+    <div class="usage-meaning lang-en">The mind-born sons of Brahmā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मदेवाचे मानसपुत्र.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जाताः</span>
+    <span class="word-iast">jātāḥ</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of √जन्, masculine nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">born, produced</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्मलेले</p>
+  <div class="word-usage">
+    <div class="deva">जाताः प्रजाः सुखिनो भवन्तु।</div>
+    <div class="usage-iast">jātāḥ prajāḥ sukhino bhavantu.</div>
+    <div class="usage-meaning lang-en">May the born creatures be happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्मलेले जीव सुखी होवोत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">येषाम्</span>
+    <span class="word-iast">yeṣām</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun, masculine genitive plural</span></div>
+  
+  <p class="word-meaning lang-en">of whom, from whom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्यांच्यापासून</p>
+  <div class="word-usage">
+    <div class="deva">येषां प्रसादाद् ज्ञानम्।</div>
+    <div class="usage-iast">yeṣāṁ prasādād jñānam.</div>
+    <div class="usage-meaning lang-en">Through whose grace, knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्यांच्या कृपेने ज्ञान.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोके</span>
+    <span class="word-iast">loke</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine locative singular</span></div>
+  
+  <p class="word-meaning lang-en">in the world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकात, जगात</p>
+  <div class="word-usage">
+    <div class="deva">लोके सुखं दुर्लभम्।</div>
+    <div class="usage-iast">loke sukhaṁ durlabham.</div>
+    <div class="usage-meaning lang-en">Happiness is rare in the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जगात सुख दुर्लभ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, demonstrative, feminine nominative plural</span></div>
+  <div class="word-form">In this verse: इमाः</div>
+  <p class="word-meaning lang-en">these</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ह्या</p>
+  <div class="word-usage">
+    <div class="deva">इमाः कन्याः गायन्ति।</div>
+    <div class="usage-iast">imāḥ kanyāḥ gāyanti.</div>
+    <div class="usage-meaning lang-en">These girls sing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ह्या मुली गातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रजाः</span>
+    <span class="word-iast">prajāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine nominative plural (of प्रजा)</span></div>
+  
+  <p class="word-meaning lang-en">creatures, subjects, progeny</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रजा, जीव</p>
+  <div class="word-usage">
+    <div class="deva">इमाः प्रजाः पालय।</div>
+    <div class="usage-iast">imāḥ prajāḥ pālaya.</div>
+    <div class="usage-meaning lang-en">Protect these creatures.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या प्रजांचे रक्षण कर.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The progenitors of humanity — the seven great seers of old and the four Manus — are themselves emanations: mad-bhāvāḥ, born of My being and will, mānasāḥ, mind-born. Cosmic creation flows from divine saṅkalpa (resolve), not from blind mechanism. Meditation on this dissolves the pride of lineage: every ancestry traces back, through sages and Manus, to the one divine Mind.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मानवजातीचे उत्पत्तिकर्ते — प्राचीन सप्त महर्षी आणि चार मनू — हेच उद्गार आहेत: मद्भावाः, माझ्या सत्तेतून आणि इच्छेतून जन्मलेले, मानसाः, मनापासून जन्मलेले. वैश्विक सृष्टी दैवी संकल्पातून वाहते, आंधळ्या यंत्रणेपासून नव्हे. याचे चिंतन कुळाचा अहंकार विरघळवते: प्रत्येक वंशावळ ऋषी आणि मनू यांच्यामार्गे एकाच दिव्य मनापर्यंत पोहोचते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar marvels at the cosmic genealogy: the seven seers and the four Manus, the fathers of mankind, are themselves born of the Lord&#x27;s mind — mānasā jātāḥ. If even the progenitors are His thought-born children, what pride of birth or lineage can the devotee retain? All ancestry dissolves into the one divine Mind.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर या वैश्विक वंशावळीवर विस्मित होतात: मानवजातीचे पिता असलेले सप्तर्षी आणि चार मनू हेच भगवंतांच्या मनापासून जन्मलेले — मानसा जाताः. जर उत्पत्तिकर्तेच त्यांच्या मनाची लेकरे असतील, तर भक्ताने कुळाचा किंवा जन्माचा कोणता अहंकार बाळगावा? सर्व वंशावळ एकाच दिव्य मनात विरघळते.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak reads the verse as the Gītā&#x27;s account of cosmic administration: the Manus and seers are the Lord&#x27;s appointed orderers of the world-cycle. Creation is not chance but ordered governance flowing from divine will (mad-bhāvā) — and therefore human society, founded by the Manus, has a divine purpose: the establishment of dharma.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक या श्लोकाला गीतेचे वैश्विक प्रशासनाचे वर्णन मानतात: मनू आणि ऋषी हे जगचक्राचे भगवंतांनी नेमलेले व्यवस्थापक आहेत. सृष्टी हा योगायोग नसून दैवी इच्छेतून (मद्भावाः) वाहणारे सुव्यवस्थित शासन आहे — आणि म्हणून मनूंनी स्थापलेले मानवी समाजाला दैवी प्रयोजन आहे: धर्माची स्थापना.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi finds in mad-bhāvā — &#x27;born of My being&#x27; — the ground of human brotherhood: if the seers and lawgivers of mankind spring from the one Lord, then all their descendants are one family. The verse quietly demolishes every claim of superior birth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधींना &#x27;मद्भावाः&#x27; — &#x27;माझ्या सत्तेपासून जन्मलेले&#x27; — यात मानवी बंधुत्वाचा पाया सापडतो: जर मानवजातीचे ऋषी आणि धर्मशास्त्रकार एकाच भगवंतापासून उद्भवले असतील, तर त्यांचे सर्व वंशज एकच कुटुंब आहे. हा श्लोक श्रेष्ठ जन्माच्या प्रत्येक दाव्याचा शांतपणे धुव्वा उडवतो.</p></div></div>
+
+<div class="pagenav"><a href="verse-5.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 5</div></a><a class="next" href="verse-7.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 7</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

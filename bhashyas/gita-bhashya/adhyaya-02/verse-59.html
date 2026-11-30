@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 59 — Rāmānujācārya: “विषया विनिवर्तन्ते निराहारस्य देहिनः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 59 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 59</span>
+</div>
+<h1>Verse 59</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">विषया विनिवर्तन्ते निराहारस्य देहिनः।<br>रसवर्जं रसोऽप्यस्य परं दृष्ट्वा निवर्तते॥५९॥</div>
+  <div class="verse-iast">viṣayā vinivartante nirāhārasya dehinaḥ.<br>rasavarjaṁ raso&#x27;pyasya paraṁ dṛṣṭvā nivartate..59..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">विषयाः विनिवर्तन्ते निराहारस्य देहिनः।<br>रस वर्जम् रसः अपि अस्य परम् दृष्ट्वा निवर्तते॥</div><div class="vig-iast">viṣayāḥ vinivartante nirāhārasya dehinaḥ.<br>rasa varjam rasaḥ api asya param dṛṣṭvā nivartate..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Objects recede for the embodied one who abstains; but the taste persists even when objects are shunned — and that taste too departs, having seen the Supreme.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आहार न घेणाऱ्या (विषयांपासून दूर राहणाऱ्या) देहीसाठी विषय मागे हटतात; पण रस (रुची) वर्ज्य केला तरीही राहतो — आणि परम (श्रेष्ठ) पाहिल्यावर तो रसही निघून जातो.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-59.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">इन्द्रियाणाम् आहारो विषयाः निराहारस्य विषयेभ्यः प्रत्याहृतेन्द्रियस्य देहिनो विषयाः विनिवर्तमाना रसवर्जं विनिवर्तन्ते। रसो रागः विषयरागो न निवर्तते इत्यर्थः। रागः अपि आत्मस्वरूपं विषयेभ्यः परं सुखतरं दृष्ट्वा विनिवर्तते।</div>
+  <div class="bhashya-iast">indriyāṇām āhāro viṣayāḥ nirāhārasya viṣayebhyaḥ pratyāhṛtendriyasya dehino viṣayāḥ vinivartamānā rasavarjaṃ vinivartante । raso rāgaḥ viṣayarāgo na nivartate ityarthaḥ । rāgaḥ api ātmasvarūpaṃ viṣayebhyaḥ paraṃ sukhataraṃ dṛṣṭvā vinivartate ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>The senses&#x27; food is objects. For the embodied one who abstains (nirahara) - whose senses are withdrawn from objects - objects, while receding, recede with the exception of rasa. Rasa is raga, attachment; the meaning is that attachment to objects does not recede. That attachment too recedes, having seen the nature of the self as superior to objects and more blissful.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>इंद्रियांचा आहार विषय आहेत. निराहार - विषयांपासून इंद्रिये ज्याची मागे घेतली आहेत अशा - देहीसाठी विषय मागे हटताना रस वगळता मागे हटतात. रस म्हणजे राग, आसक्ती; अर्थ असा की विषयांचा राग मागे हटत नाही. तो रागही आत्मस्वरूप विषयांपेक्षा श्रेष्ठ आणि अधिक सुखरूप पाहून मागे हटतो.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निराहार</span>
+    <span class="word-iast">nirāhāra</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, genitive singular (nis + āhāra)</span></div>
+  <div class="word-form">In this verse: निराहारस्य</div>
+  <p class="word-meaning lang-en">abstaining, fasting - here, one whose senses are withdrawn from objects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहार न घेणारा - येथे विषयांपासून इंद्रिये मागे घेतलेला</p>
+  <div class="word-usage">
+    <div class="deva">निराहारस्य विषयेभ्यः प्रत्याहृतेन्द्रियस्य देहिनः विषयाः विनिवर्तन्ते।</div>
+    <div class="usage-iast">nirāhārasya viṣayebhyaḥ pratyāhṛtendriyasya dehino viṣayāḥ vinivartante.</div>
+    <div class="usage-meaning lang-en">For the embodied one who abstains, whose senses are withdrawn from objects, objects recede.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयांपासून इंद्रिये मागे घेतलेल्या निराहार देहीसाठी विषय मागे हटतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रस</span>
+    <span class="word-iast">rasa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: रसवर्जम्</div>
+  <p class="word-meaning lang-en">taste; here glossed as raga, lingering attachment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रस, रुची; येथे राग, टिकून राहणारी आसक्ती अशी टीका</p>
+  <div class="word-usage">
+    <div class="deva">रसो रागः विषयरागो न निवर्तते इत्यर्थः।</div>
+    <div class="usage-iast">raso rāgaḥ viṣayarāgo na nivartate ityarthaḥ.</div>
+    <div class="usage-meaning lang-en">Rasa is raga; the meaning is that attachment to objects does not recede.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रस म्हणजे राग; अर्थ असा की विषयांचा राग मागे हटत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुखतर</span>
+    <span class="word-iast">sukhatara</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative singular (comparative of sukha)</span></div>
+  <div class="word-form">In this verse: सुखतरम्</div>
+  <p class="word-meaning lang-en">more blissful, happier</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधिक सुखरूप, अधिक आनंददायी</p>
+  <div class="word-usage">
+    <div class="deva">आत्मस्वरूपं विषयेभ्यः परं सुखतरं दृष्ट्वा रागः विनिवर्तते।</div>
+    <div class="usage-iast">ātmasvarūpaṃ viṣayebhyaḥ paraṃ sukhataraṃ dṛṣṭvā rāgaḥ vinivartate.</div>
+    <div class="usage-meaning lang-en">Having seen the nature of the self as superior to objects and more blissful, attachment recedes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मस्वरूप विषयांपेक्षा श्रेष्ठ आणि अधिक सुखरूप पाहून राग मागे हटतो.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Ramanuja&#x27;s psychology is precise and gently bhakti-inflected: mere abstinence removes objects but not the taste for them - only the positive vision of the self as more blissful (sukhatara) dissolves raga. Liberation here is not bare negation but replacement by a higher attraction, a pattern that runs through his whole theology.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुजांचे मानसशास्त्र अचूक आणि सौम्य भक्तिप्रवण आहे: केवळ संयम विषय दूर करतो, पण त्यांची रुची नाही - आत्मा अधिक सुखरूप (सुखतर) आहे ही सकारात्मक दृष्टीच राग विरघळवते. येथे मोक्ष केवळ निषेध नाही, तर उच्च आकर्षणाने प्रतिस्थापन आहे - हा ढाचा त्यांच्या संपूर्ण तत्त्वज्ञानात चालतो.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विषयाः</span>
+    <span class="word-iast">viṣayāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">objects (of sense)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषय</p>
+  <div class="word-usage">
+    <div class="deva">विषयाः बन्धहेतवः।</div>
+    <div class="usage-iast">viṣayāḥ bandhahetavaḥ.</div>
+    <div class="usage-meaning lang-en">Sense-objects cause bondage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषय बंधनाची कारणे आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विनिवर्तन्ते</span>
+    <span class="word-iast">vinivartante</span>
+  </div>
+  <div><span class="word-grammar">verb, वि-नि-√वृत्, present 3rd person plural (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">recede, turn away</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मागे हटतात</p>
+  <div class="word-usage">
+    <div class="deva">विषया विनिवर्तन्ते।</div>
+    <div class="usage-iast">viṣayā vinivartante.</div>
+    <div class="usage-meaning lang-en">Objects recede.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषय मागे हटतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निराहारस्य</span>
+    <span class="word-iast">nirāhārasya</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of one who abstains from food/objects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निराहारीचा, विषयत्यागीचा</p>
+  <div class="word-usage">
+    <div class="deva">निराहारस्य तपो वर्धते।</div>
+    <div class="usage-iast">nirāhārasya tapo vardhate.</div>
+    <div class="usage-meaning lang-en">The faster&#x27;s austerity grows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निराहारीचे तप वाढते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देहिन्</span>
+    <span class="word-iast">dehin</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, genitive singular (from देहिन्)</span></div>
+  <div class="word-form">In this verse: देहिनः</div>
+  <p class="word-meaning lang-en">of the embodied one, of the self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देहीचा, जीवाचा</p>
+  <div class="word-usage">
+    <div class="deva">देहिनो रसः परं दृष्ट्वा निवर्तते।</div>
+    <div class="usage-iast">dehino rasaḥ paraṁ dṛṣṭvā nivartate.</div>
+    <div class="usage-meaning lang-en">The embodied one&#x27;s relish turns away on seeing the Supreme.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमात्मा पाहिल्यावर देह्याची आसक्ती निवर्तते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रस</span>
+    <span class="word-iast">rasa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">taste, relish, savor</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रस, चव, आस्वाद</p>
+  <div class="word-usage">
+    <div class="deva">विषयेषु रसो बन्धनम्।</div>
+    <div class="usage-iast">viṣayeṣu raso bandhanam.</div>
+    <div class="usage-meaning lang-en">Relish for objects is bondage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयांतील रस हेच बंधन आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वर्जम्</span>
+    <span class="word-iast">varjam</span>
+  </div>
+  <div><span class="word-grammar">gerund, √वृज्</span></div>
+  
+  <p class="word-meaning lang-en">having shunned, having excluded</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्ज्य करून</p>
+  <div class="word-usage">
+    <div class="deva">विषयान् वर्जं सुखी भव।</div>
+    <div class="usage-iast">viṣayān varjaṁ sukhī bhava.</div>
+    <div class="usage-meaning lang-en">Shunning objects, be happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषय वर्ज्य करून सुखी हो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रसः</span>
+    <span class="word-iast">rasaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">taste, relish, lingering savour</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रस, रुची</p>
+  <div class="word-usage">
+    <div class="deva">रसः मनसि तिष्ठति।</div>
+    <div class="usage-iast">rasaḥ manasi tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">The taste lingers in the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रस मनात राहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">even, also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">रसोऽपि निवर्तते ज्ञाने।</div>
+    <div class="usage-iast">raso&#x27;pi nivartate jñāne.</div>
+    <div class="usage-meaning lang-en">Even relish turns away in knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानात रससुद्धा निवर्ततो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, genitive singular (masculine/neuter)</span></div>
+  <div class="word-form">In this verse: अस्य</div>
+  <p class="word-meaning lang-en">his, of him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचा</p>
+  <div class="word-usage">
+    <div class="deva">अस्य चित्तं निर्मलम्।</div>
+    <div class="usage-iast">asya cittaṁ nirmalam.</div>
+    <div class="usage-meaning lang-en">His mind is pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचे चित्त निर्मळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परम्</span>
+    <span class="word-iast">param</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">the Supreme, the Higher</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम, श्रेष्ठ</p>
+  <div class="word-usage">
+    <div class="deva">परं दृष्ट्वा शान्तः।</div>
+    <div class="usage-iast">paraṁ dṛṣṭvā śāntaḥ.</div>
+    <div class="usage-meaning lang-en">Having seen the Supreme, at peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम पाहून शांत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृश्</span>
+    <span class="word-iast">dṛś</span>
+  </div>
+  <div><span class="word-grammar">absolutive (gerund) of √दृश् (to see)</span></div>
+  <div class="word-form">In this verse: दृष्ट्वा</div>
+  <p class="word-meaning lang-en">having seen</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहून</p>
+  <div class="word-usage">
+    <div class="deva">परमं दृष्ट्वा तुष्टो भवति।</div>
+    <div class="usage-iast">paramaṁ dṛṣṭvā tuṣṭo bhavati.</div>
+    <div class="usage-meaning lang-en">Having seen the Supreme, he becomes content.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमात्मा पाहून तो संतुष्ट होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वृत्</span>
+    <span class="word-iast">vṛt</span>
+  </div>
+  <div><span class="word-grammar">verb, root √वृत् (to turn) with नि, present 3rd person singular (ātmanepada)</span></div>
+  <div class="word-form">In this verse: निवर्तते</div>
+  <p class="word-meaning lang-en">turns away, ceases</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निवर्ततो, थांबतो</p>
+  <div class="word-usage">
+    <div class="deva">मोहो ज्ञानेन निवर्तते।</div>
+    <div class="usage-iast">moho jñānena nivartate.</div>
+    <div class="usage-meaning lang-en">Delusion ceases through knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानाने मोह निवर्ततो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>विषया विनिवर्तन्ते निराहारस्य देहिनः — &#x27;objects recede for the fasting embodied one&#x27;: abstinence can starve the senses. But रसवर्जं रसोऽप्यस्य — &#x27;though objects are shunned, the taste remains&#x27;: the craving survives the fast, like perfume after the flower. Only परं दृष्ट्वा निवर्तते — &#x27;having seen the Supreme, it departs&#x27;: the higher taste dissolves the lower. Suppression prunes the leaves; vision pulls the root. This verse is the Gītā&#x27;s whole psychology of transformation in two lines.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विषया विनिवर्तन्ते निराहारस्य देहिनः — &#x27;उपाशी देहीसाठी विषय मागे हटतात&#x27;: उपवास इंद्रियांना उपाशी ठेवू शकतो. पण रसवर्जं रसोऽप्यस्य — &#x27;विषय टाळले तरी रुची राहते&#x27;: तृष्णा उपवासातून वाचते, फुलानंतरच्या सुगंधासारखी. फक्त परं दृष्ट्वा निवर्तते — &#x27;परम पाहून ती निघून जाते&#x27;: उच्चतर रुची खालच्याला विरघळवते. दमन पाने छाटते; दर्शन मूळ उपटते. हा श्लोक दोन ओळींत गीतेचे संपूर्ण रूपांतराचे मानसशास्त्र आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda explains the psychology: विषया विनिवर्तन्ते — objects recede — for the fasting man, but रसः, the lingering taste, remains like perfume after the flower is gone. Only परं दृष्ट्वा — the vision of the Higher — removes the vasana at its root; everything else is pruning leaves while the root lives.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद मानसशास्त्र स्पष्ट करतात: विषया विनिवर्तन्ते — विषय मागे हटतात — उपाशी माणसासाठी, पण रसः, रेंगाळणारी रुची, फूल गेल्यावरच्या सुगंधासारखी राहते. फक्त परं दृष्ट्वा — उच्चतराचे दर्शन — वासना मुळासकट काढते; बाकी सर्व मूळ जिवंत असताना पाने छाटणे आहे.</p></div></div><div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja glosses परं दृष्ट्वा as the vision of the Lord: when the devotee has tasted the supreme rasa of divine communion, the lower tastes fall away by themselves — रसोऽप्यस्य निवर्तते. Forced fasting breeds secret craving; tasted bliss dissolves it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज परं दृष्ट्वा चे स्पष्टीकरण भगवंताचे दर्शन असे देतात: जेव्हा भक्ताने दैवी मिलनाचा परम रस चाखला आहे, तेव्हा खालच्या रुची आपोआप गळून पडतात — रसोऽप्यस्य निवर्तते. सक्तीचा उपवास गुप्त तृष्णा वाढवतो; चाखलेला आनंद तिला विरघळवतो.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak draws the hard conclusion: mere abstinence — निराहारस्य, &#x27;of one who fasts&#x27; — starves the senses but not the taste. रसवर्जं रसोऽप्यस्य — &#x27;the taste persists even when objects are shunned.&#x27; Therefore, Tilak says, the Gītā prescribes not suppression but sublimation: परं दृष्ट्वा, having seen the Supreme.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक कठोर निष्कर्ष काढतात: केवळ उपवास — निराहारस्य, &#x27;उपाशी राहणाऱ्याचा&#x27; — इंद्रियांना उपाशी ठेवतो पण रुचीला नाही. रसवर्जं रसोऽप्यस्य — &#x27;विषय टाळले तरी रुची टिकते.&#x27; म्हणून, टिळक म्हणतात, गीता दमन नव्हे, तर उदात्तीकरण सांगते: परं दृष्ट्वा, परम पाहून.</p></div></div>
+
+<div class="pagenav"><a href="verse-58.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 58</div></a><a class="next" href="verse-60.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 60</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

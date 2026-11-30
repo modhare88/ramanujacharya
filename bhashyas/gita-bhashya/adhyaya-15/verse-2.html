@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 15 — Puruṣottama Yoga 2 — Rāmānujācārya: “अधश्चोर्ध्वं प्रसृतास्तस्य शाखा गुणप्रवृद्धा विषयप्रवालाः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 15 — Puruṣottama Yoga 2 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 15 — Puruṣottama Yoga</a><span>&rsaquo;</span><span class="here">Verse 2</span>
+</div>
+<h1>Verse 2</h1>
+<p class="meta">Adhyāya 15 — Puruṣottama Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — पञ्चदशोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">अधश्चोर्ध्वं प्रसृतास्तस्य शाखा गुणप्रवृद्धा विषयप्रवालाः।<br>अधश्च मूलान्यनुसंततानि कर्मानुबन्धीनि मनुष्यलोके॥२॥</div>
+  <div class="verse-iast">adhaś cordhvaṁ prasṛtās tasya śākhā guṇapravṛddhā viṣayapravālāḥ.<br>adhaś ca mūlāny anusaṁtatāni karmānubandhīni manuṣyaloke..2..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अधः च ऊर्ध्वम् प्रसृताः तस्य शाखाः गुणप्रवृद्धाः विषयप्रवालाः।<br>अधः च मूलानि अनुसंततानि कर्मानुबन्धीनि मनुष्यलोके॥</div><div class="vig-iast">adhaḥ ca ūrdhvam prasṛtāḥ tasya śākhāḥ guṇapravṛddhāḥ viṣayapravālāḥ.<br>adhaḥ ca mūlāni anusaṁtatāni karmānubandhīni manuṣyaloke..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">तस्य गुणप्रवृद्धाः विषयप्रवालाः शाखाः अधः च ऊर्ध्वं च प्रसृताः । मनुष्यलोके कर्मानुबन्धीनि मूलानि च अधः अनुसंततानि ॥</div><div class="vig-iast">tasya guṇapravṛddhāḥ viṣayapravālāḥ śākhāḥ adhaḥ ca ūrdhvaṁ ca prasṛtāḥ | manuṣyaloke karmānubandhīni mūlāni ca adhaḥ anusaṁtatāni ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Its branches, nourished by the guṇas, spread both below and above, with sense-objects as their tender shoots; and below, in the world of men, its roots stretch out, binding through karma.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्याच्या फांद्या गुणांनी पोसल्या जाऊन खाली आणि वर दोन्हीकडे पसरतात; विषय ही त्यांची कोवळी पालवी; आणि खाली मनुष्यलोकात त्याची मुळे कर्माने बांधणारी पसरलेली आहेत.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-15/verse-2.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।15.2।।<br>अधश्च मूलान्यनुसंततानि कर्मानुबन्धीनि मनुष्यलोके।<br>ब्रह्मलोकमूलस्य अस्य वृक्षस्य मनुष्याग्रस्य अधः मनुष्यलोके मूलानि अनुसंततानि तानि च कर्मानुबन्धीनि। कर्माणि एव अनुबन्धीनि मूलानि अधो मनुष्यलोके च भवति इत्यर्थः। मनुष्यत्वावस्थायां कृतैः हि कर्मभिः अधो मनुष्यपश्वादयः ऊर्ध्वं च देवादयो भवन्ति।</div>
+  <div class="bhashya-iast">। । 15.2 । । adhaśca mūlānyanusaṃtatāni karmānubandhīni manuṣyaloke । brahmalokamūlasya asya vṛkṣasya manuṣyāgrasya adhaḥ manuṣyaloke mūlāni anusaṃtatāni tāni ca karmānubandhīni । karmāṇi eva anubandhīni mūlāni adho manuṣyaloke ca bhavati ityarthaḥ । manuṣyatvāvasthāyāṃ kṛtaiḥ hi karmabhiḥ adho manuṣyapaśvādayaḥ ūrdhvaṃ ca devādayo bhavanti ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>The roots of this tree, whose root is in the Brahma-world and whose tip is mankind, stretch out below in the world of men, and those roots are bound up with karma: deeds themselves are the binding roots, and they come to be below, in the world of men. For it is by deeds done in the state of being human that men, beasts, and the rest come to be below, and gods and the rest above.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ब्रह्मलोकात मूळ असलेल्या आणि मनुष्य हे ज्याचे अग्र आहे अशा या वृक्षाची मुळे खाली मनुष्यलोकात पसरलेली आहेत, आणि ती मुळे कर्माशी बांधलेली आहेत — कर्मेच बांधणारी मुळे आहेत, आणि ती खाली मनुष्यलोकातच होतात. कारण मनुष्यत्वाच्या अवस्थेत केलेल्या कर्मांमुळेच खाली मनुष्य-पशु इत्यादी आणि वर देव इत्यादी होतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मन्</span>
+    <span class="word-iast">karmāṇi</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative plural</span></div>
+  <div class="word-form">In this verse: कर्माणि</div>
+  <p class="word-meaning lang-en">deeds; ritual and moral actions that bind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मे; बांधणारी क्रिया</p>
+  <div class="word-usage">
+    <div class="deva">कर्माणि एव संसारवृक्षस्य मूलानि भवन्ति।</div>
+    <div class="usage-iast">karmāṇi eva saṁsāravṛkṣasya mūlāni bhavanti.</div>
+    <div class="usage-meaning lang-en">Deeds themselves are the roots of the tree of saṃsāra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मेच संसारवृक्षाची मुळे आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुबन्ध</span>
+    <span class="word-iast">anubandhīni</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative plural</span></div>
+  <div class="word-form">In this verse: अनुबन्धीनि</div>
+  <p class="word-meaning lang-en">binding; tying one to (rebirth)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुबंध करणारी; बांधून ठेवणारी</p>
+  <div class="word-usage">
+    <div class="deva">कर्मानुबन्धीनि मूलानि मनुष्यलोके अनुसंततानि।</div>
+    <div class="usage-iast">karmānubandhīni mūlāni manuṣyaloke anusaṁtatāni.</div>
+    <div class="usage-meaning lang-en">The karma-bound roots stretch out in the world of men.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्माने बांधणारी मुळे मनुष्यलोकात पसरलेली आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मूल</span>
+    <span class="word-iast">mūlāni</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative plural</span></div>
+  <div class="word-form">In this verse: मूलानि</div>
+  <p class="word-meaning lang-en">roots</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुळे</p>
+  <div class="word-usage">
+    <div class="deva">मनुष्यलोके मूलानि कर्मानुबन्धीनि भवन्ति।</div>
+    <div class="usage-iast">manuṣyaloke mūlāni karmānubandhīni bhavanti.</div>
+    <div class="usage-meaning lang-en">In the world of men the roots are bound up with karma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनुष्यलोकात मुळे कर्माशी बांधलेली असतात.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja locates the decisive roots of saṃsāra in the human world itself: it is deeds done in human birth that send beings downward to animal births or upward to divine ones, so the human state is the pivot of bondage and of release. Karma here is not an abstract force but the very root-system of the tree — real, causally effective, and inseparable from the real world it sustains.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज संसाराची निर्णायक मुळे मनुष्यलोकातच ठेवतात: मनुष्यजन्मात केलेल्या कर्मांमुळेच जीव खाली पशुयोनीत किंवा वर देवयोनीत जातात, त्यामुळे मनुष्यावस्था हेच बंधनाचे व मोक्षाचे केंद्रस्थान आहे. येथे कर्म ही अमूर्त शक्ती नव्हे, तर वृक्षाची मूळव्यवस्थाच आहे — वास्तविक, कार्यकारणभावाने प्रभावी, आणि ती पोसते त्या वास्तविक जगापासून अविभाज्य.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधः</span>
+    <span class="word-iast">adhaḥ</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: अधश्- (before च)</div>
+  <p class="word-meaning lang-en">below, downward</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खाली</p>
+  <div class="word-usage">
+    <div class="deva">वृक्षस्य अधः छाया शीतला अस्ति।</div>
+    <div class="usage-iast">vṛkṣasya adhaḥ chāyā śītalā asti.</div>
+    <div class="usage-meaning lang-en">The shade below the tree is cool.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाडाखालची सावली थंड आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: श्चो- (in अधश्चोर्ध्वम्)</div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">रामः कृष्णः च गच्छतः।</div>
+    <div class="usage-iast">rāmaḥ kṛṣṇaḥ ca gacchataḥ.</div>
+    <div class="usage-meaning lang-en">Rama and Krishna go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम आणि कृष्ण जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधश्चोर्ध्वम्</span>
+    <span class="word-iast">adhaś cordhvam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable compound (अधः-च-ऊर्ध्वम्)</span></div>
+  <div class="word-form">In this verse: अधः च ऊर्ध्वम् → अधश्चोर्ध्वम्</div>
+  <p class="word-meaning lang-en">both below and above, downward and upward</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खाली आणि वर दोन्हीकडे</p>
+  <div class="word-usage">
+    <div class="deva">योगी अधश्चोर्ध्वं सर्वं पश्यति ज्ञानचक्षुषा।</div>
+    <div class="usage-iast">yogī adhaś cordhvaṁ sarvaṁ paśyati jñānacakṣuṣā.</div>
+    <div class="usage-meaning lang-en">The yogī sees everything, below and above, with the eye of knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी ज्ञानचक्षूने खाली-वर सर्व पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ऊर्ध्वम्</span>
+    <span class="word-iast">ūrdhvam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  <div class="word-form">In this verse: र्ध्वम् (in अधश्चोर्ध्वम्)</div>
+  <p class="word-meaning lang-en">upward, above</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर, वरती</p>
+  <div class="word-usage">
+    <div class="deva">पक्षी ऊर्ध्वम् उड्डयते।</div>
+    <div class="usage-iast">pakṣī ūrdhvam uḍḍayate.</div>
+    <div class="usage-meaning lang-en">The bird flies upward.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पक्षी वर उडतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रसृताः</span>
+    <span class="word-iast">prasṛtāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine, nominative plural (from प्र-सृ)</span></div>
+  
+  <p class="word-meaning lang-en">spread out, extended</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पसरलेल्या</p>
+  <div class="word-usage">
+    <div class="deva">नद्यः प्रसृता दिशो दश व्याप्नुवन्ति।</div>
+    <div class="usage-iast">nadyaḥ prasṛtā diśo daśa vyāpnuvanti.</div>
+    <div class="usage-meaning lang-en">The spread-out rivers pervade the ten directions.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पसरलेल्या नद्या दहा दिशा व्यापतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine/neuter, genitive singular (from तत्)</span></div>
+  <div class="word-form">In this verse: तस्य</div>
+  <p class="word-meaning lang-en">of it, its</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचे, त्याचा</p>
+  <div class="word-usage">
+    <div class="deva">वृक्षस्य तस्य फलानि मधुराणि।</div>
+    <div class="usage-iast">vṛkṣasya tasya phalāni madhurāṇi.</div>
+    <div class="usage-meaning lang-en">That tree&#x27;s fruits are sweet.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या झाडाची फळे गोड आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शाखा</span>
+    <span class="word-iast">śākhā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative plural</span></div>
+  <div class="word-form">In this verse: शाखाः</div>
+  <p class="word-meaning lang-en">branches</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फांद्या</p>
+  <div class="word-usage">
+    <div class="deva">वृक्षस्य शाखाः दूरं प्रसृताः।</div>
+    <div class="usage-iast">vṛkṣasya śākhāḥ dūraṁ prasṛtāḥ.</div>
+    <div class="usage-meaning lang-en">The tree&#x27;s branches spread far.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाडाच्या फांद्या दूर पसरल्या आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुणप्रवृद्धाः</span>
+    <span class="word-iast">guṇapravṛddhāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine, nominative plural (गुण-प्रवृद्धा)</span></div>
+  
+  <p class="word-meaning lang-en">nourished, grown strong by the guṇas</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणांनी पोसलेल्या, वाढलेल्या</p>
+  <div class="word-usage">
+    <div class="deva">गुणप्रवृद्धा वासना बन्धाय कल्पते।</div>
+    <div class="usage-iast">guṇapravṛddhā vāsanā bandhāya kalpate.</div>
+    <div class="usage-meaning lang-en">Desire nourished by the guṇas conduces to bondage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणांनी पोसलेली वासना बंधनाला कारण होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विषयप्रवालाः</span>
+    <span class="word-iast">viṣayapravālāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, nominative plural (विषय-प्रवाला)</span></div>
+  
+  <p class="word-meaning lang-en">having sense-objects as twigs/shoots</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषय हेच ज्यांचे कोंब आहेत अशा (फांद्या)</p>
+  <div class="word-usage">
+    <div class="deva">विषयप्रवालाः शाखाः मनो मोहयन्ति।</div>
+    <div class="usage-iast">viṣayapravālāḥ śākhāḥ mano mohayanti.</div>
+    <div class="usage-meaning lang-en">The branches whose shoots are sense-objects delude the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयरूपी कोंब असलेल्या फांद्या मनाला मोहित करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मूलानि</span>
+    <span class="word-iast">mūlāni</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">roots</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुळे</p>
+  <div class="word-usage">
+    <div class="deva">वृक्षस्य मूलानि भूमौ दृढानि।</div>
+    <div class="usage-iast">vṛkṣasya mūlāni bhūmau dṛḍhāni.</div>
+    <div class="usage-meaning lang-en">The tree&#x27;s roots are firm in the earth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाडाची मुळे जमिनीत घट्ट आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुसंततानि</span>
+    <span class="word-iast">anusantatāni</span>
+  </div>
+  <div><span class="word-grammar">past passive participle, neuter, nominative plural (from अनु-सम्-√तन्)</span></div>
+  
+  <p class="word-meaning lang-en">spread out continuously, extended</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सतत पसरलेली</p>
+  <div class="word-usage">
+    <div class="deva">जालानि सर्वत्र अनुसंततानि सन्ति।</div>
+    <div class="usage-iast">jālāni sarvatra anusantatāni santi.</div>
+    <div class="usage-meaning lang-en">The nets lie spread out everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाळी सर्वत्र पसरलेली आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मानुबन्धीनि</span>
+    <span class="word-iast">karmānubandhīni</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative plural (कर्म-अनुबन्धिन्)</span></div>
+  
+  <p class="word-meaning lang-en">binding through karma, productive of karmic bondage</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्माने बांधणारी</p>
+  <div class="word-usage">
+    <div class="deva">कर्मानुबन्धीनि फलानि त्यजेत् साधकः।</div>
+    <div class="usage-iast">karmānubandhīni phalāni tyajet sādhakaḥ.</div>
+    <div class="usage-meaning lang-en">The seeker should abandon karma-binding fruits.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>साधकाने कर्माने बांधणारी फळे सोडावीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनुष्यलोके</span>
+    <span class="word-iast">manuṣyaloke</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, locative singular</span></div>
+  
+  <p class="word-meaning lang-en">in the world of men, in human life</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनुष्यलोकात</p>
+  <div class="word-usage">
+    <div class="deva">मनुष्यलोके एव मोक्षस्य द्वारम्।</div>
+    <div class="usage-iast">manuṣyaloke eva mokṣasya dvāram.</div>
+    <div class="usage-meaning lang-en">In the world of men alone is the door of liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनुष्यलोकातच मोक्षाचे द्वार आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The tree&#x27;s great branches spread both upward (toward higher realms) and downward, nourished by the three guṇas; wherever the guṇas feed them, sense-objects sprout like tender twigs. But the tree also puts out secondary, downward roots — our karmic vāsanās — in the human world, and these bind. The human birth is thus both the knot of bondage and the one place where the knot can be cut.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वृक्षाच्या मोठ्या फांद्या त्रिगुणांनी पोसल्या जाऊन वर (उच्च लोकांकडे) आणि खाली दोन्हीकडे पसरतात; गुण जिथे पोसतात तिथे विषय कोवळ्या कोंबांप्रमाणे फुटतात. पण हा वृक्ष दुय्यम, खाली जाणारी मुळेही टाकतो — आपल्या कर्मवासना — मनुष्यलोकात, आणि ती बांधतात. म्हणून मनुष्यजन्म हाच बंधनाचा गाठोडा आणि ती गाठ सोडवता येण्याचे एकमेव ठिकाण.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva stresses the reality of the tree: the world is not an illusion but the Lord&#x27;s real creation, rooted above in Viṣṇu Himself. The branches nourished by the guṇas spread both upward to higher realms and downward to lower ones, while the secondary roots in the human world bind through karma — each soul reaping exactly what its deeds deserve under the Lord&#x27;s just governance.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य वृक्षाच्या वास्तवतेवर भर देतात: जग माया नव्हे, तर भगवंताची वास्तविक सृष्टी आहे, जिने स्वतः विष्णूत मुळे रोवली आहेत. गुणांनी पोसलेल्या फांद्या वरच्या लोकांत आणि खालच्या लोकांत पसरतात, तर मनुष्यलोकातील दुय्यम मुळे कर्माने बांधतात — प्रत्येक जीव भगवंताच्या न्याय्य शासनाखाली आपल्या कर्माचे फळ भोगतो.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak reads the tree as the field of action itself: its branches are the countless spheres where karma operates, and the karma-binding roots in the human world show why the human birth is the decisive arena. The Gītā&#x27;s message is not to flee the tree but to act within it with full energy, free from the clinging that turns action into bondage.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक या वृक्षाला कर्मक्षेत्रच मानतात: कर्म जेथे चालते ती अगणित क्षेत्रे म्हणजे त्याच्या फांद्या, आणि मनुष्यलोकातील कर्मबंधक मुळे दाखवतात की मनुष्यजन्म हाच निर्णायक रंगमंच आहे. गीतेचा संदेश वृक्षापासून पळणे हा नाही, तर आसक्तीच्या चिकटपणाशिवाय त्यात पूर्ण उत्साहाने कर्म करणे हा आहे.</p></div></div><div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayananda draws the tree as a diagram of creation: the main root above is the Self; the trunk and great branches are the cosmic mind and intellect; the twigs are sense-objects sprouting wherever the guṇas nourish them. The secondary roots — our vāsanās — grow downward in the human world, binding us to rebirth through karma. Cut the vāsanā-roots, and the whole tree of sorrow collapses.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद वृक्षाला सृष्टीचा नकाशा म्हणून दाखवतात: वरचे मुख्य मूळ म्हणजे आत्मा; खोड आणि मोठ्या फांद्या म्हणजे वैश्विक मन-बुद्धी; जिथे गुण पोसतात तिथे फुटणारे विषय म्हणजे कोंब. दुय्यम मुळे — आपल्या वासना — मनुष्यलोकात खाली वाढून कर्माने पुनर्जन्मास बांधतात. वासना-मुळे कापली की दुःखाचा संपूर्ण वृक्ष कोसळतो.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta sees the spreading branches as the play (līlā) of consciousness itself: the one Awareness, rooted above in its own fullness, delights in branching out into the countless forms of experience. The guṇas nourish the expansion, sense-objects sprout as its tender shoots — and liberation is simply consciousness recognizing the whole tree as its own self-projection.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त पसरणाऱ्या फांद्यांत चेतनेचाच खेळ (लीला) पाहतात: स्वतःच्या परिपूर्णतेत वर मुळे असलेली एकच चेतना अनुभवाच्या अगणित रूपांत फांद्या पसरण्यात आनंद मानते. गुण या विस्ताराला पोसतात, विषय त्याचे कोवळे कोंब म्हणून फुटतात — आणि मोक्ष म्हणजे चेतनेने संपूर्ण वृक्षाला आपलाच प्रक्षेपण म्हणून ओळखणे.</p></div></div>
+
+<div class="pagenav"><a href="verse-1.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 1</div></a><a class="next" href="verse-3.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 3</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

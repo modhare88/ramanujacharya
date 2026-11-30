@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Karma Yoga 20 — Rāmānujācārya: “कर्मणैव हि संसिद्धिमास्थिता जनकादयः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 3 — Karma Yoga 20 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Karma Yoga</a><span>&rsaquo;</span><span class="here">Verse 20</span>
+</div>
+<h1>Verse 20</h1>
+<p class="meta">Adhyāya 3 — Karma Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — तृतीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">कर्मणैव हि संसिद्धिमास्थिता जनकादयः।<br>लोकसङ्ग्रहमेवापि सम्पश्यन्कर्तुमर्हसि॥२०॥</div>
+  <div class="verse-iast">karmaṇaiva hi saṁsiddhim āsthitā janakādayaḥ.<br>lokasaṅgraham evāpi sampaśyan kartum arhasi..20..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">कर्मणा एव हि संसिद्धिम् आस्थिताः जनकादयः।<br>लोकसङ्ग्रहम् एव अपि सम्पश्यन् कर्तुम् अर्हसि॥</div><div class="vig-iast">karmaṇā eva hi saṁsiddhim āsthitāḥ janakādayaḥ.<br>lokasaṅgraham eva api sampaśyan kartum arhasi..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>For by action alone did Janaka and others attain perfection. Even with a view to the welfare of the world, you ought to act.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कारण कर्मानेच जनकादिक सिद्धीला पोहोचले. लोकसंग्रहाकडे पाहूनही तुला कर्म करणे योग्य आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-03/verse-20.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">यतो ज्ञानयोगाधिकारिणः अपि कर्मयोग एव आत्मदर्शने श्रेयान् अत एव हि जनकादयो राजर्षयो ज्ञानिनाम् अग्रेसराः कर्मयोगेन एव संसिद्धिम् आस्थिताः आत्मानं प्राप्तवन्तः।एवं प्रथमं मुमुक्षोः ज्ञानयोगानर्हतया कर्मयोगाधिकारिणः कर्मयोग एव कार्यः इत्युक्त्वा ज्ञानयोगाधिकारिणः अपि ज्ञानयोगात् कर्मयोग एव श्रेयान् इति सहेतुकम् उक्तम्। इदानीं शिष्टतया व्यपदेश्यस्य सर्वथा कर्मयोग एव कार्य इति उच्यते लोकसंग्रहं पश्यन् अपि कर्म एव कर्तुम् अर्हसि।</div>
+  <div class="bhashya-iast">yato jñānayogādhikāriṇaḥ api karmayoga eva ātmadarśane śreyān ata eva hi janakādayo rājarṣayo jñāninām agresarāḥ karmayogena eva saṃsiddhim āsthitāḥ ātmānaṃ prāptavantaḥ । evaṃ prathamaṃ mumukṣoḥ jñānayogānarhatayā karmayogādhikāriṇaḥ karmayoga eva kāryaḥ ityuktvā jñānayogādhikāriṇaḥ api jñānayogāt karmayoga eva śreyān iti sahetukam uktam । idānīṃ śiṣṭatayā vyapadeśyasya sarvathā karmayoga eva kārya iti ucyate lokasaṃgrahaṃ paśyan api karma eva kartum arhasi ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Since karma-yoga alone is superior to jñāna-yoga for the vision of the self, even for one qualified for jñāna-yoga — therefore indeed Janaka and the other royal sages, foremost among knowers, attained perfection, reached the self, through karma-yoga alone. Thus, having first said that for the mumukṣu — who is unfit for jñāna-yoga and hence qualified for karma-yoga — karma-yoga alone is to be done; then having stated with reasons that even for one qualified for jñāna-yoga, karma-yoga alone is superior to jñāna-yoga — now it is said that for one who is to be designated as exemplary (śiṣṭa), karma-yoga alone is to be done in every respect: even looking to the welfare of the world (lokasaṅgraha), you ought to do karma alone.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानयोगाधिकार्यासाठीही आत्मदर्शनात कर्मयोगच श्रेष्ठ असल्याने — म्हणूनच जनकादी राजर्षी, ज्ञान्यांमध्ये अग्रेसर, कर्मयोगानेच संसिद्धीला पोहोचले, आत्म्याला प्राप्त झाले. अशा प्रकारे आधी मुमुक्षू — जो ज्ञानयोगाला अनर्ह म्हणून कर्मयोगाधिकारी आहे — त्याने कर्मयोगच करावा असे सांगून; मग ज्ञानयोगाधिकार्यासाठीही ज्ञानयोगापेक्षा कर्मयोगच श्रेष्ठ हे सहेतुक सांगून — आता असे म्हटले जाते की शिष्ट (आदर्श) म्हणून व्यपदेश्यास (म्हणवल्या जाणाऱ्यास) सर्वथा कर्मयोगच करावा: लोकसंग्रहाकडे पाहूनही तुला कर्मच करणे योग्य आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राजर्षि</span>
+    <span class="word-iast">rājarṣi</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: राजर्षयो</div>
+  <p class="word-meaning lang-en">royal sage</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राजर्षी</p>
+  <div class="word-usage">
+    <div class="deva">जनकादयो राजर्षयः कर्मयोगेन संसिद्धिम् आस्थिताः।</div>
+    <div class="usage-iast">janakādayo rājarṣayaḥ karmayogena saṁsiddhim āsthitāḥ.</div>
+    <div class="usage-meaning lang-en">Janaka and the other royal sages attained perfection through karma-yoga.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जनकादी राजर्षी कर्मयोगाने संसिद्धीला पोहोचले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिष्ट</span>
+    <span class="word-iast">śiṣṭa</span>
+  </div>
+  <div><span class="word-grammar">adjective, instrumental singular</span></div>
+  <div class="word-form">In this verse: शिष्टतया</div>
+  <p class="word-meaning lang-en">exemplary, cultured, the disciplined elite</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिष्ट, आदर्श</p>
+  <div class="word-usage">
+    <div class="deva">शिष्टतया व्यपदेश्यस्य कर्मयोग एव कार्यः।</div>
+    <div class="usage-iast">śiṣṭatayā vyapadeśyasya karmayoga eva kāryaḥ.</div>
+    <div class="usage-meaning lang-en">One reckoned as exemplary must do karma-yoga.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिष्ट म्हणून गणल्या जाणाऱ्याने कर्मयोगच करावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकसंग्रह</span>
+    <span class="word-iast">lokasaṅgraha</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: लोकसंग्रहं</div>
+  <p class="word-meaning lang-en">welfare and holding-together of the world, exemplary conduct</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकसंग्रह</p>
+  <div class="word-usage">
+    <div class="deva">लोकसंग्रहं पश्यन् कर्म कर्तुम् अर्हसि।</div>
+    <div class="usage-iast">lokasaṅgrahaṁ paśyan karma kartum arhasi.</div>
+    <div class="usage-meaning lang-en">Looking to the world&#x27;s welfare, you ought to act.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकसंग्रहाकडे पाहून कर्म करणे योग्य आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja builds a three-tier argument for karma-yoga: (1) necessary for the jñāna-unfit, (2) superior even for the jñāna-fit, (3) obligatory for the exemplary as lokasaṅgraha. Janaka — a jñānin among jñānins — is his proof that karma-yoga is not a lower path but the chosen path of the wise. Action becomes social dharma, not just personal discipline.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज कर्मयोगासाठी त्रिस्तरीय युक्तिवाद उभारतात: (1) ज्ञानाला अनर्हासाठी आवश्यक, (2) ज्ञानार्हासाठीही श्रेष्ठ, (3) आदर्शासाठी लोकसंग्रहार्थ बंधनकारक. जनक — ज्ञान्यांत अग्रेसर ज्ञानी — हेच त्यांचे प्रमाण की कर्मयोग हा खालचा मार्ग नसून ज्ञान्यांनी निवडलेला मार्ग आहे. कर्म हे केवळ व्यक्तिगत अनुशासन न राहता सामाजिक धर्म बनते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मणा</span>
+    <span class="word-iast">karmaṇā</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, instrumental singular (from कर्मन्)</span></div>
+  <div class="word-form">In this verse: कर्मणैव (कर्मणा + एव)</div>
+  <p class="word-meaning lang-en">by action</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्माने</p>
+  <div class="word-usage">
+    <div class="deva">कर्मणा सिद्धिः।</div>
+    <div class="usage-iast">karmaṇā siddhiḥ.</div>
+    <div class="usage-meaning lang-en">Through action comes perfection.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्माने सिद्धी मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">only, alone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ</p>
+  <div class="word-usage">
+    <div class="deva">कर्मणा एव सिद्धिः।</div>
+    <div class="usage-iast">karmaṇā eva siddhiḥ.</div>
+    <div class="usage-meaning lang-en">Success comes through action alone.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ कर्मानेच सिद्धी मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">जनकः हि राजर्षिः आसीत्।</div>
+    <div class="usage-iast">janakaḥ hi rājarṣiḥ āsīt.</div>
+    <div class="usage-meaning lang-en">Janaka was indeed a royal sage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जनक खरोखरच राजर्षी होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संसिद्धिम्</span>
+    <span class="word-iast">saṁsiddhim</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, accusative singular (सम्-सिद्धि)</span></div>
+  
+  <p class="word-meaning lang-en">perfection, complete attainment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संसिद्धी, परिपूर्णता</p>
+  <div class="word-usage">
+    <div class="deva">संसिद्धिं लभते योगी।</div>
+    <div class="usage-iast">saṁsiddhiṁ labhate yogī.</div>
+    <div class="usage-meaning lang-en">The yogī gains perfection.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी संसिद्धी मिळवतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आस्थिताः</span>
+    <span class="word-iast">āsthitāḥ</span>
+  </div>
+  <div><span class="word-grammar">past passive participle, masculine, nominative plural (आ-√स्था + क्त)</span></div>
+  <div class="word-form">In this verse: संसिद्धिमास्थिता (संसिद्धिम् + आस्थिताः)</div>
+  <p class="word-meaning lang-en">attained, resorted to, reached</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पोहोचलेले, आश्रयलेले</p>
+  <div class="word-usage">
+    <div class="deva">सिद्धिमास्थिताः।</div>
+    <div class="usage-iast">siddhim āsthitāḥ.</div>
+    <div class="usage-meaning lang-en">They attained perfection.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सिद्धीला पोहोचले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जनकादयः</span>
+    <span class="word-iast">janakādayaḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun compound, masculine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">Janaka and others (the king-sages)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जनकादिक</p>
+  <div class="word-usage">
+    <div class="deva">जनकादयः कर्मयोगिनः।</div>
+    <div class="usage-iast">janakādayaḥ karmayoginaḥ.</div>
+    <div class="usage-meaning lang-en">Janaka and others were karma-yogīs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जनकादिक कर्मयोगी होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकसङ्ग्रहम्</span>
+    <span class="word-iast">lokasaṅgraham</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, accusative singular (लोक-संग्रह)</span></div>
+  <div class="word-form">In this verse: लोकसङ्ग्रहमेवापि (लोकसङ्ग्रहम् + एव + अपि)</div>
+  <p class="word-meaning lang-en">the welfare/holding-together of the world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकसंग्रह</p>
+  <div class="word-usage">
+    <div class="deva">लोकसङ्ग्रहार्थं कर्म कुरु।</div>
+    <div class="usage-iast">lokasaṅgrahārthaṁ karma kuru.</div>
+    <div class="usage-meaning lang-en">Act for the welfare of the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकसंग्रहासाठी कर्म कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुद्धा</p>
+  <div class="word-usage">
+    <div class="deva">त्वम् अपि आगच्छ।</div>
+    <div class="usage-iast">tvam api āgaccha.</div>
+    <div class="usage-meaning lang-en">You also come.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू सुद्धा ये.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सम्पश्यन्</span>
+    <span class="word-iast">sampaśyan</span>
+  </div>
+  <div><span class="word-grammar">present participle, masculine, nominative singular (सम्-प्र-√दृश् + शतृ)</span></div>
+  
+  <p class="word-meaning lang-en">seeing, keeping in view, considering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहून, लक्षात घेऊन</p>
+  <div class="word-usage">
+    <div class="deva">हितं सम्पश्यन् वदति।</div>
+    <div class="usage-iast">hitaṁ sampaśyan vadati.</div>
+    <div class="usage-meaning lang-en">He speaks, keeping welfare in view.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हित लक्षात घेऊन तो बोलतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्तुम्</span>
+    <span class="word-iast">kartum</span>
+  </div>
+  <div><span class="word-grammar">infinitive of √कृ</span></div>
+  <div class="word-form">In this verse: सम्पश्यन्कर्तुम् (सम्पश्यन् + कर्तुम्)</div>
+  <p class="word-meaning lang-en">to do, to act</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करण्यासाठी</p>
+  <div class="word-usage">
+    <div class="deva">कर्तुं शक्नोमि।</div>
+    <div class="usage-iast">kartuṁ śaknomi.</div>
+    <div class="usage-meaning lang-en">I am able to do.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी करू शकतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्हसि</span>
+    <span class="word-iast">arhasi</span>
+  </div>
+  <div><span class="word-grammar">verb, √अर्ह्, present 2nd person singular</span></div>
+  
+  <p class="word-meaning lang-en">you ought, you deserve/are able to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुला योग्य आहे</p>
+  <div class="word-usage">
+    <div class="deva">वक्तुमर्हसि।</div>
+    <div class="usage-iast">vaktum arhasi.</div>
+    <div class="usage-meaning lang-en">You ought to speak.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू बोलायला हवेस.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Precedent over theory: Janaka and the king-sages attained through action, not despite it. And even beyond personal liberation, the wise act for lokasaṅgraha — to hold the world together. Your liberation is not only yours; it belongs to all whom your example sustains.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सिद्धान्तापेक्षा पूर्वदृष्टान्त: जनक आणि राजर्षी कर्माने — कर्म असूनही नव्हे — सिद्धी पावले. आणि वैयक्तिक मोक्षापलीकडेही ज्ञानी लोकसंग्रहासाठी कर्म करतात — जगाला एकत्र धरून ठेवण्यासाठी. तुमचा मोक्ष केवळ तुमचा नाही; तुमच्या उदाहरणाने जे टिकतात त्या सर्वांचा आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara cites Janaka as proof that karma need not be abandoned for liberation: the king attained jñāna while ruling, his actions purifying rather than binding him. Karma-yoga is the valid path of the householder-sage.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य जनकाचा दाखला देतात की मोक्षासाठी कर्म सोडण्याची गरज नाही: राजाने राज्य करतच ज्ञान मिळवले, त्याची कर्मे त्याला बांधण्याऐवजी शुद्ध करत होती. कर्मयोग हा गृहस्थ-मुनीचा वैध मार्ग आहे.</p></div></div><div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak&#x27;s hero-verse: Janaka proves karma-yoga suffices — no need to flee to the forest. The king who bore a kingdom&#x27;s burden and still attained is Tilak&#x27;s answer to every quietist, and his model for the modern worker.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळकांचा नायक-श्लोक: जनक सिद्ध करतो की कर्मयोग पुरेसा आहे — वनात पळण्याची गरज नाही. राज्याचा भार वाहूनही ज्याने सिद्धी मिळवली तो राजा प्रत्येक निवृत्तिवाद्याला टिळकांचे उत्तर आहे आणि आधुनिक कार्यकर्त्याचा आदर्श आहे.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvarī celebrates Janaka as the lotus-leaf king: ruling a kingdom yet untouched by it, like the lotus leaf untouched by water. Such is the karma-yogī — in the world fully, of it not at all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वरी जनकाचे कमळपान-राजा म्हणून कौतुक करते: राज्य चालवूनही त्याने अलिप्त, जसे पाण्याने अलिप्त कमळाचे पान. असा कर्मयोगी — जगात पूर्णपणे, जगाचा अजिबात नाही.</p></div></div>
+
+<div class="pagenav"><a href="verse-19.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 19</div></a><a class="next" href="verse-21.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 21</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

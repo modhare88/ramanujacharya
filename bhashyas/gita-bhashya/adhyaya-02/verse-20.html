@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 20 — Rāmānujācārya: “न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 20 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 20</span>
+</div>
+<h1>Verse 20</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः।<br>अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे॥२०॥</div>
+  <div class="verse-iast">na jāyate mriyate vā kadācinnāyaṁ bhūtvā bhavitā vā na bhūyaḥ.<br>ajo nityaḥ śāśvato&#x27;yaṁ purāṇo na hanyate hanyamāne śarīre..20..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">न जायते म्रियते वा कदाचित् न अयम् भूत्वा भविता वा न भूयः।<br>अजः नित्यः शाश्वतः अयम् पुराणः न हन्यते हन्यमाने शरीरे॥</div><div class="vig-iast">na jāyate mriyate vā kadācit na ayam bhūtvā bhavitā vā na bhūyaḥ.<br>ajaḥ nityaḥ śāśvataḥ ayam purāṇaḥ na hanyate hanyamāne śarīre..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>It is never born, nor does it ever die; nor, having come to be, will it ever cease to be again. Unborn, eternal, everlasting, ancient — it is not slain when the body is slain.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तो कधीही जन्मत नाही आणि कधीही मरत नाही; आणि उत्पन्न होऊन तो पुन्हा कधीही नसेल असेही नाही. अज, नित्य, शाश्वत, पुराण — शरीर मारले जात असताना तो मारला जात नाही.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-20.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">उक्तैः एव हेतुभिः नित्यत्वाद् अपरिणामित्वाद् आत्मनो जन्ममरणादयः सर्व एव अचेतनदेहधर्मा न सन्ति इति उच्यते।<br>तत्र न जायते म्रियत इति वर्तमानतया सर्वेषु देहेषु सर्वैः अनुभूयमाने जन्ममरणे कदाचिद् अपि आत्मानं न स्पृशतः। नायं भूत्वा भवति वा न भूयः अयं कल्पादौ भूत्वा भूयः कल्पान्ते च न भविता इति न। केषुचित् प्रजापतिप्रभृतिदेहेषु आगमेन उपलभ्यमानं कल्पादौ जननं कल्पान्ते च मरणम् आत्मानं न स्पृशति इत्यर्थः।<br>अतः सर्व देहगत आत्मा अजः अत एव नित्यः शाश्वतः प्रकृतिवदविशदसततपरिणामैः अपि न अन्वीयते। अतः पुराणः पुरातनः अपि नवः सर्वदा अपूर्ववद् अनुभाव्य इत्यर्थः। अतः शरीरे हन्यमाने अपि न हन्यते अयम् आत्मा।</div>
+  <div class="bhashya-iast">uktaiḥ eva hetubhiḥ nityatvād apariṇāmitvād ātmano janmamaraṇādayaḥ sarva eva acetanadehadharmā na santi iti ucyate । tatra na jāyate mriyata iti vartamānatayā sarveṣu deheṣu sarvaiḥ anubhūyamāne janmamaraṇe kadācid api ātmānaṃ na spṛśataḥ । nāyaṃ bhūtvā bhavati vā na bhūyaḥ ayaṃ kalpādau bhūtvā bhūyaḥ kalpānte ca na bhavitā iti na । keṣucit prajāpatiprabhṛtideheṣu āgamena upalabhyamānaṃ kalpādau jananaṃ kalpānte ca maraṇam ātmānaṃ na spṛśati ityarthaḥ । ataḥ sarva dehagata ātmā ajaḥ ata eva nityaḥ śāśvataḥ prakṛtivadaviśadasatatapariṇāmaiḥ api na anvīyate । ataḥ purāṇaḥ purātanaḥ api navaḥ sarvadā apūrvavad anubhāvya ityarthaḥ । ataḥ śarīre hanyamāne api na hanyate ayam ātmā ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>It is stated, by the very reasons already given, that because of the self&#x27;s eternity and immutability, birth, death and the rest are all properties of the insentient body and do not exist in the self. There: &#x27;is not born, does not die&#x27; — birth and death, experienced by all in all bodies as present, never touch the self. &#x27;Nor, having come to be, will it again cease to be&#x27; — it is not the case that this self, having come to be at the beginning of a kalpa, will again not be at the end of a kalpa. The birth at the beginning of a kalpa and the death at the end of a kalpa, known from scripture in the case of certain bodies such as those of Prajāpati and others, do not touch the self — this is the meaning. Therefore the self in every body is unborn; hence eternal; hence everlasting — not attended even by the constant, indistinct transformations like those of prakṛti. Hence &#x27;ancient&#x27; — though primeval, ever new, to be experienced always as if unprecedented. Therefore, even when the body is slain, this self is not slain.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सांगितलेल्याच हेतूंनी असे सांगितले आहे की आत्म्याच्या नित्यत्वामुळे आणि अपरिणामित्वामुळे जन्म, मरण आदी सर्व अचेतन देहाचे धर्म आहेत, (आत्म्यात) नाहीत. त्यात: &#x27;जन्मत नाही, मरत नाही&#x27; — सर्व देहांत सर्वांना वर्तमान रूपात अनुभवास येणारे जन्ममरण आत्म्याला कधीही स्पर्श करत नाहीत. &#x27;उत्पन्न होऊन पुन्हा नसेल असे नाही&#x27; — कल्पाच्या आरंभी उत्पन्न होऊन कल्पाच्या अंती पुन्हा नसेल असे या (आत्म्या)बद्दल नाही. प्रजापती प्रभृतींच्या काही देहांबाबत आगमाने ज्ञात होणारा कल्पारंभीचा जन्म आणि कल्पांतीचे मरण आत्म्याला स्पर्श करत नाही — हा अर्थ आहे. म्हणून सर्व देहांतील आत्मा अज आहे; म्हणूनच नित्य आहे; म्हणून शाश्वत आहे — प्रकृतीप्रमाणे सतत होणाऱ्या अविशद परिणामांनीही तो अन्वित होत नाही. म्हणून &#x27;पुराण&#x27; — पुरातन असूनही नित्य नूतन, सर्वदा अपूर्वाप्रमाणे अनुभवास येणारा. म्हणून शरीर मारले जात असतानाही हा आत्मा मारला जात नाही.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपरिणामित्व</span>
+    <span class="word-iast">apariṇāmitva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, ablative singular</span></div>
+  <div class="word-form">In this verse: अपरिणामित्वाद्</div>
+  <p class="word-meaning lang-en">immutability; freedom from transformation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अपरिणामित्व; विकाररहितता</p>
+  <div class="word-usage">
+    <div class="deva">नित्यत्वाद् अपरिणामित्वाद् आत्मनः जन्ममरणादयः न सन्ति</div>
+    <div class="usage-iast">nityatvād apariṇāmitvād ātmanaḥ janmamaraṇādayaḥ na santi</div>
+    <div class="usage-meaning lang-en">&#x27;Because of the self&#x27;s eternity and immutability, birth, death etc. do not exist in it&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;आत्म्याच्या नित्यत्वामुळे आणि अपरिणामित्वामुळे जन्ममरणादी (त्यात) नाहीत&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अचेतनदेहधर्म</span>
+    <span class="word-iast">acetanadehadharma</span>
+  </div>
+  <div><span class="word-grammar">noun (tatpuruṣa compound), masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: अचेतनदेहधर्माः</div>
+  <p class="word-meaning lang-en">properties of the insentient body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अचेतन देहाचे धर्म</p>
+  <div class="word-usage">
+    <div class="deva">जन्ममरणादयः सर्व एव अचेतनदेहधर्माः</div>
+    <div class="usage-iast">janmamaraṇādayaḥ sarva eva acetanadehadharmāḥ</div>
+    <div class="usage-meaning lang-en">&#x27;birth, death and the rest are all properties of the insentient body&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;जन्ममरणादी सर्व अचेतन देहाचे धर्म आहेत&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अज</span>
+    <span class="word-iast">aja</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: अजः</div>
+  <p class="word-meaning lang-en">unborn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज; जन्मरहित</p>
+  <div class="word-usage">
+    <div class="deva">अतः सर्वदेहगत आत्मा अजः</div>
+    <div class="usage-iast">ataḥ sarvadehagata ātmā ajaḥ</div>
+    <div class="usage-meaning lang-en">&#x27;Therefore the self in every body is unborn&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;म्हणून सर्व देहांतील आत्मा अज आहे&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुराण</span>
+    <span class="word-iast">purāṇa</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: पुराणः</div>
+  <p class="word-meaning lang-en">ancient; primeval</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुराण; पुरातन</p>
+  <div class="word-usage">
+    <div class="deva">अतः पुराणः पुरातनः अपि नवः</div>
+    <div class="usage-iast">ataḥ purāṇaḥ purātanaḥ api navaḥ</div>
+    <div class="usage-meaning lang-en">&#x27;Therefore he is ancient — though primeval, ever new&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;म्हणून (तो) पुराण — पुरातन असूनही नित्य नूतन&#x27;</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads &#x27;ajo nityaḥ śāśvataḥ purāṇaḥ&#x27; as a reasoned chain: unborn, therefore eternal, therefore everlasting — exempt even from the subtle, constant transformations that characterize prakṛti. He also handles the scriptural counter-case (the birth and death of beings like Prajāpati at kalpa boundaries): those belong to bodies, never to selves. The self remains a real, distinct, ever-fresh entity — eternal yet always experienced as unprecedented.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज &#x27;अजो नित्यः शाश्वतोऽयं पुराणो&#x27; ला हेतुपरंपरा म्हणून वाचतात: अज, म्हणून नित्य, म्हणून शाश्वत — प्रकृतीचे लक्षण असलेल्या सूक्ष्म सतत परिणामांपासूनही मुक्त. शास्त्रीय प्रतिकूल दृष्टान्तही (कल्पारंभी व कल्पांती प्रजापती आदींचा जन्ममृत्यू) ते हाताळतात: ते देहांचे आहेत, आत्म्यांचे नव्हेत. आत्मा वास्तव, भिन्न, नित्यनूतन तत्त्व राहतो — नित्य असूनही सर्वदा अपूर्वाप्रमाणे अनुभवास येणारा.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">negative particle</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">न क्रुध्य।</div>
+    <div class="usage-iast">na krudhya.</div>
+    <div class="usage-meaning lang-en">Do not be angry.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रागावू नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जायते</span>
+    <span class="word-iast">jāyate</span>
+  </div>
+  <div><span class="word-grammar">verb, √जन्, present 3rd person singular (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">is born</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्मतो</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा न जायते।</div>
+    <div class="usage-iast">ātmā na jāyate.</div>
+    <div class="usage-meaning lang-en">The Self is not born.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा जन्मत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">म्रियते</span>
+    <span class="word-iast">mriyate</span>
+  </div>
+  <div><span class="word-grammar">verb, √मृ, present 3rd person singular (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">dies</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मरतो</p>
+  <div class="word-usage">
+    <div class="deva">देहो म्रियते, नात्मा।</div>
+    <div class="usage-iast">deho mriyate, nātmā.</div>
+    <div class="usage-meaning lang-en">The body dies, not the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देह मरतो, आत्मा नव्हे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वा</span>
+    <span class="word-iast">vā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (disjunctive)</span></div>
+  
+  <p class="word-meaning lang-en">or</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>किंवा</p>
+  <div class="word-usage">
+    <div class="deva">ग्रामं वा नगरं वा गच्छ।</div>
+    <div class="usage-iast">grāmaṁ vā nagaraṁ vā gaccha.</div>
+    <div class="usage-meaning lang-en">Go to the village or the city.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गावाला किंवा शहराला जा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कदाचित्</span>
+    <span class="word-iast">kadācit</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (कदा + चित्)</span></div>
+  
+  <p class="word-meaning lang-en">ever, at any time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कधीतरी</p>
+  <div class="word-usage">
+    <div class="deva">कदाचित् स आगमिष्यति।</div>
+    <div class="usage-iast">kadācit sa āgamiṣyati.</div>
+    <div class="usage-meaning lang-en">He will come sometime.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो कधीतरी येईल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: अयम्</div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा</p>
+  <div class="word-usage">
+    <div class="deva">अयं ग्रन्थः मम प्रियः।</div>
+    <div class="usage-iast">ayaṁ granthaḥ mama priyaḥ.</div>
+    <div class="usage-meaning lang-en">This book is dear to me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा ग्रंथ मला प्रिय आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भू</span>
+    <span class="word-iast">bhū</span>
+  </div>
+  <div><span class="word-grammar">absolutive (gerund) of √भू (to be, become)</span></div>
+  <div class="word-form">In this verse: भूत्वा</div>
+  <p class="word-meaning lang-en">having been, having become</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होऊन</p>
+  <div class="word-usage">
+    <div class="deva">विद्वान् भूत्वा स गुरुः अभवत्।</div>
+    <div class="usage-iast">vidvān bhūtvā sa guruḥ abhavat.</div>
+    <div class="usage-meaning lang-en">Having become learned, he became a teacher.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्वान होऊन तो गुरु झाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भू</span>
+    <span class="word-iast">bhū</span>
+  </div>
+  <div><span class="word-grammar">periphrastic future of √भू (to be), 3rd person singular</span></div>
+  <div class="word-form">In this verse: भविता</div>
+  <p class="word-meaning lang-en">will be</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होईल</p>
+  <div class="word-usage">
+    <div class="deva">स महात्मा भविता।</div>
+    <div class="usage-iast">sa mahātmā bhavitā.</div>
+    <div class="usage-meaning lang-en">He will be a great soul.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो महात्मा होईल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूयः</span>
+    <span class="word-iast">bhūyaḥ</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  
+  <p class="word-meaning lang-en">again, further</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुन्हा</p>
+  <div class="word-usage">
+    <div class="deva">भूयः प्रयत्नं कुरु।</div>
+    <div class="usage-iast">bhūyaḥ prayatnaṁ kuru.</div>
+    <div class="usage-meaning lang-en">Try again.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुन्हा प्रयत्न कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अजः</span>
+    <span class="word-iast">ajaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">unborn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज, न जन्मलेला</p>
+  <div class="word-usage">
+    <div class="deva">अजो नित्यः आत्मा।</div>
+    <div class="usage-iast">ajo nityaḥ ātmā.</div>
+    <div class="usage-meaning lang-en">The Self is unborn and eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा अज आणि नित्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नित्य</span>
+    <span class="word-iast">nitya</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: नित्यः</div>
+  <p class="word-meaning lang-en">eternal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा नित्यः अस्ति।</div>
+    <div class="usage-iast">ātmā nityaḥ asti.</div>
+    <div class="usage-meaning lang-en">The Self is eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा नित्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शाश्वतः</span>
+    <span class="word-iast">śāśvataḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">eternal, everlasting</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शाश्वत, चिरंतन</p>
+  <div class="word-usage">
+    <div class="deva">शाश्वतो धर्मः।</div>
+    <div class="usage-iast">śāśvato dharmaḥ.</div>
+    <div class="usage-meaning lang-en">Dharma is everlasting.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म शाश्वत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुराणः</span>
+    <span class="word-iast">purāṇaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">ancient, primeval</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुराण, प्राचीन</p>
+  <div class="word-usage">
+    <div class="deva">पुराणो वेदः।</div>
+    <div class="usage-iast">purāṇo vedaḥ.</div>
+    <div class="usage-meaning lang-en">The Veda is ancient.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेद पुराण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हन्</span>
+    <span class="word-iast">han</span>
+  </div>
+  <div><span class="word-grammar">passive of √हन् (to slay), present 3rd person singular</span></div>
+  <div class="word-form">In this verse: हन्यते</div>
+  <p class="word-meaning lang-en">is slain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मारला जातो</p>
+  <div class="word-usage">
+    <div class="deva">युद्धे वीरः हन्यते।</div>
+    <div class="usage-iast">yuddhe vīraḥ hanyate.</div>
+    <div class="usage-meaning lang-en">In battle the hero is slain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धात वीर मारला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हन्यमाने</span>
+    <span class="word-iast">hanyamāne</span>
+  </div>
+  <div><span class="word-grammar">present participle, √हन्, locative singular neuter</span></div>
+  
+  <p class="word-meaning lang-en">when the body is being slain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरीर मारले जात असताना</p>
+  <div class="word-usage">
+    <div class="deva">हन्यमाने शरीरे आत्मा न हन्यते।</div>
+    <div class="usage-iast">hanyamāne śarīre ātmā na hanyate.</div>
+    <div class="usage-meaning lang-en">When the body is slain, the Self is not slain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरीर मारले जात असताना आत्मा मारला जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शरीर</span>
+    <span class="word-iast">śarīra</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative singular</span></div>
+  <div class="word-form">In this verse: शरीरे</div>
+  <p class="word-meaning lang-en">in the body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरीरात</p>
+  <div class="word-usage">
+    <div class="deva">शरीरे रोगः जायते।</div>
+    <div class="usage-iast">śarīre rogaḥ jāyate.</div>
+    <div class="usage-meaning lang-en">Disease arises in the body.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरीरात रोग उत्पन्न होतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Six denials hammer out the Self&#x27;s eternity: never born, never dying, never coming-to-be, unborn, eternal, everlasting, ancient — and then the clincher: &#x27;it is not slain when the body is slain.&#x27; The body is the noun that takes all the verbs of perishing; the Self is the silence in which those verbs happen. Meditate on अजः — unborn — and watch the fear of death starve for lack of an object.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सहा नकार आत्म्याची नित्यता ठोकून सांगतात: कधीही न जन्मणारा, कधीही न मरणारा, कधीही उत्पन्न न होणारा, अज, नित्य, शाश्वत, पुराण — आणि मग निर्णायक: &#x27;शरीर मारले जात असताना तो मारला जात नाही.&#x27; नाशाचे सर्व क्रियापद घेणारे नाम म्हणजे देह; आत्मा हे ते मौन आहे ज्यात ती क्रियापदे घडतात. अजः — न जन्मलेला — याचे ध्यान कर आणि मृत्यूभयाला विषयाअभावी उपाशी मरताना पाहा.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja hears in this verse (drawn from Kaṭha Upaniṣad 1.2.18) the Upaniṣadic voice confirming the Gītā: the Self is unborn because it is eternal, and eternal because it is the Lord&#x27;s own mode (prakāra). Birth and death belong to bodies, which are the Self&#x27;s vestures, never to the Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज या श्लोकात (कठोपनिषद 1.2.18 मधून घेतलेल्या) गीतेची पुष्टी करणारा औपनिषदिक स्वर ऐकतात: आत्मा अज आहे कारण तो नित्य आहे, आणि नित्य आहे कारण तो भगवंताचाच प्रकार आहे. जन्ममृत्यू देहांचे आहेत, जे आत्म्याची वस्त्रे आहेत — आत्म्याचे कधीही नाहीत.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar unfolds the verse like a lotus: the Self was never born, so how could it die? He offers the image of the sun that never rises nor sets — only the horizon of the body moves. Death, he says, is a rumour the body spreads about the Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर श्लोक कमळाप्रमाणे उलगडतात: आत्मा कधीही जन्मलाच नाही, मग तो मरेल कसा? ते सूर्याची उपमा देतात जो कधी उगवत नाही आणि मावळत नाही — फक्त देहरूपी क्षितिज हलते. मृत्यू ही देहाने आत्म्याबद्दल पसरवलेली अफवा आहे, असे ते म्हणतात.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda made this verse his armour: &#x27;The sword cannot cut it&#x27; begins here, in &#x27;it is never born.&#x27; He taught that meditation on अजो नित्यः is itself a practice — to repeat &#x27;I was never born&#x27; until the fear of death loosens its grip on the nerves.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांनी हा श्लोक आपले कवच बनवले: &#x27;तलवार त्याला कापू शकत नाही&#x27; याची सुरुवात इथेच होते, &#x27;तो कधीही जन्मला नाही&#x27; यात. अजो नित्यः याचे ध्यान हीच साधना आहे, असे ते शिकवत — &#x27;मी कधीही जन्मलो नाही&#x27; याची पुनरावृत्ती, जोपर्यंत मृत्यूभय नाड्यांवरील पकड सैल करत नाही.</p></div></div>
+
+<div class="pagenav"><a href="verse-19.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 19</div></a><a class="next" href="verse-21.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 21</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

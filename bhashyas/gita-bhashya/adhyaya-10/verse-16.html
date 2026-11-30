@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 16 — Rāmānujācārya: “वक्तुमर्हस्यशेषेण दिव्या ह्यात्मविभूतयः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 16 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 16</span>
+</div>
+<h1>Verse 16</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">अर्जुनः</span> &middot; Arjuna</div>
+<div class="verse-block">
+  <div class="deva verse-deva">वक्तुमर्हस्यशेषेण दिव्या ह्यात्मविभूतयः।<br>याभिर्विभूतिभिर्लोकानिमांस्त्वं व्याप्य तिष्ठसि॥१६॥</div>
+  <div class="verse-iast">vaktum arhasy aśeṣeṇa divyā hy ātma-vibhūtayaḥ.<br>yābhir vibhūtibhir lokān imāṁs tvaṁ vyāpya tiṣṭhasi..16..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">वक्तुम् अर्हसि अशेषेण दिव्याः हि आत्मविभूतयः।<br>याभिः विभूतिभिः लोकान् इमान् त्वम् व्याप्य तिष्ठसि॥</div><div class="vig-iast">vaktum arhasi aśeṣeṇa divyāḥ hi ātmavibhūtayaḥ.<br>yābhiḥ vibhūtibhiḥ lokān imān tvam vyāpya tiṣṭhasi..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">दिव्याः हि आत्मविभूतयः अशेषेण वक्तुम् अर्हसि । याभिः विभूतिभिः इमान् लोकान् व्याप्य त्वम् तिष्ठसि ॥</div><div class="vig-iast">divyāḥ hi ātmavibhūtayaḥ aśeṣeṇa vaktum arhasi | yābhiḥ vibhūtibhiḥ imān lokān vyāpya tvam tiṣṭhasi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Be pleased to tell me in full of Your divine manifestations, by which glories, pervading these worlds, You abide.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्या विभूतींनी या लोकांना व्यापून तू स्थित आहेस, त्या तुझ्या दिव्य आत्मविभूती मला पूर्णपणे सांगण्यास तू योग्य आहेस.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-16.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.16।।दिव्याः त्वदसाधारण्यो<br>विभूतयो<br>याः ताः त्वम् एव<br>अशेषण वक्तुम् अर्हसि<br>त्वम् एव व्यञ्जय इत्यर्थः।<br>याभिः<br>अनन्ताभिः<br>विभूतिभिः यैः<br>नियमनविशेषैः युक्त<br>इमान् लोकान्<br>त्वं नियन्तृत्वेन<br>व्याप्य तिष्ठसि।किमर्थं तत्प्रकाशनम् इति अपेक्षायाम् आह --</div>
+  <div class="bhashya-iast">। । 10.16 । । divyāḥ tvadasādhāraṇyo vibhūtayo yāḥ tāḥ tvam eva aśeṣaṇa vaktum arhasi tvam eva vyañjaya ityarthaḥ । yābhiḥ anantābhiḥ vibhūtibhiḥ yaiḥ niyamanaviśeṣaiḥ yukta imān lokān tvaṃ niyantṛtvena vyāpya tiṣṭhasi । kimarthaṃ tatprakāśanam iti apekṣāyām āha --</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Your divine manifestations, which are peculiar to You alone — those, You alone are fit to tell in full; that is, You alone can reveal them. It is by those endless manifestations — that is, by those particular modes of rulership with which You are endowed — that You abide pervading these worlds as their ruler. In answer to the question, &#x27;For what purpose is this revelation?&#x27; he says —</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तुझ्या दिव्य विभूती, ज्या केवळ तुझ्याच असाधारण आहेत — त्या तूच पूर्णपणे सांगण्यास योग्य आहेस; म्हणजे तूच त्यांना प्रकट करू शकतोस. ज्या अनंत विभूतींनी — म्हणजे ज्या नियमनविशेषांनी तू युक्त आहेस — त्या विभूतींनी तू या लोकांना नियंतृत्वाने व्यापून स्थित आहेस. &#x27;हे प्रकटीकरण कशासाठी?&#x27; या अपेक्षेला उत्तर म्हणून तो म्हणतो —</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विभूति</span>
+    <span class="word-iast">vibhūtayo</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative plural</span></div>
+  <div class="word-form">In this verse: विभूतयो</div>
+  <p class="word-meaning lang-en">divine manifestations, glorious powers; here, particular modes of the Lord&#x27;s rulership</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विभूती, दिव्य प्रकटीकरणे; येथे भगवंताच्या नियमनाचे विशिष्ट प्रकार</p>
+  <div class="word-usage">
+    <div class="deva">दिव्याः त्वदसाधारण्यो विभूतयः।</div>
+    <div class="usage-iast">divyāḥ tvadasādhāraṇyo vibhūtayaḥ।</div>
+    <div class="usage-meaning lang-en">Divine are the manifestations peculiar to You.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझ्या असाधारण अशा दिव्य विभूती आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नियन्तृत्व</span>
+    <span class="word-iast">niyantṛtvena</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, instrumental singular</span></div>
+  <div class="word-form">In this verse: नियन्तृत्वेन</div>
+  <p class="word-meaning lang-en">the state of being the ruler; rulership</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नियंतृत्व, नियंता असण्याची अवस्था; शासन</p>
+  <div class="word-usage">
+    <div class="deva">त्वं नियन्तृत्वेन लोकान् व्याप्य तिष्ठसि।</div>
+    <div class="usage-iast">tvaṁ niyantṛtvena lokān vyāpya tiṣṭhasi।</div>
+    <div class="usage-meaning lang-en">You abide pervading the worlds as their ruler.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू नियंतृत्वाने लोकांना व्यापून स्थित आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नियमनविशेष</span>
+    <span class="word-iast">niyamanaviśeṣaiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental plural</span></div>
+  <div class="word-form">In this verse: नियमनविशेषैः</div>
+  <p class="word-meaning lang-en">particular modes of rulership, of governance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नियमनविशेष, शासनाचे विशिष्ट प्रकार</p>
+  <div class="word-usage">
+    <div class="deva">यैः नियमनविशेषैः युक्तः लोकान् व्याप्य तिष्ठसि।</div>
+    <div class="usage-iast">yaiḥ niyamanaviśeṣaiḥ yuktaḥ lokān vyāpya tiṣṭhasi।</div>
+    <div class="usage-meaning lang-en">Endowed with which particular modes of rulership, You abide pervading the worlds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्या नियमनविशेषांनी युक्त असलेला तू लोकांना व्यापून स्थित आहेस.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Here Rāmānuja fixes the chapter&#x27;s key term: a vibhūti is a niyamana-viśeṣa, a particular mode of the Lord&#x27;s rulership, and the Lord pervades the worlds precisely as niyantṛ, their ruler — not by dissolving the distinction between ruler and ruled. Only the Lord Himself can declare these manifestations, because they are peculiar to Him alone (tvad-asādhāraṇya). This definition governs the whole catalogue that follows: each vibhūti is a being ruled by Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथे रामानुज या अध्यायातील मुख्य संज्ञा निश्चित करतात: विभूती म्हणजे नियमनविशेष, भगवंताच्या नियमनाचा विशिष्ट प्रकार होय, आणि भगवंत लोकांना नियंता म्हणूनच व्यापून असतो — नियंता आणि नियम्य यांतील भेद विरघळवून नव्हे. या विभूती केवळ भगवंतच सांगू शकतो, कारण त्या केवळ त्याच्याच असाधारण आहेत. ही व्याख्या पुढील संपूर्ण सूचीला लागू होते: प्रत्येक विभूती म्हणजे त्याच्याकडून नियम्य असलेले अस्तित्व होय.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वक्तुम्</span>
+    <span class="word-iast">vaktum</span>
+  </div>
+  <div><span class="word-grammar">infinitive of √वच् (to speak)</span></div>
+  <div class="word-form">In this verse: वक्तुमर्हस्य (joined with अर्हसि by sandhi)</div>
+  <p class="word-meaning lang-en">to speak, to tell</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगायला</p>
+  <div class="word-usage">
+    <div class="deva">वक्तुमर्हसि।</div>
+    <div class="usage-iast">vaktum arhasi.</div>
+    <div class="usage-meaning lang-en">You ought to speak.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू सांगायला योग्य आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्हसि</span>
+    <span class="word-iast">arhasi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अर्ह् (to be worthy), present 2nd person singular</span></div>
+  <div class="word-form">In this verse: अर्हस्यशेषेण (joined with अशेषेण by sandhi)</div>
+  <p class="word-meaning lang-en">you ought, you are able/worthy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू योग्य आहेस</p>
+  <div class="word-usage">
+    <div class="deva">वक्तुमर्हसि।</div>
+    <div class="usage-iast">vaktum arhasi.</div>
+    <div class="usage-meaning lang-en">You ought to speak.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू सांगायला योग्य आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अशेषेण</span>
+    <span class="word-iast">aśeṣeṇa</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter instrumental singular (अ-शेष)</span></div>
+  
+  <p class="word-meaning lang-en">in full, without remainder, completely</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अशेषपणे, पूर्णपणे</p>
+  <div class="word-usage">
+    <div class="deva">अशेषेण कथय।</div>
+    <div class="usage-iast">aśeṣeṇa kathaya.</div>
+    <div class="usage-meaning lang-en">Tell in full.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्णपणे सांग.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दिव्याः</span>
+    <span class="word-iast">divyāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, feminine nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">divine</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिव्य</p>
+  <div class="word-usage">
+    <div class="deva">दिव्या विभूतयः।</div>
+    <div class="usage-iast">divyā vibhūtayaḥ.</div>
+    <div class="usage-meaning lang-en">Divine manifestations.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिव्य विभूती.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">स हि महान्।</div>
+    <div class="usage-iast">sa hi mahān.</div>
+    <div class="usage-meaning lang-en">For he is great.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण तो महान आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मविभूतयः</span>
+    <span class="word-iast">ātmavibhūtayaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound noun, feminine nominative plural (आत्मन्-विभूति)</span></div>
+  
+  <p class="word-meaning lang-en">(Your) own divine manifestations</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मविभूती</p>
+  <div class="word-usage">
+    <div class="deva">आत्मविभूतयोऽनन्ताः।</div>
+    <div class="usage-iast">ātmavibhūtayo &#x27;nantāḥ.</div>
+    <div class="usage-meaning lang-en">His own manifestations are endless.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांच्या आत्मविभूती अनंत आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">याभिः</span>
+    <span class="word-iast">yābhiḥ</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun, feminine instrumental plural</span></div>
+  <div class="word-form">In this verse: याभिर् (before विभूतिभिर्, visarga becomes र्)</div>
+  <p class="word-meaning lang-en">by which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्यांनी</p>
+  <div class="word-usage">
+    <div class="deva">याभिर्विभूतिभिः।</div>
+    <div class="usage-iast">yābhir vibhūtibhiḥ.</div>
+    <div class="usage-meaning lang-en">By which manifestations.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्या विभूतींनी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विभूतिभिः</span>
+    <span class="word-iast">vibhūtibhiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine instrumental plural</span></div>
+  <div class="word-form">In this verse: विभूतिभिर् (before लोकान्, visarga becomes र्)</div>
+  <p class="word-meaning lang-en">by the manifestations/glories</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विभूतींनी</p>
+  <div class="word-usage">
+    <div class="deva">विभूतिभिर्लोकान् व्याप्नोति।</div>
+    <div class="usage-iast">vibhūtibhir lokān vyāpnoti.</div>
+    <div class="usage-meaning lang-en">He pervades the worlds by His manifestations.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आपल्या विभूतींनी लोकांना व्यापतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकान्</span>
+    <span class="word-iast">lokān</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine accusative plural</span></div>
+  
+  <p class="word-meaning lang-en">the worlds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकांना</p>
+  <div class="word-usage">
+    <div class="deva">लोकान् व्याप्य तिष्ठति।</div>
+    <div class="usage-iast">lokān vyāpya tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">Pervading the worlds, He abides.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकांना व्यापून तो राहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इमान्</span>
+    <span class="word-iast">imān</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine accusative plural</span></div>
+  <div class="word-form">In this verse: इमांस्त्वं (joined with त्वम् by sandhi)</div>
+  <p class="word-meaning lang-en">these</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या</p>
+  <div class="word-usage">
+    <div class="deva">इमान् लोकान् पश्य।</div>
+    <div class="usage-iast">imān lokān paśya.</div>
+    <div class="usage-meaning lang-en">Behold these worlds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या लोकांना पाहा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वम्</span>
+    <span class="word-iast">tvam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 2nd person, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू</p>
+  <div class="word-usage">
+    <div class="deva">त्वं कुत्र गच्छसि?</div>
+    <div class="usage-iast">tvaṁ kutra gacchasi?</div>
+    <div class="usage-meaning lang-en">Where are you going?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू कुठे जातोस?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्याप्य</span>
+    <span class="word-iast">vyāpya</span>
+  </div>
+  <div><span class="word-grammar">absolutive of √आप् (to pervade), with वि</span></div>
+  
+  <p class="word-meaning lang-en">having pervaded</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापून</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं व्याप्य स्थितः।</div>
+    <div class="usage-iast">sarvaṁ vyāpya sthitaḥ.</div>
+    <div class="usage-meaning lang-en">Having pervaded all, He abides.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व व्यापून तो स्थित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तिष्ठसि</span>
+    <span class="word-iast">tiṣṭhasi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √स्था (to stand, abide), present 2nd person singular</span></div>
+  
+  <p class="word-meaning lang-en">you abide, you stand</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू स्थित आहेस</p>
+  <div class="word-usage">
+    <div class="deva">त्वं सर्वत्र तिष्ठसि।</div>
+    <div class="usage-iast">tvaṁ sarvatra tiṣṭhasi.</div>
+    <div class="usage-meaning lang-en">You abide everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू सर्वत्र स्थित आहेस.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Arjuna&#x27;s request is practical, not curious: vaktum arhasi aśeṣeṇa — &#x27;be pleased to tell me in full&#x27; — Your divine manifestations, by which, pervading these worlds, You abide. He wants the vibhūtis as supports for meditation (upāsanā): tell me where to look, and I shall contemplate You there. The great catalog of verses 20–38 is given as an answer to this prayer — a manual for seeing God in the world.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अर्जुनाची विनंती व्यावहारिक आहे, कुतूहलाची नाही: वक्तुमर्हस्यशेषेण — &#x27;कृपया पूर्णपणे सांग&#x27; — तुझ्या दिव्य विभूती, ज्यांनी या लोकांना व्यापून तू राहतोस. त्याला विभूती ध्यानाचे आधार (उपासना) म्हणून हव्या आहेत: कुठे पाहावे ते सांग, आणि मी तिथे तुझे चिंतन करीन. 20–38 श्लोकांची मोठी यादी ही या प्रार्थनेचे उत्तर म्हणून दिली आहे — जगात ईश्वर पाहण्याची नियमावली.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swāmī Chinmayānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda calls this the most practical request in the Gītā: Arjuna does not ask for metaphysics but for a manual of meditation — &#x27;tell me Your vibhūtis so I may contemplate You in them.&#x27; The catalog that follows is therefore an upāsanā-śāstra, a science of worship through the world.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद याला गीतेतील सर्वांत व्यावहारिक विनंती म्हणतात: अर्जुन तत्त्वज्ञान मागत नाही, तर ध्यानाची नियमावली मागतो — &#x27;तुझ्या विभूती सांग, म्हणजे मी त्यांत तुझे चिंतन करीन.&#x27; म्हणून पुढे येणारी यादी ही उपासनाशास्त्र आहे — जगाद्वारे उपासनेचे शास्त्र.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda notes that Arjuna asks aśeṣeṇa — &#x27;without remainder, in full&#x27; — showing the devotee&#x27;s insatiable thirst to hear of Kṛṣṇa&#x27;s glories. The Lord will answer prādhānyataḥ, &#x27;principally,&#x27; for the full extent is endless; even a selection is enough to fix the mind on Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद लक्षात घेतात की अर्जुन &#x27;अशेषेण&#x27; — &#x27;शेष न ठेवता, पूर्णपणे&#x27; — मागतो, जे कृष्णांच्या माहात्म्याबद्दल भक्ताची अतृप्त तहान दाखवते. भगवंत &#x27;प्राधान्यतः&#x27; — &#x27;मुख्यत्वेकरून&#x27; — उत्तर देतील, कारण पूर्ण विस्तार अनंत आहे; निवडक यादीही मन त्यांच्यावर स्थिर करायला पुरेशी आहे.</p></div></div><div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara explains the purpose: Arjuna asks for the vibhūtis as ālambanas — supports for meditation. The formless is hard to contemplate; knowing the Lord&#x27;s manifestations, the mind can meditate on Him in the excellent, and through the excellent reach the All.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य हेतू स्पष्ट करतात: अर्जुन विभूती आलंबन म्हणून — ध्यानाचे आधार म्हणून — मागतो. निराकाराचे चिंतन कठीण; भगवंतांची रूपे जाणल्यावर मन उत्कृष्टतेत त्यांचे ध्यान करू शकते, आणि उत्कृष्टतेद्वारे सर्वांपर्यंत पोहोचू शकते.</p></div></div>
+
+<div class="pagenav"><a href="verse-15.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 15</div></a><a class="next" href="verse-17.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 17</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 10 — Rāmānujācārya: “तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 10 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 10</span>
+</div>
+<h1>Verse 10</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">तेषां सततयुक्तानां भजतां प्रीतिपूर्वकम्।<br>ददामि बुद्धियोगं तं येन मामुपयान्ति ते॥१०॥</div>
+  <div class="verse-iast">teṣāṁ satata-yuktānāṁ bhajatāṁ prīti-pūrvakam.<br>dadāmi buddhi-yogaṁ taṁ yena mām upayānti te..10..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">तेषाम् सततयुक्तानाम् भजताम् प्रीतिपूर्वकम्।<br>ददामि बुद्धियोगम् तम् येन माम् उपयान्ति ते॥</div><div class="vig-iast">teṣām satatayuktānām bhajatām prītipūrvakam.<br>dadāmi buddhiyogam tam yena mām upayānti te..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">सततयुक्तानाम् प्रीतिपूर्वकम् भजताम् तेषाम् तम् बुद्धियोगम् ददामि । येन ते माम् उपयान्ति ॥</div><div class="vig-iast">satatayuktānām prītipūrvakam bhajatām teṣām tam buddhiyogam dadāmi | yena te mām upayānti ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>To those ever united, who worship Me with love, I give the yoga of wisdom, by which they come to Me.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जे सतत युक्त असून प्रीतिपूर्वक माझी भक्ती करतात त्यांना मी तो बुद्धियोग देतो, ज्याच्याद्वारे ते माझ्यापर्यंत पोहोचतात.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-10.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.10।।<br>तेषां सततयुक्तानां<br>मयि सततयोगम् आशंसमानानां मां भजमानानाम् अहं<br>तम्<br>एव<br>बुद्धियोगं<br>विपाकदशापन्नं<br>प्रीतिपूर्वकम् ददामि येन ते माम् उपयान्ति।किं च --</div>
+  <div class="bhashya-iast">। । 10.10 । । teṣāṃ satatayuktānāṃ mayi satatayogam āśaṃsamānānāṃ māṃ bhajamānānām ahaṃ tam eva buddhiyogaṃ vipākadaśāpannaṃ prītipūrvakam dadāmi yena te mām upayānti । kiṃ ca --</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>To those who long for constant union with Me and worship Me, I Myself give that very buddhi-yoga, ripened to its fruition, with love, by which they reach Me. And moreover —</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जे माझ्याशी सतत योगाची आशा बाळगून माझी भक्ती करतात त्यांना मीच तोच बुद्धियोग — परिपाकदशेला पोहोचलेला — प्रीतिपूर्वक देतो, ज्याच्याद्वारे ते माझ्यापर्यंत पोहोचतात. आणि आणखी —</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धियोग</span>
+    <span class="word-iast">buddhiyogam</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: बुद्धियोगं</div>
+  <p class="word-meaning lang-en">the yoga of wisdom; the ripened understanding that leads to the Lord</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धियोग; भगवंतापर्यंत नेणारी परिपक्व बुद्धीची योगसाधना</p>
+  <div class="word-usage">
+    <div class="deva">भगवान् भक्तेभ्यः बुद्धियोगं ददाति।</div>
+    <div class="usage-iast">bhagavān bhaktebhyaḥ buddhiyogaṃ dadāti.</div>
+    <div class="usage-meaning lang-en">The Lord gives buddhi-yoga to His devotees.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भगवान भक्तांना बुद्धियोग देतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सततयुक्त</span>
+    <span class="word-iast">satatayuktānām</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, genitive plural</span></div>
+  <div class="word-form">In this verse: सततयुक्तानां</div>
+  <p class="word-meaning lang-en">ever united; constantly joined (to the Lord)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सततयुक्त; सतत युक्त असलेले</p>
+  <div class="word-usage">
+    <div class="deva">तेषां सततयुक्तानां भगवान् बुद्धियोगं ददाति।</div>
+    <div class="usage-iast">teṣāṃ satatayuktānāṃ bhagavān buddhiyogaṃ dadāti.</div>
+    <div class="usage-meaning lang-en">To those ever united, the Lord gives buddhi-yoga.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या सततयुक्तांना भगवान बुद्धियोग देतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विपाकदशापन्न</span>
+    <span class="word-iast">vipākadaśāpannam</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: विपाकदशापन्नं</div>
+  <p class="word-meaning lang-en">arrived at the stage of fruition, fully ripened</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विपाकदशापन्न; परिपाकदशेला पोहोचलेला</p>
+  <div class="word-usage">
+    <div class="deva">विपाकदशापन्नं बुद्धियोगं प्रीतिपूर्वकं ददामि।</div>
+    <div class="usage-iast">vipākadaśāpannaṃ buddhiyogaṃ prītipūrvakaṃ dadāmi.</div>
+    <div class="usage-meaning lang-en">I give buddhi-yoga, ripened to fruition, with love.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी परिपाकदशेला पोहोचलेला बुद्धियोग प्रीतिपूर्वक देतो.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja stresses divine initiative and grace: it is the Lord Himself who gives buddhi-yoga, and He gives it with love (prītipūrvakam) to those who already worship Him longing for constant union. The yoga is described as ripened to fruition, so that the devotee&#x27;s path is completed not by self-effort alone but by the Lord&#x27;s own gift — the grace-centred reading that underlies prapatti.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज दैवी पुढाकार व कृपा यावर भर देतात: बुद्धियोग देणारे स्वतः भगवानच आहेत आणि ते तो प्रीतिपूर्वक देतात — त्यांच्याशी सतत योगाची आशा बाळगून जे आधीच त्यांची भक्ती करतात त्यांना. तो योग परिपाकदशेला पोहोचलेला असल्याचे सांगितले आहे; त्यामुळे भक्ताचा मार्ग केवळ स्वतःच्या प्रयत्नाने नव्हे, तर भगवंताच्या स्वतःच्या दानाने पूर्ण होतो — हेच प्रपत्तीला आधार देणारे कृपाकेंद्रित वाचन आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तेषाम्</span>
+    <span class="word-iast">teṣām</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine/neuter genitive plural</span></div>
+  
+  <p class="word-meaning lang-en">of them, to those</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांचा</p>
+  <div class="word-usage">
+    <div class="deva">तेषां कल्याणं भूयात्।</div>
+    <div class="usage-iast">teṣāṁ kalyāṇaṁ bhūyāt.</div>
+    <div class="usage-meaning lang-en">May there be welfare for them.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांचे कल्याण होवो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सततयुक्तानाम्</span>
+    <span class="word-iast">satatayuktānām</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine genitive plural (सतत-युक्त)</span></div>
+  
+  <p class="word-meaning lang-en">of those ever united, ever engaged (in Me)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सतत युक्त असलेल्यांचा</p>
+  <div class="word-usage">
+    <div class="deva">सततयुक्तानां सिद्धिर्भवति।</div>
+    <div class="usage-iast">satatayuktānāṁ siddhir bhavati.</div>
+    <div class="usage-meaning lang-en">The ever-engaged attain success.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सतत युक्त असलेल्यांना सिद्धी मिळते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भजताम्</span>
+    <span class="word-iast">bhajatām</span>
+  </div>
+  <div><span class="word-grammar">present participle of √भज्, masculine genitive plural</span></div>
+  
+  <p class="word-meaning lang-en">of those worshipping</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्ती करणाऱ्यांचा</p>
+  <div class="word-usage">
+    <div class="deva">भजतां हृदयं शुध्यति।</div>
+    <div class="usage-iast">bhajatāṁ hṛdayaṁ śudhyati.</div>
+    <div class="usage-meaning lang-en">The heart of worshippers is purified.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्ती करणाऱ्यांचे हृदय शुद्ध होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रीतिपूर्वकम्</span>
+    <span class="word-iast">prītipūrvakam</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, neuter accusative singular (प्रीति-पूर्वक)</span></div>
+  
+  <p class="word-meaning lang-en">with love, preceded by love</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रीतिपूर्वक, प्रेमाने</p>
+  <div class="word-usage">
+    <div class="deva">प्रीतिपूर्वकं भज हरिम्।</div>
+    <div class="usage-iast">prītipūrvakaṁ bhaja harim.</div>
+    <div class="usage-meaning lang-en">Worship Hari with love.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रीतिपूर्वक हरीची भक्ती कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ददामि</span>
+    <span class="word-iast">dadāmi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √दा (to give), present 1st person singular</span></div>
+  
+  <p class="word-meaning lang-en">I give</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी देतो</p>
+  <div class="word-usage">
+    <div class="deva">अहं ज्ञानं ददामि।</div>
+    <div class="usage-iast">ahaṁ jñānaṁ dadāmi.</div>
+    <div class="usage-meaning lang-en">I give knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी ज्ञान देतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धियोगम्</span>
+    <span class="word-iast">buddhiyogam</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine accusative singular (बुद्धि-योग)</span></div>
+  
+  <p class="word-meaning lang-en">the yoga of wisdom, the discipline of illumined intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धियोग, ज्ञानाचा योग</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धियोगं लब्ध्वा मुच्यते।</div>
+    <div class="usage-iast">buddhiyogaṁ labdhvā mucyate.</div>
+    <div class="usage-meaning lang-en">Having attained buddhi-yoga, one is freed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धियोग प्राप्त करून मुक्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तम्</span>
+    <span class="word-iast">tam</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">तं योगं जानीहि।</div>
+    <div class="usage-iast">taṁ yogaṁ jānīhi.</div>
+    <div class="usage-meaning lang-en">Know that yoga.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो योग जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">येन</span>
+    <span class="word-iast">yena</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun, masculine/neuter instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">by which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याच्याद्वारे</p>
+  <div class="word-usage">
+    <div class="deva">येन मार्गेण गच्छसि।</div>
+    <div class="usage-iast">yena mārgeṇa gacchasi.</div>
+    <div class="usage-meaning lang-en">By which path do you go?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणत्या मार्गाने जातोस?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माम्</span>
+    <span class="word-iast">mām</span>
+  </div>
+  <div><span class="word-grammar">pronoun, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्यापर्यंत</p>
+  <div class="word-usage">
+    <div class="deva">मामुपयान्ति ते।</div>
+    <div class="usage-iast">mām upayānti te.</div>
+    <div class="usage-meaning lang-en">They come to Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते माझ्यापर्यंत पोहोचतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपयान्ति</span>
+    <span class="word-iast">upayānti</span>
+  </div>
+  <div><span class="word-grammar">verb, root √या (to go), present 3rd person plural (उप-या)</span></div>
+  
+  <p class="word-meaning lang-en">they come to, they approach, they attain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते पोहोचतात</p>
+  <div class="word-usage">
+    <div class="deva">सन्तो मोक्षमुपयान्ति।</div>
+    <div class="usage-iast">santo mokṣam upayānti.</div>
+    <div class="usage-meaning lang-en">The good attain liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जन मोक्ष प्राप्त करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ते</span>
+    <span class="word-iast">te</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">they</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते</p>
+  <div class="word-usage">
+    <div class="deva">ते गच्छन्ति।</div>
+    <div class="usage-iast">te gacchanti.</div>
+    <div class="usage-meaning lang-en">They go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते जातात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Divine grace answers human love. To those ever united (satata-yuktānām) who worship with love (prīti-pūrvakam), the Lord gives buddhi-yoga — the yoga of wisdom, the illumined intellect by which they come to Him. God does not merely wait at the journey&#x27;s end; He becomes the inner guru, sharpening the devotee&#x27;s understanding until it reaches Him. Effort invites grace, and grace completes effort.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दैवी कृपा मानवी प्रेमाला उत्तर देते. जे सतत युक्त (सततयुक्तानाम्) आणि प्रीतिपूर्वक भजणारे त्यांना भगवंत बुद्धियोग देतात — ज्ञानाचा योग, प्रदीप्त बुद्धी, जिच्याद्वारे ते त्यांच्यापर्यंत पोहोचतात. भगवंत केवळ प्रवासाच्या शेवटी वाट पाहत नाहीत; तेच अंतर्गत गुरू बनतात, भक्ताची समजूत त्यांच्यापर्यंत पोहोचेपर्यंत तीक्ष्ण करतात. प्रयत्न कृपेला निमंत्रण देतो, आणि कृपा प्रयत्न पूर्ण करते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak finds here the Gītā&#x27;s doctrine of grace completing effort: the Lord does not remain a distant metaphysical cause. To those already striving in loving worship (satata-yuktānām, bhajatām prīti-pūrvakam), He personally gives buddhi-yoga — the wisdom that reaches Him. Divine grace meets human effort halfway, and then carries it home.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक येथे गीतेचे प्रयत्न पूर्ण करणाऱ्या कृपेचे तत्त्व पाहतात: भगवंत दूरचे तात्त्विक कारण राहत नाहीत. प्रेमाने भक्तीत रत असलेल्यांना (सततयुक्तानाम्, भजताम् प्रीतिपूर्वकम्) तेच स्वतः बुद्धियोग देतात — त्यांच्यापर्यंत पोहोचवणारे ज्ञान. दैवी कृपा मानवी प्रयत्नाला अर्ध्या वाटेवर भेटते, आणि मग त्याला घरी पोहोचवते.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi reads buddhi-yoga as the steady, detached reason that leads to God: to those who worship with love, the Lord grants the clear intellect by which right and wrong are discerned. Love purifies the heart, and the purified heart is given the wisdom to reach Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधी बुद्धियोगाला भगवंताकडे नेणारी स्थिर, अनासक्त बुद्धी मानतात: जे प्रेमाने भजतात त्यांना योग्यायोग्य विवेचन करणारी स्पष्ट बुद्धी भगवंत देतात. प्रेम हृदय शुद्ध करते, आणि शुद्ध हृदयाला त्यांच्यापर्यंत पोहोचवणारे ज्ञान दिले जाते.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo sees the divine response to bhakti: the Lord gives buddhi-yoga — not mere philosophy but the yoga of an illumined intelligence that, kindled by love, becomes the direct means of union (yena mām upayānti). Love calls, and the Divine answers by becoming the inner guide.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद भक्तीला दिव्य प्रतिसाद पाहतात: भगवंत बुद्धियोग देतात — केवळ तत्त्वज्ञान नव्हे, तर प्रेमाने प्रज्वलित झालेली प्रदीप्त बुद्धी, जी साक्षात संयोगाचे साधन बनते (येन मामुपयान्ति). प्रेम हाक मारते, आणि दिव्य अंतर्गत मार्गदर्शक बनून उत्तर देते.</p></div></div>
+
+<div class="pagenav"><a href="verse-9.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 9</div></a><a class="next" href="verse-11.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 11</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

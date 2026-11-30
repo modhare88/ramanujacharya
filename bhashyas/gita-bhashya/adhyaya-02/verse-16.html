@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 16 — Rāmānujācārya: “नासतो विद्यते भावो नाभावो विद्यते सतः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 16 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 16</span>
+</div>
+<h1>Verse 16</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">नासतो विद्यते भावो नाभावो विद्यते सतः।<br>उभयोरपि दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः॥१६॥</div>
+  <div class="verse-iast">nāsato vidyate bhāvo nābhāvo vidyate sataḥ.<br>ubhayorapi dṛṣṭo&#x27;ntastvanayostattvadarśibhiḥ..16..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">न असतः विद्यते भावः न अभावः विद्यते सतः।<br>उभयोः अपि दृष्टः अन्तः तु अनयोः तत्त्व दर्शिभिः॥</div><div class="vig-iast">na asataḥ vidyate bhāvaḥ na abhāvaḥ vidyate sataḥ.<br>ubhayoḥ api dṛṣṭaḥ antaḥ tu anayoḥ tattva darśibhiḥ..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of the unreal there is no being; of the real there is no non-being. The truth of both has been seen by the seers of reality.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>असताचा भाव (अस्तित्व) नसतो; सताचा अभाव (नास्तित्व) नसतो. दोहोंचाही निर्णय तत्त्वदर्शींनी पाहिला आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-16.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">असतो देहस्य सद् भावो न विद्यते सतः च आत्मनो न असद् भावः। उभयोः देहा त्मनोः उपलभ्यमानयोः यथोपलब्धि तत्त्वदर्शिभिः अन्तो दृष्टः।<br>निर्णयान्तत्वात् निरूपणस्य निर्णय इह अन्तशब्देन उच्यते। देहस्य अचिद्वस्तुनोः असत्त्वम् एव स्वरूपम् आत्मनः चेतनस्य सत्त्वम् एव स्वरूपम् इति निर्णयो दृष्टः इत्यर्थः।<br>विनाशस्वभावो हि असत्त्वम् अविनाशस्वभावश्च सत्त्वम्। यथा उक्तं भगवता पराशरेणतस्मान्न विज्ञानमृतेऽस्ति किञ्चित् क्वचित्कदाचिद्द्विज वस्तुजातम्। (वि0 पु0 2।12।43)सद्भाव एवं भवतो मयोक्तो ज्ञानं यथा सत्यमसत्यमन्यत् (वि0 पु0 2।12।45)अनाशी परमार्थश्च प्राज्ञैरभ्युपगम्यते। तत्तु नाशि न संदेहो नाशिद्रव्योपपादितम्।। (वि0 पु0 2।14।24)यत्तु कालान्तरेणापि नान्यां संज्ञामुपैति वै। परिणामादिसंभूतां तद्वस्तु नृप तच्च किम्।। (वि0 पु0 2।13।100) इति<br>अत्रापिअन्तवन्त इमे देहाः (गीता 2।18)अविनाशि तु तद्विद्धि (गीता 2।17) इति उच्यते। तदेव सत्त्वासत्त्वव्यपदेशहेतुः इति गम्यते। अत्र तु सत्कार्यवादस्य असङ्गत्वात् न तत्परोऽयं श्लोकः। देहात्मस्वभावाज्ञानमोहितस्य तन्मोहशान्तये हि उभयोः नाशित्वानाशित्वरूपस्वभावविवेक एव वक्तव्यः।<br>स एवगतासूनगतासूंश्च नानुशोचन्ति (गीता 2।11) इति प्रस्तुतः। स एवअविनाशि तु तद्विद्धि (गीता 2।17)अन्तवन्त इमे देहाः (गीता 2।18) इत्यनन्तरम् उपपाद्यते अतो यथोक्त एव अर्थः।<br>आत्मनः तु अविनाशित्वं कथम् उपपद्यते इति अत्र आह</div>
+  <div class="bhashya-iast">asato dehasya sad bhāvo na vidyate sataḥ ca ātmano na asad bhāvaḥ । ubhayoḥ dehā tmanoḥ upalabhyamānayoḥ yathopalabdhi tattvadarśibhiḥ anto dṛṣṭaḥ । nirṇayāntatvāt nirūpaṇasya nirṇaya iha antaśabdena ucyate । dehasya acidvastunoḥ asattvam eva svarūpam ātmanaḥ cetanasya sattvam eva svarūpam iti nirṇayo dṛṣṭaḥ ityarthaḥ । vināśasvabhāvo hi asattvam avināśasvabhāvaśca sattvam । yathā uktaṃ bhagavatā parāśareṇatasmānna vijñānamṛte&#x27;sti kiñcit kvacitkadāciddvija vastujātam । (vi0 pu0 2 । 12 । 43)sadbhāva evaṃ bhavato mayokto jñānaṃ yathā satyamasatyamanyat (vi0 pu0 2 । 12 । 45)anāśī paramārthaśca prājñairabhyupagamyate । tattu nāśi na saṃdeho nāśidravyopapāditam । । (vi0 pu0 2 । 14 । 24)yattu kālāntareṇāpi nānyāṃ saṃjñāmupaiti vai । pariṇāmādisaṃbhūtāṃ tadvastu nṛpa tacca kim । । (vi0 pu0 2 । 13 । 100) iti atrāpiantavanta ime dehāḥ (gītā 2 । 18)avināśi tu tadviddhi (gītā 2 । 17) iti ucyate । tadeva sattvāsattvavyapadeśahetuḥ iti gamyate । atra tu satkāryavādasya asaṅgatvāt na tatparo&#x27;yaṃ ślokaḥ । dehātmasvabhāvājñānamohitasya tanmohaśāntaye hi ubhayoḥ nāśitvānāśitvarūpasvabhāvaviveka eva vaktavyaḥ । sa evagatāsūnagatāsūṃśca nānuśocanti (gītā 2 । 11) iti prastutaḥ । sa evaavināśi tu tadviddhi (gītā 2 । 17)antavanta ime dehāḥ (gītā 2 । 18) ityanantaram upapādyate ato yathokta eva arthaḥ । ātmanaḥ tu avināśitvaṃ katham upapadyate iti atra āha</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of the unreal - the body - there is no real being; and of the real - the self - there is no unreal being. Of the two - the body and the self - as they are perceived, the seers of reality have seen the conclusion (anta). Since inquiry terminates in a settled decision, decision (nirnaya) is here expressed by the word anta. The meaning: the decision has been seen that unreality alone is the nature of the body, the insentient thing, and reality alone is the nature of the self, the sentient one. For unreality (asattva) means having destruction as its nature, and reality (sattva) means having non-destruction as its nature. As the Lord Parashara has said: Therefore, O twice-born, apart from knowledge there is not the slightest thing anywhere at any time among the multitude of objects (Vishnu Purana 2.12.43); Existence alone, as I have told you, is knowledge; what is true, all else is untrue (2.12.45); The imperishable alone is accepted by the wise as the ultimate real; that which is produced from perishable substance is perishable, no doubt (2.14.24); But that which at no later time takes on another designation born of transformation and the like - what is that thing, O king? (2.13.100). Here too it is said: These bodies have an end (Gita 2.18); Know that to be imperishable (Gita 2.17). It is understood that this very perishability and imperishability is the ground for the designation of reality and unreality. But here, since satkaryavada is irrelevant, this verse is not concerned with it; for one deluded by ignorance of the nature of body and self, to quell that delusion, only the discrimination of the two natures - perishability and imperishability - needs to be stated. This same topic was introduced in the wise grieve neither for the dead nor for the living (2.11), and this same is established immediately after in know that to be imperishable (2.17) and these bodies have an end (2.18); hence the meaning is exactly as stated. How the self&#x27;s imperishability is established - he now states:</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>असत् - देह - याचा सद्भाव (खरे अस्तित्व) नसतो; आणि सत् - आत्मा - याचा असद्भाव नसतो. दोहोंचा - देह आणि आत्मा - जसे ते उपलब्ध होतात तसे तत्त्वदर्शींनी अन्त (निर्णय) पाहिला आहे. निरूपणाचा शेवट निर्णयात होत असल्याने, येथे अन्त शब्दाने निर्णय म्हटला आहे. अर्थ असा: देह या अचेतन वस्तूचे असत्त्वच स्वरूप आहे आणि आत्मा या चेतनाचे सत्त्वच स्वरूप आहे, असा निर्णय पाहिला गेला आहे. कारण असत्त्व म्हणजे विनाश हा स्वभाव असणे, आणि सत्त्व म्हणजे अविनाश हा स्वभाव असणे. जसे भगवान पराशरांनी म्हटले आहे: म्हणून हे द्विजा, विज्ञानावाचून क्वचित् कदाचित् वस्तुजातात किंचित्ही नाही (विष्णुपुराण 2.12.43); सद्भावच, जसा मी तुला सांगितला, ज्ञान आहे; जे सत्य ते, अन्य असत्य (2.12.45); अविनाशीच परमार्थ म्हणून प्राज्ञांकडून मान्य केला जातो; नाशी द्रव्यापासून उत्पन्न झालेले ते नाशीच, यात संशय नाही (2.14.24); पण जे काळान्तरानेही परिणामादींपासून उत्पन्न झालेली अन्य संज्ञा धारण करत नाही - ते वस्तु कोणते, हे राजा? (2.13.100). येथेही म्हटले आहे: हे देह अन्तवाले आहेत (गीता 2.18); ते अविनाशी म्हणून जाण (गीता 2.17). सत्-असत् या संज्ञांचे हेच कारण आहे असे समजते. पण येथे सत्कार्यवाद अप्रस्तुत असल्याने हा श्लोक त्याविषयी नाही; देह-आत्मस्वभावाच्या अज्ञानाने मोहित झालेल्याचा तो मोह शमवण्यासाठी दोहोंच्या नाशित्व-अनाशित्व रूप स्वभावांचा विवेकच सांगितला पाहिजे. हाच विषय गतासून् अगतासूंश्च नानुशोचन्ति (गीता 2.11) यात मांडला होता, आणि हाच लगेच पुढे अविनाशि तु तद्विद्धि (2.17) आणि अन्तवन्त इमे देहाः (2.18) यांत सिद्ध केला जातो; म्हणून अर्थ यथोक्तच आहे. आत्म्याचे अविनाशित्व कसे सिद्ध होते - ते येथे सांगतात:</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्त</span>
+    <span class="word-iast">anta</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: अन्तो दृष्टः</div>
+  <p class="word-meaning lang-en">conclusion; here, the settled decision (nirnaya) at which inquiry terminates</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शेवट; येथे विचाराचा शेवट होणारा निश्चित निर्णय</p>
+  <div class="word-usage">
+    <div class="deva">निर्णयान्तत्वात् निरूपणस्य निर्णय इह अन्तशब्देन उच्यते।</div>
+    <div class="usage-iast">nirṇayāntatvāt nirūpaṇasya nirṇaya iha antaśabdena ucyate.</div>
+    <div class="usage-meaning lang-en">Since inquiry ends in decision, decision is here expressed by the word anta.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निरूपणाचा शेवट निर्णयात होत असल्याने, येथे अन्त शब्दाने निर्णय म्हटला आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विनाशस्वभाव</span>
+    <span class="word-iast">vināśasvabhāva</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular (tatpurusha)</span></div>
+  <div class="word-form">In this verse: विनाशस्वभावो हि असत्त्वम्</div>
+  <p class="word-meaning lang-en">having destruction as one&#x27;s nature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विनाश हा ज्याचा स्वभाव आहे असा</p>
+  <div class="word-usage">
+    <div class="deva">विनाशस्वभावो हि असत्त्वम् अविनाशस्वभावश्च सत्त्वम्।</div>
+    <div class="usage-iast">vināśasvabhāvo hi asattvam avināśasvabhāvaśca sattvam.</div>
+    <div class="usage-meaning lang-en">Unreality is indeed having destruction as nature, and reality is having non-destruction as nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असत्त्व म्हणजे विनाश हा स्वभाव असणे, आणि सत्त्व म्हणजे अविनाश हा स्वभाव असणे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्कार्यवाद</span>
+    <span class="word-iast">satkāryavāda</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, genitive singular</span></div>
+  <div class="word-form">In this verse: सत्कार्यवादस्य असङ्गत्वात्</div>
+  <p class="word-meaning lang-en">the Samkhya doctrine that the effect pre-exists in the cause</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कार्य कारणातच सत् असते हा सांख्य सिद्धान्त</p>
+  <div class="word-usage">
+    <div class="deva">अत्र तु सत्कार्यवादस्य असङ्गत्वात् न तत्परोऽयं श्लोकः।</div>
+    <div class="usage-iast">atra tu satkāryavādasya asaṅgatvāt na tatparo&#x27;yaṃ ślokaḥ.</div>
+    <div class="usage-meaning lang-en">But here, since satkaryavada is irrelevant, this verse is not concerned with it.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण येथे सत्कार्यवाद अप्रस्तुत असल्याने हा श्लोक त्याविषयी नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्त्वदर्शिन्</span>
+    <span class="word-iast">tattvadarśin</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental plural</span></div>
+  <div class="word-form">In this verse: तत्त्वदर्शिभिः</div>
+  <p class="word-meaning lang-en">a seer of reality, one who has seen the truth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्वदर्शी, सत्य पाहिलेला</p>
+  <div class="word-usage">
+    <div class="deva">उभयोः तत्त्वदर्शिभिः अन्तो दृष्टः।</div>
+    <div class="usage-iast">ubhayoḥ tattvadarśibhiḥ anto dṛṣṭaḥ.</div>
+    <div class="usage-meaning lang-en">Of the two, the conclusion has been seen by the seers of reality.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोहोंचा निर्णय तत्त्वदर्शींनी पाहिला आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Ramanuja pointedly refuses to read 2.16 as Samkhya satkaryavada metaphysics (the effect pre-existing in the cause); for him sat and asat here mean the imperishable self and the perishable body, and the verse&#x27;s purpose is soteriological - to cure Arjuna&#x27;s delusion by discriminating the two natures. His characteristic appeal to the Vishnu Purana (Parashara) as the authoritative gloss on the Gita is also on display.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज 2.16 चा अर्थ सांख्यांच्या सत्कार्यवादाच्या तत्त्वज्ञानाप्रमाणे करण्यास स्पष्ट नकार देतात; त्यांच्यासाठी येथे सत् आणि असत् म्हणजे अविनाशी आत्मा आणि विनाशी देह, आणि श्लोकाचा उद्देश मोक्षपर आहे - दोन्ही स्वभावांचा विवेक करून अर्जुनाचा मोह दूर करणे. गीतेवरील प्रामाणिक भाष्य म्हणून विष्णुपुराणाचा (पराशरांचा) त्यांचा वैशिष्ट्यपूर्ण आधारही येथे दिसतो.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">negative particle</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">नास्ति भयं ज्ञाने।</div>
+    <div class="usage-iast">nāsti bhayaṁ jñāne.</div>
+    <div class="usage-meaning lang-en">There is no fear in knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानात भय नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असतः</span>
+    <span class="word-iast">asataḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, genitive singular (from असत्)</span></div>
+  
+  <p class="word-meaning lang-en">of the unreal, of the non-existent</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असताचा</p>
+  <div class="word-usage">
+    <div class="deva">असतो नित्यत्वं नास्ति।</div>
+    <div class="usage-iast">asato nityatvaṁ nāsti.</div>
+    <div class="usage-meaning lang-en">The unreal has no permanence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असताला नित्यता नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्</span>
+    <span class="word-iast">vid</span>
+  </div>
+  <div><span class="word-grammar">verb, root √विद् (to be, exist), present 3rd person singular (ātmanepada)</span></div>
+  <div class="word-form">In this verse: विद्यते</div>
+  <p class="word-meaning lang-en">exists, is</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं सर्वदा विद्यते।</div>
+    <div class="usage-iast">satyaṁ sarvadā vidyate.</div>
+    <div class="usage-meaning lang-en">Truth always exists.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य नेहमी असते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भावः</span>
+    <span class="word-iast">bhāvaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">being, existence, becoming</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भाव, अस्तित्व</p>
+  <div class="word-usage">
+    <div class="deva">सर्वस्य भावः क्षणिकः।</div>
+    <div class="usage-iast">sarvasya bhāvaḥ kṣaṇikaḥ.</div>
+    <div class="usage-meaning lang-en">The existence of all things is momentary.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांचे अस्तित्व क्षणिक आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अभावः</span>
+    <span class="word-iast">abhāvaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">non-being, non-existence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभाव, नास्तित्व</p>
+  <div class="word-usage">
+    <div class="deva">सतः अभावो न विद्यते।</div>
+    <div class="usage-iast">sataḥ abhāvo na vidyate.</div>
+    <div class="usage-meaning lang-en">The real has no non-existence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सताचा अभाव नसतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सतः</span>
+    <span class="word-iast">sataḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, genitive singular (from सत्)</span></div>
+  
+  <p class="word-meaning lang-en">of the real, of the existent</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सताचा</p>
+  <div class="word-usage">
+    <div class="deva">सतः ज्ञानं मोक्षदं भवति।</div>
+    <div class="usage-iast">sataḥ jñānaṁ mokṣadaṁ bhavati.</div>
+    <div class="usage-meaning lang-en">Knowledge of the real gives liberation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सताचे ज्ञान मोक्ष देणारे असते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उभय</span>
+    <span class="word-iast">ubhaya</span>
+  </div>
+  <div><span class="word-grammar">pronoun/adjective, genitive/locative dual</span></div>
+  <div class="word-form">In this verse: उभयोः</div>
+  <p class="word-meaning lang-en">of both</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोघांचे</p>
+  <div class="word-usage">
+    <div class="deva">उभयोः पक्षयोः शान्तिः अस्तु।</div>
+    <div class="usage-iast">ubhayoḥ pakṣayoḥ śāntiḥ astu.</div>
+    <div class="usage-meaning lang-en">Let there be peace between both sides.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोन्ही पक्षांमध्ये शांती असो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">also, even</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुद्धा, देखील</p>
+  <div class="word-usage">
+    <div class="deva">मूर्खोऽपि ज्ञानेन शुध्यति।</div>
+    <div class="usage-iast">mūrkho &#x27;pi jñānena śudhyati.</div>
+    <div class="usage-meaning lang-en">Even a fool is purified by knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूर्खसुद्धा ज्ञानाने शुद्ध होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दृश्</span>
+    <span class="word-iast">dṛś</span>
+  </div>
+  <div><span class="word-grammar">past participle of √दृश् (to see), masculine nominative singular</span></div>
+  <div class="word-form">In this verse: दृष्टः</div>
+  <p class="word-meaning lang-en">seen</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहिलेला</p>
+  <div class="word-usage">
+    <div class="deva">मया दृष्टः स मार्गः।</div>
+    <div class="usage-iast">mayā dṛṣṭaḥ sa mārgaḥ.</div>
+    <div class="usage-meaning lang-en">That path was seen by me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मार्ग मी पाहिला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तः</span>
+    <span class="word-iast">antaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">conclusion, end, decisive truth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्णय, निष्कर्ष</p>
+  <div class="word-usage">
+    <div class="deva">शास्त्रस्यान्तः सत्यम्।</div>
+    <div class="usage-iast">śāstrasyāntaḥ satyam.</div>
+    <div class="usage-meaning lang-en">The conclusion of scripture is truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शास्त्राचा निष्कर्ष सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (adversative)</span></div>
+  
+  <p class="word-meaning lang-en">but, on the other hand</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण, तर</p>
+  <div class="word-usage">
+    <div class="deva">स धनी तु न सुखी।</div>
+    <div class="usage-iast">sa dhanī tu na sukhī.</div>
+    <div class="usage-meaning lang-en">He is rich but not happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो श्रीमंत आहे पण सुखी नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इदम्</span>
+    <span class="word-iast">idam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, genitive/locative dual</span></div>
+  <div class="word-form">In this verse: अनयोः</div>
+  <p class="word-meaning lang-en">of these two</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या दोघांचे</p>
+  <div class="word-usage">
+    <div class="deva">अनयोः बालकयोः क्रीडा।</div>
+    <div class="usage-iast">anayoḥ bālakayoḥ krīḍā.</div>
+    <div class="usage-meaning lang-en">The play of these two boys.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या दोन मुलांचा खेळ.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्त्वदर्शिभिः</span>
+    <span class="word-iast">tattvadarśibhiḥ</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, instrumental plural</span></div>
+  
+  <p class="word-meaning lang-en">by the seers of truth/reality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्वदर्शींनी</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वदर्शिभिः प्रोक्तं वाक्यं मान्यम्।</div>
+    <div class="usage-iast">tattvadarśibhiḥ proktaṁ vākyaṁ mānyam.</div>
+    <div class="usage-meaning lang-en">The word spoken by seers of truth is authoritative.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्वदर्शींनी सांगितलेले वचन प्रमाण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्त्व</span>
+    <span class="word-iast">tattva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter</span></div>
+  
+  <p class="word-meaning lang-en">reality, truth, essence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वं ज्ञात्वा मुक्तो भव।</div>
+    <div class="usage-iast">tattvaṁ jñātvā mukto bhava.</div>
+    <div class="usage-meaning lang-en">Knowing the truth, become free.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्व जाणून मुक्त हो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दर्शिन्</span>
+    <span class="word-iast">darśin</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental plural</span></div>
+  <div class="word-form">In this verse: दर्शिभिः</div>
+  <p class="word-meaning lang-en">by the seers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>द्रष्ट्यांनी</p>
+  <div class="word-usage">
+    <div class="deva">तत्त्वदर्शिभिः सत्यं दृष्टम्।</div>
+    <div class="usage-iast">tattvadarśibhiḥ satyaṁ dṛṣṭam.</div>
+    <div class="usage-meaning lang-en">The truth was seen by the seers of reality.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्वदर्शींनी सत्य पाहिले.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the Gītā&#x27;s law of being: the unreal never comes into existence, the real never goes out of it. Your body, your grief, your enemy&#x27;s body — all belong to the असत् that appears and vanishes; you belong to the सत् that neither appears nor vanishes. All spiritual discrimination is the steady application of this one test: does this endure, or does it pass?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा गीतेचा सत्तेचा नियम आहे: असत् कधीही अस्तित्वात येत नाही, सत् कधीही त्यातून जात नाही. तुझा देह, तुझा शोक, तुझ्या शत्रूचा देह — सर्व त्या असताचे आहेत जे दिसते आणि नाहीसे होते; तू त्या सताचा आहेस जे दिसत नाही आणि नाहीसे होत नाही. सर्व आध्यात्मिक विवेक म्हणजे या एकाच कसोटीचा स्थिर वापर: हे टिकते की निघून जाते?</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta reads the verse through recognition: the unreal has no being because it is only the play of consciousness appearing as other; the real never ceases because consciousness never ceases. The तत्त्वदर्शिन् is one who has seen that seer, seeing, and seen are one light.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त श्लोक प्रत्यभिज्ञेतून वाचतात: असताला सत्ता नाही कारण ते चैतन्याचाच अन्यरूपाने भासणारा खेळ आहे; सत् कधीही नष्ट होत नाही कारण चैतन्य कधीही नष्ट होत नाही. तत्त्वदर्शी तो, ज्याने पाहिले की द्रष्टा, दर्शन आणि दृश्य एकच प्रकाश आहेत.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi took this as the metaphysical bedrock of satyāgraha: truth (सत्) is, untruth is not — therefore truth must prevail. What has no being cannot ultimately injure what is; the satyāgrahī stakes his life on this verse&#x27;s logic.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधींनी याला सत्याग्रहाचा तात्त्विक पाया मानले: सत्य (सत्) आहे, असत्य नाही — म्हणून सत्याचाच विजय होणार. ज्याला सत्ता नाही ते जे आहे त्याला शेवटी इजा करू शकत नाही; सत्याग्रही या श्लोकाच्या तर्कावर आपले प्राण पणाला लावतो.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda cites this as the Gītā&#x27;s statement of the law of conservation of being: the soul (सत्) can never become nothing, and matter (असत्) can never become spirit. The seers of truth see both as eternally distinct energies of the Lord.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद याला सत्तेच्या अक्षय्यतेच्या नियमाचे गीतावचन मानतात: आत्मा (सत्) कधीही शून्य होऊ शकत नाही, आणि जड (असत्) कधीही चैतन्य होऊ शकत नाही. तत्त्वदर्शी दोन्हींना भगवंताच्या शाश्वत भिन्न शक्ती म्हणून पाहतात.</p></div></div>
+
+<div class="pagenav"><a href="verse-15.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 15</div></a><a class="next" href="verse-17.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 17</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

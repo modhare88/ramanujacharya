@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Karma Yoga 14 — Rāmānujācārya: “अन्नाद्भवन्ति भूतानि पर्जन्यादन्नसम्भवः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 3 — Karma Yoga 14 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Karma Yoga</a><span>&rsaquo;</span><span class="here">Verse 14</span>
+</div>
+<h1>Verse 14</h1>
+<p class="meta">Adhyāya 3 — Karma Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — तृतीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">अन्नाद्भवन्ति भूतानि पर्जन्यादन्नसम्भवः।<br>यज्ञाद्भवति पर्जन्यो यज्ञः कर्मसमुद्भवः॥१४॥</div>
+  <div class="verse-iast">annād bhavanti bhūtāni parjanyād annasambhavaḥ.<br>yajñād bhavati parjanyo yajñaḥ karmasamudbhavaḥ..14..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अन्नात् भवन्ति भूतानि पर्जन्यात् अन्नसम्भवः।<br>यज्ञात् भवति पर्जन्यः यज्ञः कर्मसमुद्भवः॥</div><div class="vig-iast">annāt bhavanti bhūtāni parjanyāt annasambhavaḥ.<br>yajñāt bhavati parjanyaḥ yajñaḥ karmasamudbhavaḥ..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>From food beings come into being; from rain comes the production of food; from yajña comes rain; and yajña is born of action.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अन्नापासून प्राणी उत्पन्न होतात; पर्जन्यापासून अन्नाची उत्पत्ती होते; यज्ञापासून पर्जन्य होतो आणि यज्ञ कर्मापासून उत्पन्न होतो.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-03/verse-14.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">अन्नात् सर्वाणि भूतानि भवन्ति पर्जन्याद् अन्नसंभवः इति सर्वलोकसाक्षिकम्। यज्ञात् पर्जन्यो भवति इति च शास्त्रेण अवगम्यते अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते। आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः।। (मनु0 3।76) इत्यादिना। यज्ञः च द्रव्यार्जनादिकर्तृपुरुषव्यापाररूपकर्मसमुद्भवः।</div>
+  <div class="bhashya-iast">annāt sarvāṇi bhūtāni bhavanti parjanyād annasaṃbhavaḥ iti sarvalokasākṣikam । yajñāt parjanyo bhavati iti ca śāstreṇa avagamyate agnau prāstāhutiḥ samyagādityamupatiṣṭhate । ādityājjāyate vṛṣṭirvṛṣṭerannaṃ tataḥ prajāḥ । । (manu0 3 । 76) ityādinā । yajñaḥ ca dravyārjanādikartṛpuruṣavyāpārarūpakarmasamudbhavaḥ ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;From food all beings come into being; from rain comes food&#x27; — this is witnessed by the whole world. &#x27;From sacrifice comes rain&#x27; is known through śāstra — by such (texts) as &#x27;agnau prāstāhutiḥ samyag ādityam upatiṣṭhate; ādityāj jāyate vṛṣṭir vṛṣṭer annaṁ tataḥ prajāḥ&#x27; (Manu 3.76: &#x27;The oblation duly cast into fire reaches the sun; from the sun comes rain, from rain food, and from food creatures&#x27;). And sacrifice arises from karma — action in the form of the activity of the person, such as earning wealth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;अन्नापासून सर्व प्राणी होतात; पर्जन्यापासून अन्नसंभव होतो&#x27; — हे सर्व लोकांना प्रत्यक्ष दिसते. &#x27;यज्ञापासून पर्जन्य होतो&#x27; हे शास्त्राने कळते — &#x27;अग्नौ प्रास्ताहुतिः सम्यगादित्यमुपतिष्ठते। आदित्याज्जायते वृष्टिर्वृष्टेरन्नं ततः प्रजाः॥&#x27; (मनु 3.76 — &#x27;अग्नीत व्यवस्थित टाकलेली आहुती सूर्याला पोहोचते; सूर्यापासून वृष्टी, वृष्टीपासून अन्न, अन्नापासून प्रजा&#x27;) इत्यादींनी. आणि यज्ञ कर्मापासून उत्पन्न होतो — द्रव्यार्जनादी कर्त्या पुरुषाच्या व्यापाररूप कर्मापासून.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वलोकसाक्षिक</span>
+    <span class="word-iast">sarvalokasākṣika</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: सर्वलोकसाक्षिकम्</div>
+  <p class="word-meaning lang-en">witnessed by the whole world, evident to all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वलोकसाक्षिक, सर्वांना प्रत्यक्ष</p>
+  <div class="word-usage">
+    <div class="deva">अन्नात् भूतानि इति सर्वलोकसाक्षिकम्।</div>
+    <div class="usage-iast">annāt bhūtāni iti sarvalokasākṣikam.</div>
+    <div class="usage-meaning lang-en">&#x27;Beings come from food&#x27; is witnessed by all the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;अन्नापासून प्राणी&#x27; हे सर्वलोकसाक्षिक आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रास्ताहुति</span>
+    <span class="word-iast">prāstāhuti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: प्रास्ताहुतिः</div>
+  <p class="word-meaning lang-en">the oblation cast (into fire)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>टाकलेली आहुती</p>
+  <div class="word-usage">
+    <div class="deva">अग्नौ प्रास्ताहुतिः आदित्यम् उपतिष्ठते।</div>
+    <div class="usage-iast">agnau prāstāhutiḥ ādityam upatiṣṭhate.</div>
+    <div class="usage-meaning lang-en">The oblation cast into fire reaches the sun.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नीत टाकलेली आहुती सूर्याला पोहोचते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मसमुद्भव</span>
+    <span class="word-iast">karmasamudbhava</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: कर्मसमुद्भवः</div>
+  <p class="word-meaning lang-en">born of, arising from action</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मसमुद्भव, कर्मापासून उत्पन्न</p>
+  <div class="word-usage">
+    <div class="deva">यज्ञः कर्मसमुद्भवः।</div>
+    <div class="usage-iast">yajñaḥ karmasamudbhavaḥ.</div>
+    <div class="usage-meaning lang-en">Sacrifice arises from action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञ कर्मापासून उत्पन्न होतो.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads the famous &#x27;cosmic cycle&#x27; (anna → bhūta → parjanya → yajña → karma) with a theistic anchor: yajña is effective because it is worship of the Lord who indwells the rite, and he cites Manu to show that śāstra — not speculation — grounds the rain-sacrifice link. The cycle makes karma-yoga cosmically load-bearing, not merely personally purifying.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रसिद्ध &#x27;वैश्विक चक्र&#x27; (अन्न → भूत → पर्जन्य → यज्ञ → कर्म) रामानुज ईश्वरवादी नांगराने वाचतात: यज्ञ प्रभावी आहे कारण तो यज्ञात अंतर्वर्ती भगवंताची उपासनाच आहे; आणि पर्जन्य-यज्ञ संबंध शास्त्रावर (मनुस्मृती) उभा आहे, तर्कावर नव्हे. हे चक्र कर्मयोगाला केवळ व्यक्तिगत शुद्धिकारक नव्हे, तर वैश्विक आधारस्तंभ बनवते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नात्</span>
+    <span class="word-iast">annāt</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, ablative singular</span></div>
+  
+  <p class="word-meaning lang-en">from food</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नापासून</p>
+  <div class="word-usage">
+    <div class="deva">अन्नात् प्राणाः।</div>
+    <div class="usage-iast">annāt prāṇāḥ.</div>
+    <div class="usage-meaning lang-en">From food come the vital breaths.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नापासून प्राण येतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवन्ति</span>
+    <span class="word-iast">bhavanti</span>
+  </div>
+  <div><span class="word-grammar">verb, √भू, present 3rd person plural</span></div>
+  
+  <p class="word-meaning lang-en">come into being, are born</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्पन्न होतात</p>
+  <div class="word-usage">
+    <div class="deva">वृक्षाः बीजात् भवन्ति।</div>
+    <div class="usage-iast">vṛkṣāḥ bījāt bhavanti.</div>
+    <div class="usage-meaning lang-en">Trees come from seed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाडे बियाण्यापासून येतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूत</span>
+    <span class="word-iast">bhūta</span>
+  </div>
+  <div><span class="word-grammar">noun (past participle of √भू), neuter nominative plural</span></div>
+  <div class="word-form">In this verse: भूतानि</div>
+  <p class="word-meaning lang-en">beings, creatures</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूते, प्राणी</p>
+  <div class="word-usage">
+    <div class="deva">सर्वाणि भूतानि अन्नम् इच्छन्ति।</div>
+    <div class="usage-iast">sarvāṇi bhūtāni annam icchanti.</div>
+    <div class="usage-meaning lang-en">All beings desire food.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व प्राणी अन्नाची इच्छा करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पर्जन्यात्</span>
+    <span class="word-iast">parjanyāt</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, ablative singular</span></div>
+  
+  <p class="word-meaning lang-en">from rain, from the rain-cloud</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पर्जन्यापासून</p>
+  <div class="word-usage">
+    <div class="deva">पर्जन्यात् सस्यं वर्धते।</div>
+    <div class="usage-iast">parjanyāt sasyaṁ vardhate.</div>
+    <div class="usage-meaning lang-en">From rain the crop grows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पावसाने पीक वाढते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नसम्भवः</span>
+    <span class="word-iast">annasambhavaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the production/origin of food</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नाची उत्पत्ती</p>
+  <div class="word-usage">
+    <div class="deva">अन्नसम्भवो मेघात्।</div>
+    <div class="usage-iast">annasambhavo meghāt.</div>
+    <div class="usage-meaning lang-en">The origin of food is from the cloud.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नाची उत्पत्ती मेघापासून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यज्ञात्</span>
+    <span class="word-iast">yajñāt</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, ablative singular</span></div>
+  
+  <p class="word-meaning lang-en">from sacrifice</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञापासून</p>
+  <div class="word-usage">
+    <div class="deva">यज्ञाद् वृष्टिर्भवति।</div>
+    <div class="usage-iast">yajñād vṛṣṭir bhavati.</div>
+    <div class="usage-meaning lang-en">From sacrifice comes rain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञापासून वृष्टी होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भू</span>
+    <span class="word-iast">bhū</span>
+  </div>
+  <div><span class="word-grammar">verb, root √भू (to be, become), present, 3rd person singular</span></div>
+  <div class="word-form">In this verse: भवति</div>
+  <p class="word-meaning lang-en">becomes, comes into being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होते</p>
+  <div class="word-usage">
+    <div class="deva">बीजात् वृक्षः भवति।</div>
+    <div class="usage-iast">bījāt vṛkṣaḥ bhavati.</div>
+    <div class="usage-meaning lang-en">From a seed a tree comes into being.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बियापासून झाड होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पर्जन्य</span>
+    <span class="word-iast">parjanya</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: पर्जन्यः</div>
+  <p class="word-meaning lang-en">rain, rain-cloud</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाऊस, मेघ</p>
+  <div class="word-usage">
+    <div class="deva">पर्जन्यः क्षेत्रं तर्पयति।</div>
+    <div class="usage-iast">parjanyaḥ kṣetraṁ tarpayati.</div>
+    <div class="usage-meaning lang-en">The rain waters the field.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाऊस शेताला पाणी देतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यज्ञ</span>
+    <span class="word-iast">yajña</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: यज्ञः</div>
+  <p class="word-meaning lang-en">sacrifice</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञ</p>
+  <div class="word-usage">
+    <div class="deva">यज्ञः देवतान् प्रीणयति।</div>
+    <div class="usage-iast">yajñaḥ devatān prīṇayati.</div>
+    <div class="usage-meaning lang-en">Sacrifice pleases the deities.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञ देवतांना संतुष्ट करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मसमुद्भवः</span>
+    <span class="word-iast">karmasamudbhavaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular (कर्मन्-समुद्भव)</span></div>
+  
+  <p class="word-meaning lang-en">born of action, originating in work</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मापासून उत्पन्न</p>
+  <div class="word-usage">
+    <div class="deva">यज्ञः कर्मसमुद्भवः।</div>
+    <div class="usage-iast">yajñaḥ karmasamudbhavaḥ.</div>
+    <div class="usage-meaning lang-en">Sacrifice is born of action.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यज्ञ कर्मापासून उत्पन्न होतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The great chain of interdependence: food makes beings, rain makes food, sacrifice makes rain, action makes sacrifice. Nothing stands alone — the cosmos is one living wheel, and human action is a load-bearing spoke. Your work matters cosmically.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>परस्परावलंबनाची महाशृंखला: अन्न प्राणी घडवते, पर्जन्य अन्न घडवतो, यज्ञ पर्जन्य घडवतो, कर्म यज्ञ घडवतो. काहीही एकटे उभे नाही — विश्व एक जिवंत चक्र आहे आणि मानवी कर्म हा भार वाहणारा आरा आहे. तुमचे कार्य वैश्विकदृष्ट्या महत्त्वाचे आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak marvels at this verse&#x27;s statement of a natural and social law: human action sustains the rains of prosperity, and the rains sustain life. The Gītā here teaches ecology and economics together — the wheel turns only when man does his part.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक या श्लोकातील नैसर्गिक आणि सामाजिक नियमाच्या विधानाने चकित होतात: मानवी कर्म समृद्धीचा पाऊस टिकवते आणि पाऊस जीवन टिकवतो. गीता इथे पर्यावरणशास्त्र आणि अर्थशास्त्र एकत्र शिकवते — मानवाने आपली भूमिका पार पाडली तरच चक्र फिरते.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo sees the chain as proof that the material and spiritual worlds interpenetrate: karma is the axle on which both turn. Action is not alien to spirit — it is the point where the divine order touches the earth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद या शृंखलेला भौतिक आणि आध्यात्मिक जग परस्परांत मिसळल्याचा पुरावा मानतात: कर्म हा दोन्ही फिरतात तो कणा आहे. कर्म आत्म्याला परके नाही — ते दिव्य व्यवस्था पृथ्वीला स्पर्श करते ते बिंदू आहे.</p></div></div><div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads the cycle as the Lord&#x27;s own ordinance: man&#x27;s action is his appointed link in the divine chain. To act rightly is to take one&#x27;s place in God&#x27;s economy; to refuse is to break the chain.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज या चक्राला भगवंतांचेच विधान मानतात: दिव्य शृंखलेतील मानवाचे कर्म हे त्याचे नेमलेले दुवे आहे. योग्य कर्म करणे म्हणजे देवाच्या व्यवस्थेत आपली जागा घेणे; नकार देणे म्हणजे शृंखला तोडणे.</p></div></div>
+
+<div class="pagenav"><a href="verse-13.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 13</div></a><a class="next" href="verse-15.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 15</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

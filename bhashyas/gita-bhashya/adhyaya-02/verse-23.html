@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 23 — Rāmānujācārya: “नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 23 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 23</span>
+</div>
+<h1>Verse 23</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः।<br>न चैनं क्लेदयन्त्यापो न शोषयति मारुतः॥२३॥</div>
+  <div class="verse-iast">nainaṁ chindanti śastrāṇi nainaṁ dahati pāvakaḥ.<br>na cainaṁ kledayantyāpo na śoṣayati mārutaḥ..23..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">न एनम् छिन्दन्ति शस्त्राणि न एनम् दहति पावकः।<br>न च एनम् क्लेदयन्ति आपः न शोषयति मारुतः॥</div><div class="vig-iast">na enam chindanti śastrāṇi na enam dahati pāvakaḥ.<br>na ca enam kledayanti āpaḥ na śoṣayati mārutaḥ..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Weapons do not cut this Self; fire does not burn it; water does not wet it; wind does not dry it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शस्त्रे याला (आत्म्याला) कापत नाहीत; अग्नी याला जाळत नाही; पाणी याला भिजवत नाही; वारा याला सुकवत नाही.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-23.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">शस्त्राग्न्यम्बुवायवः छेदनदहनक्लेदनशोषणानि आत्मानं प्रति कर्तुं न शक्नुवन्ति। सर्वगतत्वाद् आत्मनः सर्वतत्त्वव्यापकस्वभावतया सर्वेभ्यः तत्त्वेभ्यः सूक्ष्मत्वात् अस्य तैः व्याप्त्यनर्हत्वाद् व्याप्यकर्तव्यत्वात् च छेदनदहनक्लेदनशोषणानाम्। अत आत्मा नित्यः स्थाणुः अचलः अयं सनातनः स्थिरस्वभावः अप्रकम्प्यः पुरातनः च।</div>
+  <div class="bhashya-iast">śastrāgnyambuvāyavaḥ chedanadahanakledanaśoṣaṇāni ātmānaṃ prati kartuṃ na śaknuvanti । sarvagatatvād ātmanaḥ sarvatattvavyāpakasvabhāvatayā sarvebhyaḥ tattvebhyaḥ sūkṣmatvāt asya taiḥ vyāptyanarhatvād vyāpyakartavyatvāt ca chedanadahanakledanaśoṣaṇānām । ata ātmā nityaḥ sthāṇuḥ acalaḥ ayaṃ sanātanaḥ sthirasvabhāvaḥ aprakampyaḥ purātanaḥ ca ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Weapons, fire, water and wind cannot perform cutting, burning, wetting and drying upon the self. For the self is all-pervading — by its nature pervading all the tattvas (real principles) — and, being subtler than all the tattvas, it is not fit to be pervaded by them, nor is it the kind of thing upon which pervasion (by these agents) could be effected, as regards cutting, burning, wetting and drying. Therefore the self is eternal, stable, immovable, ancient, of fixed nature, unshakable and primeval.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शस्त्र, अग्नी, पाणी आणि वारा आत्म्यावर छेदन, दहन, क्लेदन आणि शोषण करू शकत नाहीत. कारण आत्मा सर्वगत आहे — सर्व तत्त्वांना (वास्तव पदार्थांना) व्यापणारा त्याचा स्वभाव आहे — आणि सर्व तत्त्वांहून सूक्ष्म असल्यामुळे त्यांना त्याचा व्याप करणे योग्य नाही, तसेच छेदन-दहन-क्लेदन-शोषण यांच्या दृष्टीने तो व्याप्यही होऊ शकत नाही. म्हणून आत्मा नित्य, स्थाणू (स्थिर), अचल, सनातन, स्थिरस्वभाव, अप्रकंप्य (हलवता न येणारा) आणि पुरातन आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वगत</span>
+    <span class="word-iast">sarvagatatvāt</span>
+  </div>
+  <div><span class="word-grammar">adjective (-tva abstract), neuter, ablative singular — &#x27;because of all-pervasiveness&#x27;</span></div>
+  <div class="word-form">In this verse: सर्वगतत्वात्</div>
+  <p class="word-meaning lang-en">all-pervading; all-pervasiveness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वगत; सर्वव्यापकता</p>
+  <div class="word-usage">
+    <div class="deva">सर्वगतत्वाद् आत्मनः</div>
+    <div class="usage-iast">sarvagatatvād ātmanaḥ</div>
+    <div class="usage-meaning lang-en">because of the all-pervasiveness of the self</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याच्या सर्वव्यापकतेमुळे</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्त्व</span>
+    <span class="word-iast">tattvebhyaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, ablative plural</span></div>
+  <div class="word-form">In this verse: तत्त्वेभ्यः</div>
+  <p class="word-meaning lang-en">real principles, categories of reality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तत्त्वे, वास्तव पदार्थ</p>
+  <div class="word-usage">
+    <div class="deva">सर्वेभ्यः तत्त्वेभ्यः सूक्ष्मत्वात्</div>
+    <div class="usage-iast">sarvebhyaḥ tattvebhyaḥ sūkṣmatvāt</div>
+    <div class="usage-meaning lang-en">because of being subtler than all the tattvas</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व तत्त्वांहून सूक्ष्म असल्यामुळे</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सूक्ष्म</span>
+    <span class="word-iast">sūkṣmatvāt</span>
+  </div>
+  <div><span class="word-grammar">adjective (-tva abstract), neuter, ablative singular — &#x27;because of subtlety&#x27;</span></div>
+  <div class="word-form">In this verse: सूक्ष्मत्वात्</div>
+  <p class="word-meaning lang-en">subtle; subtlety</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूक्ष्म; सूक्ष्मता</p>
+  <div class="word-usage">
+    <div class="deva">सर्वेभ्यः तत्त्वेभ्यः सूक्ष्मत्वाद् अस्य तैः व्याप्त्यनर्हत्वात्</div>
+    <div class="usage-iast">sarvebhyaḥ tattvebhyaḥ sūkṣmatvād asya taiḥ vyāptyanarhatvāt</div>
+    <div class="usage-meaning lang-en">because of its subtlety beyond all tattvas, it is unfit to be pervaded by them</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व तत्त्वांहून सूक्ष्म असल्यामुळे त्यांना त्याचा व्याप करणे अयोग्य आहे</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थाणु</span>
+    <span class="word-iast">sthāṇuḥ</span>
+  </div>
+  <div><span class="word-grammar">noun/adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: स्थाणुः</div>
+  <p class="word-meaning lang-en">stable, immovable (like a post)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थाणू, अढळ</p>
+  <div class="word-usage">
+    <div class="deva">अत आत्मा नित्यः स्थाणुः अचलः</div>
+    <div class="usage-iast">ata ātmā nityaḥ sthāṇuḥ acalaḥ</div>
+    <div class="usage-meaning lang-en">therefore the self is eternal, stable, immovable</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून आत्मा नित्य, स्थाणू, अचल आहे</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja grounds the self&#x27;s invulnerability in a realist metaphysics: the self is all-pervading and subtler than every tattva — a real, distinct, eternal substance among real principles, not a mere appearance that weapons could touch. The argument turns on the self being a genuine entity whose nature simply excludes being pervaded or cut. His emphasis is on the self&#x27;s reality and distinctness as an eternal substance.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज आत्म्याच्या अभेद्यतेचे मूळ वास्तववादी तत्त्वज्ञानात ठेवतात: आत्मा सर्वगत आहे आणि प्रत्येक तत्त्वाहून सूक्ष्म आहे — वास्तव पदार्थांमध्ये एक वास्तव, भिन्न, नित्य सत्त्व, केवळ शस्त्रांना स्पर्श होऊ शकेल असा भास नव्हे. युक्तिवाद आत्मा हा खरोखर सत्त्व असल्यावर अवलंबून आहे, ज्याच्या स्वभावातच व्याप्य वा छेद्य होणे बसत नाही. त्यांचा भर आत्म्याच्या वास्तवतेवर आणि नित्य सत्त्व म्हणून त्याच्या भिन्नतेवर आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">negative particle</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">न भयं कुरु।</div>
+    <div class="usage-iast">na bhayaṁ kuru.</div>
+    <div class="usage-meaning lang-en">Do not fear.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भिऊ नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतद्</span>
+    <span class="word-iast">etad</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine accusative singular</span></div>
+  <div class="word-form">In this verse: एनम्</div>
+  <p class="word-meaning lang-en">this, him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याला</p>
+  <div class="word-usage">
+    <div class="deva">एनं बालकं रक्ष।</div>
+    <div class="usage-iast">enaṁ bālakaṁ rakṣa.</div>
+    <div class="usage-meaning lang-en">Protect this boy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या मुलाचे रक्षण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">छिन्दन्ति</span>
+    <span class="word-iast">chindanti</span>
+  </div>
+  <div><span class="word-grammar">verb, √छिद्, present 3rd person plural (with न)</span></div>
+  
+  <p class="word-meaning lang-en">they cut (&#x27;do not cut&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते कापतात (कापत नाहीत)</p>
+  <div class="word-usage">
+    <div class="deva">शस्त्राणि आत्मानं न छिन्दन्ति।</div>
+    <div class="usage-iast">śastrāṇi ātmānaṁ na chindanti.</div>
+    <div class="usage-meaning lang-en">Weapons do not cut the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शस्त्रे आत्म्याला कापत नाहीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शस्त्राणि</span>
+    <span class="word-iast">śastrāṇi</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">weapons</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शस्त्रे</p>
+  <div class="word-usage">
+    <div class="deva">शस्त्राणि युद्धे प्रयुज्यन्ते।</div>
+    <div class="usage-iast">śastrāṇi yuddhe prayujyante.</div>
+    <div class="usage-meaning lang-en">Weapons are used in war.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धात शस्त्रे वापरली जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दहति</span>
+    <span class="word-iast">dahati</span>
+  </div>
+  <div><span class="word-grammar">verb, √दह्, present 3rd person singular (with न)</span></div>
+  
+  <p class="word-meaning lang-en">burns (&#x27;does not burn&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाळतो (जाळत नाही)</p>
+  <div class="word-usage">
+    <div class="deva">पावकः काष्ठं दहति।</div>
+    <div class="usage-iast">pāvakaḥ kāṣṭhaṁ dahati.</div>
+    <div class="usage-meaning lang-en">Fire burns wood.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी लाकूड जाळतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पावकः</span>
+    <span class="word-iast">pāvakaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">fire, purifier</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी</p>
+  <div class="word-usage">
+    <div class="deva">पावकः सर्वं भस्म करोति।</div>
+    <div class="usage-iast">pāvakaḥ sarvaṁ bhasma karoti.</div>
+    <div class="usage-meaning lang-en">Fire reduces all to ash.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी सर्वांना भस्म करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (conjunction)</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">गङ्गा यमुना च पवित्रे।</div>
+    <div class="usage-iast">gaṅgā yamunā ca pavitre.</div>
+    <div class="usage-meaning lang-en">The Ganga and Yamuna are holy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंगा आणि यमुना पवित्र आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्लेदयन्ति</span>
+    <span class="word-iast">kledayanti</span>
+  </div>
+  <div><span class="word-grammar">verb, √क्लिद्, present 3rd person plural (with न)</span></div>
+  
+  <p class="word-meaning lang-en">they wet, moisten (&#x27;do not wet&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या भिजवतात (भिजवत नाहीत)</p>
+  <div class="word-usage">
+    <div class="deva">आपः वस्त्रं क्लेदयन्ति।</div>
+    <div class="usage-iast">āpaḥ vastraṁ kledayanti.</div>
+    <div class="usage-meaning lang-en">Waters wet the cloth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाणी वस्त्र भिजवते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अप्</span>
+    <span class="word-iast">ap</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative plural</span></div>
+  <div class="word-form">In this verse: आपः</div>
+  <p class="word-meaning lang-en">waters</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाणी</p>
+  <div class="word-usage">
+    <div class="deva">आपः जीवनं ददति।</div>
+    <div class="usage-iast">āpaḥ jīvanaṁ dadati.</div>
+    <div class="usage-meaning lang-en">The waters give life.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाणी जीवन देते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शुष्</span>
+    <span class="word-iast">śuṣ</span>
+  </div>
+  <div><span class="word-grammar">causative of √शुष् (to dry), present 3rd person singular</span></div>
+  <div class="word-form">In this verse: शोषयति</div>
+  <p class="word-meaning lang-en">dries up</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुकवतो</p>
+  <div class="word-usage">
+    <div class="deva">सूर्यः पङ्कं शोषयति।</div>
+    <div class="usage-iast">sūryaḥ paṅkaṁ śoṣayati.</div>
+    <div class="usage-meaning lang-en">The sun dries up the mud.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्य चिखल सुकवतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मारुतः</span>
+    <span class="word-iast">mārutaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">wind, air</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वारा</p>
+  <div class="word-usage">
+    <div class="deva">मारुतः वृक्षान् कम्पयति।</div>
+    <div class="usage-iast">mārutaḥ vṛkṣān kampayati.</div>
+    <div class="usage-meaning lang-en">The wind shakes the trees.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वारा झाडे हलवतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Four elements, four failures: weapons cannot cut it, fire cannot burn it, water cannot wet it, wind cannot dry it. Each element meets its limit at the Self — because the Self is not made of elements at all. Whatever in you can be cut, burned, drowned, or withered is not you; you are the uncuttable remainder after every subtraction.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चार तत्त्वे, चार अपयश: शस्त्रे त्याला कापू शकत नाहीत, अग्नी जाळू शकत नाही, पाणी भिजवू शकत नाही, वारा सुकवू शकत नाही. प्रत्येक तत्त्व आत्म्यापाशी आपली मर्यादा भेटते — कारण आत्मा तत्त्वांचा बनलेलाच नाही. तुझ्यात जे कापले जाऊ शकते, जाळले जाऊ शकते, बुडवले जाऊ शकते, सुकवले जाऊ शकते ते तू नाहीस; प्रत्येक वजाबाकीनंतर उरणारा न कापता येणारा शेष म्हणजे तू.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak treats the verse as empirical metaphysics: the elements cannot touch what is not elemental. Fire burns only what is combustible — the Self, being no-thing among things, is invulnerable by definition. This is not mysticism but rigorous ontology.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक श्लोकाला अनुभवसिद्ध तत्त्वज्ञान मानतात: तत्त्वे तत्त्वातीताला स्पर्श करू शकत नाहीत. अग्नी फक्त ज्वलनशीलालाच जाळतो — आत्मा वस्तूंमधील अवस्तू असल्याने व्याख्येनेच अभेद्य आहे. हे गूढवाद नव्हे, तर कठोर सत्ताशास्त्र आहे.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda wielded this verse as a sword against fear: &#x27;Weapons cut it not, fire burns it not.&#x27; He urged his listeners to feel the verse in the marrow — to know oneself as the uncuttable, unburnable, undrownable, undryable — and fear would become impossible.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांनी हा श्लोक भयाविरुद्ध तलवार म्हणून वापरला: &#x27;शस्त्रे त्याला कापत नाहीत, अग्नी त्याला जाळत नाही.&#x27; श्रोत्यांना त्यांनी श्लोक मज्जेत जाणवण्यास सांगितले — स्वतःला न कापता येणारा, न जाळता येणारा, न बुडवता येणारा, न सुकवता येणारा म्हणून जाणणे — आणि भय अशक्य होईल.</p></div></div><div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja stresses that the verse describes the jīvātman&#x27;s essential nature as a mode of Brahman: weapons cannot cut it because it is not matter but consciousness. Its invulnerability is not a magical property but what it means to be spirit.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज भर देतात की श्लोक जीवात्म्याच्या ब्रह्माचा प्रकार म्हणून असलेल्या स्वभावाचे वर्णन करतो: शस्त्रे त्याला कापू शकत नाहीत कारण ते जड नव्हे तर चैतन्य आहे. त्याची अभेद्यता ही जादुई गुणधर्म नव्हे, तर चैतन्य असणे म्हणजे काय हेच आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-22.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 22</div></a><a class="next" href="verse-24.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 24</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

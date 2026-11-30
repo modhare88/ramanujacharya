@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 56 — Rāmānujācārya: “दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 56 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 56</span>
+</div>
+<h1>Verse 56</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः।<br>वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते॥५६॥</div>
+  <div class="verse-iast">duḥkheṣvanudvignamanāḥ sukheṣu vigataspṛhaḥ.<br>vītarāgabhayakrodhaḥ sthitadhīrmunirucyate..56..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">दुःखेषु अनुद्विग्न मनाः सुखेषु विगत स्पृहः।<br>वीत राग भय क्रोधः स्थितधीः मुनिः उच्यते॥</div><div class="vig-iast">duḥkheṣu anudvigna manāḥ sukheṣu vigata spṛhaḥ.<br>vīta rāga bhaya krodhaḥ sthitadhīḥ muniḥ ucyate..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>One whose mind is unagitated in sorrows, free from longing in pleasures, with attachment, fear, and anger departed — such a sage of steady intellect is called a muni.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुःखांत ज्याचे मन उद्विग्न होत नाही, सुखांत जो स्पृहारहित आहे, राग, भय आणि क्रोध ज्याचे निघून गेले आहेत — अशा स्थितधी मुनीला मुनी म्हणतात.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-56.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">प्रियविश्लेषादि दुःखनिमित्तेषु उपस्थितेषु अनुद्विग्नमनाः न दुःखी भवति सुखेषु विगतस्पृहः प्रियेषु सन्निहितेषु अपि निःस्पृहः वीतरागभयक्रोधः अनागतेषु स्पृहा रागस्तद्रवितः प्रियविश्लेषाप्रियागमनहेतुदर्शननिमित्तिं दुःखं भयम् तद्रहितः प्रियविश्लेषाप्रियागमनहेतुभूतचेतनान्तरगतो दुःखहेतुः स्वमनोविकारः क्रोधः तद्रहितः एवंभूतो मुनिः आत्ममननशीलः स्थितधीः इति उच्यते।<br>ततः अर्वाचीनदशा प्रोच्यते</div>
+  <div class="bhashya-iast">priyaviśleṣādi duḥkhanimitteṣu upasthiteṣu anudvignamanāḥ na duḥkhī bhavati sukheṣu vigataspṛhaḥ priyeṣu sannihiteṣu api niḥspṛhaḥ vītarāgabhayakrodhaḥ anāgateṣu spṛhā rāgastadravitaḥ priyaviśleṣāpriyāgamanahetudarśananimittiṃ duḥkhaṃ bhayam tadrahitaḥ priyaviśleṣāpriyāgamanahetubhūtacetanāntaragato duḥkhahetuḥ svamanovikāraḥ krodhaḥ tadrahitaḥ evaṃbhūto muniḥ ātmamananaśīlaḥ sthitadhīḥ iti ucyate । tataḥ arvācīnadaśā procyate</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>When causes of suffering such as separation from loved ones present themselves, the unagitated-minded one does not become miserable. Free from longing amid pleasures — even when loved ones are present, he is without craving. With attachment, fear and anger gone: longing for what has not yet come is attachment (rāga); fear is the suffering whose cause is the sight of a cause of separation from the loved or approach of the unloved, accompanied by that longing — free from that. Anger is the agitation of one’s own mind, caused by suffering, directed toward another conscious being who is the cause of separation from the loved or approach of the unloved — free from that. Such a sage (muni) — one devoted to reflection on the self — is called ‘of steady intellect.’ Next, the succeeding (lower) stage is described.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रियवियोगादी दुःखनिमित्ते उपस्थित झाली असता अनुद्विग्नमनस्क दुःखी होत नाही. सुखांत विगतस्पृह — प्रियजन सान्निध्यात असतानाही तो निःस्पृह असतो. वीतरागभयक्रोध: अनागताविषयीची स्पृहा म्हणजे राग; त्या स्पृहेने युक्त असलेली, प्रियवियोग वा अप्रियागमन यांच्या हेतूच्या दर्शनाने होणारी दुःखनिमित्तक व्यथा म्हणजे भय — त्यापासून रहित. प्रियवियोग वा अप्रियागमन यांना कारणीभूत असलेल्या अन्य चेतनाकडे वळलेला, दुःखहेतुक असा स्वतःच्या मनाचा विकार म्हणजे क्रोध — त्यापासून रहित. असा मुनी — आत्ममननशील — ‘स्थितधी’ म्हणून सांगितला जातो. यानंतरची (खालची) अवस्था पुढे सांगितली जाते.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुद्विग्नमनस्</span>
+    <span class="word-iast">anudvignamanas</span>
+  </div>
+  <div><span class="word-grammar">adjective (bahuvrīhi compound), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: अनुद्विग्नमनाः</div>
+  <p class="word-meaning lang-en">one whose mind is unagitated</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे मन उद्विग्न होत नाही असा</p>
+  <div class="word-usage">
+    <div class="deva">दुःखनिमित्तेषु उपस्थितेषु अनुद्विग्नमनाः न दुःखी भवति।</div>
+    <div class="usage-iast">duḥkhanimitteṣu upasthiteṣu anudvignamanāḥ na duḥkhī bhavati.</div>
+    <div class="usage-meaning lang-en">When causes of suffering arise, the unagitated-minded one does not become miserable.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःखनिमित्ते उपस्थित झाली असता अनुद्विग्नमनस्क दुःखी होत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विगतस्पृह</span>
+    <span class="word-iast">vigataspṛha</span>
+  </div>
+  <div><span class="word-grammar">adjective (bahuvrīhi), masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: विगतस्पृहः</div>
+  <p class="word-meaning lang-en">free from longing, without craving</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विगतस्पृह, स्पृहारहित</p>
+  <div class="word-usage">
+    <div class="deva">सुखेषु विगतस्पृहः प्रियेषु सन्निहितेषु अपि निःस्पृहः।</div>
+    <div class="usage-iast">sukheṣu vigataspṛhaḥ priyeṣu sannihiteṣu api niḥspṛhaḥ.</div>
+    <div class="usage-meaning lang-en">Free from longing amid pleasures — even with loved ones near, without craving.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुखांत विगतस्पृह — प्रियजन जवळ असतानाही निःस्पृह.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुनि</span>
+    <span class="word-iast">muni</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: मुनिः</div>
+  <p class="word-meaning lang-en">sage — glossed as one devoted to reflection on the self (ātmamananaśīla)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनी — आत्ममननशील म्हणून व्याख्या केलेला</p>
+  <div class="word-usage">
+    <div class="deva">एवंभूतो मुनिः आत्ममननशीलः स्थितधीः इति उच्यते।</div>
+    <div class="usage-iast">evaṃbhūto muniḥ ātmamananaśīlaḥ sthitadhīḥ iti ucyate.</div>
+    <div class="usage-meaning lang-en">Such a sage, devoted to reflection on the self, is called ‘of steady intellect.’</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असा आत्ममननशील मुनी ‘स्थितधी’ म्हणून सांगितला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राग</span>
+    <span class="word-iast">rāga</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: रागः</div>
+  <p class="word-meaning lang-en">attachment — defined as longing for what has not yet come</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राग — अनागताविषयीची स्पृहा म्हणून व्याख्या केलेला</p>
+  <div class="word-usage">
+    <div class="deva">अनागतेषु स्पृहा रागः।</div>
+    <div class="usage-iast">anāgateṣu spṛhā rāgaḥ.</div>
+    <div class="usage-meaning lang-en">Longing for what has not yet come is attachment.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनागताविषयीची स्पृहा म्हणजे राग.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja’s psychological precision is on display: rāga is defined as longing for the not-yet-come, bhaya as suffering at the sight of a cause of loss, krodha as mental agitation directed at another person — a clinical analysis of the afflictions rather than a mere list. He glosses muni as ātmamananaśīla (devoted to reflection on the self), keeping the sthitaprajña within jñāna-infused karma-yoga rather than presenting him as the Advaitic jīvanmukta beyond all action. And he reads the verse as describing the higher stage, with the next verse giving the ‘arvācīna daśā’ — the earlier, lower stage — a graded path characteristically his.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुजांची मानसशास्त्रीय अचूकता येथे दिसते: राग म्हणजे अनागताविषयीची स्पृहा, भय म्हणजे हानीच्या कारणाच्या दर्शनाने होणारी व्यथा, क्रोध म्हणजे अन्य व्यक्तीकडे वळलेला मनोविकार — केवळ यादी नव्हे, तर क्लेशांचे चिकित्सक विश्लेषण. ते मुनीला आत्ममननशील म्हणून स्पष्ट करतात — स्थितप्रज्ञाला ज्ञानसंपन्न कर्मयोगातच ठेवतात, सर्व कर्मापलीकडच्या अद्वैती जीवन्मुक्ताप्रमाणे सादर करत नाहीत. आणि ते श्लोकाला वरची अवस्था मानतात, पुढील श्लोकात ‘अर्वाचीन दशा’ — आधीची खालची अवस्था — सांगितली जाते; हा क्रमिक मार्ग त्यांचा वैशिष्ट्यपूर्ण आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुःख</span>
+    <span class="word-iast">duḥkha</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative plural</span></div>
+  <div class="word-form">In this verse: दुःखेषु</div>
+  <p class="word-meaning lang-en">in sorrows, amid pains</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःखांमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">दुःखेषु धैर्यं न जह्यात्।</div>
+    <div class="usage-iast">duḥkheṣu dhairyaṁ na jahyāt.</div>
+    <div class="usage-meaning lang-en">One should not abandon courage amid sorrows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःखांमध्ये धैर्य सोडू नये.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुद्विग्नमनाः</span>
+    <span class="word-iast">anudvignamanāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">with mind unagitated, undisturbed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुद्विग्न मनाचा</p>
+  <div class="word-usage">
+    <div class="deva">दुःखेष्वनुद्विग्नमनाः योगी।</div>
+    <div class="usage-iast">duḥkheṣvanudvignamanāḥ yogī.</div>
+    <div class="usage-meaning lang-en">The yogī is unagitated in sorrows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी दुःखांत अनुद्विग्नमन असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुद्विग्न</span>
+    <span class="word-iast">anudvigna</span>
+  </div>
+  <div><span class="word-grammar">adjective (अन्-उद्विग्न), masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">unagitated, undisturbed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविचलित, शांत</p>
+  <div class="word-usage">
+    <div class="deva">अनुद्विग्नमनाः सुखी भवति।</div>
+    <div class="usage-iast">anudvignamanāḥ sukhī bhavati.</div>
+    <div class="usage-meaning lang-en">He whose mind is unagitated becomes happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे मन अविचलित तो सुखी होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनस्</span>
+    <span class="word-iast">manas</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular (from मनस्, as second member of compound)</span></div>
+  <div class="word-form">In this verse: मनाः</div>
+  <p class="word-meaning lang-en">minded, whose mind is...</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनाचा, ज्याचे मन</p>
+  <div class="word-usage">
+    <div class="deva">प्रसन्नमनाः नरः सुखी।</div>
+    <div class="usage-iast">prasannamanāḥ naraḥ sukhī.</div>
+    <div class="usage-meaning lang-en">A man of cheerful mind is happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रसन्न मनाचा मनुष्य सुखी असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुख</span>
+    <span class="word-iast">sukha</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative plural</span></div>
+  <div class="word-form">In this verse: सुखेषु</div>
+  <p class="word-meaning lang-en">in pleasures, amid joys</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुखांमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">सुखेषु विगतस्पृहो भवेत्।</div>
+    <div class="usage-iast">sukheṣu vigataspṛho bhavet.</div>
+    <div class="usage-meaning lang-en">One should be free of craving amid pleasures.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुखांमध्ये आसक्तीरहित असावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विगतस्पृहः</span>
+    <span class="word-iast">vigataspṛhaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">free from longing/craving</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विगतस्पृह, इच्छारहित</p>
+  <div class="word-usage">
+    <div class="deva">सुखेषु विगतस्पृहः।</div>
+    <div class="usage-iast">sukheṣu vigataspṛhaḥ.</div>
+    <div class="usage-meaning lang-en">Free from longing in pleasures.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुखांत स्पृहारहित.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विगत</span>
+    <span class="word-iast">vigata</span>
+  </div>
+  <div><span class="word-grammar">adjective, past participle of वि-√गम् (to go away)</span></div>
+  
+  <p class="word-meaning lang-en">departed, gone away, free from</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गेलेला, रहित</p>
+  <div class="word-usage">
+    <div class="deva">विगतभयो योगी सुखं वसति।</div>
+    <div class="usage-iast">vigatabhayo yogī sukhaṁ vasati.</div>
+    <div class="usage-meaning lang-en">The yogī free from fear lives happily.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयरहित योगी सुखाने राहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्पृहा</span>
+    <span class="word-iast">spṛhā</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">longing, craving, desire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पृहा, इच्छा</p>
+  <div class="word-usage">
+    <div class="deva">स्पृहां त्यज।</div>
+    <div class="usage-iast">spṛhāṁ tyaja.</div>
+    <div class="usage-meaning lang-en">Abandon craving.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पृहा सोड.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्पृहा</span>
+    <span class="word-iast">spṛhā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular (as second member of compound)</span></div>
+  <div class="word-form">In this verse: स्पृहः</div>
+  <p class="word-meaning lang-en">longing, craving, desire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पृहा, लालसा</p>
+  <div class="word-usage">
+    <div class="deva">स्पृहा दुःखस्य बीजम्।</div>
+    <div class="usage-iast">spṛhā duḥkhasya bījam.</div>
+    <div class="usage-meaning lang-en">Craving is the seed of sorrow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पृहा हे दुःखाचे बीज आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वीतरागभयक्रोधः</span>
+    <span class="word-iast">vītarāgabhayakrodhaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">with attachment, fear, anger departed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रागभयक्रोधरहित</p>
+  <div class="word-usage">
+    <div class="deva">वीतरागभयक्रोधो मुनिः।</div>
+    <div class="usage-iast">vītarāgabhayakrodho muniḥ.</div>
+    <div class="usage-meaning lang-en">The sage is free from attachment, fear, anger.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनी रागभयक्रोधरहित असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वीत</span>
+    <span class="word-iast">vīta</span>
+  </div>
+  <div><span class="word-grammar">adjective, past participle of वि-√इ (to go away)</span></div>
+  
+  <p class="word-meaning lang-en">gone away, freed from, devoid of</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गेलेला, मुक्त</p>
+  <div class="word-usage">
+    <div class="deva">वीतरागो मुनिः शान्तः।</div>
+    <div class="usage-iast">vītarāgo muniḥ śāntaḥ.</div>
+    <div class="usage-meaning lang-en">The sage freed from passion is peaceful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रागमुक्त मुनी शांत असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राग</span>
+    <span class="word-iast">rāga</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">attachment, passion, love</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राग, आसक्ती</p>
+  <div class="word-usage">
+    <div class="deva">रागद्वेषौ मनसो मलौ।</div>
+    <div class="usage-iast">rāgadveṣau manaso malau.</div>
+    <div class="usage-meaning lang-en">Attachment and hatred are impurities of the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राग आणि द्वेष हे मनाचे मल आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भय</span>
+    <span class="word-iast">bhaya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">fear, dread</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भय, भीती</p>
+  <div class="word-usage">
+    <div class="deva">भयं त्यक्त्वा वीरः युद्ध्यते।</div>
+    <div class="usage-iast">bhayaṁ tyaktvā vīraḥ yuddhyate.</div>
+    <div class="usage-meaning lang-en">Abandoning fear, the hero fights.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भय सोडून वीर लढतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्रोधः</span>
+    <span class="word-iast">krodhaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">anger, wrath</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्रोध</p>
+  <div class="word-usage">
+    <div class="deva">क्रोधं जय।</div>
+    <div class="usage-iast">krodhaṁ jaya.</div>
+    <div class="usage-meaning lang-en">Conquer anger.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्रोध जिंक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थितधी</span>
+    <span class="word-iast">sthitadhī</span>
+  </div>
+  <div><span class="word-grammar">adjective (compound), masculine nominative singular</span></div>
+  <div class="word-form">In this verse: स्थितधीः</div>
+  <p class="word-meaning lang-en">steady-minded, of stable intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थितधी, स्थिर बुद्धीचा</p>
+  <div class="word-usage">
+    <div class="deva">स्थितधीर्मुनिरुच्यते।</div>
+    <div class="usage-iast">sthitadhīrmunirucyate.</div>
+    <div class="usage-meaning lang-en">The steady-minded is called a sage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थितधी व्यक्तीला मुनी म्हटले जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुनिः</span>
+    <span class="word-iast">muniḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">a sage, a silent one (from √मन्, thinker)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनी, मौनी</p>
+  <div class="word-usage">
+    <div class="deva">मुनिर्मौनं भजति।</div>
+    <div class="usage-iast">munirmaunaṁ bhajati.</div>
+    <div class="usage-meaning lang-en">The sage resorts to silence.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनी मौनाचा आश्रय घेतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वच्</span>
+    <span class="word-iast">vac</span>
+  </div>
+  <div><span class="word-grammar">verb, root √वच् (to speak), present 3rd person singular passive</span></div>
+  <div class="word-form">In this verse: उच्यते</div>
+  <p class="word-meaning lang-en">is called, is said to be</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हटला जातो</p>
+  <div class="word-usage">
+    <div class="deva">स मुनिरित्युच्यते।</div>
+    <div class="usage-iast">sa munirityucyate.</div>
+    <div class="usage-meaning lang-en">He is called a sage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मुनी म्हणून म्हटला जातो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Three marks in one verse: अनुद्विग्नमनाः — mind unagitated in sorrows; विगतस्पृहः — free from longing in pleasures; वीतरागभयक्रोधः — attachment, fear, and anger departed. Note the symmetry: sorrow must not agitate, pleasure must not allure — the two great disturbances of the mind, aversion and attraction, are both retired. What remains is the मुनि — the silent one — whose stillness is not suppression but the natural state of a mind with nothing left to chase or flee.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>एका श्लोकात तीन लक्षणे: अनुद्विग्नमनाः — दुःखांत मन अक्षुब्ध; विगतस्पृहः — सुखांत स्पृहारहित; वीतरागभयक्रोधः — राग, भय आणि क्रोध निघून गेलेले. सममिती लक्षात घ्या: दुःखाने विचलित होऊ नये, सुखाने मोहित होऊ नये — मनाचे दोन महान विक्षेप, द्वेष आणि आकर्षण, दोन्ही निवृत्त. जे उरते तो मुनि — मौनी — ज्याची स्थिरता दमन नव्हे, तर पाठलागायला किंवा पळायला काहीही न उरलेल्या मनाची नैसर्गिक अवस्था आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak reads the verse as the Gītā&#x27;s portrait of the karma-yogin in perfection: अनुद्विग्नमनाः in sorrow, विगतस्पृहः in joy — unshaken by either. This, he says, is not apathy but the poise that makes selfless action possible: only the even-minded can serve without seeking.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक श्लोकाला परिपूर्ण कर्मयोग्याचे गीताचित्र मानतात: दुःखात अनुद्विग्नमनाः, सुखात विगतस्पृहः — दोन्हींनी अडगमगता. हे, ते म्हणतात, उदासीनता नव्हे, तर निःस्वार्थ कृती शक्य करणारा समतोल आहे: समचित्तच मागण्याशिवाय सेवा करू शकतो.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda held up वीतरागभयक्रोधः as the test of realization: &#x27;one from whom attachment, fear, and anger have fled.&#x27; Rāga binds to the pleasant, bhaya flees the painful, krodha fights the obstacle — the sthitaprajña has retired from all three wars.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांनी वीतरागभयक्रोधः ला साक्षात्काराची कसोटी म्हणून उभे केले: &#x27;ज्याच्यापासून आसक्ती, भय आणि क्रोध पळून गेले आहेत.&#x27; राग सुखदाला बांधतो, भय दुःखदापासून पळते, क्रोध अडथळ्याशी लढतो — स्थितप्रज्ञ या तिन्ही युद्धांतून निवृत्त झाला आहे.</p></div></div><div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja glosses वीतरागभयक्रोधः with devotional warmth: one whose attachment, fear, and anger have departed because the heart is filled with the Lord. The sthitaprajña is not emotionless — his emotions have found their true object, and the false objects no longer move him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज वीतरागभयक्रोधः चे भक्तिपूर्ण उबेने स्पष्टीकरण देतात: ज्याचे राग, भय आणि क्रोध निघून गेले आहेत कारण हृदय भगवंताने भरले आहे. स्थितप्रज्ञ भावनाशून्य नाही — त्याच्या भावनांना त्यांचा खरा विषय सापडला आहे, आणि खोटे विषय त्याला हलवत नाहीत.</p></div></div>
+
+<div class="pagenav"><a href="verse-55.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 55</div></a><a class="next" href="verse-57.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 57</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

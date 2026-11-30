@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 38 — Rāmānujācārya: “सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 38 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 38</span>
+</div>
+<h1>Verse 38</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ।<br>ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि॥३८॥</div>
+  <div class="verse-iast">sukhaduḥkhe same kṛtvā lābhālābhau jayājayau.<br>tato yuddhāya yujyasva naivaṁ pāpamavāpsyasi..38..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सुख दुःखे समे कृत्वा लाभ अलाभौ जय अजयौ।<br>ततः युद्धाय युज्यस्व न एवम् पापम् अवाप्स्यसि॥</div><div class="vig-iast">sukha duḥkhe same kṛtvā lābha alābhau jaya ajayau.<br>tataḥ yuddhāya yujyasva na evam pāpam avāpsyasi..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Holding pleasure and pain, gain and loss, victory and defeat as the same, then engage in battle; thus you shall not incur sin.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सुख आणि दुःख, लाभ आणि अलाभ, जय आणि अजय समान मानून मग युद्धासाठी सज्ज हो; अशा प्रकारे तुला पाप लागणार नाही.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-38.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">एवं देहातिरिक्तम् अस्पृष्टसमस्तदेहस्वभावं नित्यम् आत्मानं ज्ञात्वा युद्धे च अवर्जनीयशस्त्रपातादिनिमित्तसुखदुःखार्थलाभालाभजयपराजयेषु अविकृतबुद्धिःस्वर्गादिफलाभिसन्धिरहितः केवलकार्यबुद्ध्या युद्धम् आरभस्व। एवं कुर्वाणो न पापम् अवाप्स्यसि पापं दुःखरूपं संसारं न अवाप्स्यसि। संसारबन्धात् मोक्ष्यसे इत्यर्थः।<br>एवम् आत्मयाथात्म्यज्ञानम् उपदिश्य तत्पूर्वकं मोक्षसाधनभूतं कर्मयोगं वक्तुम् आरभते</div>
+  <div class="bhashya-iast">evaṃ dehātiriktam aspṛṣṭasamastadehasvabhāvaṃ nityam ātmānaṃ jñātvā yuddhe ca avarjanīyaśastrapātādinimittasukhaduḥkhārthalābhālābhajayaparājayeṣu avikṛtabuddhiḥsvargādiphalābhisandhirahitaḥ kevalakāryabuddhyā yuddham ārabhasva । evaṃ kurvāṇo na pāpam avāpsyasi pāpaṃ duḥkharūpaṃ saṃsāraṃ na avāpsyasi । saṃsārabandhāt mokṣyase ityarthaḥ । evam ātmayāthātmyajñānam upadiśya tatpūrvakaṃ mokṣasādhanabhūtaṃ karmayogaṃ vaktum ārabhate</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Thus, having known the self as distinct from the body, untouched by all bodily natures, and eternal - and in battle, with mind undisturbed amid the unavoidable pleasure and pain, gain and loss, victory and defeat caused by the fall of weapons and the like, free from hankering after heaven and other fruits, begin the battle with the mere thought of duty. Acting thus, you will not incur papa - you will not incur samsara, whose nature is suffering. The meaning: you will be freed from the bondage of samsara. Thus, having taught the knowledge of the true nature of the self, he now begins to teach karma-yoga, which is preceded by it and is the means to moksha.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अशा प्रकारे, देहाहून वेगळा, सर्व देहस्वभावांनी अस्पृष्ट, नित्य असा आत्मा जाणून - आणि युद्धात शस्त्रपातादींमुळे अपरिहार्यपणे येणाऱ्या सुखदुःख, लाभालाभ, जयपराजय यांत अबाधित बुद्धीने, स्वर्गादी फळांच्या अभिसंधीपासून मुक्त होऊन, केवळ कर्तव्यबुद्धीने युद्धाला प्रारंभ कर. असे करणारा तू पाप पावणार नाहीस - दुःखरूप संसार पावणार नाहीस. अर्थ असा: संसारबंधनातून तू मुक्त होशील. अशा प्रकारे आत्म्याच्या यथार्थ स्वरूपाचे ज्ञान उपदेशून, त्यापूर्वक असलेला आणि मोक्षाचे साधन असलेला कर्मयोग सांगण्यास भगवान प्रारंभ करतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">केवलकार्यबुद्धि</span>
+    <span class="word-iast">kevalakāryabuddhi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, instrumental singular (karmadharaya compound)</span></div>
+  <div class="word-form">In this verse: केवलकार्यबुद्ध्या</div>
+  <p class="word-meaning lang-en">the thought of mere duty, acting from duty alone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ कर्तव्याची बुद्धी, केवळ कर्तव्य म्हणून कृती</p>
+  <div class="word-usage">
+    <div class="deva">केवलकार्यबुद्ध्या युद्धम् आरभस्व।</div>
+    <div class="usage-iast">kevalakāryabuddhyā yuddham ārabhasva.</div>
+    <div class="usage-meaning lang-en">Begin the battle with the mere thought of duty.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ कर्तव्यबुद्धीने युद्धाला प्रारंभ कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पाप</span>
+    <span class="word-iast">pāpa</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: न पापम् अवाप्स्यसि</div>
+  <p class="word-meaning lang-en">here: samsara, whose nature is suffering - not mere moral fault</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे: दुःखरूप संसार - केवळ नैतिक दोष नव्हे</p>
+  <div class="word-usage">
+    <div class="deva">पापं दुःखरूपं संसारं न अवाप्स्यसि।</div>
+    <div class="usage-iast">pāpaṃ duḥkharūpaṃ saṃsāraṃ na avāpsyasi.</div>
+    <div class="usage-meaning lang-en">You will not incur samsara, whose nature is suffering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू दुःखरूप संसार पावणार नाहीस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मोक्षसाधनभूत</span>
+    <span class="word-iast">mokṣasādhanabhūta</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: मोक्षसाधनभूतं कर्मयोगम्</div>
+  <p class="word-meaning lang-en">that which has become the means to liberation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोक्षाचे साधन बनलेला</p>
+  <div class="word-usage">
+    <div class="deva">तत्पूर्वकं मोक्षसाधनभूतं कर्मयोगं वक्तुम् आरभते।</div>
+    <div class="usage-iast">tatpūrvakaṃ mokṣasādhanabhūtaṃ karmayogaṃ vaktum ārabhate.</div>
+    <div class="usage-meaning lang-en">He begins to teach karma-yoga, preceded by it (self-knowledge) and the means to moksha.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यापूर्वक असलेला आणि मोक्षाचे साधन असलेला कर्मयोग सांगण्यास प्रारंभ करतात.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Ramanuja equates papa with samsara itself (papam duhkharupam samsaram) - bondage, not just moral fault - and marks this verse as the hinge of the chapter: self-knowledge taught, karma-yoga as its sequel and the means to moksha now begins. His kevala-karya-buddhi (the mere thought of duty) becomes the psychological core of desireless action.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज पापाचीच संसाराशी समीकरण करतात (पापं दुःखरूपं संसारम्) - केवळ नैतिक दोष नव्हे, तर बंधनच - आणि या श्लोकाला अध्यायाचा कळस मानतात: आत्मज्ञान उपदेशले, आता त्यापूर्वक असलेला आणि मोक्षाचे साधन असलेला कर्मयोग सुरू होतो. त्यांची केवलकार्यबुद्धी (केवळ कर्तव्याची बुद्धी) ही निष्काम कर्माचे मानसिक केंद्र बनते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुखदुःखे</span>
+    <span class="word-iast">sukhaduḥkhe</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative dual</span></div>
+  
+  <p class="word-meaning lang-en">pleasure and pain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख आणि दुःख</p>
+  <div class="word-usage">
+    <div class="deva">सुखदुःखे समे।</div>
+    <div class="usage-iast">sukhaduḥkhe same.</div>
+    <div class="usage-meaning lang-en">Pleasure and pain are the same.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुखदुःख समान आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुख</span>
+    <span class="word-iast">sukha</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">pleasure, happiness, comfort</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख, आनंद</p>
+  <div class="word-usage">
+    <div class="deva">सुखं दुःखं च चक्रवत् परिवर्तेते।</div>
+    <div class="usage-iast">sukhaṁ duḥkhaṁ ca cakravat parivartete.</div>
+    <div class="usage-meaning lang-en">Pleasure and pain revolve like a wheel.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुख आणि दुःख चक्राप्रमाणे फिरत राहतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुःख</span>
+    <span class="word-iast">duḥkha</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative singular</span></div>
+  <div class="word-form">In this verse: दुःखे</div>
+  <p class="word-meaning lang-en">in pain, in suffering (regarding sorrow)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःखात, दुःखाबाबत</p>
+  <div class="word-usage">
+    <div class="deva">दुःखे धैर्यं धारयेत् नरः।</div>
+    <div class="usage-iast">duḥkhe dhairyaṁ dhārayet naraḥ.</div>
+    <div class="usage-meaning lang-en">A man should hold his courage in suffering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनुष्याने दुःखात धैर्य धारण करावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समे</span>
+    <span class="word-iast">same</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative dual</span></div>
+  
+  <p class="word-meaning lang-en">the same, equal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समान</p>
+  <div class="word-usage">
+    <div class="deva">समे कृत्वा युध्यस्व।</div>
+    <div class="usage-iast">same kṛtvā yudhyasva.</div>
+    <div class="usage-meaning lang-en">Making them the same, fight.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांना समान करून लढ.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृत्वा</span>
+    <span class="word-iast">kṛtvā</span>
+  </div>
+  <div><span class="word-grammar">gerund, √कृ</span></div>
+  
+  <p class="word-meaning lang-en">having made, having done</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करून</p>
+  <div class="word-usage">
+    <div class="deva">मनः समं कृत्वा ध्याय।</div>
+    <div class="usage-iast">manaḥ samaṁ kṛtvā dhyāya.</div>
+    <div class="usage-meaning lang-en">Making the mind even, meditate.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन सम करून ध्यान कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लाभालाभौ</span>
+    <span class="word-iast">lābhālābhau</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative dual</span></div>
+  
+  <p class="word-meaning lang-en">gain and loss</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाभ आणि अलाभ</p>
+  <div class="word-usage">
+    <div class="deva">लाभालाभौ समौ।</div>
+    <div class="usage-iast">lābhālābhau samau.</div>
+    <div class="usage-meaning lang-en">Gain and loss are the same.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाभालाभ समान आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लाभ</span>
+    <span class="word-iast">lābha</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">gain, profit, acquisition</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाभ, मिळकत</p>
+  <div class="word-usage">
+    <div class="deva">धर्मेण लाभो जायते न अधर्मेण।</div>
+    <div class="usage-iast">dharmeṇa lābho jāyate na adharmeṇa.</div>
+    <div class="usage-meaning lang-en">Gain comes through righteousness, not unrighteousness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माने लाभ होतो, अधर्माने नव्हे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अलाभ</span>
+    <span class="word-iast">alābha</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative/accusative dual</span></div>
+  <div class="word-form">In this verse: अलाभौ</div>
+  <p class="word-meaning lang-en">the two non-gains, loss and no-gain (dual)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाभ न होणे, हानी (द्विवचन)</p>
+  <div class="word-usage">
+    <div class="deva">लाभालाभौ समौ मत्वा युद्ध्यस्व।</div>
+    <div class="usage-iast">lābhālābhau samau matvā yuddhyasva.</div>
+    <div class="usage-meaning lang-en">Considering gain and loss equal, fight.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाभ आणि अलाभ समान मानून युद्ध कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जय</span>
+    <span class="word-iast">jaya</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">victory, conquest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जय, विजय</p>
+  <div class="word-usage">
+    <div class="deva">सत्यस्य सदा जयः।</div>
+    <div class="usage-iast">satyasya sadā jayaḥ.</div>
+    <div class="usage-meaning lang-en">Truth always triumphs.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्याचा नेहमी जय होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जयाजयौ</span>
+    <span class="word-iast">jayājayau</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative dual</span></div>
+  
+  <p class="word-meaning lang-en">victory and defeat</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जय आणि अजय</p>
+  <div class="word-usage">
+    <div class="deva">जयाजयौ न विचालयतः धीरम्।</div>
+    <div class="usage-iast">jayājayau na vicālayataḥ dhīram.</div>
+    <div class="usage-meaning lang-en">Victory and defeat do not shake the steady.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जयाजय धीराला विचलित करत नाहीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अजय</span>
+    <span class="word-iast">ajaya</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative/accusative dual</span></div>
+  <div class="word-form">In this verse: अजयौ</div>
+  <p class="word-meaning lang-en">the two defeats, non-victory (dual)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पराजय (द्विवचन)</p>
+  <div class="word-usage">
+    <div class="deva">जयाजयौ ज्ञानी समं पश्यति।</div>
+    <div class="usage-iast">jayājayau jñānī samaṁ paśyati.</div>
+    <div class="usage-meaning lang-en">The wise man sees victory and defeat as equal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी जय आणि पराजय समान पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ततः</span>
+    <span class="word-iast">tataḥ</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">then, thereupon, from there</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मग, त्यानंतर, तेथून</p>
+  <div class="word-usage">
+    <div class="deva">ततः स गृहम् अगच्छत्।</div>
+    <div class="usage-iast">tataḥ sa gṛham agacchat.</div>
+    <div class="usage-meaning lang-en">Then he went home.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मग तो घरी गेला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युद्ध</span>
+    <span class="word-iast">yuddha</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, dative singular</span></div>
+  <div class="word-form">In this verse: युद्धाय</div>
+  <p class="word-meaning lang-en">for battle, to the fight</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धासाठी, लढाईसाठी</p>
+  <div class="word-usage">
+    <div class="deva">क्षत्रियः युद्धाय सज्जो भवति।</div>
+    <div class="usage-iast">kṣatriyaḥ yuddhāya sajjo bhavati.</div>
+    <div class="usage-meaning lang-en">The warrior becomes ready for battle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्षत्रिय युद्धासाठी सज्ज होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युज्यस्व</span>
+    <span class="word-iast">yujyasva</span>
+  </div>
+  <div><span class="word-grammar">verb, √युज्, imperative 2nd person singular (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">engage, yoke yourself, prepare</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जोड, सज्ज हो</p>
+  <div class="word-usage">
+    <div class="deva">युद्धाय युज्यस्व।</div>
+    <div class="usage-iast">yuddhāya yujyasva.</div>
+    <div class="usage-meaning lang-en">Prepare for battle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धासाठी सज्ज हो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (negation)</span></div>
+  
+  <p class="word-meaning lang-en">not, no (negates what follows)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न (नकार)</p>
+  <div class="word-usage">
+    <div class="deva">अज्ञानी सुखं न लभते।</div>
+    <div class="usage-iast">ajñānī sukhaṁ na labhate.</div>
+    <div class="usage-meaning lang-en">The ignorant one does not obtain happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज्ञानी सुख मिळवत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एवम्</span>
+    <span class="word-iast">evam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">thus, in this way, so</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अशा प्रकारे, एवढ्याच रीतीने</p>
+  <div class="word-usage">
+    <div class="deva">एवं कुरु, मा विलम्बस्व।</div>
+    <div class="usage-iast">evaṁ kuru, mā vilambasva.</div>
+    <div class="usage-meaning lang-en">Act thus; do not delay.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असेच कर; उशीर करू नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पाप</span>
+    <span class="word-iast">pāpa</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: पापम्</div>
+  <p class="word-meaning lang-en">evil, sin, wrongdoing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाप, अधर्म</p>
+  <div class="word-usage">
+    <div class="deva">पापं त्यक्त्वा पुण्यं आचर।</div>
+    <div class="usage-iast">pāpaṁ tyaktvā puṇyaṁ ācara.</div>
+    <div class="usage-meaning lang-en">Abandoning sin, practice virtue.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाप सोडून पुण्याचे आचरण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आप्</span>
+    <span class="word-iast">āp</span>
+  </div>
+  <div><span class="word-grammar">verb, root √आप् (to obtain), future 2nd person singular</span></div>
+  <div class="word-form">In this verse: अवाप्स्यसि</div>
+  <p class="word-meaning lang-en">you will obtain, you will incur</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू मिळवशील, तुला लागेल</p>
+  <div class="word-usage">
+    <div class="deva">यत्नेन फलम् अवाप्स्यसि।</div>
+    <div class="usage-iast">yatnena phalam avāpsyasi.</div>
+    <div class="usage-meaning lang-en">Through effort you will obtain the fruit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रयत्नाने तुला फळ मिळेल.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>समे कृत्वा — &#x27;having made them the same&#x27;: pleasure and pain, gain and loss, victory and defeat — equalized before the battle begins. This is the whole of karma-yoga in seed form, placed before its full exposition: act with the inner scales already balanced, and no outcome can unbalance you. नैवं पापमवाप्स्यसि — &#x27;thus you shall incur no sin&#x27; — because sin is born of the grasping that equanimity has dissolved.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>समे कृत्वा — &#x27;त्यांना समान करून&#x27;: सुखदुःख, लाभालाभ, जयाजय — युद्ध सुरू होण्यापूर्वीच सम केलेले. हे कर्मयोगाचे बीजरूप आहे, त्याच्या पूर्ण विवेचनापूर्वी ठेवलेले: आंतरिक तराजू आधीच समतोल करून कृती कर, आणि कोणताही परिणाम तुला असमतोल करू शकणार नाही. नैवं पापमवाप्स्यसि — &#x27;अशा प्रकारे तुला पाप लागणार नाही&#x27; — कारण पाप जन्मते त्या घट्ट पकडीतून जी समत्वाने विरघळवली आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta reads the verse as the alchemy of equanimity: सुखदुःखे समे कृत्वा — &#x27;having made pleasure and pain the same&#x27; — is not suppression but transformation. When the pairs of opposites are equalized in the fire of awareness, action ceases to bind because there is no longer a &#x27;taster&#x27; to be bound.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त श्लोकाला समत्वाची किमया मानतात: सुखदुःखे समे कृत्वा — &#x27;सुखदुःख समान करून&#x27; — हे दमन नव्हे, तर रूपांतर आहे. जेव्हा द्वंद्वे जाणीवेच्या अग्नीत सम केली जातात, तेव्हा कर्म बंधन घालणे थांबवते, कारण बंधन पावणारा &#x27;चाखणारा&#x27; च उरत नाही.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi called this the verse of the equipoised warrior: समे कृत्वा — having made them same — is the inner disarmament that must precede any outer battle. He who is the same in gain and loss cannot be corrupted by victory or broken by defeat.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधींनी याला समचित्त योद्ध्याचा श्लोक म्हटले: समे कृत्वा — समान करून — हे ते आंतरिक निःशस्त्रीकरण आहे, जे कोणत्याही बाह्य युद्धापूर्वी व्हावे लागते. लाभालाभात जो सम आहे त्याला विजय भ्रष्ट करू शकत नाही आणि पराभव मोडू शकत नाही.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda stresses नैवं पापमवाप्स्यसि — &#x27;thus you shall not incur sin&#x27;: sin attaches not to the act but to the motive. Fighting with equanimity, as service to Kṛṣṇa, is sinless; the same fighting for greed would bind. The verse is the Gītā&#x27;s definition of sinless action.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद नैवं पापमवाप्स्यसि वर भर देतात — &#x27;अशा प्रकारे तुला पाप लागणार नाही&#x27;: पाप कृतीला नव्हे, तर हेतूला चिकटते. समत्वाने, कृष्णसेवा म्हणून लढणे पापरहित आहे; लोभासाठी तेच लढणे बंधन घालेल. श्लोक ही गीतेची पापरहित कर्माची व्याख्या आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-37.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 37</div></a><a class="next" href="verse-39.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 39</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

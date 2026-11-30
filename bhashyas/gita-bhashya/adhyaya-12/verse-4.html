@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 12 — Bhakti Yoga 4 — Rāmānujācārya: “सन्नियम्येन्द्रियग्रामं सर्वत्र समबुद्धयः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 12 — Bhakti Yoga 4 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 12 — Bhakti Yoga</a><span>&rsaquo;</span><span class="here">Verse 4</span>
+</div>
+<h1>Verse 4</h1>
+<p class="meta">Adhyāya 12 — Bhakti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वादशोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">सन्नियम्येन्द्रियग्रामं सर्वत्र समबुद्धयः।<br>ते प्राप्नुवन्ति मामेव सर्वभूतहिते रताः॥४॥</div>
+  <div class="verse-iast">sanniyamyendriya-grāmaṁ sarvatra sama-buddhayaḥ.<br>te prāpnuvanti mām eva sarva-bhūta-hite ratāḥ..4..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सन्नियम्य इन्द्रियग्रामम् सर्वत्र समबुद्धयः।<br>ते प्राप्नुवन्ति माम् एव सर्वभूतहिते रताः॥</div><div class="vig-iast">sanniyamya indriyagrāmam sarvatra samabuddhayaḥ.<br>te prāpnuvanti mām eva sarvabhūtahite ratāḥ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">इन्द्रियग्रामं सन्नियम्य सर्वत्र समबुद्धयः सर्वभूतहिते रताः ते माम् एव प्राप्नुवन्ति ॥</div><div class="vig-iast">indriyagrāmam sanniyamya sarvatra samabuddhayaḥ sarvabhūtahite ratāḥ te mām eva prāpnuvanti ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Having fully restrained the aggregate of the senses, even-minded everywhere, delighting in the welfare of all beings — they too attain Me alone.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>इंद्रियसमूहाचे पूर्ण नियमन करून, सर्वत्र समबुद्धी बाळगून, सर्व भूतांच्या हितात रममाण होऊन — तेही मलाच प्राप्त होतात.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-12/verse-4.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।12.4।।<br>ये तु अक्षरं<br>प्रत्यगात्मस्वरूपं<br>अनिर्देश्यं<br>देहाद् अन्यतया देवादिशब्दानिर्देश्यम् अतएव चक्षुरादिकरणानभिव्यक्तं<br>सर्वत्रगम् अचिन्त्यं च<br>सर्वत्र देवादिदेहेषु वर्तमानम् अपि तद्विसजातीयतया तेन तेन रूपेण चिन्तयितुम् अनर्हम्? तत एव<br>कूटस्थं<br>सर्वसाधारणं तत्तद्देवाद्यसाद्यारणाकारासंबन्धम् इत्यर्थः। अपरिणामित्वेन स्वासाधारणाकारात् न चलति? न च्यवते इति<br>अचलं<br>तत एव<br>ध्रुवं<br>नित्यम्<br>सन्नियम्य इन्द्रियग्रामं<br>चक्षुरादिकम् इन्द्रियग्रामं सर्वस्वव्यापारेभ्यः सम्यक् नियम्य<br>सर्वत्र समबुद्धयः<br>सर्वत्र देवादिविषमाकारेषु देहेषु अवस्थितेषु आत्मसु ज्ञानैकाकारतया समबुद्धयः तत एव<br>सर्वभूतहिते रताः<br>सर्वभूताहितरतित्वात् निवृत्ताः? सर्वभूताहितरतित्वं हि आत्मनो देवादिविषमाकाराभिमाननिमित्तम्? ये एवम् अक्षरम्<br>उपासते ते<br>अपि<br>मां प्राप्नुवन्ति एव।<br>मत्समानाकारम् असंसारिणम् आत्मानं प्राप्नुवन्ति एव इत्यर्थः।मम साधर्म्यमागताः (गीता 14।2) इति वक्ष्यते श्रूयते च -- निरञ्जनः परमं साम्यमुपैति (मु0 उ<br>0<br>3।1।3) इति।तथा अक्षरशब्दनिर्दिष्टात् कूटस्थाद् अन्यत्वं परस्य ब्रह्मणो वक्ष्यते।कूटस्थोऽक्षर उच्यते। (गीता 15।16)उत्तमः पुरुषस्त्वन्यः (गीता 15।17) इति। अथपरा यथा तदक्षरमधिगम्यते (मु0 उ<br>0<br>1।1।5) इति अक्षरविद्यायां तु अक्षरशब्दनिर्दिष्टं परम् एव ब्रह्म? भूतयोनित्वाद् एव।</div>
+  <div class="bhashya-iast">। । 12.4 । । ye tu akṣaraṃ pratyagātmasvarūpaṃ anirdeśyaṃ dehād anyatayā devādiśabdānirdeśyam ataeva cakṣurādikaraṇānabhivyaktaṃ sarvatragam acintyaṃ ca sarvatra devādideheṣu vartamānam api tadvisajātīyatayā tena tena rūpeṇa cintayitum anarham? tata eva kūṭasthaṃ sarvasādhāraṇaṃ tattaddevādyasādyāraṇākārāsaṃbandham ityarthaḥ । apariṇāmitvena svāsādhāraṇākārāt na calati? na cyavate iti acalaṃ tata eva dhruvaṃ nityam sanniyamya indriyagrāmaṃ cakṣurādikam indriyagrāmaṃ sarvasvavyāpārebhyaḥ samyak niyamya sarvatra samabuddhayaḥ sarvatra devādiviṣamākāreṣu deheṣu avasthiteṣu ātmasu jñānaikākāratayā samabuddhayaḥ tata eva sarvabhūtahite ratāḥ sarvabhūtāhitaratitvāt nivṛttāḥ? sarvabhūtāhitaratitvaṃ hi ātmano devādiviṣamākārābhimānanimittam? ye evam akṣaram upāsate te api māṃ prāpnuvanti eva । matsamānākāram asaṃsāriṇam ātmānaṃ prāpnuvanti eva ityarthaḥ । mama sādharmyamāgatāḥ (gītā 14 । 2) iti vakṣyate śrūyate ca -- nirañjanaḥ paramaṃ sāmyamupaiti (mu0 u 0 3 । 1 । 3) iti । tathā akṣaraśabdanirdiṣṭāt kūṭasthād anyatvaṃ parasya brahmaṇo vakṣyate । kūṭastho&#x27;kṣara ucyate । (gītā 15 । 16)uttamaḥ puruṣastvanyaḥ (gītā 15 । 17) iti । athaparā yathā tadakṣaramadhigamyate (mu0 u 0 1 । 1 । 5) iti akṣaravidyāyāṃ tu akṣaraśabdanirdiṣṭaṃ param eva brahma? bhūtayonitvād eva ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>But those who worship the imperishable — the nature of the inner self, indefinable because, as distinct from the body, it cannot be denoted by words such as &#x27;god&#x27; and the like, and therefore not revealed to the eye and the other senses; all-pervading and inconceivable, for though present in all bodies such as those of gods, being of a different kind from them it cannot be conceived in any of those forms; and for that very reason kūṭastha, common to all and unconnected with the particular forms such as those of gods — that is the meaning. Since it does not change, it does not move from its own distinctive form, and so it is immovable; and for that very reason it is dhruva, eternal. Having fully restrained the aggregate of the senses — the eye and the rest — from all their activities, and being even-minded everywhere, for in the selves abiding in bodies of diverse forms such as those of gods they see only the one form of knowledge, and therefore delighting in the welfare of all beings, having turned away from delighting in harming all beings — for delight in harming beings arises from identifying the self with the diverse forms such as those of gods — those who thus worship the imperishable attain Me too. That is, they attain the self which is like Me in form and free from saṁsāra. It will be said, &#x27;mama sādharmyam āgatāḥ&#x27; (Gītā 14.2), and it is heard in scripture, &#x27;nirañjanaḥ paramaṁ sāmyam upaiti&#x27; (Muṇḍaka Upaniṣad 3.1.3). And it will be stated that the supreme Brahman is other than the kūṭastha denoted by the word akṣara: &#x27;kūṭastho &#x27;kṣara ucyate&#x27; (Gītā 15.16), &#x27;uttamaḥ puruṣas tv anyaḥ&#x27; (Gītā 15.17). But in the akṣara-vidyā of &#x27;athaparā yayā tad akṣaram adhigamyate&#x27; (Muṇḍaka Upaniṣad 1.1.5), the akṣara there denotes the supreme Brahman itself, because it is the source of beings. [Note: one compound in the printed text here is garbled and its exact sense is uncertain, and the printed &#x27;sarvabhūtāhitaratitva&#x27; reading is doubtful; the translation follows the intelligible sense.]</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>परंतु जे अक्षराची — प्रत्यगात्मस्वरूपाची — उपासना करतात; ते अनिर्देश्य आहे, कारण देहाहून भिन्न असल्यामुळे देव इत्यादी शब्दांनी त्याचा निर्देश करता येत नाही, आणि म्हणूनच डोळे इत्यादी इंद्रियांना ते प्रकट होत नाही; ते सर्वत्रग आणि अचिंत्य आहे, कारण देव इत्यादी देहांत सर्वत्र असूनही त्यांच्याहून विजातीय असल्यामुळे त्या त्या रूपाने त्याचे चिंतन करता येत नाही; आणि त्याच कारणाने ते कूटस्थ आहे, सर्वांना साधारण आणि देव इत्यादींच्या विशिष्ट आकारांशी असंबद्ध — हाच अर्थ आहे. ते परिणाम पावत नसल्यामुळे आपल्या स्वतःच्या विशिष्ट आकारापासून चलत नाही, त्यामुळे ते अचल आहे; आणि त्याच कारणाने ते ध्रुव, नित्य आहे. डोळे इत्यादी इंद्रियसमूहाचे सर्व व्यापारांपासून सम्यक् नियमन करून, सर्वत्र समबुद्धी बाळगून — कारण देव इत्यादी विषम आकारांच्या देहांत असलेल्या आत्म्यांमध्ये ते ज्ञान हेच एक आकार म्हणून पाहतात — आणि म्हणून सर्व भूतांच्या हितात रत होऊन, सर्व भूतांना पीडा देण्यातील रतीपासून निवृत्त होऊन — कारण भूतांना पीडा देण्याची रती ही आत्म्याला देव इत्यादी विषम आकारांशी अभिमानाने जोडण्यातून निर्माण होते — जे अशा प्रकारे अक्षराची उपासना करतात, तेही मला प्राप्त करतातच. म्हणजे ते माझ्यासमान आकार असलेल्या, संसाररहित आत्म्याला प्राप्त करतातच. पुढे ‘मम साधर्म्यमागताः’ (गीता 14.2) असे सांगितले जाईल, आणि श्रुतीतही ऐकू येते — ‘निरञ्जनः परमं साम्यमुपैति’ (मुण्डक उपनिषद् 3.1.3). तसेच अक्षर शब्दाने निर्देशित कूटस्थाहून परब्रह्म भिन्न आहे, हेही सांगितले जाईल: ‘कूटस्थोऽक्षर उच्यते’ (गीता 15.16), ‘उत्तमः पुरुषस्त्वन्यः’ (गीता 15.17). परंतु ‘अथ परा यया तदक्षरमधिगम्यते’ (मुण्डक उपनिषद् 1.1.5) या अक्षरविद्येत अक्षर शब्दाने परब्रह्माचाच निर्देश होतो, कारण तेच भूतांचे योनि (उत्पत्तिस्थान) आहे. [टीप: छापील पाठातील एक समास येथे विकृत आहे आणि त्याचा नेमका अर्थ अनिश्चित आहे, तसेच ‘सर्वभूताहितरतित्व’ हा छापील पाठ संशयास्पद आहे; अनुवाद बोधगम्य अर्थानुसार केला आहे.]</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रियग्राम</span>
+    <span class="word-iast">indriyagrāmaṁ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: इन्द्रियग्रामं</div>
+  <p class="word-meaning lang-en">the aggregate of the senses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियसमूह</p>
+  <div class="word-usage">
+    <div class="deva">योगी इन्द्रियग्रामं सर्वस्वव्यापारेभ्यः नियमयति।</div>
+    <div class="usage-iast">yogī indriyagrāmaṁ sarvasvavyāpārebhyaḥ niyamayati.</div>
+    <div class="usage-meaning lang-en">The yogī restrains the aggregate of the senses from all their activities.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी इंद्रियसमूहाचे सर्व व्यापारांपासून नियमन करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समबुद्धि</span>
+    <span class="word-iast">samabuddhayaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: समबुद्धयः</div>
+  <p class="word-meaning lang-en">even-minded everywhere; seeing with equal understanding</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वत्र समबुद्धी असलेले</p>
+  <div class="word-usage">
+    <div class="deva">समबुद्धयः सर्वत्र आत्मसु ज्ञानैकाकारतां पश्यन्ति।</div>
+    <div class="usage-iast">samabuddhayaḥ sarvatra ātmasu jñānaikākāratāṁ paśyanti.</div>
+    <div class="usage-meaning lang-en">The even-minded see in all selves everywhere the one form of knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समबुद्धी असलेले सर्वत्र आत्म्यांमध्ये ज्ञान हेच एक आकार म्हणून पाहतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वभूतहित</span>
+    <span class="word-iast">sarvabhūtahite</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative singular</span></div>
+  <div class="word-form">In this verse: सर्वभूतहिते</div>
+  <p class="word-meaning lang-en">in the welfare of all beings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व भूतांच्या हितात</p>
+  <div class="word-usage">
+    <div class="deva">सर्वभूतहिते रताः मां प्राप्नुवन्ति।</div>
+    <div class="usage-iast">sarvabhūtahite ratāḥ māṁ prāpnuvanti.</div>
+    <div class="usage-meaning lang-en">Those delighting in the welfare of all beings attain Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व भूतांच्या हितात रत असलेले मला प्राप्त करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अचल</span>
+    <span class="word-iast">acalaṁ</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: अचलं</div>
+  <p class="word-meaning lang-en">immovable; not departing from its own form</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अचल; आपल्या रूपापासून न ढळणारा</p>
+  <div class="word-usage">
+    <div class="deva">अचलं स्वासाधारणाकारात् न चलति।</div>
+    <div class="usage-iast">acalaṁ svāsādhāraṇākārāt na calati.</div>
+    <div class="usage-meaning lang-en">The immovable does not move from its own distinctive form.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अचल आपल्या स्वतःच्या विशिष्ट आकारापासून चलत नाही.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Verse 4 completes the portrait begun in verse 3, and Rāmānuja&#x27;s emphasis falls on the practice: full restraint of the senses, even-mindedness that sees the one form of knowledge in every self regardless of the body, and delight in the welfare of all beings as the fruit of abandoning identification with bodily forms. Even these worshippers of the akṣara attain the Lord — but what they attain is the self made like Him, not the Lord as the supreme goal itself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>श्लोक 4 हा श्लोक 3 मध्ये सुरू झालेले चित्र पूर्ण करतो, आणि रामानुजांचा भर साधनेवर आहे: इंद्रियांचे पूर्ण नियमन, देह कोणताही असो प्रत्येक आत्म्यात ज्ञान हेच एक रूप पाहणारी समबुद्धी, आणि देहाकारांशी अभिमान सोडल्याचे फळ म्हणून सर्व भूतांच्या हितात रती. अक्षराचे हे उपासकही भगवंताला प्राप्त करतात — परंतु ते प्राप्त करतात ते भगवंतासमान झालेला आत्मा, स्वतः परम प्राप्य असलेला भगवान नव्हे.</p></div></div><div class="recnote"><b>Textual note.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja&#x27;s commentary on verses 12.3–4 is a single shared passage in this edition, printed in full under each verse; the text is kept as printed under each verse.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>या आवृत्तीत रामानुजांचे 12.3–4 श्लोकांवरील भाष्य एकच सामायिक परिच्छेद आहे; तो प्रत्येक श्लोकाखाली पूर्ण छापलेला आहे आणि मूळाप्रमाणेच ठेवला आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सन्नियम्य</span>
+    <span class="word-iast">sanniyamya</span>
+  </div>
+  <div><span class="word-grammar">absolutive, √यम् with सम्-नि</span></div>
+  
+  <p class="word-meaning lang-en">having fully restrained</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्णपणे नियमन करून</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियाणि सन्नियम्य ध्यायेत्।</div>
+    <div class="usage-iast">indriyāṇi sanniyamya dhyāyet.</div>
+    <div class="usage-meaning lang-en">Having restrained the senses, one should meditate.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियांचे नियमन करून ध्यान करावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रियग्रामम्</span>
+    <span class="word-iast">indriyagrāmam</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">the aggregate of the senses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियसमूह</p>
+  <div class="word-usage">
+    <div class="deva">इन्द्रियग्रामो दुर्जयः।</div>
+    <div class="usage-iast">indriyagrāmo durjayaḥ.</div>
+    <div class="usage-meaning lang-en">The host of senses is hard to conquer.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रियसमूह जिंकणे कठीण आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वत्र</span>
+    <span class="word-iast">sarvatra</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">everywhere</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वत्र</p>
+  <div class="word-usage">
+    <div class="deva">सूर्यः सर्वत्र प्रकाशते।</div>
+    <div class="usage-iast">sūryaḥ sarvatra prakāśate.</div>
+    <div class="usage-meaning lang-en">The sun shines everywhere.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्य सर्वत्र प्रकाशतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समबुद्धयः</span>
+    <span class="word-iast">samabuddhayaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">even-minded</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समबुद्धी</p>
+  <div class="word-usage">
+    <div class="deva">समबुद्धयः शान्तिं यान्ति।</div>
+    <div class="usage-iast">samabuddhayaḥ śāntiṁ yānti.</div>
+    <div class="usage-meaning lang-en">The even-minded attain peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समबुद्धी शांती मिळवतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: ते</div>
+  <p class="word-meaning lang-en">they</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते</p>
+  <div class="word-usage">
+    <div class="deva">ते नद्यां स्नान्ति।</div>
+    <div class="usage-iast">te nadyāṁ snānti.</div>
+    <div class="usage-meaning lang-en">They bathe in the river.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते नदीत स्नान करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राप्नुवन्ति</span>
+    <span class="word-iast">prāpnuvanti</span>
+  </div>
+  <div><span class="word-grammar">verb, √आप्, present 3rd plural</span></div>
+  
+  <p class="word-meaning lang-en">they attain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते प्राप्त होतात</p>
+  <div class="word-usage">
+    <div class="deva">योगिनः परं पदं प्राप्नुवन्ति।</div>
+    <div class="usage-iast">yoginaḥ paraṁ padaṁ prāpnuvanti.</div>
+    <div class="usage-meaning lang-en">Yogīs attain the supreme state.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी परमपद प्राप्त करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, accusative singular</span></div>
+  <div class="word-form">In this verse: माम्</div>
+  <p class="word-meaning lang-en">Me (accusative)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला</p>
+  <div class="word-usage">
+    <div class="deva">त्वं माम् अनुसर।</div>
+    <div class="usage-iast">tvaṁ mām anusara.</div>
+    <div class="usage-meaning lang-en">You follow me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू मला अनुसर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">alone, only</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, केवळ</p>
+  <div class="word-usage">
+    <div class="deva">धर्म एव रक्षति।</div>
+    <div class="usage-iast">dharma eva rakṣati.</div>
+    <div class="usage-meaning lang-en">Dharma alone protects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्मच रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वभूतहिते</span>
+    <span class="word-iast">sarvabhūtahite</span>
+  </div>
+  <div><span class="word-grammar">compound noun, neuter, locative singular</span></div>
+  
+  <p class="word-meaning lang-en">in the welfare of all beings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व भूतांच्या हितात</p>
+  <div class="word-usage">
+    <div class="deva">सर्वभूतहिते रताः सन्तः।</div>
+    <div class="usage-iast">sarvabhūtahite ratāḥ santaḥ.</div>
+    <div class="usage-meaning lang-en">Saints delight in the welfare of all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संत सर्व भूतांच्या हितात रमतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रताः</span>
+    <span class="word-iast">ratāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative plural (√रम्)</span></div>
+  
+  <p class="word-meaning lang-en">delighting in, devoted to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रममाण, रत</p>
+  <div class="word-usage">
+    <div class="deva">धर्मे रताः सुखं यान्ति।</div>
+    <div class="usage-iast">dharme ratāḥ sukhaṁ yānti.</div>
+    <div class="usage-meaning lang-en">Those devoted to dharma attain happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्मात रत असलेले सुख मिळवतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Kṛṣṇa guarantees the jñāna path&#x27;s destination: the meditators on the Unmanifest reach Him too. But note the conditions — total sense-restraint, perfect equanimity, active love for all beings. These are the wages of the harder road; its reward is identical.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कृष्ण ज्ञानमार्गाच्या लक्ष्याची हमी देतात: अव्यक्ताचे ध्यान करणारेदेखील त्यांनाच प्राप्त होतात. पण अटी लक्षात घ्या — इंद्रियांचे पूर्ण नियमन, परिपूर्ण समता, सर्वांवर सक्रिय प्रेम. कठीण मार्गाची ही किंमत आहे; त्याचे फळ मात्र तेच आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads &#x27;mām eva&#x27; — &#x27;Me alone&#x27; — as the key: even the worshippers of the akṣara ultimately attain the Lord, for the imperishable is His own glory, not something apart from Him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज &#x27;मामेव&#x27; — &#x27;मलाच&#x27; — हेच गमक मानतात: अक्षराची उपासना करणारेदेखील शेवटी भगवंतांनाच प्राप्त होतात, कारण अविनाशी हे त्यांचेच वैभव आहे, त्यांच्याहून वेगळे नाही.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi loved this verse&#x27;s &#x27;sarva-bhūta-hite ratāḥ&#x27; — delight in the welfare of all beings. For him it proved that true spirituality must overflow into selfless service; the jñānin who loves none is no jñānin.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधींना या श्लोकातील &#x27;सर्वभूतहिते रताः&#x27; खूप आवडायचे. त्यांच्या मते खरे आध्यात्मिक जीवन निःस्वार्थ सेवेतूनच वाहिले पाहिजे; जो कोणावर प्रेम करत नाही तो ज्ञानी नाही.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo sees here the integral ideal: the pursuit of the Absolute must include mastery of the senses and universal goodwill, or knowledge remains a half-truth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद येथे समग्र आदर्श पाहतात: परमतत्त्वाच्या शोधात इंद्रियजय आणि विश्वकल्याणभाव असलाच पाहिजे, अन्यथा ज्ञान अर्धसत्य राहते.</p></div></div>
+
+<div class="pagenav"><a href="verse-3.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 3</div></a><a class="next" href="verse-5.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 5</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

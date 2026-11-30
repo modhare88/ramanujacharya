@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Śrīraṅga Gadya — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="index.html">Śrīraṅga Gadya</a><span>&rsaquo;</span><span class="here">Śrīraṅga Gadya</span>
+</div>
+<h1>Śrīraṅga Gadya</h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">श्रीरङ्गगद्यम्</div>
+<p class="meta">The Dvaya mantra unfolded — a prayer to Lord Raṅganātha &middot; 9 sections</p>
+<p>The Śrīraṅga Gadya expounds the Dvaya mantra — &#x27;Śrīman Nārāyaṇa caraṇau śaraṇaṃ prapadye; Śrīmate Nārāyaṇāya namaḥ&#x27; — in condensed form. Its first stanza unfolds the mantra&#x27;s second half (the Lord as śeṣin and the jīva&#x27;s delight in Him); the second, its first half (the jīva&#x27;s utter lack of means); the third, mahā-viśvāsa — confident trust; then śāstric pramāṇas, the power of the mere utterance of surrender, and a closing garland of vocatives ending in namo&#x27;stute.</p>
+<div class="recnote"><b>Textual note.</b> Source: prapatti.com transliteration, converted to Devanagari by script and cross-checked against the IAST text at srivaishnavism.redzambala.com.</div>
+<ul class="themes"><li>The Dvaya mantra, phrase by phrase</li><li>Ākiñcanya — the utter lack of means as itself the qualification</li><li>Mahā-viśvāsa — confident trust in the Lord&#x27;s grace</li><li>Nārāyaṇa — the fourteenfold meaning of the name</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="9"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="1" max="9" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2 ><span class="lang-en">Sections</span><span class="lang-mr"><br>विभाग</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num">Section 1</span>
+  <span><span class="deva verse-first">लक्श्मीनाथ समारम्भां नाथयामुन मध्यमां| अस्मदाचार्य पर्यन्ताम् वन्दे गुरुपरम्पराम्|| यो नित्यमच्युतपदाम्बुजयुग्मरुक्म व्यअमोहतस्तदितराणि त्र्णाय मेने| अस्मद्गुरोर्भगवतो।अस्य दयैकसिन्धो: रामानुजस्य चरणौ शरणम् प्रपद्ये|| चिदचित्परतत्त्वानां तत्त्वयाथार्थ्यवेदिने । रामानुजाय मुनये नमो मम गरीयसे ॥</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num">Section 2</span>
+  <span><span class="deva verse-first">स्वाधीन त्रिविध चेतनाचेतन स्वरूपस्थितिप्रवृत्तिभेदं, क्लेशकर्माद्यशेषदोषासंस्पृष्टं, स्वाभाविकानवधिकातिशय ज्ञानबलैश्वर्य वीर्य शक्तितेजस्सौशील्य वात्सल्य मार्दवार्जव सौहार्द साम्य कारुण्य माधुर्य गाम्भीर्य औदार्य चातुर्य स्थैर्य धैर्य शौर्य पराक्रम सत्यकाम सत्यसङ्कल्प कृतित्व कृतज्ञताद्यसङ्ख्येय कल्याण गुणगणौघमहार्णवं, परब्रह्मभूतं, पुरुषोत्तमं, श्रीरङ्गशायिनं, अस्मत्स्वामिनं, प्रबुद्धनित्यनियाम्य नित्यदास्यैकरसात्मस्वभावोऽहं, तदेकानुभवः तदेकप्रियः, परिपूर्णं भगवन्तं, विशदतमानुभवेन निरन्तरमनुभूय, तदनुभवजनितानवधिकातिशय प्रीतिकारिताशेषावस्थोचित अशेषशेषतैकरतिरूप नित्यकिङ्करो भवानि ॥</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num">Section 3</span>
+  <span><span class="deva verse-first">स्वात्म नित्यनियाम्य नित्यदास्यैकरसात्म स्वभावानुसन्धानपूर्वक भगवदनवधिकातिशय स्वाम्याद्यखिलगुणगणानुभवजनित अनवधिकातिशय प्रीतिकारिताशेषावस्थोचित अशेषशेषतैकरतिरूप नित्यकैङ्कर्य प्राप्त्युपायभूतभक्ति तदुपाय सम्यग्ज्ञान तदुपाय समीचीनक्रिया तदनुगुण सात्विकतास्तिक्यादि समस्तात्मगुणविहीनः, दुरुत्तरानन्त तद्विपर्यय ज्ञानक्रियानुगुणानादि पापवासना महार्णवान्तर्निमग्नः, तिलतैलवत् दारुवह्निवत् दुर्विवेच त्रिगुण क्षणक्षरणस्वभाव अचेतनप्रकृतिव्याप्तिरूप दुरत्यय भगवन्मायातिरोहित स्वप्रकाशः, अनाद्यविद्यासञ्चितानन्ताशक्य विस्रंसन कर्मपाशप्रग्रथितः, अनागतानन्तकाल समीक्षयाऽपि अदृष्टसन्तारोपायः, निखिलजन्तुजात शरण्य, श्रीमन्नारायण, तव चरणारविन्दयुगलं शरणमहं प्रपद्ये ॥</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num">Section 4</span>
+  <span><span class="deva verse-first">एवमवस्थितस्यापि अर्थित्वमात्रेण परमकारुणिको भगवान्, स्वानुभवप्रीत्य उपनीतैकान्तिकात्यन्तिक नित्यकैङ्कर्यैकरतिरूप नित्यदास्यं दास्यतीति विश्वासपूर्वकं भगवन्तं नित्यकिङ्करतां प्रार्थये ॥</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num">Section 5</span>
+  <span><span class="deva verse-first">तवानुभूतिसम्भूत प्रीतिकारितदासताम् । देहि मे कृपया नाथ न जाने गतिमन्यथा ॥</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num">Section 6</span>
+  <span><span class="deva verse-first">सर्वावस्थोचिताशेषशेषतैकरतिस्तव । भवेयं पुण्डरीकाक्ष त्वमेवैवं कुरुष्व माम् ॥</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num">Section 7</span>
+  <span><span class="deva verse-first">एवम्भृततत्त्वयाथात्म्यावबोधितदिच्छारहितस्यापि, एतदुच्चारणमात्रावलम्बनेन, उच्यमानार्थ परमार्थनिष्ठं मे मनः त्वमेवाद्यैव कारय ॥</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num">Section 8</span>
+  <span><span class="deva verse-first">अपारकरुणाम्बुधे, अनालोचितविशेषाशेषलोकशरण्य, प्रणतार्तिहर, आश्रितवात्सल्यैक महोदधे, अनवरतविदित निखिलभूतजात याथात्म्य, अशेषचराचरभूत, निखिलनियमनिरत, अशेषचिदचिद्वस्तुशेषीभूत, निखिलजगदाधार, अखिलजगत्स्वामिन्, अस्मत्स्वामिन्, सत्यकाम, सत्यसङ्कल्प, सकलेतरविलक्षण, अर्थिकल्पक, आपत्सख, काकुत्स्थ, श्रीमन्नारायण, पुरुषोत्तम, श्रीरङ्गनाथ, मम नाथ, नमोऽस्तुते ॥</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num">Section 9</span>
+  <span><span class="deva verse-first">॥ इति श्रीभगवद्रामानुजविरचितं श्रीरङ्गगद्यं सम्पूर्णम् ॥</span></span>
+</a>
+<div class="pagenav"><a href="../../gadya/sharanagati-gadyam/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous work</span><span class="bl-mr lang-mr">← मागील ग्रंथ</span></div><div>Śaraṇāgati Gadya</div></a><a class="next" href="../../gadya/vaikuntha-gadyam/index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Śrī Vaikuṇṭha Gadya</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

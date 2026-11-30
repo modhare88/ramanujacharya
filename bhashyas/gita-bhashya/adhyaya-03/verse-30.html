@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 3 — Karma Yoga 30 — Rāmānujācārya: “मयि सर्वाणि कर्माणि सन्न्यस्याध्यात्मचेतसा।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 3 — Karma Yoga 30 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 3 — Karma Yoga</a><span>&rsaquo;</span><span class="here">Verse 30</span>
+</div>
+<h1>Verse 30</h1>
+<p class="meta">Adhyāya 3 — Karma Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — तृतीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">मयि सर्वाणि कर्माणि सन्न्यस्याध्यात्मचेतसा।<br>निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः॥३०॥</div>
+  <div class="verse-iast">mayi sarvāṇi karmāṇi sannyasyādhyātmacetasā.<br>nirāśīr nirmamo bhūtvā yudhyasva vigatajvaraḥ..30..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">मयि सर्वाणि कर्माणि सन्न्यस्य अध्यात्मचेतसा।<br>निराशीः निर्ममः भूत्वा युध्यस्व विगतज्वरः॥</div><div class="vig-iast">mayi sarvāṇi karmāṇi sannyasya adhyātmacetasā.<br>nirāśīḥ nirmamaḥ bhūtvā yudhyasva vigatajvaraḥ..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Surrendering all actions to Me, with the mind fixed on the Self, free from desire and possessiveness, fight, freed from fever.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सर्व कर्मे मला अर्पण करून, अध्यात्मचेतसाने (आत्मनिष्ठ मनाने), निराश आणि निर्मम होऊन, विगतज्वर (संतापरहित) होऊन युद्ध कर.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-03/verse-30.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">मयि सर्वेश्वरे सर्वभूतान्तरात्मभूते सर्वाणि कर्माणि अध्यात्मचेतसा संन्यस्य निराशीः निर्ममो विगतज्वरः युद्धादिकं सर्वं चोदितं कर्म कुरुष्व। आत्मनि यत् चेतः तद् अध्यात्मचेतः आत्मस्वरूपविषयेण श्रुतिशतसिद्धेन ज्ञानेन इत्यर्थः।<br>अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा ৷৷. अन्तः प्रविष्टं कर्तारमेतम् (तै0 आ0 3।11)य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद। यस्यात्मा शरीरं य आत्मानमन्तरो यमयति स त आत्मान्तर्याम्यमृतः (बृ0 5।7 मा0 दि0) इत्येवमाद्याः श्रुतयः परमपुरुषप्रवर्त्यं तच्छरीरभूतम् एनम् आत्मानं परमपुरुषं च प्रवर्तयितारम् आचक्षते। स्मृतयश्च प्रशासितारं सर्वेषाम् (मनु0 12।122) इत्याद्याःसर्वस्य चाहं हृदि सन्निविष्टः (गीता 15।15) ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति। भ्रामयन् सर्वभूतानि यन्त्रारूढानि मायया।।(गीता 18।61) इति वक्ष्यते।अतो मच्छरीरतया मत्प्रवर्त्यात्मस्वरूपानुसन्धानेन सर्वाणि कर्माणि मया एव क्रियमाणानि इति मयि परमपुरुषे संन्यस्य तानि च केवलं मदाराधनानि इति कृत्वा तत्फले निराशीः तत एव तत्र कर्मणि ममतारहितो भूत्वाविगतज्वरो युद्धादिकं कुरुष्व।स्वकीयेन आत्मना कर्त्रा स्वकीयैः एव करणैः स्वाराधनैकप्रयोजनाय परमपुरुषः सर्वेश्वरः सर्वशेषी स्वयम् एव स्वकर्माणि कारयति इति अनुसन्धाय कर्मसु ममतारहितः प्राचीनेन अनादिकालप्रवृत्तानन्तपापसञ्चयेनकथम् अहं भविष्यामि इत्येवं भूतान्तर्ज्वरविनिर्मुक्तःपरमपुरुष एव कर्मभिः आराधितो बन्धात् मोचयिष्यति इति स्मरन् सुखेन कर्मयोगम् एव कुरुष्व इत्यर्थः।तमीश्वराणां परमं महेश्वरं तं देवतानां परमं च दैवतम्। (श्ेवता 3।7)पतिं विश्वस्य (म0 ना0 3।1)पतिं पतीनाम् (श्वेता 6।7) इत्यादिश्रुतिसिद्धं हि सर्वेश्वरत्वं सर्वशेषित्वं च। ईश्वरत्वं नियन्तृत्वम् शेषित्वं पतित्वम्।।अयम् एव साक्षादुपनिषत्सारभूतः अर्थ इत्याह</div>
+  <div class="bhashya-iast">mayi sarveśvare sarvabhūtāntarātmabhūte sarvāṇi karmāṇi adhyātmacetasā saṃnyasya nirāśīḥ nirmamo vigatajvaraḥ yuddhādikaṃ sarvaṃ coditaṃ karma kuruṣva । ātmani yat cetaḥ tad adhyātmacetaḥ ātmasvarūpaviṣayeṇa śrutiśatasiddhena jñānena ityarthaḥ । antaḥ praviṣṭaḥ śāstā janānāṃ sarvātmā ৷৷. antaḥ praviṣṭaṃ kartārametam (tai0 ā0 3 । 11)ya ātmani tiṣṭhannātmano&#x27;ntaro yamātmā na veda । yasyātmā śarīraṃ ya ātmānamantaro yamayati sa ta ātmāntaryāmyamṛtaḥ (bṛ0 5 । 7 mā0 di0) ityevamādyāḥ śrutayaḥ paramapuruṣapravartyaṃ taccharīrabhūtam enam ātmānaṃ paramapuruṣaṃ ca pravartayitāram ācakṣate । smṛtayaśca praśāsitāraṃ sarveṣām (manu0 12 । 122) ityādyāḥsarvasya cāhaṃ hṛdi sanniviṣṭaḥ (gītā 15 । 15) īśvaraḥ sarvabhūtānāṃ hṛddeśe&#x27;rjuna tiṣṭhati । bhrāmayan sarvabhūtāni yantrārūḍhāni māyayā । । (gītā 18 । 61) iti vakṣyate । ato maccharīratayā matpravartyātmasvarūpānusandhānena sarvāṇi karmāṇi mayā eva kriyamāṇāni iti mayi paramapuruṣe saṃnyasya tāni ca kevalaṃ madārādhanāni iti kṛtvā tatphale nirāśīḥ tata eva tatra karmaṇi mamatārahito bhūtvāvigatajvaro yuddhādikaṃ kuruṣva । svakīyena ātmanā kartrā svakīyaiḥ eva karaṇaiḥ svārādhanaikaprayojanāya paramapuruṣaḥ sarveśvaraḥ sarvaśeṣī svayam eva svakarmāṇi kārayati iti anusandhāya karmasu mamatārahitaḥ prācīnena anādikālapravṛttānantapāpasañcayenakatham ahaṃ bhaviṣyāmi ityevaṃ bhūtāntarjvaravinirmuktaḥparamapuruṣa eva karmabhiḥ ārādhito bandhāt mocayiṣyati iti smaran sukhena karmayogam eva kuruṣva ityarthaḥ । tamīśvarāṇāṃ paramaṃ maheśvaraṃ taṃ devatānāṃ paramaṃ ca daivatam । (śेvatā 3 । 7)patiṃ viśvasya (ma0 nā0 3 । 1)patiṃ patīnām (śvetā 6 । 7) ityādiśrutisiddhaṃ hi sarveśvaratvaṃ sarvaśeṣitvaṃ ca । īśvaratvaṃ niyantṛtvam śeṣitvaṃ patitvam । । ayam eva sākṣādupaniṣatsārabhūtaḥ artha ityāha</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;To Me&#x27; — to Me, the Lord of all, the inner self of all beings — surrendering all karmas with a mind fixed on the self, free from desire, free from possessiveness, free from fever, perform all enjoined karma beginning with battle. &#x27;Adhyātmacetas&#x27; means the mind fixed on the self — through the knowledge of the self&#x27;s true nature established by hundreds of śrutis — this is the meaning. &#x27;The ruler of men, entered within, the self of all... He who has entered within as the doer&#x27; (Taittirīya Āraṇyaka 3.11); &#x27;He who, dwelling in the self, is within the self, whom the self does not know; whose body is the self; who controls the self from within — He is your inner ruler, the immortal&#x27; (Bṛhadāraṇyaka 5.7) — śrutis such as these declare this self — which is impelled by the Supreme Person and is His body — and the Supreme Person as the impeller. And smṛtis such as &#x27;the ruler of all&#x27; (Manu 12.122); and it will be said: &#x27;And I am seated in the heart of all&#x27; (Gītā 15.15), &#x27;The Lord dwells in the heart-region of all beings, O Arjuna, whirling all beings as if mounted on a machine, by māyā&#x27; (Gītā 18.61). Therefore, contemplating the true nature of the self as My body and as impelled by Me, surrender all karmas to Me, the Supreme Person, as being performed by Me alone; make them solely acts of My worship; free from desire for their fruit, and thereby free from possessiveness toward those karmas; free from fever, perform battle and the rest. Reflecting that the Supreme Person — the Lord of all, to whom all belong — Himself causes His own karmas to be performed, with the self, His own, as doer and with His own instruments, solely for the purpose of His own worship; free from possessiveness toward karmas; freed from the inner fever of &#x27;what will become of me, given the beginningless accumulated mass of past sins&#x27;; remembering that the Supreme Person Himself, worshipped through karmas, will release from bondage — perform karma-yoga itself with ease — this is the meaning. &#x27;Him, the supreme great Lord among lords, Him, the supreme divinity among divinities&#x27; (Śvetāśvatara 3.7); &#x27;the Lord of the universe&#x27; (Mahānārāyaṇa 3.1); &#x27;the Lord of lords&#x27; (Śvetāśvatara 6.7) — by śrutis such as these are established His all-lordship and His being the one to whom all belong. Lordship (īśvaratva) is controllership (niyantṛtva); being the Owner (śeṣitva) is mastership (patitva). This indeed is directly the essence of the Upaniṣads — this is what is said.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;मयि&#x27; — सर्वेश्वर, सर्वभूतांचा अंतरात्मा असलेल्या मला — सर्व कर्मे अध्यात्मचेतसाने समर्पण करून, निराश, निर्मम होऊन, विगतज्वर होऊन युद्धादि सर्व विहित कर्म कर. &#x27;अध्यात्मचेतस्&#x27; म्हणजे आत्म्यावर असलेले चेतः — शेकडो श्रुतींनी सिद्ध झालेल्या आत्मस्वरूपविषयक ज्ञानाने — हा अर्थ. &#x27;अंतःप्रविष्ट होऊन जनांचा शास्ता, सर्वात्मा... अंतःप्रविष्ट झालेला कर्ता&#x27; (तैत्तिरीय आरण्यक 3.11); &#x27;जो आत्म्यात राहून आत्म्याच्या आत आहे, ज्याला आत्मा जाणत नाही; ज्याचे शरीर आत्मा आहे; जो आतून आत्म्याचे नियमन करतो — तोच तुझा अंतर्यामी, अमृत आहे&#x27; (बृहदारण्यक 5.7) — अशा श्रुती हा आत्मा — जो परमपुरुषाने प्रवर्तित केला जातो आणि जो त्याचे शरीर आहे — आणि प्रवर्तक परमपुरुष यांचे प्रतिपादन करतात. आणि &#x27;सर्वांचा प्रशासिता&#x27; (मनु 12.122) इत्यादि स्मृती; आणि पुढे म्हटले जाईल: &#x27;आणि मी सर्वांच्या हृदयात निविष्ट आहे&#x27; (गीता 15.15), &#x27;ईश्वर सर्व भूतांच्या हृद्देशात राहतो, हे अर्जुना, यंत्रारूढ झालेल्यांप्रमाणे सर्व भूतांना मायेने फिरवतो&#x27; (गीता 18.61). म्हणून माझे शरीर असलेल्या आणि माझ्याकडून प्रवर्तित होणाऱ्या आत्मस्वरूपाचे अनुसंधान करून, सर्व कर्मे माझ्याचकडून केली जात आहेत अशा बुद्धीने ती मज परमपुरुषाला समर्पण कर; ती केवळ माझी आराधनाच आहेत असे कर; त्यांच्या फळाविषयी निराश हो — आणि त्यामुळेच त्या कर्मांविषयी ममतारहित होऊन — विगतज्वर होऊन युद्धादि कर. स्वतःचा असलेला आत्मा कर्ता करून आणि स्वतःचीच करणे वापरून, केवळ स्वतःच्या आराधनेच्या प्रयोजनासाठी परमपुरुष — सर्वेश्वर, सर्वशेषी — स्वतःच स्वतःची कर्मे करवतो, असे अनुसंधान करून; कर्मांविषयी ममतारहित होऊन; &#x27;अनादिकालापासून चालत आलेल्या अगणित पापांच्या संचयामुळे माझे काय होईल&#x27; या अंतरंग ज्वरातून मुक्त होऊन; कर्मांनी आराधिलेला परमपुरुषच बंधातून सोडवील, हे स्मरून — सुखाने कर्मयोगच कर — हा अर्थ. &#x27;ईश्वरांचा परम महेश्वर, देवतांचा परम दैवत&#x27; (श्वेताश्वतर 3.7); &#x27;विश्वाचा पती&#x27; (महानारायण 3.1); &#x27;पतींचा पती&#x27; (श्वेताश्वतर 6.7) — अशा श्रुतींनी त्याचे सर्वेश्वरत्व आणि सर्वशेषित्व सिद्ध होते. ईश्वरत्व म्हणजे नियन्तृत्व; शेषित्व म्हणजे पतीत्व. हाच साक्षात् उपनिषदांचा सारभूत अर्थ आहे — हेच सांगितले आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अंतर्यामिन्</span>
+    <span class="word-iast">antaryāmin</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine; verse form is nominative singular of the compound (in śruti quote)</span></div>
+  <div class="word-form">In this verse: आत्मान्तर्याम्यमृतः</div>
+  <p class="word-meaning lang-en">the inner ruler, the controller within</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंतर्यामी, आतून नियमन करणारा</p>
+  <div class="word-usage">
+    <div class="deva">य आत्मानमन्तरो यमयति स आत्मान्तर्याम्यमृतः।</div>
+    <div class="usage-iast">ya ātmānamantaro yamayati sa ātmāntaryāmyamṛtaḥ.</div>
+    <div class="usage-meaning lang-en">He who controls the self from within is your inner ruler, immortal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो आतून आत्म्याचे नियमन करतो तोच तुझा अंतर्यामी अमृत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शरीर-शरीरी-भाव</span>
+    <span class="word-iast">śarīra-śarīri-bhāva</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine; verse form is instrumental singular of the compound</span></div>
+  <div class="word-form">In this verse: मच्छरीरतया</div>
+  <p class="word-meaning lang-en">the body–indweller relation (self as the Lord&#x27;s body)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरीर-शरीरी भाव (आत्मा हे परमपुरुषाचे शरीर)</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा परमपुरुषस्य शरीरम्।</div>
+    <div class="usage-iast">ātmā paramapuruṣasya śarīram.</div>
+    <div class="usage-meaning lang-en">The self is the body of the Supreme Person.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा हा परमपुरुषाचे शरीर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मदाराधन</span>
+    <span class="word-iast">madārādhana</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative plural</span></div>
+  <div class="word-form">In this verse: मदाराधनानि</div>
+  <p class="word-meaning lang-en">worship of Me (the Lord)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझी (परमपुरुषाची) आराधना</p>
+  <div class="word-usage">
+    <div class="deva">कर्माणि केवलं मदाराधनानि।</div>
+    <div class="usage-iast">karmāṇi kevalaṃ madārādhanāni.</div>
+    <div class="usage-meaning lang-en">Karmas are solely acts of My worship.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मे ही केवळ माझी आराधनाच आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नियन्तृत्व</span>
+    <span class="word-iast">niyantṛtva</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: नियन्तृत्वम्</div>
+  <p class="word-meaning lang-en">rulership, controllership</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नियन्तृत्व, नियमनकर्तृत्व</p>
+  <div class="word-usage">
+    <div class="deva">ईश्वरत्वं नियन्तृत्वम्।</div>
+    <div class="usage-iast">īśvaratvaṃ niyantṛtvam.</div>
+    <div class="usage-meaning lang-en">Lordship is controllership.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ईश्वरत्व म्हणजे नियन्तृत्व.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>This is the crown of Rāmānuja&#x27;s Karma-Yoga: the self is the Lord&#x27;s śarīra, impelled by Him as antaryāmin; karma performed in this awareness is not the jīva&#x27;s burden but the Lord causing His own worship through His own instruments. Īśvaratva (niyantṛtva) and śeṣitva (patitva) — the twin pillars of Viśiṣṭādvaita — are declared &#x27;directly the essence of the Upaniṣads.&#x27; No Advaitin could write this sentence.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा रामानुजांच्या कर्मयोगाचा मुकुटमणी आहे: आत्मा हा परमपुरुषाचे शरीर असून अंतर्यामी म्हणून त्याच्याकडून प्रवर्तित होतो; या जाणिवेने केलेले कर्म जीवाचा भार नसून परमपुरुष स्वतःचीच आराधना स्वतःच्या करणांनी करवतो. ईश्वरत्व (नियन्तृत्व) आणि शेषित्व (पतीत्व) — विशिष्टाद्वैताचे दोन आधारस्तंभ — हेच &#x27;साक्षात् उपनिषत्सार&#x27; म्हणून घोषित केले आहे. हे वाक्य कोणी अद्वैती लिहू शकणार नाही.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मयि</span>
+    <span class="word-iast">mayi</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 1st person, locative singular</span></div>
+  
+  <p class="word-meaning lang-en">in/to Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला, माझ्यात</p>
+  <div class="word-usage">
+    <div class="deva">मयि भक्तिं कुरु।</div>
+    <div class="usage-iast">mayi bhaktiṁ kuru.</div>
+    <div class="usage-meaning lang-en">Fix devotion on Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्यावर भक्ती ठेव.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar">adjective/pronoun, neuter accusative plural</span></div>
+  <div class="word-form">In this verse: सर्वाणि</div>
+  <p class="word-meaning lang-en">all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+  <div class="word-usage">
+    <div class="deva">सर्वाणि कार्याणि समापय।</div>
+    <div class="usage-iast">sarvāṇi kāryāṇi samāpaya.</div>
+    <div class="usage-meaning lang-en">Complete all the tasks.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व कामे पूर्ण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मन्</span>
+    <span class="word-iast">karman</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative plural (from कर्मन्)</span></div>
+  <div class="word-form">In this verse: कर्माणि</div>
+  <p class="word-meaning lang-en">actions</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मे</p>
+  <div class="word-usage">
+    <div class="deva">कर्माणि फलन्ति कालेन।</div>
+    <div class="usage-iast">karmāṇi phalanti kālena.</div>
+    <div class="usage-meaning lang-en">Actions bear fruit in time.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मे काळाने फळ देतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सन्न्यस्य</span>
+    <span class="word-iast">sannyasya</span>
+  </div>
+  <div><span class="word-grammar">absolutive of सम्-नि-√अस्</span></div>
+  <div class="word-form">In this verse: सन्न्यस्याध्यात्मचेतसा (सन्न्यस्य + अध्यात्मचेतसा)</div>
+  <p class="word-meaning lang-en">having surrendered, having renounced (to)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्पण करून, सोपवून</p>
+  <div class="word-usage">
+    <div class="deva">कर्माणि सन्न्यस्य।</div>
+    <div class="usage-iast">karmāṇi sannyasya.</div>
+    <div class="usage-meaning lang-en">Having surrendered the actions.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मे अर्पण करून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अध्यात्मचेतसा</span>
+    <span class="word-iast">adhyātmacetasā</span>
+  </div>
+  <div><span class="word-grammar">compound noun, neuter, instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">with the mind fixed on the Self/the supreme Spirit</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अध्यात्मचेतसाने</p>
+  <div class="word-usage">
+    <div class="deva">अध्यात्मचेतसा युध्यस्व।</div>
+    <div class="usage-iast">adhyātmacetasā yudhyasva.</div>
+    <div class="usage-meaning lang-en">Fight with the mind on the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मनिष्ठ मनाने युद्ध कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निराशीः</span>
+    <span class="word-iast">nirāśīḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular (निर्-आशिस्)</span></div>
+  <div class="word-form">In this verse: निराशीर्निर्ममो (निराशीः + निर्ममः)</div>
+  <p class="word-meaning lang-en">free from desire/expectation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निराश, इच्छारहित</p>
+  <div class="word-usage">
+    <div class="deva">निराशीः सुखी भवति।</div>
+    <div class="usage-iast">nirāśīḥ sukhī bhavati.</div>
+    <div class="usage-meaning lang-en">The desireless becomes happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इच्छारहित सुखी होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निर्ममः</span>
+    <span class="word-iast">nirmamaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular (निर्-मम)</span></div>
+  
+  <p class="word-meaning lang-en">free from possessiveness, mine-less</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्मम, ममत्वरहित</p>
+  <div class="word-usage">
+    <div class="deva">निर्ममो भव।</div>
+    <div class="usage-iast">nirmamo bhava.</div>
+    <div class="usage-meaning lang-en">Be free from possessiveness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ममत्वरहित हो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूत्वा</span>
+    <span class="word-iast">bhūtvā</span>
+  </div>
+  <div><span class="word-grammar">absolutive of √भू</span></div>
+  
+  <p class="word-meaning lang-en">having become</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होऊन</p>
+  <div class="word-usage">
+    <div class="deva">शान्तो भूत्वा वद।</div>
+    <div class="usage-iast">śānto bhūtvā vada.</div>
+    <div class="usage-meaning lang-en">Having become calm, speak.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांत होऊन बोल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युध्यस्व</span>
+    <span class="word-iast">yudhyasva</span>
+  </div>
+  <div><span class="word-grammar">verb, √युध्, imperative 2nd person singular (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">fight</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्ध कर</p>
+  <div class="word-usage">
+    <div class="deva">धर्माय युध्यस्व।</div>
+    <div class="usage-iast">dharmāya yudhyasva.</div>
+    <div class="usage-meaning lang-en">Fight for dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्मासाठी युद्ध कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विगतज्वरः</span>
+    <span class="word-iast">vigatajvaraḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular (विगत-ज्वर)</span></div>
+  
+  <p class="word-meaning lang-en">freed from fever (of anxiety/grief)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विगतज्वर, संतापरहित</p>
+  <div class="word-usage">
+    <div class="deva">विगतज्वरो भव।</div>
+    <div class="usage-iast">vigatajvaro bhava.</div>
+    <div class="usage-meaning lang-en">Be freed from fever.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संतापरहित हो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The synthesis of the whole chapter in one command: act — but hand every act to Kṛṣṇa. With the mind anchored in the Self, desire and mine-ness fall away, and the fever of anxiety breaks. This is how Arjuna is to fight: totally engaged, inwardly cool.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>संपूर्ण अध्यायाचे एका आज्ञेतील संश्लेषण: कर्म कर — पण प्रत्येक कर्म कृष्णाला सोपव. मन आत्म्यात रोवले की इच्छा आणि माझेपणा गळून पडतात आणि चिंतेचा ताप उतरतो. अर्जुनाने असेच लढायचे आहे: पूर्ण गुंतलेला, आतून शांत.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads this as śaraṇāgati in action: surrender every deed to the Lord, with the mind fixed on Him within (adhyātmacetasā). The devotee&#x27;s battle becomes worship — fought without fever because the outcome rests with God.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज याला कर्मातील शरणागती मानतात: प्रत्येक कर्म भगवंताला अर्पण करा, मन त्यांच्यातच स्थिर ठेवून (अध्यात्मचेतसा). भक्ताचे युद्ध उपासना बनते — तापाशिवाय लढलेले, कारण परिणाम देवावर सोपवलेला असतो.</p></div></div><div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva&#x27;s essence: surrender to Viṣṇu is everything. Nirmama — mine-less — means knowing all belongs to the Lord; nirāśīḥ — desireless — means wanting only Him. Then even war becomes service.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वांचे सार: विष्णूला शरणागती हेच सर्वस्व. निर्मम — माझेपणरहित — म्हणजे सर्व भगवंताचे आहे हे जाणणे; निराशीः — इच्छारहित — म्हणजे केवळ त्यांचीच इच्छा. मग युद्धही सेवा बनते.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi treasured vigatajvara — freed from fever. His own battles, non-violent yet total, were fought in exactly this spirit: full commitment, zero fever of hatred or anxiety, all results left to God.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधी विगतज्वर — तापातून मुक्त — याचे मोल जाणत होते. त्यांच्या स्वतःच्या लढाया, अहिंसक पण पूर्ण, नेमक्या याच भावनेने लढल्या गेल्या: पूर्ण निष्ठा, द्वेष किंवा चिंतेचा शून्य ताप, सर्व परिणाम देवावर सोपवलेले.</p></div></div>
+
+<div class="pagenav"><a href="verse-29.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 29</div></a><a class="next" href="verse-31.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 31</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

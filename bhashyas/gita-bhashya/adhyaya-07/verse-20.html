@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 7 — Jñāna Vijñāna Yoga 20 — Rāmānujācārya: “कामैस्तैस्तैर्हृतज्ञानाः प्रपद्यन्तेऽन्यदेवताः।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 7 — Jñāna Vijñāna Yoga 20 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 7 — Jñāna Vijñāna Yoga</a><span>&rsaquo;</span><span class="here">Verse 20</span>
+</div>
+<h1>Verse 20</h1>
+<p class="meta">Adhyāya 7 — Jñāna Vijñāna Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — सप्तमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">कामैस्तैस्तैर्हृतज्ञानाः प्रपद्यन्तेऽन्यदेवताः।<br>तं तं नियममास्थाय प्रकृत्या नियताः स्वया॥२०॥</div>
+  <div class="verse-iast">kāmais tais tair hṛta-jñānāḥ prapadyante &#x27;nya-devatāḥ.<br>taṁ taṁ niyamam āsthāya prakṛtyā niyatāḥ svayā..20..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">कामैः तैः तैः हृतज्ञानाः प्रपद्यन्ते अन्यदेवताः।<br>तम् तम् नियमम् आस्थाय प्रकृत्या नियताः स्वया॥</div><div class="vig-iast">kāmaiḥ taiḥ taiḥ hṛtajñānāḥ prapadyante anyadevatāḥ.<br>tam tam niyamam āsthāya prakṛtyā niyatāḥ svayā..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">तैः तैः कामैः हृतज्ञानाः स्वया प्रकृत्या नियताः तम् तम् नियमम् आस्थाय अन्यदेवताः प्रपद्यन्ते ॥</div><div class="vig-iast">taiḥ taiḥ kāmaiḥ hṛtajñānāḥ svayā prakṛtyā niyatāḥ tam tam niyamam āsthāya anyadevatāḥ prapadyante ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Those whose knowledge is carried away by various desires resort to other deities, following this or that rite, constrained by their own nature.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्या त्या कामनांनी ज्यांचे ज्ञान हिरावले आहे असे लोक इतर देवतांना शरण जातात, तो तो नियम पाळून, आपल्याच प्रकृतीने नियंत्रीत होऊन.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-07/verse-20.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।7.20।।सर्वे एव हि लौकिकाः पुरुषाः<br>स्वया प्रकृत्या<br>पापवासनया गुणमयभावविषयया<br>नियता<br>नित्यान्विताः तैः तैः स्ववासनानुरूपैः गुणमयैः एव कामैः इच्छाविषयभूतैः हृतमत्स्वरूपविषयज्ञानाः तत्तत्कामसिद्ध्यर्थम्<br>अन्यदेवताः<br>मद्व्यक्तिरिक्ताः केवलेन्द्रादिदेवताः<br>तं तं नियमम् आस्थाय<br>तत्तद्देवताविशेषमात्रप्रीणनाय असाधारणं नियमम् आस्थाय<br>प्रपद्यन्ते<br>ता एव आश्रित्य अर्चयन्ते।</div>
+  <div class="bhashya-iast">। । 7.20 । । sarve eva hi laukikāḥ puruṣāḥ svayā prakṛtyā pāpavāsanayā guṇamayabhāvaviṣayayā niyatā nityānvitāḥ taiḥ taiḥ svavāsanānurūpaiḥ guṇamayaiḥ eva kāmaiḥ icchāviṣayabhūtaiḥ hṛtamatsvarūpaviṣayajñānāḥ tattatkāmasiddhyartham anyadevatāḥ madvyaktiriktāḥ kevalendrādidevatāḥ taṃ taṃ niyamam āsthāya tattaddevatāviśeṣamātraprīṇanāya asādhāraṇaṃ niyamam āsthāya prapadyante tā eva āśritya arcayante ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>For all worldly men indeed, bound by their own nature — by sinful latent impressions directed toward guṇa-made states — ever accompanied by them, their knowledge of My true nature carried away by those various desires, themselves guṇa-made and corresponding to their own latent impressions, which have become objects of desire — resort to other deities, deities other than Me, such as Indra alone, for the accomplishment of each such desire, taking up this or that rule, a special rule meant only to please each particular deity; that is, they take refuge in them alone and worship them.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कारण सर्व लौकिक पुरुष खरोखर आपल्याच प्रकृतीने — गुणमय भावांकडे वळलेल्या पापवासनेने — नियंत्रीत असतात, तिच्याशी नित्य युक्त असतात; त्यांच्या स्वतःच्या वासनेनुसार असलेल्या, गुणमयच असलेल्या, इच्छेचा विषय झालेल्या त्या त्या कामनांनी त्यांचे माझ्या स्वरूपाविषयीचे ज्ञान हिरावलेले असते; म्हणून ते त्या त्या कामनेच्या सिद्धीसाठी इतर देवतांना — माझ्याहून भिन्न असलेल्या केवळ इंद्रादी देवतांना — तो तो नियम अंगीकारून शरण जातात; म्हणजे त्या त्या देवताविशेषालाच प्रसन्न करण्यासाठी असलेला असाधारण नियम पाळून त्या देवतांचाच आश्रय करून त्यांची अर्चना करतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वासना</span>
+    <span class="word-iast">pāpavāsanayā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, instrumental singular</span></div>
+  <div class="word-form">In this verse: पापवासनया</div>
+  <p class="word-meaning lang-en">latent impression; a deep-seated tendency left by past deeds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वासना; पूर्वकर्माने राहिलेला संस्कार, सुप्त प्रवृत्ती</p>
+  <div class="word-usage">
+    <div class="deva">पापवासनया नियताः पुरुषाः अन्यदेवताः प्रपद्यन्ते।</div>
+    <div class="usage-iast">pāpavāsanayā niyatāḥ puruṣāḥ anyadevatāḥ prapadyante.</div>
+    <div class="usage-meaning lang-en">Men bound by sinful latent impressions resort to other deities.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पापवासनेने नियंत्रीत झालेले पुरुष इतर देवतांना शरण जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्यदेवता</span>
+    <span class="word-iast">anyadevatāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative plural</span></div>
+  <div class="word-form">In this verse: अन्यदेवताः</div>
+  <p class="word-meaning lang-en">other deities; gods other than the Lord</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्यदेवता; भगवंताहून भिन्न देवता</p>
+  <div class="word-usage">
+    <div class="deva">कामैः हृतज्ञानाः अन्यदेवताः प्रपद्यन्ते।</div>
+    <div class="usage-iast">kāmaiḥ hṛtajñānāḥ anyadevatāḥ prapadyante.</div>
+    <div class="usage-meaning lang-en">Those whose knowledge is carried away by desires resort to other deities.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामनांनी ज्यांचे ज्ञान हिरावले आहे ते इतर देवतांना शरण जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नियम</span>
+    <span class="word-iast">niyamam</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: नियमम्</div>
+  <p class="word-meaning lang-en">rule; a prescribed observance or rite</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नियम; विहित आचार, व्रत-नियम</p>
+  <div class="word-usage">
+    <div class="deva">तं तं नियमम् आस्थाय देवताः अर्चयन्ति।</div>
+    <div class="usage-iast">taṃ taṃ niyamam āsthāya devatāḥ arcayanti.</div>
+    <div class="usage-meaning lang-en">Taking up this or that rule, they worship the deities.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो तो नियम अंगीकारून ते देवतांची अर्चना करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकृति</span>
+    <span class="word-iast">prakṛtyā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, instrumental singular</span></div>
+  <div class="word-form">In this verse: प्रकृत्या</div>
+  <p class="word-meaning lang-en">nature; one&#x27;s own inborn disposition (here, shaped by past impressions)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृती; स्वभाव, जन्मजात प्रवृत्ती</p>
+  <div class="word-usage">
+    <div class="deva">स्वया प्रकृत्या नियताः पुरुषाः।</div>
+    <div class="usage-iast">svayā prakṛtyā niyatāḥ puruṣāḥ.</div>
+    <div class="usage-meaning lang-en">Men are constrained by their own nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरुष आपल्याच प्रकृतीने नियंत्रीत असतात.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja explains worship of other deities as the working of one&#x27;s own vāsanā: desire for guṇa-made ends steals away knowledge of the Lord&#x27;s nature, so men take refuge in deities other than Him — Indra and the rest taken by themselves — with rites aimed only at pleasing each deity. The contrast is with the prapatti of verse 14: surrender to the Lord alone, versus refuge in lesser deities for lesser ends.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज इतर देवतांच्या उपासनेचे स्पष्टीकरण स्वतःच्याच वासनेने करतात: गुणमय फलांची कामना भगवंताच्या स्वरूपाचे ज्ञान हिरावून घेते, म्हणून लोक भगवंताहून भिन्न असलेल्या इंद्रादी देवतांना — त्यांनाच एकट्यांना — शरण जातात आणि प्रत्येक देवतेला प्रसन्न करण्यासाठीच असलेले नियम पाळतात. याचा विरोध श्लोक 14 मधील प्रपत्तीशी आहे: केवळ भगवंताला शरण जाणे विरुद्ध क्षुद्र फलांसाठी क्षुद्र देवतांना शरण जाणे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कामैः</span>
+    <span class="word-iast">kāmaiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, instrumental plural (from काम)</span></div>
+  
+  <p class="word-meaning lang-en">by desires</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कामनांनी</p>
+  <div class="word-usage">
+    <div class="deva">कामैर्हृतं ज्ञानं यस्य।</div>
+    <div class="usage-iast">kāmair hṛtaṁ jñānaṁ yasya.</div>
+    <div class="usage-meaning lang-en">He whose knowledge is carried away by desires.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे ज्ञान कामनांनी हिरावले आहे असा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 3rd person, masculine/neuter, instrumental plural</span></div>
+  <div class="word-form">In this verse: तैः</div>
+  <p class="word-meaning lang-en">by those</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांनी</p>
+  <div class="word-usage">
+    <div class="deva">तैः कर्मभिः स सिद्धः।</div>
+    <div class="usage-iast">taiḥ karmabhiḥ sa siddhaḥ.</div>
+    <div class="usage-meaning lang-en">He succeeded by those deeds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या कर्मांनी तो सिद्ध झाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हृतज्ञानाः</span>
+    <span class="word-iast">hṛtajñānāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative plural (हृत + ज्ञान)</span></div>
+  
+  <p class="word-meaning lang-en">those whose knowledge is stolen/carried away</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृतज्ञान</p>
+  <div class="word-usage">
+    <div class="deva">हृतज्ञाना मूढा भवन्ति।</div>
+    <div class="usage-iast">hṛtajñānā mūḍhā bhavanti.</div>
+    <div class="usage-meaning lang-en">Those robbed of knowledge become deluded.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान हिरावलेले मूढ होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पद्</span>
+    <span class="word-iast">pad</span>
+  </div>
+  <div><span class="word-grammar">verb, root √पद् (4th class, ātmanepada), present, 3rd person plural (with prefix प्र)</span></div>
+  <div class="word-form">In this verse: प्रपद्यन्ते</div>
+  <p class="word-meaning lang-en">they take refuge, they resort to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते शरण जातात</p>
+  <div class="word-usage">
+    <div class="deva">शिष्या गुरुं प्रपद्यन्ते।</div>
+    <div class="usage-iast">śiṣyā guruṃ prapadyante.</div>
+    <div class="usage-meaning lang-en">The students take refuge in the teacher.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिष्य गुरूंना शरण जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्यदेवताः</span>
+    <span class="word-iast">anyadevatāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound noun, feminine, accusative plural (अन्य + देवता)</span></div>
+  
+  <p class="word-meaning lang-en">other deities</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर देवता</p>
+  <div class="word-usage">
+    <div class="deva">अन्यदेवताः कामदाः स्मृताः।</div>
+    <div class="usage-iast">anyadevatāḥ kāmadāḥ smṛtāḥ.</div>
+    <div class="usage-meaning lang-en">Other deities are held to grant desires.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर देवता कामना पूर्ण करतात असे मानले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 3rd person, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: तम्</div>
+  <p class="word-meaning lang-en">that, him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला</p>
+  <div class="word-usage">
+    <div class="deva">तं पुरुषं पश्य।</div>
+    <div class="usage-iast">taṃ puruṣaṃ paśya.</div>
+    <div class="usage-meaning lang-en">See that man.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या पुरुषाला पाहा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नियमम्</span>
+    <span class="word-iast">niyamam</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">rule, observance, rite</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नियम</p>
+  <div class="word-usage">
+    <div class="deva">तं तं नियममास्थाय यजन्ते।</div>
+    <div class="usage-iast">taṁ taṁ niyamam āsthāya yajante.</div>
+    <div class="usage-meaning lang-en">Observing this or that rule, they sacrifice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो तो नियम पाळून ते यज्ञ करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आस्थाय</span>
+    <span class="word-iast">āsthāya</span>
+  </div>
+  <div><span class="word-grammar">absolutive (gerund) of आ-√स्था (to stand upon, resort to)</span></div>
+  
+  <p class="word-meaning lang-en">having resorted to, resorting to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आश्रय घेऊन</p>
+  <div class="word-usage">
+    <div class="deva">धर्ममास्थाय स जीवति।</div>
+    <div class="usage-iast">dharmam āsthāya sa jīvati.</div>
+    <div class="usage-meaning lang-en">Resorting to dharma, he lives.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माचा आश्रय घेऊन तो जगतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकृत्या</span>
+    <span class="word-iast">prakṛtyā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">by nature, by one&#x27;s own constitution</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृतीने</p>
+  <div class="word-usage">
+    <div class="deva">प्रकृत्या नियतो जनः।</div>
+    <div class="usage-iast">prakṛtyā niyato janaḥ.</div>
+    <div class="usage-meaning lang-en">Man is constrained by his nature.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानव आपल्या प्रकृतीने नियंत्रीत असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नियत</span>
+    <span class="word-iast">niyata</span>
+  </div>
+  <div><span class="word-grammar">past passive participle of नि-√यम् (to restrain), masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: नियताः</div>
+  <p class="word-meaning lang-en">restrained, governed, constrained</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नियंत्रित, बद्ध</p>
+  <div class="word-usage">
+    <div class="deva">नियता इन्द्रियाणि सुखकराणि।</div>
+    <div class="usage-iast">niyatā indriyāṇi sukhakarāṇi.</div>
+    <div class="usage-meaning lang-en">Restrained senses bring happiness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नियंत्रित इंद्रिये सुख देतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वया</span>
+    <span class="word-iast">svayā</span>
+  </div>
+  <div><span class="word-grammar">pronoun, feminine, instrumental singular (from स्व)</span></div>
+  
+  <p class="word-meaning lang-en">by one&#x27;s own</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपल्याच</p>
+  <div class="word-usage">
+    <div class="deva">स्वया बुद्ध्या विचारय।</div>
+    <div class="usage-iast">svayā buddhyā vicāraya.</div>
+    <div class="usage-meaning lang-en">Reflect with your own intellect.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपल्याच बुद्धीने विचार कर.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Kṛṣṇa explains the psychology of polytheistic worship without condemning it: desire fragments knowledge, and the fragmented mind seeks fragmented gods — each desire inventing its own deity and its own rite. People are &#x27;constrained by their own nature&#x27;: no one is blamed, but the mechanism is laid bare. The cure is not prohibition but the widening of desire until only the Whole remains desirable.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कृष्ण बहुदेवतावादी उपासनेचे मानसशास्त्र निंदा न करता स्पष्ट करतात: कामना ज्ञानाचे तुकडे करते, आणि तुकडे झालेले मन तुकड्या देवांना शोधते — प्रत्येक कामना आपलाच देव आणि आपलाच विधी निर्माण करते. लोक &#x27;आपल्याच प्रकृतीने नियंत्रीत&#x27; असतात: कोणालाही दोष दिला नाही, पण यंत्रणा उघडी केली आहे. उपाय निषेध नसून कामनेचे रुंदीकरण आहे, जोपर्यंत फक्त पूर्णच वांछनीय उरत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak reads this sociologically: men worship deities that mirror their desires — the warrior his war-god, the merchant her wealth-goddess. The Gītā&#x27;s remedy is to raise the object of worship, not to abolish worship; desire purified becomes devotion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक याला समाजशास्त्रीयदृष्ट्या वाचतात: लोक आपल्या कामना प्रतिबिंबित करणाऱ्या देवतांची पूजा करतात — योद्धा त्याच्या युद्धदेवाची, व्यापारी तिच्या धनदेवीची. गीतेचा उपाय उपासना रद्द करणे नसून उपास्य वस्तू उंचवणे आहे; शुद्ध झालेली कामना भक्ती बनते.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar is compassionate: the desire-driven worshipper is like a thirsty man drinking from many small puddles, not knowing the great river flows nearby. He is not wicked — only uninformed — and the Lord Himself will steady his faith, as the next verse promises.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर करुणामय आहेत: कामनेने प्रेरित उपासक हा अनेक लहान डबक्यांतून पाणी पिणाऱ्या तहानलेल्या माणसासारखा आहे, जवळच महानदी वाहते हे न जाणणारा. तो दुष्ट नाही — फक्त अनभिज्ञ आहे — आणि भगवान स्वतःच त्याची श्रद्धा स्थिर करतील, जसे पुढील श्लोक आश्वासन देतो.</p></div></div><div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva stresses &#x27;constrained by their own nature&#x27; (svayā prakṛtyā): jīvas differ in intrinsic capacity, and the Lord accommodates each at his level. Worship of other deities is therefore a real, if lower, rung — genuine devotion, aimed through a lesser form, still reaches Him who stands behind all forms.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य &#x27;आपल्याच प्रकृतीने&#x27; (स्वया प्रकृत्या) यावर भर देतात: जीवांची आंतरिक पात्रता भिन्न असते, आणि भगवान प्रत्येकाला त्याच्या पातळीवर सामावून घेतात. इतर देवतांची उपासना म्हणून खालची असली तरी खरी पायरी आहे — क्षुद्र रूपातून केलेली प्रामाणिक भक्ती सर्व रूपांमागे उभ्या असलेल्या त्यांच्यापर्यंतच पोहोचते.</p></div></div>
+
+<div class="pagenav"><a href="verse-19.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 19</div></a><a class="next" href="verse-21.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 21</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

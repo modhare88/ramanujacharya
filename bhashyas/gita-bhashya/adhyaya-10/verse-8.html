@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 8 — Rāmānujācārya: “अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 8 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 8</span>
+</div>
+<h1>Verse 8</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते।<br>इति मत्वा भजन्ते मां बुधा भावसमन्विताः॥८॥</div>
+  <div class="verse-iast">ahaṁ sarvasya prabhavo mattaḥ sarvaṁ pravartate.<br>iti matvā bhajante māṁ budhā bhāva-samanvitāḥ..8..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">अहम् सर्वस्य प्रभवः मत्तः सर्वम् प्रवर्तते।<br>इति मत्वा भजन्ते माम् बुधाः भावसमन्विताः॥</div><div class="vig-iast">aham sarvasya prabhavaḥ mattaḥ sarvam pravartate.<br>iti matvā bhajante mām budhāḥ bhāvasamanvitāḥ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">अहम् सर्वस्य प्रभवः । मत्तः सर्वम् प्रवर्तते । इति मत्वा भावसमन्विताः बुधाः माम् भजन्ते ॥</div><div class="vig-iast">aham sarvasya prabhavaḥ | mattaḥ sarvam pravartate | iti matvā bhāvasamanvitāḥ budhāḥ mām bhajante ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>I am the origin of all; from Me all proceeds. Knowing this, the wise worship Me with hearts full of love.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मी सर्वांचे प्रभव (मूळ) आहे; माझ्यापासून सर्व प्रवृत्त होते. हे जाणून बुध (ज्ञानी) भावसमन्वित (प्रेमभावाने युक्त) होऊन माझी भक्ती करतात.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-8.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.8।।<br>अहं सर्वस्य<br>विचित्रचिदचित्प्रपञ्चस्य<br>प्रभवः<br>उत्पत्तिकारणम्<br>सर्वं मत्त<br>एव<br>प्रवर्तते<br>इति<br>इदं मम स्वाभाविकं निरङ्कुशैश्वर्यं सौशील्यसौन्दर्यवात्सल्यादिकल्याणगुणगणयोगं च<br>मत्वा<br>बुधाः ज्ञानिनो<br>भावसमन्विताः मां<br>सर्वकल्याणगुणान्वितं<br>भजन्ते।<br>भावो मनोवृत्तिविशेषः? मयि स्पृहयालवो मां भजन्त इत्यर्थः।कथम् --</div>
+  <div class="bhashya-iast">। । 10.8 । । ahaṃ sarvasya vicitracidacitprapañcasya prabhavaḥ utpattikāraṇam sarvaṃ matta eva pravartate iti idaṃ mama svābhāvikaṃ niraṅkuśaiśvaryaṃ sauśīlyasaundaryavātsalyādikalyāṇaguṇagaṇayogaṃ ca matvā budhāḥ jñānino bhāvasamanvitāḥ māṃ sarvakalyāṇaguṇānvitaṃ bhajante । bhāvo manovṛttiviśeṣaḥ? mayi spṛhayālavo māṃ bhajanta ityarthaḥ । katham --</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>I am the prabhava, the cause of origination, of all — of the variegated universe of sentient and insentient beings — and all proceeds from Me alone. Knowing this — My natural, unrestricted lordship and My union with the host of auspicious qualities such as graciousness, beauty, and affection — the wise, endowed with bhāva, worship Me, who am endowed with all auspicious qualities. Bhāva is a particular disposition of the mind: that is, being eager and desirous towards Me, they worship Me. How they worship is now described.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मी सर्वांचे — विचित्र चित्-अचित् प्रपंचाचे — प्रभव, उत्पत्तीचे कारण आहे; सर्व काही माझ्यापासूनच प्रवृत्त होते. हे जाणून — माझे स्वाभाविक निरंकुश ऐश्वर्य आणि सौशील्य, सौंदर्य, वात्सल्य इत्यादी कल्याणगुणगणांशी असलेला माझा योग जाणून — बुध, ज्ञानी लोक भावसमन्वित होऊन सर्व कल्याणगुणांनी युक्त असलेल्या माझी भक्ती करतात. भाव म्हणजे मनोवृत्तिविशेष: म्हणजे माझ्याविषयी स्पृहा बाळगणारे होऊन ते माझी भक्ती करतात. ते कशी भक्ती करतात, हे आता सांगितले जाते.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रभव</span>
+    <span class="word-iast">prabhavaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: प्रभवः</div>
+  <p class="word-meaning lang-en">origin, source; the cause of origination</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रभव; उत्पत्तीचे कारण, मूळ</p>
+  <div class="word-usage">
+    <div class="deva">अहं सर्वस्य प्रभवः।</div>
+    <div class="usage-iast">ahaṃ sarvasya prabhavaḥ.</div>
+    <div class="usage-meaning lang-en">I am the origin of all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी सर्वांचा प्रभव आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुध</span>
+    <span class="word-iast">budhāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun/adjective, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: बुधाः</div>
+  <p class="word-meaning lang-en">the wise, the knowers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुध; ज्ञानी</p>
+  <div class="word-usage">
+    <div class="deva">बुधाः मां भजन्ते।</div>
+    <div class="usage-iast">budhāḥ māṃ bhajante.</div>
+    <div class="usage-meaning lang-en">The wise worship Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुध माझी भक्ती करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भावसमन्वित</span>
+    <span class="word-iast">bhāvasamanvitāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: भावसमन्विताः</div>
+  <p class="word-meaning lang-en">endowed with bhāva, with a loving disposition of mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भावसमन्वित; भावाने युक्त, प्रेमभावाने संपन्न</p>
+  <div class="word-usage">
+    <div class="deva">बुधाः भावसमन्विताः मां भजन्ते।</div>
+    <div class="usage-iast">budhāḥ bhāvasamanvitāḥ māṃ bhajante.</div>
+    <div class="usage-meaning lang-en">The wise, endowed with bhāva, worship Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुध भावसमन्वित होऊन माझी भक्ती करतात.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads the verse as a summary of Viśiṣṭādvaita theology in miniature: the Lord is both the material and efficient source of the variegated sentient-insentient universe, and He is known through His natural, unrestricted aiśvarya together with His kalyāṇa-guṇas — graciousness, beauty, and affection. The wise respond not with bare knowledge but with bhāva, an eager loving disposition, so that jñāna passes directly into bhajana.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज या श्लोकाला विशिष्टाद्वैत सिद्धांताचा लघु सार म्हणून वाचतात: भगवान हे विचित्र चित्-अचित् विश्वाचे उत्पत्तीकारण आहेत आणि ते त्यांच्या स्वाभाविक निरंकुश ऐश्वर्यासह व सौशील्य, सौंदर्य, वात्सल्य इत्यादी कल्याणगुणांसह जाणले जातात. ज्ञानी लोक केवळ कोरड्या ज्ञानाने नव्हे, तर भावाने — उत्सुक प्रेमभावाने — प्रतिसाद देतात; ज्ञान थेट भजनात परिणत होते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं सर्वस्य प्रभवः।</div>
+    <div class="usage-iast">ahaṁ sarvasya prabhavaḥ.</div>
+    <div class="usage-meaning lang-en">I am the origin of all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी सर्वांचे मूळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वस्य</span>
+    <span class="word-iast">sarvasya</span>
+  </div>
+  <div><span class="word-grammar">pronoun (सर्व), neuter genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of all, of everything</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांचा</p>
+  <div class="word-usage">
+    <div class="deva">सर्वस्य बीजमहं।</div>
+    <div class="usage-iast">sarvasya bījam aham.</div>
+    <div class="usage-meaning lang-en">I am the seed of all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी सर्वांचे बीज आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रभवः</span>
+    <span class="word-iast">prabhavaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: प्रभवो (before मत्तः, visarga becomes ओ)</div>
+  <p class="word-meaning lang-en">origin, source</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रभव, मूळ</p>
+  <div class="word-usage">
+    <div class="deva">प्रभवोऽहं जगतः।</div>
+    <div class="usage-iast">prabhavo &#x27;haṁ jagataḥ.</div>
+    <div class="usage-meaning lang-en">I am the origin of the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जगाचे मूळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मत्तः</span>
+    <span class="word-iast">mattaḥ</span>
+  </div>
+  <div><span class="word-grammar">pronoun, ablative singular</span></div>
+  
+  <p class="word-meaning lang-en">from Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्यापासून</p>
+  <div class="word-usage">
+    <div class="deva">मत्तः सर्वं प्रवर्तते।</div>
+    <div class="usage-iast">mattaḥ sarvaṁ pravartate.</div>
+    <div class="usage-meaning lang-en">From Me all proceeds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्यापासून सर्व प्रवृत्त होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वम्</span>
+    <span class="word-iast">sarvam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, neuter nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">all, everything</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+  <div class="word-usage">
+    <div class="deva">सर्वं मयि प्रतिष्ठितम्।</div>
+    <div class="usage-iast">sarvaṁ mayi pratiṣṭhitam.</div>
+    <div class="usage-meaning lang-en">All is established in Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व माझ्यात प्रतिष्ठित आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रवर्तते</span>
+    <span class="word-iast">pravartate</span>
+  </div>
+  <div><span class="word-grammar">verb, root √वृत् (to turn, proceed), present 3rd person singular (प्र-वृत्)</span></div>
+  
+  <p class="word-meaning lang-en">proceeds, moves forth, comes into activity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रवृत्त होते</p>
+  <div class="word-usage">
+    <div class="deva">चक्रं कालेन प्रवर्तते।</div>
+    <div class="usage-iast">cakraṁ kālena pravartate.</div>
+    <div class="usage-meaning lang-en">The wheel turns with time.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काळाने चाक फिरते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">thus, so (marks quoted thought)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे</p>
+  <div class="word-usage">
+    <div class="deva">इति मत्वा स गच्छति।</div>
+    <div class="usage-iast">iti matvā sa gacchati.</div>
+    <div class="usage-meaning lang-en">Thinking thus, he goes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे मानून तो जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मत्वा</span>
+    <span class="word-iast">matvā</span>
+  </div>
+  <div><span class="word-grammar">absolutive (gerund) of √मन् (to think)</span></div>
+  
+  <p class="word-meaning lang-en">having thought, having known, considering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मानून, जाणून</p>
+  <div class="word-usage">
+    <div class="deva">इति मत्वा भज मां।</div>
+    <div class="usage-iast">iti matvā bhaja mām.</div>
+    <div class="usage-meaning lang-en">Knowing thus, worship Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे जाणून माझी भक्ती कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भजन्ते</span>
+    <span class="word-iast">bhajante</span>
+  </div>
+  <div><span class="word-grammar">verb, root √भज् (to worship), present 3rd person plural (ātmanepada)</span></div>
+  
+  <p class="word-meaning lang-en">they worship, they adore</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते भजतात</p>
+  <div class="word-usage">
+    <div class="deva">बुधा मां भजन्ते।</div>
+    <div class="usage-iast">budhā māṁ bhajante.</div>
+    <div class="usage-meaning lang-en">The wise worship Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी माझी भक्ती करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माम्</span>
+    <span class="word-iast">mām</span>
+  </div>
+  <div><span class="word-grammar">pronoun, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझी</p>
+  <div class="word-usage">
+    <div class="deva">मां भज नित्यम्।</div>
+    <div class="usage-iast">māṁ bhaja nityam.</div>
+    <div class="usage-meaning lang-en">Worship Me always.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझी नित्य भक्ती कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुधाः</span>
+    <span class="word-iast">budhāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective/noun, masculine nominative plural (of बुध)</span></div>
+  
+  <p class="word-meaning lang-en">the wise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुध, ज्ञानी</p>
+  <div class="word-usage">
+    <div class="deva">बुधा भावसमन्विताः।</div>
+    <div class="usage-iast">budhā bhāvasamanvitāḥ.</div>
+    <div class="usage-meaning lang-en">The wise are full of loving feeling.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी प्रेमभावाने युक्त असतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भावसमन्विताः</span>
+    <span class="word-iast">bhāvasamanvitāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine nominative plural (भाव-समन्वित)</span></div>
+  
+  <p class="word-meaning lang-en">endowed with (loving) feeling, full of devotion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भावसमन्वित, प्रेमभावाने युक्त</p>
+  <div class="word-usage">
+    <div class="deva">भक्ता भावसमन्विताः।</div>
+    <div class="usage-iast">bhaktā bhāvasamanvitāḥ.</div>
+    <div class="usage-meaning lang-en">The devotees are full of loving feeling.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त प्रेमभावाने युक्त असतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The catur-ślokī begins — the four verses (8–11) that the Vaiṣṇava tradition calls the essence of the Gītā. The metaphysics is simple: I am the origin of all; from Me all proceeds. But the wise (budhāḥ) do not stop at metaphysics — iti matvā, &#x27;knowing this,&#x27; they worship with bhāva, with hearts full of loving feeling. Philosophy flowers into devotion; knowledge ripens into love.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चतुःश्लोकीची सुरुवात — वैष्णव परंपरा गीतेचे सार मानणारे चार श्लोक (8–11). तत्त्वज्ञान सोपे आहे: मी सर्वांचे मूळ आहे; माझ्यापासून सर्व प्रवृत्त होते. पण बुध — ज्ञानी — तत्त्वज्ञानावर थांबत नाहीत — इति मत्वा, &#x27;हे जाणून,&#x27; ते भावाने, प्रेमभावाने भरलेल्या हृदयाने भजतात. तत्त्वज्ञान भक्तीत फुलते; ज्ञान प्रेमात पिकते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda calls this the seed verse of the catur-ślokī, the &#x27;four essential verses&#x27; of the Gītā (10.8–11). The budha — the truly wise — knows Kṛṣṇa is the source of everything, material and spiritual, and therefore engages in His devotional service with bhāva, loving ecstasy. This is the sum of all Vedic knowledge.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद याला चतुःश्लोकीचे — गीतेच्या &#x27;चार सार श्लोकांचे&#x27; (10.8–11) — बीज म्हणतात. बुध — खरोखर ज्ञानी — कृष्ण हेच सर्वांचे, जड आणि चेतन दोन्हींचे, मूळ आहे हे जाणतो आणि म्हणून भावाने — प्रेमभावाने — त्यांच्या भक्तिसेवेत रममाण होतो. हेच सर्व वैदिक ज्ञानाचे सार आहे.</p></div></div><div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara explains the logic: because the Lord is the prabhava of all and all proceeds from Him (mattaḥ sarvaṁ pravartate), the wise see every effect as pervaded by its cause. Knowing this, they worship (bhajante) — worship here meaning the constant remembrance of the Self that is the source of all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य तर्क स्पष्ट करतात: भगवंत हेच सर्वांचे प्रभव आहेत आणि सर्व त्यांच्यापासून प्रवृत्त होते (मत्तः सर्वं प्रवर्तते), म्हणून ज्ञानी प्रत्येक कार्याला त्याच्या कारणाने व्याप्त पाहतात. हे जाणून ते भजतात — भजन म्हणजे येथे सर्वांचे मूळ असलेल्या आत्म्याचे सतत स्मरण.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar sings: the wise do not stop at knowing — knowing He is all, their hearts melt into love, as ice melts in the sun. Jñāna ripens into bhakti like fruit ripening on the tree; bhāva-samanvitāḥ, they worship with feeling overflowing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर गातात: ज्ञानी केवळ जाणून थांबत नाहीत — तो सर्व आहे हे जाणून त्यांची हृदये प्रेमाने वितळतात, जसे सूर्याने बर्फ वितळते. ज्ञान भक्तीत पिकते, जसे झाडावर फळ पिकते; भावसमन्विताः, ते भावोत्कटतेने भजतात.</p></div></div>
+
+<div class="pagenav"><a href="verse-7.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 7</div></a><a class="next" href="verse-9.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 9</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

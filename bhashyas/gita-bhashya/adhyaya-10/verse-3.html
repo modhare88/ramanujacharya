@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 3 — Rāmānujācārya: “यो मामजमनादिं च वेत्ति लोकमहेश्वरम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 3 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 3</span>
+</div>
+<h1>Verse 3</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">यो मामजमनादिं च वेत्ति लोकमहेश्वरम्।<br>असम्मूढः स मर्त्येषु सर्वपापैः प्रमुच्यते॥३॥</div>
+  <div class="verse-iast">yo mām ajam anādiṁ ca vetti loka-maheśvaram.<br>asammūḍhaḥ sa martyeṣu sarvapāpaiḥ pramucyate..3..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">यः माम् अजम् अनादिम् च वेत्ति लोकमहेश्वरम्।<br>असम्मूढः सः मर्त्येषु सर्वपापैः प्रमुच्यते॥</div><div class="vig-iast">yaḥ mām ajam anādim ca vetti lokamaheśvaram.<br>asammūḍhaḥ saḥ martyeṣu sarvapāpaiḥ pramucyate..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यः माम् अजम् अनादिम् च लोकमहेश्वरम् वेत्ति । सः मर्त्येषु असम्मूढः सर्वपापैः प्रमुच्यते ॥</div><div class="vig-iast">yaḥ mām ajam anādim ca lokamaheśvaram vetti | saḥ martyeṣu asammūḍhaḥ sarvapāpaiḥ pramucyate ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>He who knows Me as unborn and beginningless, the great Lord of the worlds — he, undeluded among mortals, is freed from all sins.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो मला अज (जन्मरहित), अनादि (आदिरहित) आणि लोकमहेश्वर (जगताचा महान ईश्वर) म्हणून जाणतो — तो मर्त्यांमध्ये असम्मूढ (मोहरहित) होऊन सर्व पापांपासून मुक्त होतो.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-3.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.3।।न जायते इति अजः? अनेन विकारिद्रव्याद् अचेतनात् तत्संसृष्टात् संसारिचेतनात् च विसजातीयत्वम् उक्तम् संसारिचेतनस्य हि कर्मकृताचित्संसर्गो जन्म।<br>अनादिम्<br>इति अनेन पदेन आदिमतः अजात् मुक्तात्मनः विसजातीयत्वम् उक्तम्। मुक्तात्मनो हि अजत्वम् आदिमत्? तस्य हेयसम्बन्धस्य पूर्ववृत्तत्वात् तदर्हता अस्ति? अतः अनादिम् इति अनेन तदनर्हतया तत्प्रत्यनीकता उच्यतेनिरवद्यम् (श्वे0 उ<br>0<br>6।19) इत्यादिश्रुत्या च।एवं हेयसम्बन्धप्रत्यनीकस्वरूपतया तदनर्हं<br>मां लोकमहेश्वरं<br>लोकेश्वराणाम् अपि ईश्वरं<br>मर्त्येषु असंमूढो यो वेत्ति<br>इतरसजातीयतया एकीकृत्य मोहः संमोहः तद्रहितोऽसंमूढः स मद्भक्त्युत्पत्तिविरोधिभिः सर्वैः<br>पापैः प्रमुच्यते।<br>एतद् उक्तं भवति -- लोके मनुष्याणां राजा इतरमनुष्यसाजीतयः? केनचित् कर्मणा तदाधिपत्यं प्राप्तः? तथा देवानाम् अधिपतिः अपि? तथा ब्रह्माण्डाधिपतिः अपि इतरसंसारिसजातीयः तस्यापि भावनात्रयान्तर्गतत्वात्यो ब्रह्माणं विदधाति (श्वे0 उ<br>0<br>6।18) इति श्रुतेः च। तथा अन्ये अपि ये केचन अणिमाद्यैश्वर्यं प्राप्ताः।अयं तु लोकमहेश्वरः -- कार्यकारणावस्थाद् अचेतनाद् बद्धात् मुक्तात् च चेतनाद् ईशितव्यात् सर्वस्मात् निखिलहेयप्रत्यनीकानवधिकातिशयासंख्येयकल्याणैकतानतया नियमनैकस्वस्वभावतया च विसजातीय इति? इतरसजातीयतामोहरहितो यो मां वेत्ति स सर्वैः पापैः प्रमुच्यते इति।एवं स्वस्वभावानुसंधानेन भक्त्युत्पत्तिविरोधिपापनिरसनं विरोधिनिरसनाद् एव अर्थतो भक्त्युत्पत्तिं च प्रतिपाद्य स्वैश्वर्यस्वकल्याणगुणगणप्रपञ्चानुसंधानेन भक्तिवृद्धिप्रकारम् आह --</div>
+  <div class="bhashya-iast">। । 10.3 । । na jāyate iti ajaḥ? anena vikāridravyād acetanāt tatsaṃsṛṣṭāt saṃsāricetanāt ca visajātīyatvam uktam saṃsāricetanasya hi karmakṛtācitsaṃsargo janma । anādim iti anena padena ādimataḥ ajāt muktātmanaḥ visajātīyatvam uktam । muktātmano hi ajatvam ādimat? tasya heyasambandhasya pūrvavṛttatvāt tadarhatā asti? ataḥ anādim iti anena tadanarhatayā tatpratyanīkatā ucyateniravadyam (śve0 u 0 6 । 19) ityādiśrutyā ca । evaṃ heyasambandhapratyanīkasvarūpatayā tadanarhaṃ māṃ lokamaheśvaraṃ lokeśvarāṇām api īśvaraṃ martyeṣu asaṃmūḍho yo vetti itarasajātīyatayā ekīkṛtya mohaḥ saṃmohaḥ tadrahito&#x27;saṃmūḍhaḥ sa madbhaktyutpattivirodhibhiḥ sarvaiḥ pāpaiḥ pramucyate । etad uktaṃ bhavati -- loke manuṣyāṇāṃ rājā itaramanuṣyasājītayaḥ? kenacit karmaṇā tadādhipatyaṃ prāptaḥ? tathā devānām adhipatiḥ api? tathā brahmāṇḍādhipatiḥ api itarasaṃsārisajātīyaḥ tasyāpi bhāvanātrayāntargatatvātyo brahmāṇaṃ vidadhāti (śve0 u 0 6 । 18) iti śruteḥ ca । tathā anye api ye kecana aṇimādyaiśvaryaṃ prāptāḥ । ayaṃ tu lokamaheśvaraḥ -- kāryakāraṇāvasthād acetanād baddhāt muktāt ca cetanād īśitavyāt sarvasmāt nikhilaheyapratyanīkānavadhikātiśayāsaṃkhyeyakalyāṇaikatānatayā niyamanaikasvasvabhāvatayā ca visajātīya iti? itarasajātīyatāmoharahito yo māṃ vetti sa sarvaiḥ pāpaiḥ pramucyate iti । evaṃ svasvabhāvānusaṃdhānena bhaktyutpattivirodhipāpanirasanaṃ virodhinirasanād eva arthato bhaktyutpattiṃ ca pratipādya svaiśvaryasvakalyāṇaguṇagaṇaprapañcānusaṃdhānena bhaktivṛddhiprakāram āha --</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Aja means &#x27;not born.&#x27; By this word the Lord&#x27;s dissimilarity is stated — dissimilarity from mutable insentient matter and from the transmigrating sentient being joined to that matter, for the birth of a transmigrating being is its association with insentient matter brought about by karma. By the word anādi, &#x27;beginningless,&#x27; His dissimilarity is stated from the liberated soul, who though unborn is one whose unborn state had a beginning: the liberated soul&#x27;s state of being unborn is preceded by a beginning, since its connection with what is to be rejected had previously existed, and so it was liable to that connection. Hence by anādi it is said that the Lord, by being incapable of such connection, is opposed to it — as the Śruti also says, &#x27;free from fault&#x27; (Śvetāśvatara Upaniṣad 6.19). Thus whoever knows Me — whose nature is opposed to all connection with what is to be rejected and incapable of it — as the great Lord of the worlds, the Lord even of the lords of the worlds, undeluded among mortals, is freed from all sins that obstruct the arising of devotion to Me. Undeluded means free from the delusion of taking Me to be of the same kind as others. This is the meaning: in the world, a king of men is of the same kind as other men, having attained his lordship by some karma; so too the lord of the gods, and so too the lord of a brahmāṇḍa, is of the same kind as other transmigrating beings, since he too remains within the range of conditioned becoming, as the Śruti says, &#x27;who creates Brahmā&#x27; (Śvetāśvatara Upaniṣad 6.18); and so too are all others who have attained powers such as aṇimā. But this great Lord of the worlds is dissimilar from all that is to be ruled — from insentient matter in its causal and effected states, and from sentient beings, bound and liberated — in that He alone is composed of countless unsurpassed auspicious qualities opposed to all that is to be rejected, and in that ruling is His sole essential nature. Whoever knows Me, free from the delusion of taking Me to be of the same kind as others, is freed from all sins. Having thus taught, through reflection on His own nature, the removal of the sin that obstructs the arising of devotion — and thereby, through the removal of the obstacle, the arising of devotion itself in effect — the Lord now speaks of the way devotion grows, through reflection on the elaboration of His lordship and of the host of His auspicious qualities.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अज म्हणजे &#x27;जन्म न घेणारा&#x27;. या शब्दाने भगवंताची विसजातीयता सांगितली आहे — विकारी अचेतन द्रव्यापासून आणि त्या द्रव्याशी संयुक्त असलेल्या संसारी चेतनापासून ते भिन्न आहेत; कारण संसारी चेतनाचा जन्म म्हणजेच कर्मामुळे झालेला अचिताशी असलेला त्याचा संयोग होय. &#x27;अनादि&#x27; या पदाने, अज असूनही ज्याचे अजत्व आदिमान आहे अशा मुक्त आत्म्यापासून त्यांची विसजातीयता सांगितली आहे. मुक्त आत्म्याचे अजत्व हे आदिमान आहे, कारण त्याचा हेयाशी असलेला संबंध पूर्वी अस्तित्वात होता आणि म्हणून तो त्या संबंधाला पात्र होता. त्यामुळे &#x27;अनादि&#x27; या शब्दाने ते त्या संबंधाला अपात्र असल्यामुळे त्याला प्रत्यनीक आहेत, असे सांगितले जाते — &#x27;निरवद्यम्&#x27; (श्वेताश्वतर उपनिषद् 6.19) या श्रुतीनेही हेच सांगितले आहे. अशा प्रकारे जो मला — ज्याचे स्वरूप हेयसंबंधाला प्रत्यनीक आणि त्याला अपात्र आहे अशा मला — लोकमहेश्वर, लोकांच्या ईश्वरांचाही ईश्वर म्हणून, मर्त्यांमध्ये असंमूढ होऊन जाणतो, तो माझ्या भक्तीच्या उत्पत्तीला विरोध करणाऱ्या सर्व पापांपासून मुक्त होतो. असंमूढ म्हणजे मला इतरांशी सजातीय मानण्याच्या मोहापासून रहित. याचा अर्थ असा: जगात मनुष्यांचा राजा इतर मनुष्यांशी सजातीय असतो; त्याने कोणत्यातरी कर्माने ते आधिपत्य मिळवलेले असते. त्याचप्रमाणे देवांचा अधिपती आणि ब्रह्मांडाचा अधिपतीही इतर संसारी जीवांशी सजातीय असतो, कारण तोही संस्कृत भवनाच्या कक्षेत राहतो — &#x27;यो ब्रह्माणं विदधाति&#x27; (श्वेताश्वतर उपनिषद् 6.18) या श्रुतीप्रमाणे; आणि अणिमा इत्यादी ऐश्वर्य मिळवलेले इतरही तसेच असतात. पण हा लोकमहेश्वर — कार्य व कारण या अवस्थांतील अचेतनापासून आणि बद्ध व मुक्त चेतनापासून, म्हणजे नियमन करण्याजोग्या सर्वांपासून — भिन्न आहे, कारण तो एकटाच हेयाला प्रत्यनीक असलेल्या, निरवधि अतिशययुक्त अशा असंख्य कल्याणगुणांनीच बनलेला आहे आणि नियमन करणे हाच त्याचा एकमेव स्वभाव आहे. जो मला इतरांशी सजातीय मानण्याच्या मोहापासून रहित होऊन जाणतो, तो सर्व पापांपासून मुक्त होतो. अशा प्रकारे स्वतःच्या स्वभावाच्या अनुसंधानाने भक्तीच्या उत्पत्तीला विरोध करणाऱ्या पापाचे निरसन — आणि विरोधाच्या निरसनानेच अर्थतः भक्तीची उत्पत्ती — प्रतिपादन करून, आता भगवान स्वतःच्या ऐश्वर्याच्या आणि कल्याणगुणगणाच्या प्रपंचाच्या अनुसंधानाने भक्ती वाढण्याचा प्रकार सांगतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अज</span>
+    <span class="word-iast">ajaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: अजः</div>
+  <p class="word-meaning lang-en">unborn; one who does not take birth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज; जन्म न घेणारा</p>
+  <div class="word-usage">
+    <div class="deva">अजः भगवान् विकारिद्रव्यात् विसजातीयः।</div>
+    <div class="usage-iast">ajaḥ bhagavān vikāridravyāt visajātīyaḥ.</div>
+    <div class="usage-meaning lang-en">The unborn Lord is of a different kind from mutable matter.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज भगवान विकारी द्रव्यापेक्षा विसजातीय आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनादि</span>
+    <span class="word-iast">anādim</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: अनादिम्</div>
+  <p class="word-meaning lang-en">beginningless; without any beginning</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनादि; आदिरहित</p>
+  <div class="word-usage">
+    <div class="deva">अनादिं मां यो वेत्ति स पापैः प्रमुच्यते।</div>
+    <div class="usage-iast">anādiṃ māṃ yo vetti sa pāpaiḥ pramucyate.</div>
+    <div class="usage-meaning lang-en">He who knows Me as beginningless is freed from sins.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो मला अनादि म्हणून जाणतो तो पापांपासून मुक्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकमहेश्वर</span>
+    <span class="word-iast">lokamaheśvaram</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: लोकमहेश्वरं</div>
+  <p class="word-meaning lang-en">the great Lord of the worlds; Lord even of the lords of the worlds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकमहेश्वर; जगताचा महान ईश्वर, लोकेश्वरांचाही ईश्वर</p>
+  <div class="word-usage">
+    <div class="deva">मां लोकमहेश्वरं विद्धि।</div>
+    <div class="usage-iast">māṃ lokamaheśvaraṃ viddhi.</div>
+    <div class="usage-meaning lang-en">Know Me as the great Lord of the worlds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला लोकमहेश्वर म्हणून जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विसजातीयत्व</span>
+    <span class="word-iast">visajātīyatvam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: विसजातीयत्वम्</div>
+  <p class="word-meaning lang-en">being of a different kind, dissimilarity in kind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विसजातीयत्व; जातीने भिन्न असणे</p>
+  <div class="word-usage">
+    <div class="deva">भगवतः विसजातीयत्वं श्रुत्या उच्यते।</div>
+    <div class="usage-iast">bhagavataḥ visajātīyatvaṃ śrutyā ucyate.</div>
+    <div class="usage-meaning lang-en">The Lord&#x27;s dissimilarity in kind is declared by Śruti.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भगवंताचे विसजातीयत्व श्रुतीने सांगितले आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>This is a characteristically Viśiṣṭādvaita passage: Rāmānuja distinguishes the Lord from three others — mutable matter, the bound soul, and even the liberated soul — by the paired terms aja and anādi, arguing that the liberated soul was once liable to connection with what is to be rejected, whereas the Lord never was. The Lord&#x27;s otherness rests on two positive doctrines: He is solely composed of countless unsurpassed auspicious qualities opposed to all fault, and ruling the world is His very nature. Against Śaṅkara&#x27;s reading, the Lord here is not a nirguṇa reality beyond qualities, but the personal Īśvara endowed with infinite kalyāṇa-guṇas.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे वैशिष्ट्याने विशिष्टाद्वैताचे विवेचन आहे: रामानुज &#x27;अज&#x27; व &#x27;अनादि&#x27; या दोन पदांनी भगवंताला तिघांपासून वेगळे करतात — विकारी द्रव्य, बद्ध जीव आणि मुक्त आत्माही. मुक्त आत्मा एकेकाळी हेयसंबंधाला पात्र होता, पण भगवान कधीच नव्हते. भगवंताचे वेगळेपण दोन सकारात्मक सिद्धांतांवर उभे आहे: ते हेयाला प्रत्यनीक असलेल्या असंख्य निरवधि कल्याणगुणांनीच बनलेले आहेत आणि जगाचे नियमन करणे हाच त्यांचा स्वभाव आहे. शंकरांच्या वाचनाच्या विरुद्ध, येथील ईश्वर निर्गुण तत्त्व नव्हे, तर अनंत कल्याणगुणांनी युक्त असलेला साकार ईश्वर आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यः</span>
+    <span class="word-iast">yaḥ</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">who, he who</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो</p>
+  <div class="word-usage">
+    <div class="deva">यः पठति स जानाति।</div>
+    <div class="usage-iast">yaḥ paṭhati sa jānāti.</div>
+    <div class="usage-meaning lang-en">He who reads, knows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो वाचतो तो जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माम्</span>
+    <span class="word-iast">mām</span>
+  </div>
+  <div><span class="word-grammar">pronoun (अहम्), accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला</p>
+  <div class="word-usage">
+    <div class="deva">मां स्मर।</div>
+    <div class="usage-iast">māṁ smara.</div>
+    <div class="usage-meaning lang-en">Remember me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझे स्मरण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अजम्</span>
+    <span class="word-iast">ajam</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine accusative singular (न-ज)</span></div>
+  
+  <p class="word-meaning lang-en">unborn, birthless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अज, जन्मरहित</p>
+  <div class="word-usage">
+    <div class="deva">आत्माजो नित्यः।</div>
+    <div class="usage-iast">ātmājo nityaḥ.</div>
+    <div class="usage-meaning lang-en">The self is unborn and eternal.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा अजन्मा आणि नित्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनादिम्</span>
+    <span class="word-iast">anādim</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine accusative singular (अन्-आदि)</span></div>
+  
+  <p class="word-meaning lang-en">beginningless, without origin</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनादि, आदिरहित</p>
+  <div class="word-usage">
+    <div class="deva">कालोऽनादिरनन्तश्च।</div>
+    <div class="usage-iast">kālo &#x27;nādir anantaś ca.</div>
+    <div class="usage-meaning lang-en">Time is beginningless and endless.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काळ अनादि आणि अनंत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">सीता गीता च पठतः।</div>
+    <div class="usage-iast">sītā gītā ca paṭhataḥ.</div>
+    <div class="usage-meaning lang-en">Sita and Gita read.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सीता आणि गीता वाचतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेत्ति</span>
+    <span class="word-iast">vetti</span>
+  </div>
+  <div><span class="word-grammar">verb, root √विद् (to know), present 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">knows</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणतो</p>
+  <div class="word-usage">
+    <div class="deva">स शास्त्रं वेत्ति।</div>
+    <div class="usage-iast">sa śāstraṁ vetti.</div>
+    <div class="usage-meaning lang-en">He knows the scripture.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो शास्त्र जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकमहेश्वरम्</span>
+    <span class="word-iast">lokamaheśvaram</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine accusative singular (लोक-महा-ईश्वर)</span></div>
+  
+  <p class="word-meaning lang-en">the great Lord of the worlds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जगताचा महान ईश्वर</p>
+  <div class="word-usage">
+    <div class="deva">लोकमहेश्वरं भज।</div>
+    <div class="usage-iast">lokamaheśvaraṁ bhaja.</div>
+    <div class="usage-meaning lang-en">Worship the great Lord of the worlds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकमहेश्वराची भक्ती कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असम्मूढः</span>
+    <span class="word-iast">asammūḍhaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine nominative singular (अ-सं-मूढ)</span></div>
+  
+  <p class="word-meaning lang-en">undeluded, free from delusion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असम्मूढ, मोहरहित</p>
+  <div class="word-usage">
+    <div class="deva">असम्मूढः सुखी भवति।</div>
+    <div class="usage-iast">asammūḍhaḥ sukhī bhavati.</div>
+    <div class="usage-meaning lang-en">The undeluded man becomes happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोहरहित माणूस सुखी होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, demonstrative, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: सः</div>
+  <p class="word-meaning lang-en">he; that (one)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">सः साधुः विद्यालयं गच्छति।</div>
+    <div class="usage-iast">saḥ sādhuḥ vidyālayaṁ gacchati.</div>
+    <div class="usage-meaning lang-en">That good man goes to school.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो सज्जन शाळेत जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मर्त्येषु</span>
+    <span class="word-iast">martyeṣu</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine locative plural (of मर्त्य)</span></div>
+  
+  <p class="word-meaning lang-en">among mortals</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मर्त्यांमध्ये</p>
+  <div class="word-usage">
+    <div class="deva">मर्त्येषु ज्ञानं दुर्लभम्।</div>
+    <div class="usage-iast">martyeṣu jñānaṁ durlabham.</div>
+    <div class="usage-meaning lang-en">Knowledge is rare among mortals.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मर्त्यांमध्ये ज्ञान दुर्लभ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वपापैः</span>
+    <span class="word-iast">sarvapāpaiḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter instrumental plural (of पाप)</span></div>
+  
+  <p class="word-meaning lang-en">from all sins</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व पापांपासून</p>
+  <div class="word-usage">
+    <div class="deva">सर्वपापैः शुद्धो भव।</div>
+    <div class="usage-iast">sarvapāpaiḥ śuddho bhava.</div>
+    <div class="usage-meaning lang-en">Become pure from all sins.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व पापांपासून शुद्ध हो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रमुच्यते</span>
+    <span class="word-iast">pramucyate</span>
+  </div>
+  <div><span class="word-grammar">verb, root √मुच् (to free), passive present 3rd person singular (प्र-मुच्)</span></div>
+  
+  <p class="word-meaning lang-en">is freed, is liberated</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्त होतो</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानेन प्रमुच्यते जन्तुः।</div>
+    <div class="usage-iast">jñānena pramucyate jantuḥ.</div>
+    <div class="usage-meaning lang-en">The being is freed by knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानाने जीव मुक्त होतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Right knowledge of God liberates. He who knows Kṛṣṇa as aja (unborn), anādi (beginningless), and loka-maheśvara (the great Lord of the worlds) becomes asamūḍha — undeluded — and the undeluded are freed from all sins. Sin springs from delusion, from mistaking the transient for the eternal; when delusion falls at its root, its fruits — all sins — fall with it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भगवंताचे सम्यक ज्ञान मुक्त करते. जो कृष्णाला अज (अजन्मा), अनादि (आदिरहित) आणि लोकमहेश्वर (जगताचा महान ईश्वर) म्हणून जाणतो तो असम्मूढ — मोहरहित — होतो, आणि मोहरहित सर्व पापांपासून मुक्त होतो. पाप मोहातून जन्मते — अनित्याला नित्य मानण्यातून; जेव्हा मोह मुळासकट पडतो, तेव्हा त्याची फळे — सर्व पापे — त्याबरोबर पडतात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi reads the verse ethically: to know God as unborn, beginningless, the Lord of all, is to be freed from the bondage of wrongdoing. True knowledge of God purifies conduct — delusion (moha) is the root of sin, and the undeluded man cannot sin.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधी या श्लोकाचे नीतिशास्त्रीय वाचन करतात: भगवंताला अज, अनादि, सर्वेश्वर म्हणून जाणणे म्हणजे पापबंधनातून मुक्त होणे. भगवंताचे खरे ज्ञान आचरण शुद्ध करते — मोह हेच पापाचे मूळ आहे, आणि असम्मूढ माणूस पाप करू शकत नाही.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo sees here the liberating knowledge of the Divine as the eternal, unborn Lord of the worlds. To know Him thus — not as a mental concept but as the living Master of existence — dissolves the ignorance at the root of the ego, and with it the whole machinery of sin.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद येथे जगताच्या शाश्वत, अज प्रभूचे मुक्तिदायक ज्ञान पाहतात. त्याला अशा प्रकारे जाणणे — केवळ मानसिक कल्पना म्हणून नव्हे, तर अस्तित्वाचे जिवंत स्वामी म्हणून — अहंकाराच्या मुळातील अज्ञान विरघळवते, आणि त्याबरोबर पापाची संपूर्ण यंत्रणाच.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda stresses asamūḍha — the undeluded: he who truly knows God as the beginningless Lord is freed from the delusion that makes men sin. Religion is not fear of punishment but clarity of vision; right knowledge destroys wrong action at its root.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंद &#x27;असम्मूढ&#x27; वर भर देतात — अमूढ: जो भगवंताला अनादि प्रभू म्हणून खरोखर जाणतो तो पाप करायला लावणाऱ्या मोहातून मुक्त होतो. धर्म म्हणजे शिक्षेची भीती नव्हे, तर दृष्टीची स्पष्टता; सम्यक ज्ञान चुकीच्या कर्माचा मुळासकट नाश करते.</p></div></div>
+
+<div class="pagenav"><a href="verse-2.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 2</div></a><a class="next" href="verse-4.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 4</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

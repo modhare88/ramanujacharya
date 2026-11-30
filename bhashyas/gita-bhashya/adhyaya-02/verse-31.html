@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 31 — Rāmānujācārya: “स्वधर्ममपि चावेक्ष्य न विकम्पितुमर्हसि।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 31 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 31</span>
+</div>
+<h1>Verse 31</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">स्वधर्ममपि चावेक्ष्य न विकम्पितुमर्हसि।<br>धर्म्याद्धि युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य न विद्यते॥३१॥</div>
+  <div class="verse-iast">svadharmamapi cāvekṣya na vikampitumarhasi.<br>dharmyāddhi yuddhācchreyo&#x27;nyatkṣatriyasya na vidyate..31..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">स्वधर्मम् अपि च अवेक्ष्य न विकम्पितुम् अर्हसि।<br>धर्म्यात् हि युद्धात् श्रेयः अन्यत् क्षत्रियस्य न विद्यते॥</div><div class="vig-iast">svadharmam api ca avekṣya na vikampitum arhasi.<br>dharmyāt hi yuddhāt śreyaḥ anyat kṣatriyasya na vidyate..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Considering your own dharma too, you should not waver. For a kṣatriya there is nothing better than a righteous war.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आपल्या स्वधर्माचाही विचार करून तू विकंपित (डगमगू) नयेस. क्षत्रियासाठी धर्म्य युद्धापेक्षा श्रेयस्कर दुसरे काहीही नाही.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-31.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">अपि च इदं प्रारब्धं युद्धं प्राणिमारणम् अपि अग्नीषोमीयादिवत् स्वधर्मम् अवेक्ष्य न विकम्पितुम् अर्हसि धर्म्यात् न्यायतः प्रवृत्तात् युद्धाद् अन्यत् न हि क्षत्रियस्य श्रेयो विद्यते। शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम्। दानमीश्वरभावश्च क्षात्रं कर्म स्वभावजम्।।(गीता 18।43) इति हि वक्ष्यते।<br>अग्नीषोमीयादिषु च न हिंसा पशोः निहीनतरच्छागादिदेहपरित्यागपूर्वककल्याणदेहस्वर्गादिप्रापकत्वश्रुतेः संज्ञपनस्य।न वा उ वेतन्म्रियसे न रिष्यसि देवाँ इदेषि पथिभिः सुगेभिः। यत्र यान्ति सुकृतो नापि दुष्कृतस्तत्र त्वा देवः सविता दधातु (यजुर्वेद 4।6।9।43) इति हि श्रूयते।<br>इह च युद्धे मृतानां कल्याणतरदेहादिप्राप्तिः उक्ता वासांसि जीर्णानि (गीता 2।22) इत्यादिना। अतः चिकित्सककर्म आतुरस्थ इव अस्य रक्षणम् एव अग्नीषोमीयादिषु संज्ञपनम्।</div>
+  <div class="bhashya-iast">api ca idaṃ prārabdhaṃ yuddhaṃ prāṇimāraṇam api agnīṣomīyādivat svadharmam avekṣya na vikampitum arhasi dharmyāt nyāyataḥ pravṛttāt yuddhād anyat na hi kṣatriyasya śreyo vidyate । śauryaṃ tejo dhṛtirdākṣyaṃ yuddhe cāpyapalāyanam । dānamīśvarabhāvaśca kṣātraṃ karma svabhāvajam । । (gītā 18 । 43) iti hi vakṣyate । agnīṣomīyādiṣu ca na hiṃsā paśoḥ nihīnataracchāgādidehaparityāgapūrvakakalyāṇadehasvargādiprāpakatvaśruteḥ saṃjñapanasya । na vā u vetanmriyase na riṣyasi devāṃ ideṣi pathibhiḥ sugebhiḥ । yatra yānti sukṛto nāpi duṣkṛtastatra tvā devaḥ savitā dadhātu (yajurveda 4 । 6 । 9 । 43) iti hi śrūyate । iha ca yuddhe mṛtānāṃ kalyāṇataradehādiprāptiḥ uktā vāsāṃsi jīrṇāni (gītā 2 । 22) ityādinā । ataḥ cikitsakakarma āturastha iva asya rakṣaṇam eva agnīṣomīyādiṣu saṃjñapanam ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Moreover, considering that this commenced battle — though it involves the killing of living beings — is your own dharma, like the Agniṣomīya and other rites, you ought not to waver; for a kṣatriya there is indeed nothing better than war that is righteous, undertaken according to justice. As will be said: ‘Heroism, vigor, fortitude, skill, not fleeing in battle, generosity, and lordliness — the kṣatriya’s work, born of his nature’ (Gītā 18.43). And in the Agniṣomīya and other rites, the immolation of the animal is not violence, because scripture declares that the saṃjñapana leads to the attainment of a blessed body, heaven and the like, preceded by the abandonment of an inferior body such as a goat’s. For it is heard: ‘You do not die, nor are you harmed; you go to the gods by easy paths. Where the righteous go, and not the unrighteous, there may the god Savitṛ place you.’ And here too, for those slain in battle, the attainment of a more blessed body and the like has been stated by ‘vāsāṃsi jīrṇāni’ (Gītā 2.22) and so on. Therefore the immolation in the Agniṣomīya and the like is the animal’s protection — like a physician’s treatment of a patient.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शिवाय, हे आरंभलेले युद्ध — जरी त्यात प्राण्यांचा वध असला तरी — अग्नीषोमीयादींप्रमाणे तुझा स्वधर्म आहे, हे लक्षात घेऊन तू डगमगू नयेस; कारण न्यायाने प्रवृत्त झालेल्या धर्म्य युद्धापेक्षा क्षत्रियासाठी श्रेयस्कर दुसरे काहीही नाही. जसे पुढे सांगितले जाईल: ‘शौर्य, तेज, धृती, दाक्ष्य, युद्धात न पळणे, दान आणि ईश्वरभाव — हे स्वभावज क्षात्र कर्म आहे’ (गीता 18.43). आणि अग्नीषोमीयादींमध्ये पशूचे संज्ञपन (बलिदान) ही हिंसा नव्हे, कारण छागादी हीनतर देहाचा त्याग करून कल्याणकारक देह, स्वर्ग इत्यादींची प्राप्ती करून देणारे ते आहे, अशी श्रुती आहे. कारण असे ऐकले आहे: ‘तू मरत नाहीस, तुला हानी होत नाही; तू सुगम मार्गांनी देवांकडे जातोस. जेथे सुकृती जातात, दुष्कृती जात नाहीत, तेथे देव सविता तुला ठेवो.’ आणि येथेही युद्धात मृत झालेल्यांना कल्याणतर देहादींची प्राप्ती ‘वासांसि जीर्णानि’ (गीता 2.22) इत्यादींनी सांगितली आहे. म्हणून अग्नीषोमीयादींमधील संज्ञपन हे त्या पशूचे रक्षणच आहे — आतुरावरच्या वैद्याच्या उपचाराप्रमाणे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्नीषोमीय</span>
+    <span class="word-iast">agnīṣomīya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative plural</span></div>
+  <div class="word-form">In this verse: अग्नीषोमीयादिषु</div>
+  <p class="word-meaning lang-en">the Agniṣomīya sacrifice, offered to Agni and Soma</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नीषोमीय यज्ञ — अग्नी आणि सोम यांना उद्देशून केलेला यज्ञ</p>
+  <div class="word-usage">
+    <div class="deva">प्राणिमारणम् अपि अग्नीषोमीयादिवत् स्वधर्मम्।</div>
+    <div class="usage-iast">prāṇimāraṇam api agnīṣomīyādivat svadharmam.</div>
+    <div class="usage-meaning lang-en">Though involving the killing of creatures, it is one’s own dharma, like the Agniṣomīya and the like.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राण्यांचा वध असला तरी अग्नीषोमीयादींप्रमाणे तो स्वधर्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संज्ञपन</span>
+    <span class="word-iast">saṃjñapana</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (√jñā + sam, causative), genitive singular</span></div>
+  <div class="word-form">In this verse: संज्ञपनस्य</div>
+  <p class="word-meaning lang-en">immolation, the ritual killing of the sacrificial animal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संज्ञपन, यज्ञपशूचा विधिवत् वध</p>
+  <div class="word-usage">
+    <div class="deva">अग्नीषोमीयादिषु संज्ञपनं रक्षणम् एव।</div>
+    <div class="usage-iast">agnīṣomīyādiṣu saṃjñapanaṃ rakṣaṇam eva.</div>
+    <div class="usage-meaning lang-en">The immolation in the Agniṣomīya and the like is protection itself.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नीषोमीयादींमधील संज्ञपन हे रक्षणच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हिंसा</span>
+    <span class="word-iast">hiṃsā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: हिंसा</div>
+  <p class="word-meaning lang-en">violence, injury</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हिंसा</p>
+  <div class="word-usage">
+    <div class="deva">अग्नीषोमीयादिषु न हिंसा पशोः।</div>
+    <div class="usage-iast">agnīṣomīyādiṣu na hiṃsā paśoḥ.</div>
+    <div class="usage-meaning lang-en">There is no violence to the animal in the Agniṣomīya and the like.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नीषोमीयादींमध्ये पशूची हिंसा होत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चिकित्सक</span>
+    <span class="word-iast">cikitsaka</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, in compound</span></div>
+  <div class="word-form">In this verse: चिकित्सककर्म</div>
+  <p class="word-meaning lang-en">physician, doctor</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वैद्य, चिकित्सक</p>
+  <div class="word-usage">
+    <div class="deva">चिकित्सककर्म आतुरस्य इव अस्य रक्षणम् एव।</div>
+    <div class="usage-iast">cikitsakakarma āturasya iva asya rakṣaṇam eva.</div>
+    <div class="usage-meaning lang-en">Like a physician’s treatment of a patient, it is the animal’s protection.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आतुरावरील वैद्याच्या उपचाराप्रमाणे ते त्या पशूचे रक्षणच आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja’s striking claim — that Vedic animal sacrifice is not hiṃsā at all but ‘protection, like a physician’s treatment’ — defends the Mīmāṃsā position that śruti-enjoined rites cannot be immoral, since śruti itself promises the victim a better body and heaven. He extends the 2.22 garment-logic to the sacrificial animal: ritual death is ascent, not injury. Śaṅkara develops no such defense here; Rāmānuja’s śruti-fundamentalism and moral realism about karma make the Vedic rite internally coherent rather than a concession to be transcended.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुजांचा धक्कादायक दावा — वैदिक पशुयज्ञ ही हिंसाच नव्हे, तर ‘वैद्याच्या उपचारासारखे रक्षण’ आहे — हा मीमांसा-सिद्धान्ताचे रक्षण करतो की श्रुतीने विहित कर्मे अनैतिक असू शकत नाहीत, कारण श्रुतीच यज्ञपशूला श्रेष्ठ देह आणि स्वर्ग यांचे आश्वासन देते. ते 2.22 च्या वस्त्र-तर्काचा विस्तार यज्ञपशूपर्यंत करतात: विधिवत् मृत्यू हा आरोहण आहे, हानी नव्हे. शंकर येथे असे समर्थन विकसित करत नाहीत; रामानुजांचा श्रुती-मूलतत्त्ववाद आणि कर्माबद्दलचा नैतिक वास्तववाद वैदिक विधीला उल्लंघनीय सवलत न मानता आंतरिक सुसंगत बनवतो.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वधर्मम्</span>
+    <span class="word-iast">svadharmam</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">one&#x27;s own dharma, duty proper to one&#x27;s nature/station</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वधर्म, आपल्या स्वभावाला/स्थानाला योग्य कर्तव्य</p>
+  <div class="word-usage">
+    <div class="deva">स्वधर्मं पालय।</div>
+    <div class="usage-iast">svadharmaṁ pālaya.</div>
+    <div class="usage-meaning lang-en">Uphold your own dharma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपला स्वधर्म पाळ.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">also, even</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुद्धा, देखील</p>
+  <div class="word-usage">
+    <div class="deva">धर्ममपि पालय।</div>
+    <div class="usage-iast">dharmam api pālaya.</div>
+    <div class="usage-meaning lang-en">Protect dharma too.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माचेही पालन कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (conjunction)</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं धर्मः च जयतः।</div>
+    <div class="usage-iast">satyaṁ dharmaḥ ca jayataḥ.</div>
+    <div class="usage-meaning lang-en">Truth and dharma triumph.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य आणि धर्म यांचा जय होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवेक्ष्य</span>
+    <span class="word-iast">avekṣya</span>
+  </div>
+  <div><span class="word-grammar">gerund, अव-√ईक्ष्</span></div>
+  
+  <p class="word-meaning lang-en">having considered, having looked at</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचार करून, पाहून</p>
+  <div class="word-usage">
+    <div class="deva">धर्ममवेक्ष्य कार्यं कुरु।</div>
+    <div class="usage-iast">dharmamavekṣya kāryaṁ kuru.</div>
+    <div class="usage-meaning lang-en">Considering dharma, do your work.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्माचा विचार करून कार्य कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">negative particle</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">न पलायनं कुरु।</div>
+    <div class="usage-iast">na palāyanaṁ kuru.</div>
+    <div class="usage-meaning lang-en">Do not flee.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पळून जाऊ नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विकम्पितुम्</span>
+    <span class="word-iast">vikampitum</span>
+  </div>
+  <div><span class="word-grammar">infinitive, वि-√कम्प् (with न)</span></div>
+  
+  <p class="word-meaning lang-en">to waver, to tremble (&#x27;should not waver&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डगमगणे (डगमगू नये)</p>
+  <div class="word-usage">
+    <div class="deva">संकटे न विकम्पितुमर्हसि।</div>
+    <div class="usage-iast">saṅkaṭe na vikampitumarhasi.</div>
+    <div class="usage-meaning lang-en">You should not waver in calamity.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संकटात डगमगू नयेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्ह्</span>
+    <span class="word-iast">arh</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अर्ह् (to be worthy, ought), present 2nd person singular</span></div>
+  <div class="word-form">In this verse: अर्हसि</div>
+  <p class="word-meaning lang-en">you ought, you should</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू योग्य आहेस, तुला शोभते</p>
+  <div class="word-usage">
+    <div class="deva">त्वं यशोऽर्हसि।</div>
+    <div class="usage-iast">tvaṁ yaśo &#x27;rhasi.</div>
+    <div class="usage-meaning lang-en">You deserve fame.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू यशास पात्र आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धर्म्यात्</span>
+    <span class="word-iast">dharmyāt</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, ablative singular</span></div>
+  
+  <p class="word-meaning lang-en">than a righteous (war), from a just (war)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म्य (युद्धा)पेक्षा</p>
+  <div class="word-usage">
+    <div class="deva">धर्म्याद् युद्धात् पराङ्मुखो मा भव।</div>
+    <div class="usage-iast">dharmyād yuddhāt parāṅmukho mā bhava.</div>
+    <div class="usage-meaning lang-en">Do not turn away from righteous war.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म्य युद्धापासून पाठ फिरवू नकोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, for, because</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कारण, खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">स हि वीरः।</div>
+    <div class="usage-iast">sa hi vīraḥ.</div>
+    <div class="usage-meaning lang-en">He indeed is a hero.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो खरोखर वीर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युद्ध</span>
+    <span class="word-iast">yuddha</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, ablative singular</span></div>
+  <div class="word-form">In this verse: युद्धात्</div>
+  <p class="word-meaning lang-en">than battle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धापेक्षा</p>
+  <div class="word-usage">
+    <div class="deva">युद्धात् शान्तिः श्रेयसी।</div>
+    <div class="usage-iast">yuddhāt śāntiḥ śreyasī.</div>
+    <div class="usage-meaning lang-en">Peace is better than war.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्धापेक्षा शांती श्रेयस्कर आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रेयः</span>
+    <span class="word-iast">śreyaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">the better, the highest good</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रेय, कल्याण</p>
+  <div class="word-usage">
+    <div class="deva">श्रेयो वृणु, प्रेयो मा।</div>
+    <div class="usage-iast">śreyo vṛṇu, preyo mā.</div>
+    <div class="usage-meaning lang-en">Choose the good, not the pleasant.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रेय निवड, प्रेय नको.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्य</span>
+    <span class="word-iast">anya</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter accusative singular</span></div>
+  <div class="word-form">In this verse: अन्यत्</div>
+  <p class="word-meaning lang-en">other, another</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर</p>
+  <div class="word-usage">
+    <div class="deva">अन्यत् कार्यं नास्ति।</div>
+    <div class="usage-iast">anyat kāryaṁ nāsti.</div>
+    <div class="usage-meaning lang-en">There is no other task.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इतर काम नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्षत्रियस्य</span>
+    <span class="word-iast">kṣatriyasya</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">for a kṣatriya, of the warrior</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्षत्रियासाठी</p>
+  <div class="word-usage">
+    <div class="deva">क्षत्रियस्य धर्मो युद्धम्।</div>
+    <div class="usage-iast">kṣatriyasya dharmo yuddham.</div>
+    <div class="usage-meaning lang-en">Battle is the kṣatriya&#x27;s duty.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>युद्ध हा क्षत्रियाचा धर्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्</span>
+    <span class="word-iast">vid</span>
+  </div>
+  <div><span class="word-grammar">verb, root √विद् (to be, exist), present 3rd person singular (ātmanepada)</span></div>
+  <div class="word-form">In this verse: विद्यते</div>
+  <p class="word-meaning lang-en">exists, is</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहे</p>
+  <div class="word-usage">
+    <div class="deva">जगति दुःखं विद्यते।</div>
+    <div class="usage-iast">jagati duḥkhaṁ vidyate.</div>
+    <div class="usage-meaning lang-en">Suffering exists in the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जगात दुःख आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The teaching pivots from metaphysics to duty: स्वधर्ममपि चावेक्ष्य — &#x27;considering even your own dharma.&#x27; Philosophy was never meant to dissolve obligation but to ground it. For the kṣatriya, righteous war is not a regrettable necessity but the highest good available — because dharma is not what you choose; it is what you are. To tremble before it is to tremble before yourself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शिकवण तत्त्वज्ञानापासून कर्तव्याकडे वळते: स्वधर्ममपि चावेक्ष्य — &#x27;आपल्या स्वधर्माचाही विचार करून.&#x27; तत्त्वज्ञान कर्तव्य विरघळवण्यासाठी नव्हते, तर त्याला पाया देण्यासाठी होते. क्षत्रियासाठी न्याय्य युद्ध ही खेदजनक आवश्यकता नव्हे, तर उपलब्ध श्रेष्ठतम कल्याण आहे — कारण धर्म म्हणजे तू निवडतोस ते नव्हे; तो म्हणजे तू आहेस ते. त्यासमोर कापणे म्हणजे स्वतःसमोरच कापणे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads स्वधर्मम् as the dharma ordained by the Lord for each station: for Arjuna the kṣatriya, righteous battle is not a choice but worship. To shrink from it would be to refuse the Lord&#x27;s own appointment — the opposite of devotion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज स्वधर्मम् ला प्रत्येक वर्णाश्रमासाठी भगवंताने नेमलेला धर्म मानतात: क्षत्रिय अर्जुनासाठी न्याय्य युद्ध हा पर्याय नव्हे तर उपासना आहे. त्यापासून माघार घेणे म्हणजे भगवंताच्याच नेमणुकीला नकार देणे — भक्तीच्या अगदी विरुद्ध.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar thunders like a war-drum: the kṣatriya who flees righteous battle is like the sun fleeing darkness — a contradiction in terms. स्वधर्म is not imposed from outside; it is the shape of one&#x27;s own nature, and to abandon it is to abandon oneself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर रणदुंदुभीसारखे गर्जतात: न्याय्य युद्धापासून पळणारा क्षत्रिय हा अंधारापासून पळणाऱ्या सूर्याप्रमाणे आहे — शब्दांतच विरोधाभास. स्वधर्म बाहेरून लादलेला नाही; तो आपल्याच स्वभावाचा आकार आहे, आणि त्याचा त्याग म्हणजे स्वतःचाच त्याग.</p></div></div><div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda made स्वधर्म the cornerstone of his social gospel: each must do the duty of his own station perfectly — the sweeper&#x27;s dharma done perfectly is greater than the priest&#x27;s done imperfectly. &#x27;Do not tremble&#x27; is the call to own one&#x27;s place in the divine order without apology.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांनी स्वधर्माला आपल्या सामाजिक संदेशाचा पाया बनवले: प्रत्येकाने आपल्या स्थानाचे कर्तव्य परिपूर्णपणे करावे — परिपूर्णपणे केलेला भंग्याचा धर्म अपूर्णपणे केलेल्या पुरोहिताच्या धर्मापेक्षा श्रेष्ठ आहे. &#x27;कापू नकोस&#x27; ही दैवी व्यवस्थेतील आपले स्थान बिनदिक्कत स्वीकारण्याची हाक आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-30.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 30</div></a><a class="next" href="verse-32.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 32</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

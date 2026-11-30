@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 50 — Rāmānujācārya: “बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 50 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 50</span>
+</div>
+<h1>Verse 50</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते।<br>तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम्॥५०॥</div>
+  <div class="verse-iast">buddhiyukto jahātīha ubhe sukṛtaduṣkṛte.<br>tasmādyogāya yujyasva yogaḥ karmasu kauśalam..50..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">बुद्धियुक्तः जहाति इह उभे सुकृत दुष्कृते।<br>तस्मात् योगाय युज्यस्व योगः कर्मसु कौशलम्॥</div><div class="vig-iast">buddhiyuktaḥ jahāti iha ubhe sukṛta duṣkṛte.<br>tasmāt yogāya yujyasva yogaḥ karmasu kauśalam..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>The wise cast off both good and evil deeds here (in this life). Therefore devote yourself to yoga; yoga is skill in actions.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बुद्धियुक्त (ज्ञानी) इथेच (या जन्मी) सुकृत आणि दुष्कृत दोन्ही टाकतो. म्हणून योगासाठी सज्ज हो; योग म्हणजे कर्मांत कौशल्य आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-50.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">बुद्धियोगयुक्तः तु कर्म कुर्वाण उभे सुकृतदुष्कृते अनादिकालसञ्चिते अनन्ते बन्धेहेतुभूते जहाति। तस्माद् उक्ताय बुद्धियोगाय युज्यस्व। योगः कर्मसु कौशलं कर्मसु क्रियमाणेषु अयं बुद्धियोगः कौशलम् अतिसामर्थ्यम् अतिसामर्थ्यसाध्यः इत्यर्थः।</div>
+  <div class="bhashya-iast">buddhiyogayuktaḥ tu karma kurvāṇa ubhe sukṛtaduṣkṛte anādikālasañcite anante bandhehetubhūte jahāti । tasmād uktāya buddhiyogāya yujyasva । yogaḥ karmasu kauśalaṃ karmasu kriyamāṇeṣu ayaṃ buddhiyogaḥ kauśalam atisāmarthyam atisāmarthyasādhyaḥ ityarthaḥ ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>But one endowed with buddhi-yoga, while performing action, casts off both good and evil deeds — accumulated from beginningless time, endless, the causes of bondage. Therefore devote yourself to the aforementioned buddhi-yoga. &#x27;Yoga is skill in actions&#x27; — in actions being performed, this buddhi-yoga is skill, supreme capacity; that is, it is to be accomplished by supreme capacity.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पण बुद्धियोगाने युक्त असलेला कर्म करीत असताना सुकृत आणि दुष्कृत दोन्ही टाकतो — अनादिकाळापासून साचलेली, अनंत, बंधाची हेतुभूत (असलेली). म्हणून उक्त बुद्धियोगासाठी सज्ज हो. &#x27;योगः कर्मसु कौशलम्&#x27; — क्रियमाण कर्मांत हा बुद्धियोग कौशल्य आहे, अतिसामर्थ्य आहे; म्हणजे अतिसामर्थ्याने साध्य होणारा आहे — हा अर्थ आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धियोग</span>
+    <span class="word-iast">buddhiyoga</span>
+  </div>
+  <div><span class="word-grammar">noun (tatpuruṣa compound), masculine, nominative singular (in compound)</span></div>
+  <div class="word-form">In this verse: बुद्धियोगयुक्तः</div>
+  <p class="word-meaning lang-en">the yoga of resolute discriminative understanding</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धियोग; निश्चयात्मक ज्ञानाचा योग</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धियोगयुक्तः तु कर्म कुर्वाणः उभे सुकृतदुष्कृते जहाति</div>
+    <div class="usage-iast">buddhiyogayuktaḥ tu karma kurvāṇaḥ ubhe sukṛtaduṣkṛte jahāti</div>
+    <div class="usage-meaning lang-en">&#x27;But one endowed with buddhi-yoga, while performing action, casts off both good and evil&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;पण बुद्धियोगयुक्त कर्म करीत असताना सुकृत-दुष्कृत दोन्ही टाकतो&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनादिकालसञ्चित</span>
+    <span class="word-iast">anādikālasañcita</span>
+  </div>
+  <div><span class="word-grammar">adjective (tatpuruṣa), neuter, accusative dual</span></div>
+  <div class="word-form">In this verse: अनादिकालसञ्चिते</div>
+  <p class="word-meaning lang-en">accumulated from beginningless time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनादिकाळापासून साचलेले</p>
+  <div class="word-usage">
+    <div class="deva">अनादिकालसञ्चिते अनन्ते बन्धहेतुभूते</div>
+    <div class="usage-iast">anādikālasañcite anante bandhahetubhūte</div>
+    <div class="usage-meaning lang-en">&#x27;accumulated from beginningless time, endless, become causes of bondage&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;अनादिकाळापासून साचलेली, अनंत, बंधहेतुभूत&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बन्धहेतु</span>
+    <span class="word-iast">bandhahetu</span>
+  </div>
+  <div><span class="word-grammar">noun (tatpuruṣa), accusative dual (in compound with -bhūta)</span></div>
+  <div class="word-form">In this verse: बन्धहेतुभूते</div>
+  <p class="word-meaning lang-en">cause of bondage</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बंधाचे कारण</p>
+  <div class="word-usage">
+    <div class="deva">उभे सुकृतदुष्कृते ... बन्धहेतुभूते जहाति</div>
+    <div class="usage-iast">ubhe sukṛtaduṣkṛte ... bandhahetubhūte jahāti</div>
+    <div class="usage-meaning lang-en">&#x27;he casts off both good and evil deeds, which have become causes of bondage&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;बंधहेतुभूत झालेली सुकृत-दुष्कृते दोन्ही तो टाकतो&#x27;</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कौशल</span>
+    <span class="word-iast">kauśala</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: कौशलम्</div>
+  <p class="word-meaning lang-en">skill; supreme capacity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौशल्य; अतिसामर्थ्य</p>
+  <div class="word-usage">
+    <div class="deva">अयं बुद्धियोगः कौशलम् अतिसामर्थ्यम्</div>
+    <div class="usage-iast">ayaṃ buddhiyogaḥ kauśalam atisāmarthyam</div>
+    <div class="usage-meaning lang-en">&#x27;This buddhi-yoga is skill — supreme capacity&#x27;</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;हा बुद्धियोग कौशल्य आहे — अतिसामर्थ्य आहे&#x27;</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads &#x27;yogaḥ karmasu kauśalam&#x27; as a definition of buddhi-yoga itself: kauśala is atisāmarthya, the supreme capacity by which one acts in the world while shedding even beginningless accumulated karma — and pointedly both sukṛta and duṣkṛta are bandha-hetu, causes of bondage. Good deeds bind too; only niṣkāma buddhi-yoga cuts both.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज &#x27;योगः कर्मसु कौशलम्&#x27; ला बुद्धियोगाचीच व्याख्या मानतात: कौशल म्हणजे अतिसामर्थ्य — जगात कर्म करीत असताना अनादिसंचित कर्मही टाकण्याचे परम सामर्थ्य — आणि मुद्दाम सुकृत व दुष्कृत दोन्ही बंधहेतु आहेत. सत्कर्मेही बांधतात; केवळ निष्काम बुद्धियोग दोन्ही छेदतो.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धियुक्तः</span>
+    <span class="word-iast">buddhiyuktaḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">endowed with buddhi, wise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धियुक्त, ज्ञानी</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धियुक्तो न बध्यते।</div>
+    <div class="usage-iast">buddhiyukto na badhyate.</div>
+    <div class="usage-meaning lang-en">The wise are not bound.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धियुक्त बद्ध होत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जहाति</span>
+    <span class="word-iast">jahāti</span>
+  </div>
+  <div><span class="word-grammar">verb, √हा, present 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">abandons, casts off</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>टाकतो</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञानी पापं जहाति।</div>
+    <div class="usage-iast">jñānī pāpaṁ jahāti.</div>
+    <div class="usage-meaning lang-en">The knower abandons sin.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी पाप टाकतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इह</span>
+    <span class="word-iast">iha</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">here, in this life</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे, या जन्मात</p>
+  <div class="word-usage">
+    <div class="deva">इहैव मोक्षं साधयेत्।</div>
+    <div class="usage-iast">ihaiva mokṣaṁ sādhayet.</div>
+    <div class="usage-meaning lang-en">One should attain liberation right here.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथेच मोक्ष साधावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उभे</span>
+    <span class="word-iast">ubhe</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, accusative dual</span></div>
+  
+  <p class="word-meaning lang-en">both</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोन्ही</p>
+  <div class="word-usage">
+    <div class="deva">उभे पापपुण्ये त्यज।</div>
+    <div class="usage-iast">ubhe pāpapuṇye tyaja.</div>
+    <div class="usage-meaning lang-en">Abandon both sin and merit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पापपुण्य दोन्ही सोड.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुकृतदुष्कृते</span>
+    <span class="word-iast">sukṛtaduṣkṛte</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative dual</span></div>
+  
+  <p class="word-meaning lang-en">good and evil deeds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुकृत आणि दुष्कृत</p>
+  <div class="word-usage">
+    <div class="deva">सुकृतदुष्कृते बन्धहेतू।</div>
+    <div class="usage-iast">sukṛtaduṣkṛte bandhahetū.</div>
+    <div class="usage-meaning lang-en">Good and evil deeds cause bondage.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुकृतदुष्कृते बंधनाची कारणे आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुकृत</span>
+    <span class="word-iast">sukṛta</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">good deed, merit</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुकृत, पुण्य</p>
+  <div class="word-usage">
+    <div class="deva">सुकृतं स्वर्गं नयति।</div>
+    <div class="usage-iast">sukṛtaṁ svargaṁ nayati.</div>
+    <div class="usage-meaning lang-en">Merit leads to heaven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुकृत स्वर्गाकडे नेते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुष्कृत</span>
+    <span class="word-iast">duṣkṛta</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative singular</span></div>
+  <div class="word-form">In this verse: दुष्कृते</div>
+  <p class="word-meaning lang-en">in evil deed, regarding demerit</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुष्कृतात, पापकर्माबाबत</p>
+  <div class="word-usage">
+    <div class="deva">दुष्कृते पश्चात्तापः कर्तव्यः।</div>
+    <div class="usage-iast">duṣkṛte paścāttāpaḥ kartavyaḥ.</div>
+    <div class="usage-meaning lang-en">Repentance is due for an evil deed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुष्कृताबद्दल पश्चात्ताप करावा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, ablative singular (masculine/neuter)</span></div>
+  <div class="word-form">In this verse: तस्मात्</div>
+  <p class="word-meaning lang-en">therefore</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून</p>
+  <div class="word-usage">
+    <div class="deva">तस्मात् योगं भजस्व।</div>
+    <div class="usage-iast">tasmāt yogaṁ bhajasva.</div>
+    <div class="usage-meaning lang-en">Therefore devote yourself to yoga.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून योगाची उपासना कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">योग</span>
+    <span class="word-iast">yoga</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, dative singular</span></div>
+  <div class="word-form">In this verse: योगाय</div>
+  <p class="word-meaning lang-en">for yoga, to (this) discipline</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगासाठी</p>
+  <div class="word-usage">
+    <div class="deva">योगाय यतस्व सततम्।</div>
+    <div class="usage-iast">yogāya yatasva satatam.</div>
+    <div class="usage-meaning lang-en">Strive constantly for yoga.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगासाठी सतत प्रयत्न कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">युज्</span>
+    <span class="word-iast">yuj</span>
+  </div>
+  <div><span class="word-grammar">verb, root √युज् (to join), imperative 2nd person singular (ātmanepada)</span></div>
+  <div class="word-form">In this verse: युज्यस्व</div>
+  <p class="word-meaning lang-en">devote yourself, apply yourself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जोड, स्वतःला लाव</p>
+  <div class="word-usage">
+    <div class="deva">मनः समाधौ युज्यस्व।</div>
+    <div class="usage-iast">manaḥ samādhau yujyasva.</div>
+    <div class="usage-meaning lang-en">Apply your mind to absorption.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन समाधीत लाव.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">योगः</span>
+    <span class="word-iast">yogaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">yoga, discipline</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग</p>
+  <div class="word-usage">
+    <div class="deva">योगः चित्तवृत्तिनिरोधः।</div>
+    <div class="usage-iast">yogaḥ cittavṛttinirodhaḥ.</div>
+    <div class="usage-meaning lang-en">Yoga is the restraint of mental fluctuations.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योग म्हणजे चित्तवृत्तींचा निरोध.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कर्मसु</span>
+    <span class="word-iast">karmasu</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative plural</span></div>
+  
+  <p class="word-meaning lang-en">in actions, in works</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मांत</p>
+  <div class="word-usage">
+    <div class="deva">कर्मसु कौशलं योगः।</div>
+    <div class="usage-iast">karmasu kauśalaṁ yogaḥ.</div>
+    <div class="usage-meaning lang-en">Skill in actions is yoga.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कर्मांत कौशल्य म्हणजे योग.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कौशलम्</span>
+    <span class="word-iast">kauśalam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative/accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">skill, dexterity, cleverness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौशल्य</p>
+  <div class="word-usage">
+    <div class="deva">कौशलं सिद्धिं ददाति।</div>
+    <div class="usage-iast">kauśalaṁ siddhiṁ dadāti.</div>
+    <div class="usage-meaning lang-en">Skill grants success.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कौशल्य सिद्धी देते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते — &#x27;the wise abandon both good and evil deeds here itself&#x27;: not by inaction but by dissolving the claimant. Both merit and demerit need an &#x27;I&#x27; to stick to; wisdom removes the surface they stick to. And the immortal definition: योगः कर्मसु कौशलम् — &#x27;yoga is skill in actions.&#x27; Perfection in work comes not from straining but from the absence of the strainer — the anxious ego.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते — &#x27;बुद्धियुक्त इथेच सुकृत आणि दुष्कृत दोन्ही टाकतो&#x27;: अकर्माने नव्हे, तर दावेदाराला विरघळवून. पुण्य आणि पाप दोन्हींना चिकटण्यासाठी &#x27;मी&#x27; हवा; ज्ञान ती पृष्ठभागच काढून टाकते ज्याला ते चिकटतात. आणि अमर व्याख्या: योगः कर्मसु कौशलम् — &#x27;योग म्हणजे कर्मांत कौशल्य.&#x27; कार्यातील परिपूर्णता ताणण्याने येत नाही, तर ताणणाऱ्याच्या अभावाने येते — चिंताग्रस्त अहंकाराच्या.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Swāmī Vivekānanda</div><div class="lang-en"><div class="trans-label">English</div><p>Vivekānanda made योगः कर्मसु कौशलम् his practical gospel: &#x27;Yoga is skill in work.&#x27; The secret of work, he taught, is to work without the feeling of &#x27;I am doing this&#x27; — then work becomes worship and the worker becomes free even in the midst of intense activity.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>विवेकानंदांनी योगः कर्मसु कौशलम् ला आपली व्यावहारिक सुवार्ता बनवले: &#x27;योग म्हणजे कार्यातील कौशल्य.&#x27; कार्याचे रहस्य, ते शिकवत, &#x27;मी हे करतो आहे&#x27; या भावनेशिवाय कार्य करणे आहे — मग कार्य उपासना बनते आणि कार्यकर्ता तीव्र क्रियाशीलतेच्या मध्येदेखील मुक्त होतो.</p></div></div><div class="commentary"><div class="src">Ādi Śaṅkarācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara explains जहातीह उभे सुकृतदुष्कृते with precision: the buddhi-yukta abandons both merit and demerit — not by ceasing to act but by acting without the ego that claims them. पुण्य and पाप both require a &#x27;doer&#x27;; dissolve the doer, and both dissolve.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य जहातीह उभे सुकृतदुष्कृते अचूक स्पष्ट करतात: बुद्धियुक्त पुण्य आणि पाप दोन्ही टाकतो — कृती थांबवून नव्हे, तर त्यांचा दावा करणाऱ्या अहंकाराशिवाय कृती करून. पुण्य आणि पाप दोन्हींना &#x27;कर्ता&#x27; हवा; कर्ता विरघळव, आणि दोन्ही विरघळतात.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar exults in योगः कर्मसु कौशलम् — &#x27;yoga is skill in actions&#x27;: the karma-yogin is the supreme craftsman, whose every act is perfect because no part of the mind is leaking into anxiety about results. Skill, he says, is what remains when worry is removed.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वर योगः कर्मसु कौशलम् चा आनंद घेतात — &#x27;योग म्हणजे कर्मांत कौशल्य&#x27;: कर्मयोगी हा परम कारागीर आहे, ज्याची प्रत्येक कृती परिपूर्ण असते कारण मनाचा कोणताही भाग परिणामांच्या चिंतेत गळत नाही. चिंता काढली की जे उरते ते कौशल्य, असे ते म्हणतात.</p></div></div>
+
+<div class="pagenav"><a href="verse-49.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 49</div></a><a class="next" href="verse-51.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 51</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 21 — Rāmānujācārya: “आदित्यानामहं विष्णुर्ज्योतिषां रविरंशुमान्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 21 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 21</span>
+</div>
+<h1>Verse 21</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">आदित्यानामहं विष्णुर्ज्योतिषां रविरंशुमान्।<br>मरीचिर्मरुतामस्मि नक्षत्राणामहं शशी॥२१॥</div>
+  <div class="verse-iast">ādityānām ahaṁ viṣṇur jyotiṣāṁ ravir aṁśumān.<br>marīcir marutām asmi nakṣatrāṇāṁ ahaṁ śaśī..21..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">आदित्यानाम् अहम् विष्णुः ज्योतिषाम् रविः अंशुमान्।<br>मरीचिः मरुताम् अस्मि नक्षत्राणाम् अहम् शशी॥</div><div class="vig-iast">ādityānām aham viṣṇuḥ jyotiṣām raviḥ aṁśumān.<br>marīciḥ marutām asmi nakṣatrāṇām aham śaśī..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">आदित्यानाम् अहम् विष्णुः । ज्योतिषाम् अंशुमान् रविः (अस्मि) । मरुताम् मरीचिः अस्मि । नक्षत्राणाम् अहम् शशी ॥</div><div class="vig-iast">ādityānām aham viṣṇuḥ | jyotiṣām aṁśumān raviḥ (asmi) | marutām marīciḥ asmi | nakṣatrāṇām aham śaśī ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of the Ādityas I am Viṣṇu; of luminaries, the radiant Sun; of the Maruts I am Marīci; of the stars I am the Moon.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आदित्यांमध्ये मी विष्णू आहे; ज्योतींमध्ये अंशुमान् (किरणवान्) रवी आहे; मरुतांमध्ये मी मरीचि आहे; नक्षत्रांमध्ये मी शशी (चंद्र) आहे.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-21.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.21।।द्वादशसंख्यासंख्यातानाम्<br>आदित्यानां<br>द्वादशो य उत्कृष्टो<br>विष्णुः<br>नाम आदित्यः सः<br>अहम्<br>ज्योतिषां<br>जगति प्रकाशकानां यः<br>अंशुमान् रविः<br>आदित्यगणः सः अहम्?<br>मरुताम्<br>उत्कृष्टो<br>मरीचिः<br>यः सः अहम्<br>अस्मि? नक्षत्राणाम् अहं शशी।<br>न इयं निर्धारणे षष्ठी?भूतानाम् अस्मि चेतना इतिवत् नक्षत्राणां पतिः यः चन्द्रः सः अहम् अस्मि।।</div>
+  <div class="bhashya-iast">। । 10.21 । । dvādaśasaṃkhyāsaṃkhyātānām ādityānāṃ dvādaśo ya utkṛṣṭo viṣṇuḥ nāma ādityaḥ saḥ aham jyotiṣāṃ jagati prakāśakānāṃ yaḥ aṃśumān raviḥ ādityagaṇaḥ saḥ aham? marutām utkṛṣṭo marīciḥ yaḥ saḥ aham asmi? nakṣatrāṇām ahaṃ śaśī । na iyaṃ nirdhāraṇe ṣaṣṭhī?bhūtānām asmi cetanā itivat nakṣatrāṇāṃ patiḥ yaḥ candraḥ saḥ aham asmi । ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Among the Ādityas, who are counted as twelve in number, Viṣṇu is the excellent twelfth Āditya — that one am I. Among luminaries, the things that give light in the world, the rayed Sun is I. Among the Maruts, the excellent Marīci is I. &#x27;I am the Moon among the stars&#x27;: this genitive is not partitive, as in &#x27;I am consciousness among beings&#x27; (10.22). The Moon, who is the lord of the stars, is I.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बारा या संख्येने गणले जाणाऱ्या आदित्यांमध्ये जो उत्कृष्ट बारावा आदित्य विष्णू आहे, तो मी आहे. जगात प्रकाश देणाऱ्या ज्योतींमध्ये जो अंशुमान् रवी आहे, तो मी आहे. मरुतांमध्ये जो उत्कृष्ट मरीचि आहे, तो मी आहे. &#x27;नक्षत्रांमध्ये मी शशी आहे&#x27; — येथील षष्ठी निर्धारणार्थी नाही; &#x27;भूतांमध्ये मी चेतना आहे&#x27; (10.22) याप्रमाणे येथेही ती तशी नाही. नक्षत्रांचा पति जो चंद्र आहे, तो मी आहे.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उत्कृष्ट</span>
+    <span class="word-iast">utkṛṣṭo</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: उत्कृष्टो</div>
+  <p class="word-meaning lang-en">most excellent, pre-eminent, best</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वोत्कृष्ट, श्रेष्ठ, उत्तम</p>
+  <div class="word-usage">
+    <div class="deva">विष्णुः आदित्यानाम् उत्कृष्टः अस्ति।</div>
+    <div class="usage-iast">viṣṇuḥ ādityānām utkṛṣṭaḥ asti.</div>
+    <div class="usage-meaning lang-en">Viṣṇu is the most excellent among the Ādityas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णू हा आदित्यांमध्ये सर्वोत्कृष्ट आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विष्णु</span>
+    <span class="word-iast">viṣṇuḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: विष्णुः</div>
+  <p class="word-meaning lang-en">Viṣṇu, the all-pervading Lord; the twelfth Āditya</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णू, सर्वव्यापी भगवान्; बारावा आदित्य</p>
+  <div class="word-usage">
+    <div class="deva">विष्णुः जगतः पालनकर्ता अस्ति।</div>
+    <div class="usage-iast">viṣṇuḥ jagataḥ pālanakartā asti.</div>
+    <div class="usage-meaning lang-en">Viṣṇu is the protector of the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णू हा जगाचा पालनकर्ता आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निर्धारण</span>
+    <span class="word-iast">nirdhāraṇe</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, locative singular</span></div>
+  <div class="word-form">In this verse: निर्धारणे</div>
+  <p class="word-meaning lang-en">selection, singling out one from a group (the partitive sense of the genitive)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्धारण, समूहातून एकाची निवड (षष्ठीचा विभागार्थ)</p>
+  <div class="word-usage">
+    <div class="deva">इयं षष्ठी निर्धारणे न भवति।</div>
+    <div class="usage-iast">iyaṁ ṣaṣṭhī nirdhāraṇe na bhavati.</div>
+    <div class="usage-meaning lang-en">This genitive is not in the partitive sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही षष्ठी निर्धारणार्थी नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चन्द्र</span>
+    <span class="word-iast">candraḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: चन्द्रः</div>
+  <p class="word-meaning lang-en">the Moon, lord of the stars</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चंद्र, नक्षत्रांचा पति</p>
+  <div class="word-usage">
+    <div class="deva">चन्द्रः नक्षत्राणां पतिः अस्ति।</div>
+    <div class="usage-iast">candraḥ nakṣatrāṇāṁ patiḥ asti.</div>
+    <div class="usage-meaning lang-en">The Moon is the lord of the stars.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चंद्र हा नक्षत्रांचा पति आहे.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja&#x27;s characteristic move here is grammatical: he denies that the genitive is partitive (nirdhāraṇe ṣaṣṭhī) in &#x27;among the stars I am the Moon&#x27; — the Lord is not merely one star among others but the Moon, lord of the stars. Throughout the catalogue he reads each &#x27;I am&#x27; as the Lord present as the most excellent (utkṛṣṭa) member of the class, the best of each kind manifesting His glory, rather than as an identity of essence with the class.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथे रामानुजांची वैशिष्ट्यपूर्ण भूमिका व्याकरणात्मक आहे — &#x27;नक्षत्रांमध्ये मी शशी आहे&#x27; येथील षष्ठी निर्धारणार्थी नाही, असे ते म्हणतात; भगवान् हा नक्षत्रांमधील केवळ एक नक्षत्र नसून नक्षत्रांचा पति असलेला चंद्र आहे. संपूर्ण विभूतीसूचीत ते प्रत्येक &#x27;मी आहे&#x27; याचा अर्थ असा घेतात की प्रत्येक वर्गातील सर्वोत्कृष्ट (उत्कृष्ट) सदस्याच्या रूपात भगवान् प्रकट होतात आणि त्यांचे ऐश्वर्य व्यक्त करतात; वर्गाशी तादात्म्य असा अर्थ ते घेत नाहीत.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदित्यानाम्</span>
+    <span class="word-iast">ādityānām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural (of आदित्य)</span></div>
+  <div class="word-form">In this verse: आदित्यानामहं (joined with अहम् by sandhi)</div>
+  <p class="word-meaning lang-en">of the Ādityas (the twelve solar deities)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदित्यांचा</p>
+  <div class="word-usage">
+    <div class="deva">आदित्यानां विष्णुः श्रेष्ठः।</div>
+    <div class="usage-iast">ādityānāṁ viṣṇuḥ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Viṣṇu is the chief of the Ādityas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदित्यांमध्ये विष्णू श्रेष्ठ आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं विष्णुः।</div>
+    <div class="usage-iast">ahaṁ viṣṇuḥ.</div>
+    <div class="usage-meaning lang-en">I am Viṣṇu.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी विष्णू आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विष्णुः</span>
+    <span class="word-iast">viṣṇuḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: विष्णुर् (before ज्योतिषाम्, visarga becomes र्)</div>
+  <p class="word-meaning lang-en">Viṣṇu (the all-pervading deity)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णू</p>
+  <div class="word-usage">
+    <div class="deva">विष्णुः सर्वं व्याप्नोति।</div>
+    <div class="usage-iast">viṣṇuḥ sarvaṁ vyāpnoti.</div>
+    <div class="usage-meaning lang-en">Viṣṇu pervades all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णू सर्व व्यापतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्योतिषाम्</span>
+    <span class="word-iast">jyotiṣām</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter genitive plural (of ज्योतिस्)</span></div>
+  
+  <p class="word-meaning lang-en">of luminaries, of lights</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्योतींचा</p>
+  <div class="word-usage">
+    <div class="deva">ज्योतिषां रविरंशुमान्।</div>
+    <div class="usage-iast">jyotiṣāṁ ravir aṁśumān.</div>
+    <div class="usage-meaning lang-en">Of luminaries, the radiant Sun.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्योतींमध्ये तेजस्वी सूर्य.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रविः</span>
+    <span class="word-iast">raviḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: रविर् (before अंशुमान्, visarga becomes र्)</div>
+  <p class="word-meaning lang-en">the Sun</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रवी, सूर्य</p>
+  <div class="word-usage">
+    <div class="deva">रविरंशुमान् प्रकाशते।</div>
+    <div class="usage-iast">ravir aṁśumān prakāśate.</div>
+    <div class="usage-meaning lang-en">The radiant Sun shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेजस्वी सूर्य प्रकाशतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अंशुमान्</span>
+    <span class="word-iast">aṁśumān</span>
+  </div>
+  <div><span class="word-grammar">adjective, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">radiant, possessed of rays</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंशुमान्, किरणयुक्त</p>
+  <div class="word-usage">
+    <div class="deva">अंशुमान् रविः।</div>
+    <div class="usage-iast">aṁśumān raviḥ.</div>
+    <div class="usage-meaning lang-en">The radiant Sun.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>किरणयुक्त सूर्य.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मरीचिः</span>
+    <span class="word-iast">marīciḥ</span>
+  </div>
+  <div><span class="word-grammar">proper noun, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: मरीचिर् (before मरुताम्, visarga becomes र्)</div>
+  <p class="word-meaning lang-en">Marīci (chief of the Maruts; also a Prajāpati)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मरीचि</p>
+  <div class="word-usage">
+    <div class="deva">मरीचिर्मरुतां श्रेष्ठः।</div>
+    <div class="usage-iast">marīcir marutāṁ śreṣṭhaḥ.</div>
+    <div class="usage-meaning lang-en">Marīci is the chief of the Maruts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मरीचि मरुतांमध्ये श्रेष्ठ आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मरुताम्</span>
+    <span class="word-iast">marutām</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine genitive plural (of मरुत्)</span></div>
+  
+  <p class="word-meaning lang-en">of the Maruts (storm deities)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मरुतांचा</p>
+  <div class="word-usage">
+    <div class="deva">मरुतां मरीचिः।</div>
+    <div class="usage-iast">marutāṁ marīciḥ.</div>
+    <div class="usage-meaning lang-en">Of the Maruts, Marīci.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मरुतांमध्ये मरीचि.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मि</span>
+    <span class="word-iast">asmi</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अस्, present 1st person singular</span></div>
+  
+  <p class="word-meaning lang-en">I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आहे</p>
+  <div class="word-usage">
+    <div class="deva">अस्मि नक्षत्राणां शशी।</div>
+    <div class="usage-iast">asmi nakṣatrāṇāṁ śaśī.</div>
+    <div class="usage-meaning lang-en">I am the Moon among stars.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी नक्षत्रांमध्ये चंद्र आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नक्षत्राणाम्</span>
+    <span class="word-iast">nakṣatrāṇām</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter genitive plural (of नक्षत्र)</span></div>
+  <div class="word-form">In this verse: नक्षत्राणामहं (joined with अहम् by sandhi)</div>
+  <p class="word-meaning lang-en">of the stars, of the constellations</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नक्षत्रांचा</p>
+  <div class="word-usage">
+    <div class="deva">नक्षत्राणामहं शशी।</div>
+    <div class="usage-iast">nakṣatrāṇām ahaṁ śaśī.</div>
+    <div class="usage-meaning lang-en">Of the stars I am the Moon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नक्षत्रांमध्ये मी चंद्र आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शशी</span>
+    <span class="word-iast">śaśī</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the Moon (the hare-marked one)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शशी, चंद्र</p>
+  <div class="word-usage">
+    <div class="deva">शशी नक्षत्राणां राजा।</div>
+    <div class="usage-iast">śaśī nakṣatrāṇāṁ rājā.</div>
+    <div class="usage-meaning lang-en">The Moon is the king of stars.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चंद्र नक्षत्रांचा राजा आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The catalog begins with the heavens: among the twelve Ādityas, Viṣṇu; among luminaries, the radiant Sun; among the Maruts (storm-gods), Marīci; among stars, the Moon. The method is now clear: in each class, the Lord names its most excellent member — not because He is absent from the rest, but because excellence catches the meditating mind. Worship the best, and through it reach the All.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>यादीची सुरुवात आकाशाने होते: द्वादश आदित्यांमध्ये विष्णू; ज्योतींमध्ये अंशुमान् (किरणयुक्त) रवी; मरुतांमध्ये मरीचि; नक्षत्रांमध्ये शशी (चंद्र). पद्धत आता स्पष्ट आहे: प्रत्येक वर्गात भगवंत त्यातील सर्वांत उत्कृष्टाचे नाव घेतात — बाकीच्यांत ते अनुपस्थित म्हणून नव्हे, तर उत्कृष्टता ध्यानस्थ मनाला पकडते म्हणून. सर्वोत्तमाची उपासना करा, आणि त्याद्वारे सर्वांपर्यंत पोहोचा.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Lokmānya Tilak (Gītā Rahasya)</div><div class="lang-en"><div class="trans-label">English</div><p>Tilak sees the Vedic cosmos gathered into the one Lord: the Ādityas, the luminaries, the Maruts, the stars — the powers the Vedic seers worshipped in nature — are here declared to be His vibhūtis. The Gītā does not abolish the old gods; it reveals the one Divinity shining through them all, with Viṣṇu, the radiant Sun, Marīci, and the Moon as the chiefs.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टिळक वैदिक विश्व एका भगवंतात एकवटलेले पाहतात: आदित्य, ज्योती, मरुत्, नक्षत्रे — वैदिक ऋषींनी निसर्गात पूजलेल्या शक्ती — येथे त्यांच्या विभूती घोषित होतात. गीता जुन्या देवांना रद्द करत नाही; त्या सर्वांतून चमकणारे एकच दिव्यत्व प्रकट करते — विष्णू, तेजस्वी सूर्य, मरीचि आणि चंद्र हे प्रमुख.</p></div></div><div class="commentary"><div class="src">Mahātmā Gāndhī (Anāsakti Yoga)</div><div class="lang-en"><div class="trans-label">English</div><p>Gandhi read such verses as teaching reverence for nature: the sun that gives light, the moon that cools, the winds that purify — all are the Lord&#x27;s glories. To see God in the sun and moon is to learn gratitude toward creation and the duty to protect it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गांधी अशा श्लोकांना निसर्गाबद्दल आदर शिकवणारे मानायचे: प्रकाश देणारा सूर्य, शीतलता देणारा चंद्र, शुद्ध करणारे वारे — सर्व भगवंतांची माहात्म्ये आहेत. सूर्य-चंद्रात ईश्वर पाहणे म्हणजे सृष्टीबद्दल कृतज्ञता आणि तिचे रक्षण करण्याचे कर्तव्य शिकणे.</p></div></div><div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo takes the luminaries as symbols of the divine Light: the Sun among lights, the Moon among stars — the two great lights of the outer and inner sky. Each vibhūti is a godhead, a limited form through which the Illimitable pours His light into the world.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद ज्योतींना दिव्य प्रकाशाची प्रतीके मानतात: ज्योतींमध्ये सूर्य, नक्षत्रांमध्ये चंद्र — बाह्य आणि आंतरिक आकाशातील दोन महान ज्योती. प्रत्येक विभूती हे देवतत्त्व आहे — मर्यादित रूप ज्यातून अमर्याद आपला प्रकाश जगात ओततो.</p></div></div>
+
+<div class="pagenav"><a href="verse-20.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 20</div></a><a class="next" href="verse-22.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 22</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Śaraṇāgati Gadya 10 — Rāmānujācārya: “परमयोगिवाङ्मनसाऽपरिच्छेद्य स्वरूपस्वभाव स्वाभिमत” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Śaraṇāgati Gadya 10 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="index.html">Śaraṇāgati Gadya</a><span>&rsaquo;</span><span class="here">Section 10</span>
+</div>
+<h1>Section 10</h1>
+<p class="meta">Śaraṇāgati Gadya &middot; <span class="deva">शरणागतिगद्यम्</span></p>
+<div class="speaker"><span class="deva">Śrī Rāmānujaḥ</span> &middot; Śrī Rāmānuja</div>
+<div class="verse-block">
+  <div class="deva verse-deva">परमयोगिवाङ्मनसाऽपरिच्छेद्य स्वरूपस्वभाव स्वाभिमत<br>विविधविचित्रानन्त भोग्य भोगोपकरण भोगस्थानसमृद्ध अनन्ताश्चर्य<br>अनन्तमहाविभव अनन्तपरिमाण नित्य निरवद्य निरतिशय श्रीवैकुण्ठनाथ !<br>स्वसङ्कल्पानुविधायि स्वरूपस्थितिप्रवृत्ति स्वशेषतैकस्वभाव प्रकृति पुरुष<br>कालात्मक विविध विचित्रानन्त भोग्य भोक्तृवर्ग भोगोपकरण भोगस्थानरूप<br>निखिलजगदुदय विभव लयलील !<br>सत्यकाम! सत्यसङ्कल्प ! परब्रह्मभूत ! पुरुषोत्तम महाविबूते ! श्रीमन्!<br>नारायण! वैकुण्ठनाथ !</div>
+  <div class="verse-iast">paramayogivāṅmanasā&#x27;paricchedya svarūpasvabhāva svābhimata vividhavicitrānanta bhogya bhogopakaraṇa bhogasthānasamṛddha anantāścarya anantamahāvibhava anantaparimāṇa nitya niravadya niratiśaya śrīvaikuṇṭhanātha ! svasaṅkalpānuvidhāyi svarūpasthitipravṛtti svaśeṣataikasvabhāva prakṛti puruṣa kālātmaka vividha vicitrānanta bhogya bhoktṛvarga bhogopakaraṇa bhogasthānarūpa nikhilajagadudaya vibhava layalīla ! satyakāma! satyasaṅkalpa ! parabrahmabhūta ! puruṣottama mahāvibūte ! śrīman! nārāyaṇa! vaikuṇṭhanātha !</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">परम योगि वाक् मनस् अपरिच्छेद्य स्वरूप स्वभाव स्व अभिमत<br>विविध विचित्र अनन्त भोग्य भोग उपकरण भोग स्थान समृद्ध अनन्त आश्चर्य<br>अनन्त महा विभव अनन्त परिमाण नित्य निरवद्य निरतिशय श्री वैकुण्ठ नाथ !<br>स्व सङ्कल्प अनुविधायि स्वरूप स्थिति प्रवृत्ति स्व शेषता एक स्वभाव प्रकृति पुरुष<br>काल आत्मक विविध विचित्र अनन्त भोग्य भोक्तृ वर्ग भोग उपकरण भोग स्थान रूप<br>निखिल जगत् उदय विभव लय लील !<br>सत्य काम ! सत्य सङ्कल्प ! पर ब्रह्म भूत ! पुरुष उत्तम महा विभूते ! श्रीमन् ! नारायण ! वैकुण्ठ नाथ !</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Lord of glorious Vaikuṇṭha — whose essential nature and character, exactly as You Yourself will them, cannot be delimited even by the speech and mind of the greatest yogins — rich in manifold, variegated and endless objects, instruments and abodes of enjoyment, of endless wonder, endless great glory, endless measure, eternal, flawless, unsurpassed! O You for whom prakṛti, puruṣa and time — whose nature, existence and activity conform to Your own resolve, and whose sole inherent nature is to be Your śeṣa — form the manifold and wondrous objects of enjoyment, hosts of enjoyers, instruments and abodes of enjoyment! O play of the creation, sustenance and dissolution of the entire universe! O You whose desires are true! O You whose resolves are true! O You who are the Supreme Brahman! O Supreme Person of great glory! O glorious One! O Nārāyaṇa! O Lord of Vaikuṇṭha!</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे श्रीवैकुण्ठनाथा — परम योग्यांच्या वाणी-मनालाही ज्यांचे स्वेच्छेनुरूप स्वरूप-स्वभाव मर्यादित करता येत नाहीत — जे विविध, विचित्र, अनंत भोग्य, भोगोपकरण आणि भोगस्थानांनी समृद्ध, अनंत आश्चर्यकारक, अनंत महावैभवशाली, अनंत परिमाणाचे, नित्य, निर्दोष, निरतिशय आहेत! हे ज्यांच्यासाठी प्रकृती, पुरुष आणि काल — ज्यांचे स्वरूप, स्थिती आणि प्रवृत्ती तुझ्याच संकल्पाचे अनुसरण करतात आणि ज्यांचा एकमेव स्वभाव तुझा शेष असणे हाच आहे — ते विविध-विचित्र-अनंत भोग्य, भोक्तृवर्ग, भोगोपकरण आणि भोगस्थानरूप आहेत! हे निखिल जगाच्या उत्पत्ती, स्थिती आणि लयाची लीला! हे सत्यकामा! हे सत्यसंकल्पा! हे परब्रह्मभूता! हे महाविभूते पुरुषोत्तमा! हे श्रीमन्! हे नारायणा! हे वैकुण्ठनाथा!</p></div></div>
+</div>
+
+
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपरिच्छेद्य</span>
+    <span class="word-iast">aparicchedya</span>
+  </div>
+  <div><span class="word-grammar">gerundive (na + pari-√chid + ṇyat)</span></div>
+  
+  <p class="word-meaning lang-en">not to be delimited or defined; indefinable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मर्यादित करता न येणारा; अवर्णनीय</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्म वाङ्मनसयोरपरिच्छेद्यम्।</div>
+    <div class="usage-iast">brahma vāṅmanasayoraparicchedyam।</div>
+    <div class="usage-meaning lang-en">Brahman cannot be delimited by speech and mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म वाणी-मनाने मर्यादित करता येत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वभाव</span>
+    <span class="word-iast">svabhāva</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine</span></div>
+  
+  <p class="word-meaning lang-en">inherent nature, innate character</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वभाव, नैसर्गिक प्रकृती</p>
+  <div class="word-usage">
+    <div class="deva">अग्नेः स्वभाव उष्णता।</div>
+    <div class="usage-iast">agneḥ svabhāva uṣṇatā।</div>
+    <div class="usage-meaning lang-en">Heat is the inherent nature of fire.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उष्णता हा अग्नीचा स्वभाव आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भोग्य</span>
+    <span class="word-iast">bhogya</span>
+  </div>
+  <div><span class="word-grammar">gerundive (√bhuj + ṇyat), neuter</span></div>
+  
+  <p class="word-meaning lang-en">to be enjoyed; object of enjoyment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भोगण्याजोगे; भोग्य वस्तू</p>
+  <div class="word-usage">
+    <div class="deva">फलानि भोग्यानि सन्ति।</div>
+    <div class="usage-iast">phalāni bhogyāni santi।</div>
+    <div class="usage-meaning lang-en">Fruits are things to be enjoyed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फळे ही भोग्य वस्तू आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समृद्ध</span>
+    <span class="word-iast">samṛddha</span>
+  </div>
+  <div><span class="word-grammar">past passive participle (sam-√ṛdh)</span></div>
+  
+  <p class="word-meaning lang-en">rich, abounding, prosperous, flourishing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समृद्ध, भरभराटीचे</p>
+  <div class="word-usage">
+    <div class="deva">सस्यैः समृद्धं क्षेत्रम्।</div>
+    <div class="usage-iast">sasyaiḥ samṛddhaṃ kṣetram।</div>
+    <div class="usage-meaning lang-en">The field abounds in crops.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शेत पिकांनी समृद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आश्चर्य</span>
+    <span class="word-iast">āścarya</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter</span></div>
+  
+  <p class="word-meaning lang-en">wonder, marvel, astonishment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आश्चर्य, चमत्कार</p>
+  <div class="word-usage">
+    <div class="deva">तस्य वचनमाश्चर्यं जनयति।</div>
+    <div class="usage-iast">tasya vacanamāścaryaṃ janayati।</div>
+    <div class="usage-meaning lang-en">His speech arouses wonder.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचे बोलणे आश्चर्य निर्माण करते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिमाण</span>
+    <span class="word-iast">parimāṇa</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter</span></div>
+  
+  <p class="word-meaning lang-en">measure, extent, dimension</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परिमाण, माप, व्याप्ती</p>
+  <div class="word-usage">
+    <div class="deva">समुद्रस्य परिमाणं को जानाति।</div>
+    <div class="usage-iast">samudrasya parimāṇaṃ ko jānāti।</div>
+    <div class="usage-meaning lang-en">Who knows the measure of the ocean?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समुद्राचे परिमाण कोण जाणतो?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सङ्कल्प</span>
+    <span class="word-iast">saṅkalpa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine</span></div>
+  
+  <p class="word-meaning lang-en">resolve, will, determinate intention</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संकल्प, निश्चय, इच्छा</p>
+  <div class="word-usage">
+    <div class="deva">सत्यसङ्कल्पो हरिः पाति भक्तान्।</div>
+    <div class="usage-iast">satyasaṅkalpo hariḥ pāti bhaktān।</div>
+    <div class="usage-meaning lang-en">Hari, whose resolves are true, protects His devotees.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्यसंकल्प हरी भक्तांचे रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुविधायिन्</span>
+    <span class="word-iast">anuvidhāyin</span>
+  </div>
+  <div><span class="word-grammar">present participle (anu-vi-√dhā), compound-final stem form</span></div>
+  <div class="word-form">In this verse: अनुविधायि (in स्वसङ्कल्पानुविधायि)</div>
+  <p class="word-meaning lang-en">acting in conformity with, following, complying with</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुसरून वागणारा, अनुसार वर्तणारा</p>
+  <div class="word-usage">
+    <div class="deva">प्रजा राजाज्ञामनुविधायिनी।</div>
+    <div class="usage-iast">prajā rājājñāmanuvidhāyinī।</div>
+    <div class="usage-meaning lang-en">The subjects comply with the king&#x27;s command.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रजा राजाज्ञेप्रमाणे वागते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकृति</span>
+    <span class="word-iast">prakṛti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine</span></div>
+  
+  <p class="word-meaning lang-en">primordial nature; material principle (acit)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृती; जड मूलतत्त्व</p>
+  <div class="word-usage">
+    <div class="deva">प्रकृतिः पुरुषार्थाय प्रवर्तते।</div>
+    <div class="usage-iast">prakṛtiḥ puruṣārthāya pravartate।</div>
+    <div class="usage-meaning lang-en">Prakṛti acts for the sake of the person.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकृती पुरुषाच्या हितासाठी प्रवृत्त होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरुष</span>
+    <span class="word-iast">puruṣa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine</span></div>
+  
+  <p class="word-meaning lang-en">person; the conscious self (cit), the jīva</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरुष; चेतन जीव</p>
+  <div class="word-usage">
+    <div class="deva">पुरुषः प्रकृतेर्भोक्ता।</div>
+    <div class="usage-iast">puruṣaḥ prakṛterbhoktā।</div>
+    <div class="usage-meaning lang-en">The person is the enjoyer of prakṛti.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरुष हा प्रकृतीचा भोक्ता आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लीला</span>
+    <span class="word-iast">līlā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine</span></div>
+  
+  <p class="word-meaning lang-en">divine play, effortless sport</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लीला, सहज क्रीडा</p>
+  <div class="word-usage">
+    <div class="deva">जगत्सृष्टिर्हरेल्लीला।</div>
+    <div class="usage-iast">jagatsṛṣṭirharellīlā।</div>
+    <div class="usage-meaning lang-en">The creation of the world is Hari&#x27;s play.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जगताची सृष्टी ही हरीची लीला आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्यकाम</span>
+    <span class="word-iast">satyakāma</span>
+  </div>
+  <div><span class="word-grammar">compound (bahuvrīhi), masculine, vocative singular</span></div>
+  
+  <p class="word-meaning lang-en">whose desires are (always) true and fulfilled (Chāndogya 8.1.5)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याच्या कामना सत्य आणि सफल होतात असा</p>
+  <div class="word-usage">
+    <div class="deva">सत्यकामं देवं भजेत्।</div>
+    <div class="usage-iast">satyakāmaṃ devaṃ bhajet।</div>
+    <div class="usage-meaning lang-en">One should worship the God whose desires are true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्यकाम देवाची उपासना करावी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विभूति</span>
+    <span class="word-iast">vibhūti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, vocative singular</span></div>
+  <div class="word-form">In this verse: विभूते (in महाविबूते)</div>
+  <p class="word-meaning lang-en">glory, majesty, manifestation of sovereign power</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विभूती, महिमा, ऐश्वर्यप्रकाश</p>
+  <div class="word-usage">
+    <div class="deva">विभूत्या युक्तो राजा प्रजाः पालयति।</div>
+    <div class="usage-iast">vibhūtyā yukto rājā prajāḥ pālayati।</div>
+    <div class="usage-meaning lang-en">The king, endowed with majesty, protects his subjects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विभूतीने युक्त राजा प्रजांचे पालन करतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Here Rāmānuja gathers the whole Viśiṣṭādvaita metaphysic into a single cry of address. Prakṛti, puruṣa and kāla — the entire cit-acit universe — are not rivals of Brahman but His śeṣa, existing and acting only as His saṅkalpa orders; this is the śarīra-śarīri-bhāva in devotional form. And the one who orders it all is &quot;satyakāma, satyasaṅkalpa&quot; — His will never fails. For the prapanna this is the decisive assurance: the Lord who receives my surrender is not a limited deity but Parabrahman Himself, whose resolve to protect the surrendered cannot be frustrated.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथे रामानुज संपूर्ण विशिष्टाद्वैत तत्त्वज्ञान एका संबोधनात एकवटतात. प्रकृती, पुरुष आणि काल — संपूर्ण चिदचिद् विश्व — ब्रह्माचे प्रतिस्पर्धी नसून त्यांचे शेष आहेत; त्यांचे अस्तित्व आणि क्रिया केवळ त्यांच्या संकल्पानुसारच चालते; हेच भक्तिरूपातील शरीर-शरीरी-भाव आहे. आणि हे सर्व जो आज्ञापितो तो &quot;सत्यकाम, सत्यसंकल्प&quot; आहे — त्यांची इच्छा कधीही विफल होत नाही. प्रपन्नासाठी हेच निर्णायक आश्वासन आहे: माझी शरणागती स्वीकारणारे हे कोणी मर्यादित देवता नसून स्वतः परब्रह्मच आहेत, ज्यांचा शरणागताचे रक्षण करण्याचा संकल्प कधीही भंग पावू शकत नाही.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Pillai Lokācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Lokācārya teaches that &#x27;satyakāma&#x27; is the prapanna&#x27;s anchor: the Lord&#x27;s desire is by nature unfailing, so His declared resolve to liberate all who surrender carries the certainty of an already-accomplished fact. Doubt about the fruit of prapatti is therefore not humility but a failure to know whom one has approached.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>लोकाचार्य शिकवतात की &#x27;सत्यकाम&#x27; हेच प्रपन्नाचे नांगर आहे: भगवंतांची इच्छा स्वभावतःच कधीही विफल होत नाही, म्हणून शरण येणाऱ्या सर्वांना मोक्ष देण्याचा त्यांचा घोषित संकल्प हा आधीच सिद्ध झालेल्या गोष्टीच्या खात्रीने युक्त आहे. प्रपत्तीच्या फळाबद्दलची शंका ही नम्रता नसून आपण कोणाकडे आलो आहोत हे न जाणणे आहे.</p></div></div><div class="commentary"><div class="src">Periyavāccān Pillai</div><div class="lang-en"><div class="trans-label">English</div><p>Periyavāccān Pillai dwells on &#x27;sva-saṅkalpānuvidhāyi&#x27;: that prakṛti and puruṣa move only as His will moves them means the jīva&#x27;s bondage too is under His control — and therefore its ending is also in His hands alone. The same sovereignty that binds is the sovereignty that frees, which is why surrender to Him, and to no lesser power, is the rational course.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पेरियवाच्चान् पिळ्ळै &#x27;स्वसंकल्पानुविधायि&#x27; यावर चिंतन करतात: प्रकृती आणि पुरुष केवळ त्यांच्या इच्छेप्रमाणेच हालचाल करतात याचा अर्थ जीवाचे बंधनही त्यांच्याच अधीन आहे — आणि म्हणून त्याचा अंतही एकट्या त्यांच्याच हाती आहे. जे प्रभुत्व बांधते तेच प्रभुत्व मुक्त करते; म्हणूनच त्यांनाच — अन्य कोणत्याही लहान शक्तीला नव्हे — शरण जाणे हेच तर्कसंगत आहे.</p></div></div><div class="commentary"><div class="src">John Carman</div><div class="lang-en"><div class="trans-label">English</div><p>Carman observes that Rāmānuja&#x27;s address holds transcendence and accessibility in a single breath: the Lord is &#x27;aparicchedya&#x27; to the minds of the greatest yogins, yet He is simultaneously the one for whom the whole universe — its pleasures, its sufferers, its very time — exists as bhogya. This polarity, Carman notes, is the heartbeat of Viśiṣṭādvaita: a Brahman beyond measure who is nevertheless the intimate śeṣin of every self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कार्मन निरीक्षण करतात की रामानुजांचे संबोधन परात्परता आणि सुलभता एकाच श्वासात धरून ठेवते: परम योग्यांच्या मनालाही भगवंत &#x27;अपरिच्छेद्य&#x27; आहेत, तरीही तेच ते आहेत ज्यांच्यासाठी संपूर्ण विश्व — त्याची सुखे, त्याचे भोक्ते, त्याचा कालसुद्धा — भोग्य म्हणून आहे. ही द्विध्रुवता, असे कार्मन म्हणतात, विशिष्टाद्वैताचे हृदयस्पंदन आहे: मापाबाहेरचे ब्रह्म जे तरीही प्रत्येक जीवाचे अंतरंग शेषी आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-9.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Section 9</div></a><a class="next" href="verse-11.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Section 11</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

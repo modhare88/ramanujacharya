@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 9 — Rāmānujācārya: “मच्चित्ता मद्गतप्राणा बोधयन्तः परस्परम्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 9 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 9</span>
+</div>
+<h1>Verse 9</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">मच्चित्ता मद्गतप्राणा बोधयन्तः परस्परम्।<br>कथयन्तश्च मां नित्यं तुष्यन्ति च रमन्ति च॥९॥</div>
+  <div class="verse-iast">mac-cittā mad-gata-prāṇā bodhayantaḥ parasparam.<br>kathayantaś ca māṁ nityaṁ tuṣyanti ca ramanti ca..9..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">मच्चित्ताः मद्गतप्राणाः बोधयन्तः परस्परम्।<br>कथयन्तः च माम् नित्यम् तुष्यन्ति च रमन्ति च॥</div><div class="vig-iast">maccittāḥ madgataprāṇāḥ bodhayantaḥ parasparam.<br>kathayantaḥ ca mām nityam tuṣyanti ca ramanti ca..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">मच्चित्ताः मद्गतप्राणाः परस्परम् बोधयन्तः नित्यम् माम् कथयन्तः च तुष्यन्ति च रमन्ति च ॥</div><div class="vig-iast">maccittāḥ madgataprāṇāḥ parasparam bodhayantaḥ nityam mām kathayantaḥ ca tuṣyanti ca ramanti ca ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>With minds fixed on Me, with lives surrendered to Me, enlightening one another and ever speaking of Me, they are content and they rejoice.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चित्ते माझ्यावर स्थिर करून, प्राण माझ्यात समर्पित करून, परस्परांना प्रबोधन करीत आणि माझेच नित्य कथन करीत ते संतुष्ट होतात आणि रममाण होतात.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-9.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.9।।<br>मच्चित्ताः<br>मयि निविष्टमनसः?<br>मद्गतप्राणाः<br>मद्गतजीविताः मया विना आत्मधारणम् अलभमाना इत्यर्थः। स्वैः स्वैः अनुभूतान् मदीयान् गुणान्<br>परस्परं बोधयन्तः?<br>मदीयानि दिव्यानि रमणीयानि कर्माणि च<br>कथयन्तः तुष्यन्ति च रमन्ति च।<br>वक्तारः तद्वचनेन अनन्यप्रयोजनेन तुष्यन्ति? श्रोतारश्च तच्छ्रवणेन अनवधिकातिशयप्रियेण रमन्ते।</div>
+  <div class="bhashya-iast">। । 10.9 । । maccittāḥ mayi niviṣṭamanasaḥ? madgataprāṇāḥ madgatajīvitāḥ mayā vinā ātmadhāraṇam alabhamānā ityarthaḥ । svaiḥ svaiḥ anubhūtān madīyān guṇān parasparaṃ bodhayantaḥ? madīyāni divyāni ramaṇīyāni karmāṇi ca kathayantaḥ tuṣyanti ca ramanti ca । vaktāraḥ tadvacanena ananyaprayojanena tuṣyanti? śrotāraśca tacchravaṇena anavadhikātiśayapriyeṇa ramante ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>Maccittāḥ means those whose minds are fixed on Me. Madgataprāṇāḥ means those whose lives have gone to Me — who cannot sustain themselves without Me. Enlightening one another about the qualities of Mine that each has experienced, and speaking of My divine and delightful deeds, they are content and they delight. The speakers are content by the very speaking, which needs no other purpose; and the hearers delight by the hearing, which is supremely dear beyond measure.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मच्चित्त म्हणजे ज्यांचे मन माझ्यात निविष्ट आहे असे. मद्गतप्राण म्हणजे ज्यांचे जीवन माझ्याकडे गेले आहे असे — माझ्याविना जे आत्मधारण करू शकत नाहीत. स्वतः अनुभवलेल्या माझ्या गुणांविषयी परस्परांना प्रबोधन करीत आणि माझी दिव्य व रमणीय कर्मे कथन करीत ते तुष्ट होतात व रममाण होतात. वक्ते त्या कथनानेच — जे अन्य कोणत्याही प्रयोजनाशिवाय असते — तुष्ट होतात; आणि श्रोते त्या श्रवणाने रममाण होतात, कारण ते श्रवण निरवधि अतिशय प्रिय असते.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मच्चित्त</span>
+    <span class="word-iast">maccittāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective (bahuvrīhi), masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: मच्चित्ताः</div>
+  <p class="word-meaning lang-en">those whose minds are fixed on Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मच्चित्त; ज्यांचे चित्त माझ्यावर स्थिर आहे असे</p>
+  <div class="word-usage">
+    <div class="deva">मच्चित्ताः भक्ताः मां कथयन्ति।</div>
+    <div class="usage-iast">maccittāḥ bhaktāḥ māṃ kathayanti.</div>
+    <div class="usage-meaning lang-en">The devotees whose minds are fixed on Me speak of Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मच्चित्त भक्त माझे कथन करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मद्गतप्राण</span>
+    <span class="word-iast">madgataprāṇāḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective (bahuvrīhi), masculine, nominative plural</span></div>
+  <div class="word-form">In this verse: मद्गतप्राणाः</div>
+  <p class="word-meaning lang-en">those whose life has gone to Me; who cannot live without Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मद्गतप्राण; ज्यांचे प्राण माझ्यात समर्पित आहेत असे; माझ्याविना जगू न शकणारे</p>
+  <div class="word-usage">
+    <div class="deva">मद्गतप्राणाः मया विना आत्मधारणं न लभन्ते।</div>
+    <div class="usage-iast">madgataprāṇāḥ mayā vinā ātmadhāraṇaṃ na labhante.</div>
+    <div class="usage-meaning lang-en">Those whose lives have gone to Me cannot sustain themselves without Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मद्गतप्राण माझ्याविना आत्मधारण करू शकत नाहीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुण</span>
+    <span class="word-iast">guṇān</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative plural</span></div>
+  <div class="word-form">In this verse: गुणान्</div>
+  <p class="word-meaning lang-en">qualities; the Lord&#x27;s auspicious attributes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुण; भगवंताचे कल्याणगुण</p>
+  <div class="word-usage">
+    <div class="deva">भक्ताः मदीयान् गुणान् परस्परं बोधयन्ति।</div>
+    <div class="usage-iast">bhaktāḥ madīyān guṇān parasparaṃ bodhayanti.</div>
+    <div class="usage-meaning lang-en">The devotees enlighten one another about My qualities.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त माझ्या गुणांविषयी परस्परांना प्रबोधन करतात.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja turns the verse into a portrait of communal bhakti: devotees sustain one another by sharing the Lord&#x27;s qualities each has experienced and by recounting His divine deeds, and the speaking and hearing are themselves the reward — needing no purpose beyond themselves. The phrase madgataprāṇāḥ, &#x27;unable to sustain themselves without Me,&#x27; stresses the devotee&#x27;s total dependence on the Lord, a hallmark of the prapatti-oriented reading.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज या श्लोकाला सामूहिक भक्तीचे चित्र बनवतात: भक्त एकमेकांना स्वतः अनुभवलेले भगवंताचे गुण सांगून व त्यांची दिव्य कर्मे कथन करून एकमेकांना आधार देतात, आणि ते कथन व श्रवण हेच त्यांचे फळ असते — त्यांना अन्य कोणत्याही प्रयोजनाची गरज नसते. &#x27;मद्गतप्राण&#x27; — माझ्याविना आत्मधारण करू न शकणारे — हा शब्द भगवंतावर असलेली भक्ताची संपूर्ण पराधीनता अधोरेखित करतो, जे प्रपत्तिप्रधान वाचनाचे वैशिष्ट्य आहे.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मच्चित्ताः</span>
+    <span class="word-iast">maccittāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine nominative plural (मत्-चित्त)</span></div>
+  
+  <p class="word-meaning lang-en">whose minds are fixed on Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मच्चित्त, चित्ते माझ्यावर स्थिर असलेले</p>
+  <div class="word-usage">
+    <div class="deva">मच्चित्ताः सुखिनो भवन्ति।</div>
+    <div class="usage-iast">maccittāḥ sukhino bhavanti.</div>
+    <div class="usage-meaning lang-en">Those whose minds are fixed on Me become happy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्यांची चित्ते माझ्यावर स्थिर ते सुखी होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मद्गतप्राणाः</span>
+    <span class="word-iast">madgataprāṇāḥ</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine nominative plural (मत्-गत-प्राण)</span></div>
+  
+  <p class="word-meaning lang-en">whose lives are surrendered to / gone into Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मद्गतप्राण, प्राण माझ्यात समर्पित असलेले</p>
+  <div class="word-usage">
+    <div class="deva">मद्गतप्राणा मां भजन्ते।</div>
+    <div class="usage-iast">madgataprāṇā māṁ bhajante.</div>
+    <div class="usage-meaning lang-en">Those whose lives are surrendered to Me worship Me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्यांचे प्राण माझ्यात समर्पित ते माझी भक्ती करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बोधयन्तः</span>
+    <span class="word-iast">bodhayantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle of √बुध् (causative), masculine nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">enlightening, awakening, instructing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रबोधन करणारे</p>
+  <div class="word-usage">
+    <div class="deva">सन्तः परस्परं बोधयन्तः।</div>
+    <div class="usage-iast">santaḥ parasparaṁ bodhayantaḥ.</div>
+    <div class="usage-meaning lang-en">The saints, enlightening one another.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संत एकमेकांना प्रबोधन करणारे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परस्परम्</span>
+    <span class="word-iast">parasparam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">one another, mutually</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परस्परांना, एकमेकांना</p>
+  <div class="word-usage">
+    <div class="deva">मित्रे परस्परं सहायं कुरुतः।</div>
+    <div class="usage-iast">mitre parasparaṁ sahāyaṁ kurutaḥ.</div>
+    <div class="usage-meaning lang-en">The two friends help each other.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोघे मित्र एकमेकांना मदत करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कथयन्तः</span>
+    <span class="word-iast">kathayantaḥ</span>
+  </div>
+  <div><span class="word-grammar">present participle of √कथ् (to tell), masculine nominative plural</span></div>
+  <div class="word-form">In this verse: कथयन्तश् (before च, visarga becomes श्)</div>
+  <p class="word-meaning lang-en">telling, narrating, speaking of</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कथन करणारे</p>
+  <div class="word-usage">
+    <div class="deva">कथयन्तो हरिकथां तुष्यन्ति।</div>
+    <div class="usage-iast">kathayanto harikathāṁ tuṣyanti.</div>
+    <div class="usage-meaning lang-en">Narrating the stories of Hari, they are content.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरीकथा सांगत ते संतुष्ट होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">ते हसन्ति च नृत्यन्ति च।</div>
+    <div class="usage-iast">te hasanti ca nṛtyanti ca.</div>
+    <div class="usage-meaning lang-en">They laugh and dance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते हसतात आणि नाचतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माम्</span>
+    <span class="word-iast">mām</span>
+  </div>
+  <div><span class="word-grammar">pronoun, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">Me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझे (कथन)</p>
+  <div class="word-usage">
+    <div class="deva">मां नित्यं कथय।</div>
+    <div class="usage-iast">māṁ nityaṁ kathaya.</div>
+    <div class="usage-meaning lang-en">Speak of Me always.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझेच नित्य कथन कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नित्यम्</span>
+    <span class="word-iast">nityam</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">always, constantly, ever</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नित्य, सतत</p>
+  <div class="word-usage">
+    <div class="deva">नित्यं स्मर हरिम्।</div>
+    <div class="usage-iast">nityaṁ smara harim.</div>
+    <div class="usage-meaning lang-en">Remember Hari always.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरीचे नित्य स्मरण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तुष्यन्ति</span>
+    <span class="word-iast">tuṣyanti</span>
+  </div>
+  <div><span class="word-grammar">verb, root √तुष् (to be content), present 3rd person plural</span></div>
+  
+  <p class="word-meaning lang-en">they are content, they are satisfied</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते संतुष्ट होतात</p>
+  <div class="word-usage">
+    <div class="deva">सन्तस्तुष्यन्ति स्वल्पेन।</div>
+    <div class="usage-iast">santas tuṣyanti svalpena.</div>
+    <div class="usage-meaning lang-en">The good are content with little.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सज्जन थोडक्यात संतुष्ट होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रमन्ति</span>
+    <span class="word-iast">ramanti</span>
+  </div>
+  <div><span class="word-grammar">verb, root √रम् (to rejoice, delight), present 3rd person plural</span></div>
+  
+  <p class="word-meaning lang-en">they rejoice, they delight, they revel</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते रममाण होतात, आनंदतात</p>
+  <div class="word-usage">
+    <div class="deva">भक्ता हरौ रमन्ति।</div>
+    <div class="usage-iast">bhaktā harau ramanti.</div>
+    <div class="usage-meaning lang-en">The devotees rejoice in Hari.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्त हरीत रममाण होतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The portrait of the living bhakta community: mac-cittāḥ — minds fixed on Me; mad-gata-prāṇāḥ — lives surrendered to Me; bodhayantaḥ parasparam — enlightening one another; kathayantaḥ — ever speaking of Me. And the fruit: tuṣyanti ca ramanti ca — they are content and they rejoice. Spiritual joy is not solitary; it grows in satsang, in shared remembrance. Kīrtana — speaking of the Lord together — is the natural breathing of love.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जिवंत भक्तसमुदायाचे चित्र: मच्चित्ताः — चित्ते माझ्यावर स्थिर; मद्गतप्राणाः — प्राण माझ्यात समर्पित; बोधयन्तः परस्परम् — एकमेकांना प्रबोधन करणारे; कथयन्तः — माझेच नित्य कथन करणारे. आणि फळ: तुष्यन्ति च रमन्ति च — ते संतुष्ट होतात आणि रममाण होतात. आध्यात्मिक आनंद एकटा नसतो; तो सत्संगात, सामायिक स्मरणात वाढतो. कीर्तन — एकत्र भगवंताचे कथन — हेच प्रेमाचे नैसर्गिक श्वसन आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva emphasizes the totality of surrender: mac-cittāḥ — their minds are Mine; mad-gata-prāṇāḥ — their very lives have gone into Me. For Madhva this is the mark of the true devotee of Viṣṇu: nothing of the self is held back, and the mutual enlightenment of devotees (bodhayantaḥ parasparam) is the life of the Vaiṣṇava community.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य पूर्ण शरणागतीवर भर देतात: मच्चित्ताः — त्यांची चित्ते माझी आहेत; मद्गतप्राणाः — त्यांचे प्राणच माझ्यात गेले आहेत. मध्वांच्या मते हेच विष्णूच्या खऱ्या भक्ताचे लक्षण आहे: स्वतःचे काहीही राखून ठेवलेले नसते, आणि भक्तांचे परस्पर प्रबोधन (बोधयन्तः परस्परम्) हेच वैष्णव समाजाचे जीवन आहे.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta reads the verse as the description of those established in recognition (pratyabhijñā): their minds are fixed on the Lord, their life-breath merged in Him. Bodhayantaḥ parasparam — they awaken one another — for consciousness delights in recognizing itself in the mirror of fellow devotees.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त या श्लोकाला प्रत्यभिज्ञेत स्थिर झालेल्यांचे वर्णन मानतात: त्यांची चित्ते भगवंतावर स्थिर, त्यांचे प्राण त्यांच्यात विलीन. बोधयन्तः परस्परम् — ते एकमेकांना जागवतात — कारण सहभक्तांच्या आरशात स्वतःला ओळखण्यात चैतन्याला आनंद होतो.</p></div></div><div class="commentary"><div class="src">Sant Jñāneśvar (Jñāneśvarī)</div><div class="lang-en"><div class="trans-label">English</div><p>Jñāneśvar&#x27;s beloved image: like rivers merging into the ocean and losing their names, devotees merge their talk and thought in the Lord. Tuṣyanti ca ramanti ca — they are content and they rejoice: their contentment needs nothing else, for they have found the fountain of all joy.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्ञानेश्वरांची लाडकी उपमा: जशा नद्या समुद्रात विलीन होऊन आपली नावे विसरतात, तसे भक्त आपले बोलणे आणि चिंतन भगवंतात विलीन करतात. तुष्यन्ति च रमन्ति च — ते संतुष्ट होतात आणि रममाण होतात: त्यांच्या संतोषाला आणखी काही नको, कारण त्यांना सर्व आनंदाचा झरा सापडला आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-8.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 8</div></a><a class="next" href="verse-10.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 10</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

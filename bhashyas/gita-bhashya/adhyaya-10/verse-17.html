@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 10 — Vibhūti Yoga 17 — Rāmānujācārya: “कथं विद्यामहं योगिंस्त्वां सदा परिचिन्तयन्।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 10 — Vibhūti Yoga 17 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 10 — Vibhūti Yoga</a><span>&rsaquo;</span><span class="here">Verse 17</span>
+</div>
+<h1>Verse 17</h1>
+<p class="meta">Adhyāya 10 — Vibhūti Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — दशमोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">अर्जुनः</span> &middot; Arjuna</div>
+<div class="verse-block">
+  <div class="deva verse-deva">कथं विद्यामहं योगिंस्त्वां सदा परिचिन्तयन्।<br>केषु केषु च भावेषु चिन्त्योऽसि भगवन्मया॥१७॥</div>
+  <div class="verse-iast">kathaṁ vidyām ahaṁ yogiṁs tvāṁ sadā paricintayan.<br>keṣu keṣu ca bhāveṣu cintyo &#x27;si bhagavan mayā..17..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">कथम् विद्याम् अहम् योगिन् त्वाम् सदा परिचिन्तयन्।<br>केषु केषु च भावेषु चिन्त्यः असि भगवन् मया॥</div><div class="vig-iast">katham vidyām aham yogin tvām sadā paricintayan.<br>keṣu keṣu ca bhāveṣu cintyaḥ asi bhagavan mayā..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">योगिन् सदा त्वाम् परिचिन्तयन् अहम् कथम् विद्याम् । भगवन् केषु केषु च भावेषु मया चिन्त्यः असि ॥</div><div class="vig-iast">yogin sadā tvām paricintayan aham katham vidyām | bhagavan keṣu keṣu ca bhāveṣu mayā cintyaḥ asi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>How shall I know You, O Yogin, ever meditating on You? In which and which forms, O Lord, are You to be meditated upon by me?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे योगिन्, तुझे सदा परिचिंतन करीत मी तुला कसे जाणू? हे भगवन्, कोणत्या कोणत्या भावांत (रूपांत) माझ्याकडून तुझे चिंतन व्हावे?</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-10/verse-17.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">।।10.17।।<br>अहं योगी<br>भक्तियोगनिष्ठः सन् भक्त्या<br>त्वां सदा परिचिन्तयन्<br>चिन्तयितुं प्रवृत्तः चिन्तनीयं त्वां परिपूर्णैश्वर्यादिकल्याणगुणगणं<br>कथं विद्या<br>पूर्वोक्तबुद्धिज्ञानादिभाव्यतिरेक्तेषु अनुक्तषु<br>केषु केषु च भावेषु मया<br>नियन्तृत्वेन<br>चिन्त्यः असि।</div>
+  <div class="bhashya-iast">। । 10.17 । । ahaṃ yogī bhaktiyoganiṣṭhaḥ san bhaktyā tvāṃ sadā paricintayan cintayituṃ pravṛttaḥ cintanīyaṃ tvāṃ paripūrṇaiśvaryādikalyāṇaguṇagaṇaṃ kathaṃ vidyā pūrvoktabuddhijñānādibhāvyatirekteṣu anuktaṣu keṣu keṣu ca bhāveṣu mayā niyantṛtvena cintyaḥ asi ।</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>I, established in the yoga of devotion, having set out to meditate upon You always with devotion — how shall I know You, who are to be meditated upon as endowed with the host of auspicious qualities such as perfect lordship? And in which further forms, besides the states such as buddhi and jñāna already spoken of, and not yet mentioned, are You to be meditated upon by me as the ruler?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मी, भक्तियोगात निष्ठावान असलेला, भक्तीने तुझे सदा परिचिंतन करण्यास प्रवृत्त झालेला — परिपूर्ण ऐश्वर्यादी कल्याणगुणगणांनी युक्त अशा, चिंतन करण्यायोग्य असलेल्या तुला मी कसे जाणू? आणि पूर्वी सांगितलेल्या बुद्धी, ज्ञान इत्यादी भावांहून भिन्न, अद्याप न सांगितलेल्या कोणत्या कोणत्या भावांत मी तुझे नियंतृत्वाने चिंतन करावे?</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भक्ति</span>
+    <span class="word-iast">bhaktyā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, instrumental singular</span></div>
+  <div class="word-form">In this verse: भक्त्या</div>
+  <p class="word-meaning lang-en">devotion, loving worship</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्ती, प्रेमपूर्वक उपासना</p>
+  <div class="word-usage">
+    <div class="deva">भक्त्या त्वां सदा परिचिन्तयन्।</div>
+    <div class="usage-iast">bhaktyā tvāṁ sadā paricintayan।</div>
+    <div class="usage-meaning lang-en">Ever meditating on You with devotion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्तीने तुझे सदा परिचिंतन करीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">योगिन्</span>
+    <span class="word-iast">yogī</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: योगी</div>
+  <p class="word-meaning lang-en">one established in yoga; here, one established in the yoga of devotion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी, योगात स्थिर असलेला; येथे भक्तियोगात स्थिर असलेला</p>
+  <div class="word-usage">
+    <div class="deva">अहं योगी भक्तियोगनिष्ठः सन्।</div>
+    <div class="usage-iast">ahaṁ yogī bhaktiyoganiṣṭhaḥ san।</div>
+    <div class="usage-meaning lang-en">I, established in the yoga of devotion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी भक्तियोगात निष्ठावान असलेला योगी आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भाव</span>
+    <span class="word-iast">bhāveṣu</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, locative plural</span></div>
+  <div class="word-form">In this verse: भावेषु</div>
+  <p class="word-meaning lang-en">states, forms, modes (in which the Lord is to be meditated upon)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भाव, अवस्था, रूपे (ज्यांत भगवंताचे चिंतन करावयाचे)</p>
+  <div class="word-usage">
+    <div class="deva">केषु केषु च भावेषु चिन्त्यः असि।</div>
+    <div class="usage-iast">keṣu keṣu ca bhāveṣu cintyaḥ asi।</div>
+    <div class="usage-meaning lang-en">In which and which forms are You to be meditated upon?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणत्या कोणत्या भावांत तुझे चिंतन करावे?</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja glosses &#x27;yogin&#x27; as bhaktiyoganiṣṭha — one established in the yoga of devotion — so that bhakti frames the whole inquiry: Arjuna asks not for abstract knowledge but for forms in which to meditate on the Lord, specifically as niyantṛ, the ruler, endowed with perfect lordship and hosts of auspicious qualities. The question also reaches beyond the bhāvas already taught, such as buddhi and jñāna (10.4–5), to forms not yet mentioned.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज &#x27;योगिन्&#x27; या शब्दाला भक्तियोगनिष्ठ म्हणून स्पष्ट करतात — भक्तियोगात स्थिर असलेला — त्यामुळे भक्ती ही संपूर्ण जिज्ञासेची चौकट बनते: अर्जुन अमूर्त ज्ञान मागत नाही, तर भगवंताचे — विशेषतः नियंता म्हणून, परिपूर्ण ऐश्वर्य व कल्याणगुणगण यांनी युक्त असलेल्या भगवंताचे — चिंतन करण्यासाठी रूपे मागत आहे. ही जिज्ञासा बुद्धी, ज्ञान इत्यादी आधीच सांगितलेल्या भावांपलीकडे, अद्याप न सांगितलेल्या भावांपर्यंतही पोहोचते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कथम्</span>
+    <span class="word-iast">katham</span>
+  </div>
+  <div><span class="word-grammar">interrogative indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">how?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कसे?</p>
+  <div class="word-usage">
+    <div class="deva">कथं विद्याम्।</div>
+    <div class="usage-iast">kathaṁ vidyām.</div>
+    <div class="usage-meaning lang-en">How shall I know?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी कसे जाणू?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्याम्</span>
+    <span class="word-iast">vidyām</span>
+  </div>
+  <div><span class="word-grammar">verb, root √विद्, optative 1st person singular</span></div>
+  
+  <p class="word-meaning lang-en">may I know, how shall I know</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी जाणावे, कसे जाणू</p>
+  <div class="word-usage">
+    <div class="deva">कथं त्वां विद्याम्।</div>
+    <div class="usage-iast">kathaṁ tvāṁ vidyām.</div>
+    <div class="usage-meaning lang-en">How shall I know you?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी तुला कसे जाणू?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">I</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी</p>
+  <div class="word-usage">
+    <div class="deva">अहं पृच्छामि।</div>
+    <div class="usage-iast">ahaṁ pṛcchāmi.</div>
+    <div class="usage-meaning lang-en">I ask.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी विचारतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">योगिन्</span>
+    <span class="word-iast">yogin</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine vocative singular (of योगिन्)</span></div>
+  <div class="word-form">In this verse: योगिंस्त्वां (joined with त्वाम् by sandhi)</div>
+  <p class="word-meaning lang-en">O Yogin, O master of yoga</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे योगिन्</p>
+  <div class="word-usage">
+    <div class="deva">योगिन् मां पाहि।</div>
+    <div class="usage-iast">yogin māṁ pāhi.</div>
+    <div class="usage-meaning lang-en">O master of yoga, protect me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे योगांच्या स्वामी, माझे रक्षण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वाम्</span>
+    <span class="word-iast">tvām</span>
+  </div>
+  <div><span class="word-grammar">pronoun, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुला</p>
+  <div class="word-usage">
+    <div class="deva">त्वां स्मरामि।</div>
+    <div class="usage-iast">tvāṁ smarāmi.</div>
+    <div class="usage-meaning lang-en">I remember you.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी तुझे स्मरण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदा</span>
+    <span class="word-iast">sadā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">always, ever</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सदा, नेहमी</p>
+  <div class="word-usage">
+    <div class="deva">सदा सत्यं वद।</div>
+    <div class="usage-iast">sadā satyaṁ vada.</div>
+    <div class="usage-meaning lang-en">Always speak truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी सत्य बोल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिचिन्तयन्</span>
+    <span class="word-iast">paricintayan</span>
+  </div>
+  <div><span class="word-grammar">present participle of √चिन्त् (with परि), masculine nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">meditating deeply, contemplating</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परिचिंतन करीत</p>
+  <div class="word-usage">
+    <div class="deva">सदा परिचिन्तयन् युज्यते।</div>
+    <div class="usage-iast">sadā paricintayan yujyate.</div>
+    <div class="usage-meaning lang-en">Ever contemplating, he is united.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सतत चिंतन करीत तो युक्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">केषु</span>
+    <span class="word-iast">keṣu</span>
+  </div>
+  <div><span class="word-grammar">interrogative pronoun, masculine/neuter locative plural</span></div>
+  
+  <p class="word-meaning lang-en">in which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणत्यात</p>
+  <div class="word-usage">
+    <div class="deva">केषु भावेषु।</div>
+    <div class="usage-iast">keṣu bhāveṣu.</div>
+    <div class="usage-meaning lang-en">In which states/forms.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणत्या भावांत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">रामः च लक्ष्मणः च वनं गतौ।</div>
+    <div class="usage-iast">rāmaḥ ca lakṣmaṇaḥ ca vanaṁ gatau.</div>
+    <div class="usage-meaning lang-en">Rama and Lakshmana went to the forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम आणि लक्ष्मण वनात गेले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भावेषु</span>
+    <span class="word-iast">bhāveṣu</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine locative plural (of भाव)</span></div>
+  
+  <p class="word-meaning lang-en">in states, forms, modes of being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भावांत, रूपांत</p>
+  <div class="word-usage">
+    <div class="deva">भावेषु चिन्त्योऽसि।</div>
+    <div class="usage-iast">bhāveṣu cintyo &#x27;si.</div>
+    <div class="usage-meaning lang-en">You are to be meditated upon in (these) forms.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(या) भावांत तुझे चिंतन व्हावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चिन्त्यः</span>
+    <span class="word-iast">cintyaḥ</span>
+  </div>
+  <div><span class="word-grammar">gerundive (future passive participle) of √चिन्त्, masculine nominative singular</span></div>
+  <div class="word-form">In this verse: चिन्त्यो (before असि, visarga becomes ओ)</div>
+  <p class="word-meaning lang-en">to be meditated/contemplated upon</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चिंतन करण्याजोगा</p>
+  <div class="word-usage">
+    <div class="deva">हरिश्चिन्त्यः सदा।</div>
+    <div class="usage-iast">hariś cintyaḥ sadā.</div>
+    <div class="usage-meaning lang-en">Hari is to be meditated upon always.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरीचे सदा चिंतन करावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्</span>
+    <span class="word-iast">as</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अस् (to be), present, 2nd person singular</span></div>
+  <div class="word-form">In this verse: असि</div>
+  <p class="word-meaning lang-en">you are</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू आहेस</p>
+  <div class="word-usage">
+    <div class="deva">त्वं मम मित्रं असि।</div>
+    <div class="usage-iast">tvaṁ mama mitraṁ asi.</div>
+    <div class="usage-meaning lang-en">You are my friend.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू माझा मित्र आहेस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भगवन्</span>
+    <span class="word-iast">bhagavan</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine vocative singular</span></div>
+  <div class="word-form">In this verse: भगवन्मया (joined with मया by sandhi)</div>
+  <p class="word-meaning lang-en">O Lord</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे भगवन्</p>
+  <div class="word-usage">
+    <div class="deva">भगवन् प्रसीद मे।</div>
+    <div class="usage-iast">bhagavan prasīda me.</div>
+    <div class="usage-meaning lang-en">O Lord, be gracious to me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे भगवन्, माझ्यावर प्रसन्न हो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मया</span>
+    <span class="word-iast">mayā</span>
+  </div>
+  <div><span class="word-grammar">pronoun (अहम्), instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">by me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्याकडून</p>
+  <div class="word-usage">
+    <div class="deva">मया कृतं कर्म।</div>
+    <div class="usage-iast">mayā kṛtaṁ karma.</div>
+    <div class="usage-meaning lang-en">The deed done by me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझ्याकडून केलेले कर्म.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Two questions in one verse: the method and the object. Kathaṁ vidyām — &#x27;how shall I know You?&#x27; — asked as one ever meditating (sadā paricintayan); and keṣu keṣu bhāveṣu — &#x27;in which and which forms&#x27; — are You to be meditated upon by me? Meditation needs both a continuous practice and concrete supports. The vibhūti catalog will supply the supports; the devotee supplies the constancy.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>एकाच श्लोकात दोन प्रश्न: पद्धत आणि विषय. कथम् विद्याम् — &#x27;मी तुला कसा जाणू?&#x27; — सदा परिचिन्तयन् — सतत चिंतन करीत — असा विचारलेला; आणि केषु केषु भावेषु — &#x27;कोणत्या कोणत्या रूपांत&#x27; — माझ्याकडून तुझे चिंतन व्हावे? ध्यानाला सतत अभ्यास आणि मूर्त आधार दोन्ही लागतात. विभूतीयादी आधार पुरवेल; भक्त सातत्य पुरवेल.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Rāmānujācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja sees the devotee&#x27;s eagerness in the double question: katham — &#x27;how shall I know You?&#x27; — and keṣu bhāveṣu — &#x27;in what forms shall I meditate?&#x27; The jñānin asks for the method, the bhakta asks for the beloved&#x27;s forms; Arjuna asks both at once, for in Rāmānuja&#x27;s vision jñāna and bhakti are inseparable.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज दुहेरी प्रश्नात भक्ताची आतुरता पाहतात: कथम् — &#x27;मी तुला कसा जाणू?&#x27; — आणि केषु भावेषु — &#x27;कोणत्या रूपांत मी ध्यान करू?&#x27; ज्ञानी पद्धत विचारतो, भक्त प्रियकराची रूपे विचारतो; अर्जुन दोन्ही एकाच वेळी विचारतो, कारण रामानुजांच्या दृष्टीत ज्ञान आणि भक्ती अविभाज्य आहेत.</p></div></div><div class="commentary"><div class="src">Madhvācārya</div><div class="lang-en"><div class="trans-label">English</div><p>Madhva notes the address yogin — &#x27;O master of yoga&#x27;: Arjuna acknowledges that the knowledge he seeks is not book-learning but yoga, direct realization. The Lord alone, as the master of all yoga, can teach how He is to be known and in what forms meditated upon.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य &#x27;योगिन्&#x27; — &#x27;हे योगांच्या स्वामी&#x27; — या संबोधनाकडे लक्ष वेधतात: अर्जुन कबूल करतो की तो जे ज्ञान मागतो ते पुस्तकी ज्ञान नसून योग — साक्षात अनुभूती — आहे. सर्व योगांचे स्वामी म्हणून एकटे भगवंतच त्यांना कसे जाणावे आणि कोणत्या रूपांत ध्यान करावे हे शिकवू शकतात.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta reads paricintayan — &#x27;ever meditating&#x27; — as the continuous recognition (anusandhāna) of the Lord in all things. Arjuna asks: in which bhāvas — states, forms, modes of being — should this recognition rest? The answer will be: in the excellent, where consciousness shines most brightly.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त &#x27;परिचिन्तयन्&#x27; — &#x27;सतत चिंतन करीत&#x27; — याला सर्वांत भगवंतांची सतत प्रत्यभिज्ञा (अनुसंधान) मानतात. अर्जुन विचारतो: कोणत्या भावांत — अवस्था, रूपे, सत्ताप्रकारांत — ही प्रत्यभिज्ञा स्थिर व्हावी? उत्तर असेल: उत्कृष्टतेत, जिथे चैतन्य सर्वांत तेजस्वीपणे प्रकाशते.</p></div></div>
+
+<div class="pagenav"><a href="verse-16.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 16</div></a><a class="next" href="verse-18.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 18</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

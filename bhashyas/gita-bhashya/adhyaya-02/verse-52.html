@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adhyāya 2 — Sāṅkhya Yoga 52 — Rāmānujācārya: “यदा ते मोहकलिलं बुद्धिर्व्यतितरिष्यति।” — English and Marathi translation, word-by-word analysis and commentary. Rāmānujācārya Study.">
+<title>Adhyāya 2 — Sāṅkhya Yoga 52 — Rāmānujācārya</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#8a2f14; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.metre{display:inline-block;border:1px solid var(--border);color:var(--muted);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem;margin-left:.4rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.bhashya-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.5rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.bhashya-deva{font-size:1.25rem;line-height:2.1;color:var(--ink)}
+.bhashya-iast{font-style:italic;color:var(--muted);margin-top:.8rem;line-height:1.9}
+.bhashya-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);text-align:left}
+.gita-xlink{display:inline-block;margin:1rem 0;padding:.6rem 1.2rem;background:var(--accent-soft);
+  border:1px solid var(--border);border-radius:20px;text-decoration:none;color:var(--accent);
+  font-weight:bold;font-size:.95rem}
+.gita-xlink:hover{border-color:var(--accent)}
+.distinctive{background:#f7f1e3;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;
+  padding:.8rem 1rem;margin:1.2rem 0}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../../index.html"><span>&#x0950;</span> Rāmānujācārya</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../../index.html">Rāmānuja</a><span>&rsaquo;</span><a class="crumb" href="../index.html">Gītā Bhāṣya</a><span>&rsaquo;</span><a class="crumb" href="index.html">Adhyāya 2 — Sāṅkhya Yoga</a><span>&rsaquo;</span><span class="here">Verse 52</span>
+</div>
+<h1>Verse 52</h1>
+<p class="meta">Adhyāya 2 — Sāṅkhya Yoga &middot; <span class="deva">श्रीमद्भगवद्गीताभाष्यम् — द्वितीयोऽध्यायः</span></p>
+<div class="speaker"><span class="deva">श्रीभगवान्</span> &middot; Śrī Bhagavān</div>
+<div class="verse-block">
+  <div class="deva verse-deva">यदा ते मोहकलिलं बुद्धिर्व्यतितरिष्यति।<br>तदा गन्तासि निर्वेदं श्रोतव्यस्य श्रुतस्य च॥५२॥</div>
+  <div class="verse-iast">yadā te mohakalilaṁ buddhirvyatitariṣyati.<br>tadā gantāsi nirvedaṁ śrotavyasya śrutasya ca..52..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">यदा ते मोह कलिलम् बुद्धिः व्यतितरिष्यति।<br>तदा गन्तासि निर्वेदम् श्रोतव्यस्य श्रुतस्य च॥</div><div class="vig-iast">yadā te moha kalilam buddhiḥ vyatitariṣyati.<br>tadā gantāsi nirvedam śrotavyasya śrutasya ca..</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>When your intellect crosses beyond the mire of delusion, then you shall attain indifference to what has been heard and what is yet to be heard.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जेव्हा तुझी बुद्धी मोहरूपी चिखल पार करील, तेव्हा तू श्रुत (ऐकलेल्या) आणि श्रोतव्य (ऐकावयाच्या) यांबद्दल निर्वेदाला प्राप्त होशील.</p></div></div>
+</div>
+<div><a class="gita-xlink" href="../../../../Bhagavad Gita/adhyaya-02/verse-52.html">Read this verse in the Bhagavad Gita library &rarr;</a></div>
+
+<h2>Rāmānuja's Bhāṣya</h2>
+<div class="bhashya-block">
+  <div class="deva bhashya-deva">उक्तप्रकारेण कर्मणि वर्तमानस्य तया वृत्त्या निर्धूतकल्मषस्य ते बुद्धिः यदा मोहकलिलम् अत्यल्पफलसङ्गहेतुभूतं मोहरूपं कलुषं व्यतितरिष्यति। तदा अस्मत्त इतः पूर्वं त्याज्यतया श्रुतस्य फलादेः इतः पश्चात् श्रोतव्यस्य च कृते स्वयम् एव निर्वेदं गन्तासि गमिष्यसि।<br>योगे त्विमां श्रृणु इत्यादिना उक्तस्य आत्मयाथात्म्यज्ञानपूर्वकस्य बुद्धिविशेषसंस्कृतकर्मानुष्ठानस्य लक्षणभूतं योगाख्यं फलम् आह</div>
+  <div class="bhashya-iast">uktaprakāreṇa karmaṇi vartamānasya tayā vṛttyā nirdhūtakalmaṣasya te buddhiḥ yadā mohakalilam atyalpaphalasaṅgahetubhūtaṃ moharūpaṃ kaluṣaṃ vyatitariṣyati । tadā asmatta itaḥ pūrvaṃ tyājyatayā śrutasya phalādeḥ itaḥ paścāt śrotavyasya ca kṛte svayam eva nirvedaṃ gantāsi gamiṣyasi । yoge tvimāṃ śrṛṇu ityādinā uktasya ātmayāthātmyajñānapūrvakasya buddhiviśeṣasaṃskṛtakarmānuṣṭhānasya lakṣaṇabhūtaṃ yogākhyaṃ phalam āha</div>
+  <div class="bhashya-trans"><div class="lang-en"><div class="trans-label">English</div><p>When your intellect — as you engage in action in the manner described, with your impurities shaken off by that mode of conduct — crosses beyond the mire of delusion, the turbidity consisting of delusion which causes attachment to extremely meager fruits, then, by yourself, you will attain detachment regarding the fruits and the like — heard before now as to be abandoned, and to be heard hereafter. He now states the fruit, called yoga, which characterizes the performance of action refined by a special understanding preceded by knowledge of the self’s true nature, as taught beginning with ‘yoge tvimāṃ śṛṇu.’</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सांगितलेल्या प्रकारे कर्मात राहणाऱ्या तुझी बुद्धी — त्या वृत्तीने निर्धूतकल्मष झालेली — जेव्हा अत्यंत अल्प फळाच्या आसक्तीला कारणीभूत असलेल्या मोहरूप कलुषाला, मोहकलिलाला, पार करील, तेव्हा आतापर्यंत त्याज्य म्हणून ऐकलेल्या आणि यापुढे ऐकावयाच्या फळादींबद्दल तू स्वतःच निर्वेदाला प्राप्त होशील. ‘योगे त्विमां शृणु’ इत्यादींनी सांगितलेल्या, आत्म्याच्या यथार्थ ज्ञानपूर्वक, बुद्धिविशेषाने संस्कृत अशा कर्मानुष्ठानाचे लक्षणभूत जे योग नावाचे फळ, ते ते आता सांगतात.</p></div></div>
+</div>
+<h3>Key terms in the Bhāṣya</h3>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मोहकलिल</span>
+    <span class="word-iast">mohakalila</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: मोहकलिलम्</div>
+  <p class="word-meaning lang-en">the mire/thicket of delusion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोहरूपी चिखल, मोहाचा गोंधळ</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धिः मोहकलिलं व्यतितरिष्यति।</div>
+    <div class="usage-iast">buddhiḥ mohakalilaṃ vyatitariṣyati.</div>
+    <div class="usage-meaning lang-en">The intellect will cross beyond the mire of delusion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी मोहकलिल पार करील.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निर्वेद</span>
+    <span class="word-iast">nirveda</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: निर्वेदम्</div>
+  <p class="word-meaning lang-en">detachment, indifference, disenchantment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्वेद, विरक्ती, अनासक्ती</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतस्य श्रोतव्यस्य च कृते निर्वेदं गन्तासि।</div>
+    <div class="usage-iast">śrutasya śrotavyasya ca kṛte nirvedaṃ gantāsi.</div>
+    <div class="usage-meaning lang-en">You will attain detachment regarding what has been heard and what is to be heard.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐकलेल्या आणि ऐकावयाच्या यांबद्दल तू निर्वेदाला प्राप्त होशील.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निर्धूतकल्मष</span>
+    <span class="word-iast">nirdhūtakalmaṣa</span>
+  </div>
+  <div><span class="word-grammar">adjective (past participle compound), masculine, genitive singular</span></div>
+  <div class="word-form">In this verse: निर्धूतकल्मषस्य</div>
+  <p class="word-meaning lang-en">one whose impurities have been shaken off</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे कल्मष (पापे) झटकून टाकली आहेत असा</p>
+  <div class="word-usage">
+    <div class="deva">तया वृत्त्या निर्धूतकल्मषस्य ते बुद्धिः।</div>
+    <div class="usage-iast">tayā vṛttyā nirdhūtakalmaṣasya te buddhiḥ.</div>
+    <div class="usage-meaning lang-en">Your intellect, with impurities shaken off by that conduct.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्या वृत्तीने निर्धूतकल्मष झालेली तुझी बुद्धी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वृत्ति</span>
+    <span class="word-iast">vṛtti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, instrumental singular</span></div>
+  <div class="word-form">In this verse: वृत्त्या</div>
+  <p class="word-meaning lang-en">mode of conduct, course of activity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वृत्ती, आचरणपद्धती</p>
+  <div class="word-usage">
+    <div class="deva">उक्तप्रकारेण कर्मणि वर्तमानस्य तया वृत्त्या।</div>
+    <div class="usage-iast">uktaprakāreṇa karmaṇi vartamānasya tayā vṛttyā.</div>
+    <div class="usage-meaning lang-en">Of one engaged in action in the described manner, by that conduct.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगितलेल्या प्रकारे कर्मात राहणाऱ्याच्या त्या वृत्तीने.</div>
+  </div>
+</article>
+<div class="distinctive"><b>Viśiṣṭādvaita insight.</b> <div class="lang-en"><div class="trans-label">English</div><p>Rāmānuja reads nirveda specifically as detachment from Vedic fruits — both those already heard (as to be abandoned) and those yet to be heard — rather than as a general world-weariness. And the ‘fruit’ he promises is itself called yoga: the perfected state of disinterested action, not something beyond it. Where Śaṅkara takes this verse to mark the transition toward jñāna-niṣṭhā, Rāmānuja keeps the seeker within karma-yoga brought to maturity — liberation’s method remains rightly-performed action.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामानुज निर्वेदाला विशेषतः वैदिक फळांबद्दलची विरक्ती म्हणून वाचतात — आतापर्यंत (त्याज्य म्हणून) ऐकलेल्या आणि यापुढे ऐकावयाच्या दोन्हींबद्दल — सामान्य जगकंटाळा म्हणून नव्हे. आणि ते जे ‘फळ’ सांगतात त्यालाच योग म्हणतात: निष्काम कर्माची परिपक्व अवस्था, तिच्यापलीकडचे काही नव्हे. शंकर हा श्लोक ज्ञाननिष्ठेकडे जाणारा संक्रमणबिंदू मानतात; रामानुज साधकाला परिपक्व झालेल्या कर्मयोगातच ठेवतात — मोक्षाची पद्धती योग्य प्रकारे केलेलेच कर्म राहते.</p></div></div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यदा</span>
+    <span class="word-iast">yadā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">when</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेव्हा</p>
+  <div class="word-usage">
+    <div class="deva">यदा यदा हि धर्मस्य।</div>
+    <div class="usage-iast">yadā yadā hi dharmasya.</div>
+    <div class="usage-meaning lang-en">Whenever dharma (declines).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेव्हा जेव्हा धर्माचा (ऱ्हास होतो).</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वम्</span>
+    <span class="word-iast">tvam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, 2nd person, genitive/dative singular</span></div>
+  <div class="word-form">In this verse: ते</div>
+  <p class="word-meaning lang-en">of you, to you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझा, तुला</p>
+  <div class="word-usage">
+    <div class="deva">ते बुद्धिः निर्मला भवतु।</div>
+    <div class="usage-iast">te buddhiḥ nirmalā bhavatu.</div>
+    <div class="usage-meaning lang-en">May your intellect become pure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुझी बुद्धी निर्मळ होवो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मोहकलिलम्</span>
+    <span class="word-iast">mohakalilam</span>
+  </div>
+  <div><span class="word-grammar">compound noun, neuter, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">the mire/thicket of delusion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोहरूपी चिखल</p>
+  <div class="word-usage">
+    <div class="deva">मोहकलिलं तरति ज्ञानी।</div>
+    <div class="usage-iast">mohakalilaṁ tarati jñānī.</div>
+    <div class="usage-meaning lang-en">The knower crosses the mire of delusion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी मोहाचा चिखल पार करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मोह</span>
+    <span class="word-iast">moha</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">delusion, bewilderment</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोह, भ्रम</p>
+  <div class="word-usage">
+    <div class="deva">मोहः ज्ञानस्य शत्रुः।</div>
+    <div class="usage-iast">mohaḥ jñānasya śatruḥ.</div>
+    <div class="usage-meaning lang-en">Delusion is the enemy of knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोह हा ज्ञानाचा शत्रू आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कलिल</span>
+    <span class="word-iast">kalila</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: कलिलम्</div>
+  <p class="word-meaning lang-en">thicket, tangle, confusion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाडी, गोंधळ</p>
+  <div class="word-usage">
+    <div class="deva">मोहकलिलं तरति ज्ञानी।</div>
+    <div class="usage-iast">mohakalilaṁ tarati jñānī.</div>
+    <div class="usage-meaning lang-en">The knower crosses the thicket of delusion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी मोहाच्या गोंधळातून तरून जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धि</span>
+    <span class="word-iast">buddhi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  <div class="word-form">In this verse: बुद्धिः</div>
+  <p class="word-meaning lang-en">intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धिः कलिलं तरिष्यति।</div>
+    <div class="usage-iast">buddhiḥ kalilaṁ tariṣyati.</div>
+    <div class="usage-meaning lang-en">The intellect will cross the tangle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी गोंधळातून तरणार आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यतितरिष्यति</span>
+    <span class="word-iast">vyatitariṣyati</span>
+  </div>
+  <div><span class="word-grammar">verb, वि-अति-√तृ, future 3rd person singular</span></div>
+  
+  <p class="word-meaning lang-en">shall cross beyond</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पार करील</p>
+  <div class="word-usage">
+    <div class="deva">बुद्धिर्मोहं व्यतितरिष्यति।</div>
+    <div class="usage-iast">buddhirmohaṁ vyatitariṣyati.</div>
+    <div class="usage-meaning lang-en">The intellect shall cross delusion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी मोह पार करील.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तदा</span>
+    <span class="word-iast">tadā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">then, at that time</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा, मग</p>
+  <div class="word-usage">
+    <div class="deva">तदा शान्तिं लप्स्यसे।</div>
+    <div class="usage-iast">tadā śāntiṁ lapsyase.</div>
+    <div class="usage-meaning lang-en">Then you will obtain peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तेव्हा तुला शांती मिळेल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गम्</span>
+    <span class="word-iast">gam</span>
+  </div>
+  <div><span class="word-grammar">verb, root √गम् (to go), periphrastic future 2nd person singular</span></div>
+  <div class="word-form">In this verse: गन्तासि</div>
+  <p class="word-meaning lang-en">you will go, you will attain</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू जाशील, तू प्राप्त करशील</p>
+  <div class="word-usage">
+    <div class="deva">निर्वेदं गन्तासि धीर।</div>
+    <div class="usage-iast">nirvedaṁ gantāsi dhīra.</div>
+    <div class="usage-meaning lang-en">O wise one, you will attain dispassion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे धीरा, तू वैराग्य प्राप्त करशील.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निर्वेदम्</span>
+    <span class="word-iast">nirvedam</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">indifference, detachment, disgust (with the worldly)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्वेद, विरक्ती</p>
+  <div class="word-usage">
+    <div class="deva">निर्वेदं गच्छति योगी।</div>
+    <div class="usage-iast">nirvedaṁ gacchati yogī.</div>
+    <div class="usage-meaning lang-en">The yogī attains detachment.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी निर्वेदाला प्राप्त होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रोतव्यस्य</span>
+    <span class="word-iast">śrotavyasya</span>
+  </div>
+  <div><span class="word-grammar">gerundive, √श्रु, neuter, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of what is to be heard</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐकावयाच्याबद्दल</p>
+  <div class="word-usage">
+    <div class="deva">श्रोतव्यस्य नादरः।</div>
+    <div class="usage-iast">śrotavyasya nādaraḥ.</div>
+    <div class="usage-meaning lang-en">No regard for what is yet to be heard.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐकावयाच्याबद्दल आदर नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रुतस्य</span>
+    <span class="word-iast">śrutasya</span>
+  </div>
+  <div><span class="word-grammar">past passive participle, √श्रु, neuter, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of what has been heard</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐकलेल्याच्याबद्दल</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतस्यापि निर्वेदः।</div>
+    <div class="usage-iast">śrutasyāpi nirvedaḥ.</div>
+    <div class="usage-meaning lang-en">Indifference even to what was heard.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐकलेल्याबद्दलही निर्वेद.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">श्रुतं च दृष्टं च स्मर।</div>
+    <div class="usage-iast">śrutaṁ ca dṛṣṭaṁ ca smara.</div>
+    <div class="usage-meaning lang-en">Remember what is heard and what is seen.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐकलेले आणि पाहिलेले लक्षात ठेव.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>यदा ते मोहकलिलं बुद्धिर्व्यतितरिष्यति — &#x27;when your intellect crosses beyond the mire of delusion&#x27;: delusion is not a wall but a swamp — crossable, with effort. तदा गन्तासि निर्वेदं श्रोतव्यस्य श्रुतस्य च — &#x27;then you shall attain indifference to what is to be heard and what has been heard&#x27;: the mind stops shopping among doctrines. This निर्वेद is not depression but the settled uninterest of one who has seen through the marketplace of opinions.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>यदा ते मोहकलिलं बुद्धिर्व्यतितरिष्यति — &#x27;जेव्हा तुझी बुद्धी मोहाचा चिखल पार करील&#x27;: मोह ही भिंत नव्हे, तर दलदल आहे — प्रयत्नाने ओलांडता येण्याजोगी. तदा गन्तासि निर्वेदं श्रोतव्यस्य श्रुतस्य च — &#x27;तेव्हा तू श्रोतव्य आणि श्रुत यांबद्दल निर्वेदाला प्राप्त होशील&#x27;: मन सिद्धान्तांत खरेदी करणे थांबवते. हा निर्वेद नैराश्य नव्हे, तर मतांच्या बाजाराची पलीकडे पाहिलेल्याची स्थिर अनासक्ती आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Śrī Aurobindo</div><div class="lang-en"><div class="trans-label">English</div><p>Aurobindo reads मोहकलिलम् — &#x27;the mire of delusion&#x27; — as the transitional swamp every seeker must cross: the stage where old certainties dissolve before new vision forms. व्यतितरिष्यति, &#x27;shall cross beyond,&#x27; promises that this confusion is a passage, not a destination.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अरविंद मोहकलिलम् — &#x27;मोहाचा चिखल&#x27; — ला प्रत्येक साधकाने ओलांडावी लागणारी संक्रमणकालीन दलदल मानतात: जुनी खात्री विरघळते पण नवी दृष्टी अजून बनलेली नाही अशी अवस्था. व्यतितरिष्यति, &#x27;पार करील,&#x27; हे आश्वासन देते की हा संभ्रम एक मार्ग आहे, मुक्काम नव्हे.</p></div></div><div class="commentary"><div class="src">A.C. Bhaktivedanta Swāmī Prabhupāda</div><div class="lang-en"><div class="trans-label">English</div><p>Prabhupāda explains निर्वेदम् as transcendental detachment: when buddhi crosses the mire of delusion, one attains indifference to all that is heard and heard-of — not cynicism but the settled conviction that nothing material can satisfy. This निर्वेद is the doorway to devotion.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रभुपाद निर्वेदम् चे स्पष्टीकरण पारलौकिक विरक्ती असे देतात: जेव्हा बुद्धी मोहाचा चिखल पार करते, तेव्हा श्रुत आणि श्रोतव्य सर्वांबद्दल उदासीनता प्राप्त होते — उपहास नव्हे, तर कोणतीही भौतिक गोष्ट तृप्त करू शकत नाही ही स्थिर खात्री. हा निर्वेद भक्तीचे द्वार आहे.</p></div></div><div class="commentary"><div class="src">Abhinavagupta</div><div class="lang-en"><div class="trans-label">English</div><p>Abhinavagupta savours the future tense: व्यतितरिष्यति, गन्तासि — &#x27;shall cross,&#x27; &#x27;you shall attain.&#x27; The verse is a prophecy of the seeker&#x27;s own future, spoken to encourage: the mire is crossable, the far shore certain. Delusion, he says, is the last tax paid on the road to clarity.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अभिनवगुप्त भविष्यकाळाचा आस्वाद घेतात: व्यतितरिष्यति, गन्तासि — &#x27;पार करील,&#x27; &#x27;तू प्राप्त होशील.&#x27; श्लोक साधकाच्याच भविष्याची भविष्यवाणी आहे, प्रोत्साहनासाठी सांगितलेली: चिखल ओलांडता येण्याजोगा आहे, पलीकडचा किनारा निश्चित आहे. संभ्रम, ते म्हणतात, स्पष्टतेकडे जाणाऱ्या रस्त्यावर दिलेला शेवटचा कर आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-51.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Verse 51</div></a><a class="next" href="verse-53.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Verse 53</div></a></div>
+
+<div class="jayjay end deva">॥ श्रीमते रामानुजाय नमः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmānujācārya Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामानुजाचार्य अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramanuja-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
