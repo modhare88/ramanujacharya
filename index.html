@@ -121,7 +121,12 @@ body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:
 body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
 body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
 body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
-/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}
+/*IDX-CSS*/
+.ovibar{height:6px;border-radius:3px;background:var(--accent-soft);margin:.5rem 0 .2rem;overflow:hidden}.ovibar i{display:block;height:100%;background:var(--accent);opacity:.75}/*BAR-CSS*/
+</style>
 </head>
 <body data-lang="both">
 <div class="wrap">
@@ -134,36 +139,45 @@ body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
 <div class="jayjay deva">॥ श्रीमते रामानुजाय नमः ॥</div>
 
 <h1 class="deva">श्रीमद्रामानुजाचार्यग्रन्थावलिः</h1>
-<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="lang-en">Rāmānujācārya — Verse by Verse</span><span class="lang-mr"><br>रामानुजाचार्य — श्लोक-दर-श्लोक</span></h2>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Rāmānujācārya — Verse by Verse</span><span class="bl-mr lang-mr">रामानुजाचार्य — श्लोक-दर-श्लोक</span></h2>
 <p class="meta">A slow, verse-by-verse deep dive into the works of Rāmānujācārya: Devanagari and IAST, word-by-word grammar with usage examples, English and Marathi translations, spiritual meaning, and commentaries of the tradition. Each verse is its own page; each work its own folder.</p>
 <div class="recnote"><b>Coverage note.</b> <div class="lang-en"><div class="trans-label">English</div><p>This library so far covers Rāmānuja&#x27;s Gītā Bhāṣya for adhyāyas 2–18 and his three gadyas. Adhyāya 1 of the Gītā Bhāṣya has not been added yet, and the prakaraṇa section is empty — no prakaraṇa work has been added yet.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>या ग्रंथालयात सध्या रामानुजाचार्यांचे गीता-भाष्य (अध्याय 2–18) आणि त्यांची तीन गद्य-स्तोत्रे आहेत. गीता-भाष्याचा अध्याय 1 अद्याप यात नाही, आणि प्रकरण-विभाग रिकामा आहे — कोणताही प्रकरण-ग्रंथ अद्याप समाविष्ट झालेला नाही.</p></div></div>
 
-<h2 class="catch" id="bhashya"><span class="lang-en">Bhāṣyas — Commentaries</span><span class="lang-mr"><br>भाष्ये — टीका</span></h2>
+<div class="glance"><h3><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h3><ul>
+<li><span class="bl-en lang-en">Four works, 709 pages: Rāmānuja's commentary on the Bhagavad Gītā (adhyāyas 2–18, 654 verses) and three prose hymns of surrender — the Śaraṇāgati Gadya (29 sections), the Śrīraṅga Gadya (9) and the Śrī Vaikuṇṭha Gadya (17).</span><span class="bl-mr lang-mr">चार ग्रंथ, 709 पाने: रामानुजांचे भगवद्गीतेवरील भाष्य (अध्याय 2–18, 654 श्लोक) आणि शरणागतीची तीन गद्य-स्तोत्रे — शरणागति गद्य (29 विभाग), श्रीरङ्ग गद्य (9) आणि श्री वैकुण्ठ गद्य (17).</span></li></ul></div>
+<div class="glance"><h3><span class="bl-en lang-en">Where to start</span><span class="bl-mr lang-mr">कुठून सुरुवात करावी</span></h3><ul>
+<li><a href="gadyas/sriranga-gadyam/index.html"><span class="bl-en lang-en">Śrīraṅga Gadya</span><span class="bl-mr lang-mr">श्रीरङ्ग गद्य</span></a>: <span class="bl-en lang-en">the shortest work, 9 sections, unfolding the Dvaya mantra.</span><span class="bl-mr lang-mr">सर्वांत लहान ग्रंथ, 9 विभाग; द्वय मंत्राचे विवरण.</span></li>
+<li><a href="bhashyas/gita-bhashya/index.html"><span class="bl-en lang-en">Gītā Bhāṣya</span><span class="bl-mr lang-mr">गीता भाष्य</span></a>: <span class="bl-en lang-en">the Viśiṣṭādvaita reading of the Gītā, adhyāya by adhyāya.</span><span class="bl-mr lang-mr">गीतेचा विशिष्टाद्वैती अर्थ, अध्यायानुसार.</span></li></ul></div>
+<h2 class="catch" id="bhashya"><span class="bl-en lang-en">Bhāṣyas — Commentaries</span><span class="bl-mr lang-mr">भाष्ये — टीका</span></h2>
 
-<a class="ch-card" href="bhashya/gita-bhashya/index.html">
-  <h3>Gītā Bhāṣya</h3>
+<a class="ch-card" href="bhashyas/gita-bhashya/index.html">
+  <h3><span class="bl-en lang-en">Gītā Bhāṣya</span><span class="bl-mr lang-mr">गीता भाष्य</span></h3>
   <div class="deva">श्रीमद्भगवद्गीताभाष्यम्</div>
   <p class="meta">Rāmānuja&#x27;s commentary on the Bhagavad Gītā &middot; 17 parts &middot; 654 verses</p>
+  <div class="ovibar" title="0 pages"><i style="width:2%"></i></div>
   <p>Rāmānuja&#x27;s Viśiṣṭādvaita commentary on the Bhagavad Gītā, adhyāya by adhyāya — his Sanskrit bhāṣya with EN+MR rendering, key terms, and cross-links into the Bhagavad Gita library.</p>
 </a>
-<h2 class="catch" id="gadya"><span class="lang-en">Gadya — Prose Hymns of Surrender</span><span class="lang-mr"><br>गद्य — शरणागतीची गद्य-स्तोत्रे</span></h2>
+<h2 class="catch" id="gadya"><span class="bl-en lang-en">Gadya — Prose Hymns of Surrender</span><span class="bl-mr lang-mr">गद्य — शरणागतीची गद्य-स्तोत्रे</span></h2>
 
-<a class="ch-card" href="gadya/sharanagati-gadyam/index.html">
-  <h3>Śaraṇāgati Gadya</h3>
+<a class="ch-card" href="gadyas/sharanagati-gadyam/index.html">
+  <h3><span class="bl-en lang-en">Śaraṇāgati Gadya</span><span class="bl-mr lang-mr">शरणागति गद्य</span></h3>
   <div class="deva">शरणागतिगद्यम्</div>
   <p class="meta">The prose hymn of self-surrender — Rāmānuja&#x27;s dialogue with Śrī and Nārāyaṇa &middot; 29 sections</p>
+  <div class="ovibar" title="29 pages"><i style="width:100%"></i></div>
   <p>Rāmānuja&#x27;s dialogue of surrender with Śrī and Nārāyaṇa — the crown of the Gadya Traya.</p>
 </a>
-<a class="ch-card" href="gadya/sriranga-gadyam/index.html">
-  <h3>Śrīraṅga Gadya</h3>
+<a class="ch-card" href="gadyas/sriranga-gadyam/index.html">
+  <h3><span class="bl-en lang-en">Śrīraṅga Gadya</span><span class="bl-mr lang-mr">श्रीरङ्ग गद्य</span></h3>
   <div class="deva">श्रीरङ्गगद्यम्</div>
   <p class="meta">The Dvaya mantra unfolded — a prayer to Lord Raṅganātha &middot; 9 sections</p>
+  <div class="ovibar" title="9 pages"><i style="width:31%"></i></div>
   <p>The Dvaya mantra unfolded in seven stanzas — Rāmānuja&#x27;s prayer to Lord Raṅganātha.</p>
 </a>
-<a class="ch-card" href="gadya/vaikuntha-gadyam/index.html">
-  <h3>Śrī Vaikuṇṭha Gadya</h3>
+<a class="ch-card" href="gadyas/vaikuntha-gadyam/index.html">
+  <h3><span class="bl-en lang-en">Śrī Vaikuṇṭha Gadya</span><span class="bl-mr lang-mr">श्री वैकुण्ठ गद्य</span></h3>
   <div class="deva">श्रीवैकुण्ठगद्यम्</div>
   <p class="meta">The vision of the eternal realm — meditation on Paramapada &middot; 17 sections</p>
+  <div class="ovibar" title="17 pages"><i style="width:59%"></i></div>
   <p>A guided meditation on Paramapada — the realm, the Lord, the longing, the surrender.</p>
 </a>
 
